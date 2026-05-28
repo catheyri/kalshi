@@ -1,24 +1,16 @@
 from __future__ import annotations
 
-import json
 import re
 from html import unescape
 from typing import Dict, List, Optional
 from urllib.parse import urljoin
 
 from mentions_engine.acquisition.base import AcquisitionResult
+from mentions_engine.acquisition.youtube import YouTubeClient, extract_youtube_video_id
 from mentions_engine.config import AppPaths
 from mentions_engine.http import HttpClient
 from mentions_engine.models import Event, SourceArtifact
 from mentions_engine.utils import normalize_text, stable_hash, utc_now_iso
-
-
-YOUTUBE_BROWSER_USER_AGENT = (
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
-)
-YOUTUBE_ANDROID_USER_AGENT = "com.google.android.youtube/20.10.38"
-YOUTUBE_ANDROID_CONTEXT = {"client": {"clientName": "ANDROID", "clientVersion": "20.10.38"}}
 
 
 class WhiteHouseAcquisition:
@@ -27,6 +19,7 @@ class WhiteHouseAcquisition:
     def __init__(self, paths: AppPaths, client: Optional[HttpClient] = None):
         self.paths = paths
         self.client = client or HttpClient()
+        self.youtube = YouTubeClient(self.client)
 
     def fetch_sources(
         self,
@@ -248,56 +241,17 @@ class WhiteHouseAcquisition:
         return [url for _, url in candidates]
 
     def _extract_youtube_video_id(self, html: str) -> Optional[str]:
-        match = re.search(r"https://www\.youtube\.com/embed/([A-Za-z0-9_-]{11})", html)
-        if match:
-            return match.group(1)
-        return None
+        return extract_youtube_video_id(html)
 
     def _fetch_youtube_captions(self, youtube_id: str) -> Optional[str]:
-        try:
-            watch_html = self.client.get_text(
-                f"https://www.youtube.com/watch?v={youtube_id}",
-                headers={"User-Agent": YOUTUBE_BROWSER_USER_AGENT},
-            )
-            api_key = self._extract_youtube_innertube_api_key(watch_html)
-            player = self.client.post_json(
-                f"https://www.youtube.com/youtubei/v1/player?key={api_key}",
-                payload={"context": YOUTUBE_ANDROID_CONTEXT, "videoId": youtube_id},
-                headers={"User-Agent": YOUTUBE_ANDROID_USER_AGENT},
-            )
-            captions = player.get("captions", {}).get("playerCaptionsTracklistRenderer", {})
-            track = self._select_youtube_caption_track(captions)
-            if track is None or not track.get("baseUrl"):
-                return None
-            return (
-                self.client.get_text(
-                    track["baseUrl"],
-                    headers={"User-Agent": YOUTUBE_ANDROID_USER_AGENT},
-                ).strip()
-                or None
-            )
-        except Exception:
-            pass
-        return None
+        return self.youtube.fetch_captions(youtube_id)
 
     def _extract_youtube_innertube_api_key(self, html: str) -> str:
-        match = re.search(r'"INNERTUBE_API_KEY":\s*"([A-Za-z0-9_-]+)"', html)
-        if not match:
-            raise ValueError("Could not extract YouTube INNERTUBE_API_KEY")
-        return match.group(1)
+        from mentions_engine.acquisition.youtube import extract_innertube_api_key
+
+        return extract_innertube_api_key(html)
 
     def _select_youtube_caption_track(self, captions: Dict) -> Optional[Dict]:
-        tracks = captions.get("captionTracks", []) or []
-        if not tracks:
-            return None
+        from mentions_engine.acquisition.youtube import select_caption_track
 
-        preferred_languages = ("en-US", "en")
-        for language_code in preferred_languages:
-            for track in tracks:
-                if track.get("languageCode") == language_code and track.get("kind") != "asr":
-                    return track
-        for language_code in preferred_languages:
-            for track in tracks:
-                if track.get("languageCode") == language_code:
-                    return track
-        return tracks[0]
+        return select_caption_track(captions)

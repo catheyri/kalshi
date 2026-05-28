@@ -214,7 +214,7 @@ def normalize_market_payload(payload: dict) -> Market:
         open_interest=parse_intish(payload.get("open_interest") or payload.get("open_interest_fp")),
         rules_text=payload.get("rules_primary"),
         rules_summary_text=payload.get("rules_primary"),
-        source_text=payload.get("source_text"),
+        source_text=payload.get("source_text") or payload.get("rules_secondary"),
         url=payload.get("url"),
         last_updated_at=payload.get("updated_time"),
         metadata=metadata,

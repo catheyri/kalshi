@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import re
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from typing import Iterable, Optional, Sequence
 
 from mentions_engine.models import Market
@@ -25,6 +26,7 @@ class WhiteHouseMentionMarketParser:
         r"\b(?:says|mentions|calls|refers to|uses)\s+(?:the phrase\s+)?(.+?)\s+(?:during|in|at)\b",
         r"\bwhat will [^?]+?\s+(?:say|mention|call|refer to)\s+(?:about\s+)?(.+?)\??$",
     )
+
     def __init__(
         self,
         speaker_rules: Optional[Sequence[WhiteHouseSpeakerRule]] = None,
@@ -62,6 +64,7 @@ class WhiteHouseMentionMarketParser:
         if target_phrase is None:
             return None
 
+        source_livestream_after_time = self._extract_livestream_after_time(market)
         event_date = self._infer_event_date(market)
         metadata = dict(market.metadata)
         metadata.update(
@@ -71,6 +74,7 @@ class WhiteHouseMentionMarketParser:
                 "source_family": self.event_profile.source_family,
                 "event_family": self.event_profile.event_family,
                 "event_type": self.event_profile.event_type,
+                "event_profile_key": self.event_profile.key,
                 "speaker_name": speaker_rule.canonical_name,
                 "speaker_key": speaker_rule.speaker_key,
                 "participants": speaker_rule.canonical_name,
@@ -84,6 +88,9 @@ class WhiteHouseMentionMarketParser:
                 "mapping_strategy": "speaker_first_market_parse",
             }
         )
+        if source_livestream_after_time is not None:
+            metadata["source_livestream_after_time"] = source_livestream_after_time
+            metadata["source_livestream_channel"] = "@NYCMayorsOffice"
         market.metadata = metadata
         return market
 
@@ -106,9 +113,19 @@ class WhiteHouseMentionMarketParser:
         return has_briefing_context and has_utterance_context
 
     def _extract_target_phrase(self, market: Market, speaker_rule: WhiteHouseSpeakerRule) -> Optional[str]:
-        candidates = [value for value in [market.title, market.subtitle, market.rules_text, market.source_text] if value]
+        candidates = [
+            value
+            for value in [
+                market.title,
+                market.subtitle,
+                market.rules_text,
+                market.source_text,
+                _payload_value(market, "rules_secondary"),
+            ]
+            if value
+        ]
         for candidate in candidates:
-            quoted = re.findall(r'"([^"]+)"|\'([^\']+)\'', candidate)
+            quoted = re.findall(r'"([^"]+)"|(?<!\w)\'([^\']+)\'(?!\w)', candidate)
             flattened = [value for pair in quoted for value in pair if value]
             if flattened:
                 return self._clean_target_phrase(flattened[0])
@@ -170,6 +187,62 @@ class WhiteHouseMentionMarketParser:
         return None
 
     def _build_event_title(self, speaker_name: str, event_date: Optional[str]) -> str:
+        if self.event_profile.key != WHITE_HOUSE_PRESS_BRIEFING.key:
+            event_label = self.event_profile.subcategory.replace("_", " ")
+            if event_date:
+                return f"{speaker_name} {event_label} {event_date}"
+            return f"{speaker_name} {event_label}"
         if event_date:
             return f"{speaker_name} White House press briefing {event_date}"
         return f"{speaker_name} White House press briefing"
+
+    def _extract_livestream_after_time(self, market: Market) -> Optional[str]:
+        candidates = [
+            market.source_text,
+            market.rules_text,
+            _payload_value(market, "rules_secondary"),
+        ]
+        for candidate in candidates:
+            if not candidate:
+                continue
+            parsed = _parse_eastern_livestream_after_time(candidate)
+            if parsed is not None:
+                return parsed
+        return None
+
+
+def _payload_value(market: Market, key: str) -> Optional[str]:
+    payload = market.metadata.get("response_payload")
+    if isinstance(payload, dict):
+        value = payload.get(key)
+        if isinstance(value, str):
+            return value
+    return None
+
+
+def _parse_eastern_livestream_after_time(text: str) -> Optional[str]:
+    match = re.search(
+        r"\bafter\s+"
+        r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+        r"\s+(\d{1,2})(?:st|nd|rd|th)?,\s+(\d{4})\s+at\s+"
+        r"(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*ET\b",
+        text,
+        flags=re.IGNORECASE,
+    )
+    if not match:
+        return None
+    month_name, day, year, hour, minute, am_pm = match.groups()
+    hour_value = int(hour)
+    if am_pm.upper() == "PM" and hour_value != 12:
+        hour_value += 12
+    if am_pm.upper() == "AM" and hour_value == 12:
+        hour_value = 0
+    local = datetime(
+        int(year),
+        datetime.strptime(month_name[:3], "%b").month,
+        int(day),
+        hour_value,
+        int(minute or "0"),
+        tzinfo=ZoneInfo("America/New_York"),
+    )
+    return local.astimezone(ZoneInfo("UTC")).isoformat()

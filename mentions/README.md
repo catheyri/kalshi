@@ -46,6 +46,7 @@ python3 -m mentions_engine.cli list-whitehouse-mention-markets --view events
 python3 -m mentions_engine.cli backfill-whitehouse-official-transcripts --start-date 2025-01-20
 python3 -m mentions_engine.cli backfill-whitehouse-briefing-videos --start-date 2025-01-20
 python3 -m mentions_engine.cli backfill-whitehouse-briefing-videos --speaker-key karoline_leavitt --event-profile white_house_press_briefing --start-date 2025-01-20
+python3 -m mentions_engine.cli backfill-mamdani-youtube-captions --limit 5
 python3 -m mentions_engine.cli list-whitehouse-mention-markets --insecure-ssl
 python3 -m mentions_engine.cli list-whitehouse-mention-markets --speaker-key karoline_leavitt --history-limit 10 --lookback-days 365
 python3 -m mentions_engine.cli export-dataset data/derived/datasets/open.jsonl open
@@ -63,6 +64,8 @@ For the White House vertical, prefer the `ingest-whitehouse-mention-*` commands.
 `backfill-whitehouse-official-transcripts` discovers official White House press-briefing transcript pages from the White House sitemap, stores the matching events and transcript artifacts, fetches the raw HTML, and builds normalized transcripts into the local database. Pass `--speaker-key` and `--event-profile` to use a non-default configured profile pair.
 
 `backfill-whitehouse-briefing-videos` discovers official White House briefing video pages from the White House `past_event` sitemaps, stores the matching events and official video-page artifacts, fetches the raw HTML, and builds transcripts when the page exposes a directly linked official transcript page or retrievable embedded caption tracks. Pass `--speaker-key` and `--event-profile` to use a non-default configured profile pair.
+
+`backfill-mamdani-youtube-captions` ingests recent `KXMAMDANIMENTION` parent events, parses their child markets with the `zohran_mamdani` / `nyc_mayors_office_announcement` profiles, maps each parent event to the first official `@NYCMayorsOffice` stream after Kalshi's rule cutoff, fetches YouTube captions, and builds transcript records. Pass explicit event tickers to backfill a known subset.
 
 `build-word-frequencies` creates a post-processed per-event word-frequency table in SQLite, exports `data/derived/features/word_frequencies.json`, and writes self-contained browser explorers to `data/derived/features/word_frequency_explorer.html` and `data/derived/features/event_word_frequency_explorer.html`. By default it counts the selected speaker profile's primary transcript labels and marks terms that had a same-day Kalshi mention market plus the stored market result when available. Use `--speaker-key` and `--event-profile` to select a different configured profile pair.
 

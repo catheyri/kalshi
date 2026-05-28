@@ -30,6 +30,7 @@ class AppPaths:
             self.data_dir,
             self.raw_dir,
             self.raw_dir / "whitehouse",
+            self.raw_dir / "nyc_mayor",
             self.raw_dir / "rev",
             self.raw_dir / "media",
             self.canonical_dir,

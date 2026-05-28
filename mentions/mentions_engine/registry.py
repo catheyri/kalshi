@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typing import Dict, List, Optional
 
-from mentions_engine.acquisition import AcquisitionAdapter, WhiteHouseAcquisition
+from mentions_engine.acquisition import AcquisitionAdapter, NYCMayorsOfficeAcquisition, WhiteHouseAcquisition
 from mentions_engine.config import AppPaths
 from mentions_engine.event_mapping import EventMapper, WhiteHouseEventMapper
 from mentions_engine.discovery import DiscoveryAdapter, WhiteHouseDiscovery
@@ -29,8 +29,10 @@ def discovery_adapters(client: Optional[HttpClient] = None) -> Dict[str, Discove
 
 def acquisition_adapters(paths: AppPaths, client: Optional[HttpClient] = None) -> Dict[str, AcquisitionAdapter]:
     whitehouse = WhiteHouseAcquisition(paths=paths, client=client)
+    nyc_mayor = NYCMayorsOfficeAcquisition(paths=paths, client=client)
     return {
         whitehouse.event_type: whitehouse,
+        nyc_mayor.event_type: nyc_mayor,
     }
 
 

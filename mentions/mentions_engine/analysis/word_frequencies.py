@@ -273,6 +273,11 @@ PROTECTED_FORMS = {
     "united",
 }
 
+MARKET_TERM_ALIASES = {
+    # YouTube ASR split this single market word in Mamdani's FY27 budget stream.
+    "hantavirus": (("hanta", "virus"), ("hana", "virus")),
+}
+
 
 @dataclass(frozen=True)
 class WordFrequencyRow:
@@ -458,7 +463,7 @@ def build_event_word_frequency_rows(
         )
     )
     market_index = _build_market_index(market_records)
-    market_phrase_terms = {record["term"] for record in market_records if " " in record.get("term", "")}
+    market_phrase_terms = {record["term"] for record in market_records}
     rows: list[WordFrequencyRow] = []
 
     for ref in transcript_refs:
@@ -880,6 +885,8 @@ def _phrase_patterns_by_length(phrase_terms: Iterable[str]) -> dict[int, dict[tu
         parts = tuple(part for part in term.split() if part)
         if len(parts) > 1:
             patterns[len(parts)][parts] = term
+        for alias in MARKET_TERM_ALIASES.get(term, ()):
+            patterns[len(alias)][alias] = term
     return patterns
 
 
@@ -1022,6 +1029,8 @@ def _build_row(
     results = sorted({hit.result for hit in hits if hit.result})
     kalshi_result = _summarize_results(results)
     display_term = _display_term(variants, term)
+    if hits and " " in display_term and " " not in term:
+        display_term = _display_term_from_market_phrase(phrases, term) or display_term
     return WordFrequencyRow(
         event_id=ref.event_id,
         event_date=event_date,
@@ -1046,6 +1055,13 @@ def _display_term(variants: dict[str, int], fallback: str) -> str:
     if not variants:
         return fallback
     return sorted(variants.items(), key=lambda item: (-item[1], item[0]))[0][0]
+
+
+def _display_term_from_market_phrase(phrases: list[str], term: str) -> Optional[str]:
+    for phrase in phrases:
+        if len(phrase) <= 32 and term in market_terms_from_phrase(phrase):
+            return phrase
+    return None
 
 
 def _market_display_term(phrase: str, term: str) -> str:

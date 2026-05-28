@@ -371,6 +371,33 @@ class WordFrequencyTests(unittest.TestCase):
                     "response_payload": {"result": "yes", "custom_strike": {"Word": "America First"}},
                 },
             )
+            asr_alias_market = Market(
+                market_id="KXSECPRESSMENTION-26APR22-HANT",
+                event_id="KXSECPRESSMENTION-26APR22",
+                series_id="KXSECPRESSMENTION",
+                title="Will the White House Press Secretary say Hantavirus at her next press briefing?",
+                subtitle="Hantavirus",
+                status="finalized",
+                close_time="2026-04-22T18:00:00Z",
+                settlement_time=None,
+                yes_bid=None,
+                yes_ask=None,
+                no_bid=None,
+                no_ask=None,
+                volume=None,
+                open_interest=None,
+                rules_text=None,
+                rules_summary_text=None,
+                source_text=None,
+                url=None,
+                last_updated_at=None,
+                metadata={
+                    "source_family": "whitehouse",
+                    "event_family": "white_house_press_briefing",
+                    "target_phrase": "Hantavirus",
+                    "response_payload": {"result": "yes", "custom_strike": {"Word": "Hantavirus"}},
+                },
+            )
 
             db.upsert_event(event)
             db.upsert_source_artifact(artifact)
@@ -400,10 +427,16 @@ class WordFrequencyTests(unittest.TestCase):
                         speaker_id=None,
                         speaker_label="MS. LEAVITT",
                         channel=None,
-                        text="The tariff, tariffs, and tariffed goods matter. America's promise matters. America first policy matters.",
-                        normalized_text="the tariff tariffs and tariffed goods matter america's promise matters america first policy matters",
+                        text=(
+                            "The tariff, tariffs, and tariffed goods matter. America's promise matters. "
+                            "America first policy matters. We follow the HANA virus."
+                        ),
+                        normalized_text=(
+                            "the tariff tariffs and tariffed goods matter america's promise matters "
+                            "america first policy matters we follow the hana virus"
+                        ),
                         confidence=None,
-                        word_count=14,
+                        word_count=19,
                         metadata={},
                     ),
                     TranscriptSegment(
@@ -425,6 +458,7 @@ class WordFrequencyTests(unittest.TestCase):
             db.upsert_market(market)
             db.upsert_market(no_market)
             db.upsert_market(phrase_market)
+            db.upsert_market(asr_alias_market)
 
             rows = build_event_word_frequency_rows(db, speaker_scope="primary", min_count=1)
             by_term = {row.term: row for row in rows}
@@ -443,6 +477,11 @@ class WordFrequencyTests(unittest.TestCase):
             self.assertTrue(by_term["america first"].is_kalshi_market)
             self.assertEqual(by_term["america first"].kalshi_result, "yes")
             self.assertEqual(by_term["america first"].kalshi_market_id, phrase_market.market_id)
+            self.assertEqual(by_term["hantavirus"].count, 1)
+            self.assertEqual(by_term["hantavirus"].display_term, "Hantavirus")
+            self.assertEqual(by_term["hantavirus"].variants, {"hana virus": 1})
+            self.assertTrue(by_term["hantavirus"].is_kalshi_market)
+            self.assertEqual(by_term["hantavirus"].kalshi_market_id, asr_alias_market.market_id)
 
             replace_event_word_frequencies(db, rows)
             with db.connect() as conn:

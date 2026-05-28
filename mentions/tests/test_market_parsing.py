@@ -3,6 +3,7 @@ import unittest
 from mentions_engine.event_mapping.whitehouse import WhiteHouseEventMapper
 from mentions_engine.market_analysis.whitehouse import WhiteHouseMentionMarketParser, WhiteHouseSpeakerRule
 from mentions_engine.models import Market
+from mentions_engine.profiles import get_event_source_profile, get_speaker_profile
 
 
 class WhiteHouseMarketParsingTests(unittest.TestCase):
@@ -233,6 +234,92 @@ class WhiteHouseMarketParsingTests(unittest.TestCase):
         self.assertIsNotNone(event)
         self.assertEqual(event.event_id, "whitehouse-karoline_leavitt-2026-04-22")
         self.assertEqual(event.participants, "Karoline Leavitt")
+
+    def test_parser_extracts_mamdani_youtube_cutoff_from_source_rules(self):
+        market = Market(
+            market_id="KXMAMDANIMENTION-26MAY13-EDUC",
+            event_id="KXMAMDANIMENTION-26MAY13B",
+            series_id="KXMAMDANIMENTION",
+            title="What will Zohran Mamdani say during next NYC Mayor's Office announcement?",
+            subtitle="Education",
+            status="finalized",
+            close_time="2026-05-15T15:42:14Z",
+            settlement_time="2026-05-15T16:16:31Z",
+            yes_bid=None,
+            yes_ask=None,
+            no_bid=None,
+            no_ask=None,
+            volume=1353,
+            open_interest=1303,
+            rules_text=(
+                "If Zohran Mamdani says Education as part of next NYC Mayor's Office announcement, "
+                "then the market resolves to Yes."
+            ),
+            rules_summary_text=None,
+            source_text=(
+                "Video of the next NYC Mayor's Office announcement will be primarily used to "
+                "resolve the market. For the purposes of this market, next NYC Mayor's Office "
+                "announcement refers to the first livestream on the NYC Mayor's Office main "
+                "YouTube channel (@NYCMayorsOffice) after May 13th, 2026 at 4:30 PM ET."
+            ),
+            url=None,
+            last_updated_at=None,
+            metadata={},
+        )
+
+        parser = WhiteHouseMentionMarketParser(
+            speaker_rules=(get_speaker_profile("zohran_mamdani"),),
+            event_profile=get_event_source_profile("nyc_mayors_office_announcement"),
+        )
+        parsed = parser.parse(market)
+
+        self.assertIsNotNone(parsed)
+        self.assertEqual(parsed.metadata["speaker_key"], "zohran_mamdani")
+        self.assertEqual(parsed.metadata["event_profile_key"], "nyc_mayors_office_announcement")
+        self.assertEqual(parsed.metadata["target_phrase"], "Education")
+        self.assertEqual(parsed.metadata["source_livestream_after_time"], "2026-05-13T20:30:00+00:00")
+
+    def test_mapper_uses_profile_metadata_for_mamdani_event(self):
+        market = Market(
+            market_id="KXMAMDANIMENTION-26MAY13-EDUC",
+            event_id="KXMAMDANIMENTION-26MAY13B",
+            series_id="KXMAMDANIMENTION",
+            title="placeholder",
+            subtitle="Education",
+            status="finalized",
+            close_time="2026-05-15T15:42:14Z",
+            settlement_time=None,
+            yes_bid=None,
+            yes_ask=None,
+            no_bid=None,
+            no_ask=None,
+            volume=None,
+            open_interest=None,
+            rules_text=None,
+            rules_summary_text=None,
+            source_text=None,
+            url=None,
+            last_updated_at=None,
+            metadata={
+                "market_family": "mention",
+                "speaker_name": "Zohran Mamdani",
+                "speaker_key": "zohran_mamdani",
+                "event_profile_key": "nyc_mayors_office_announcement",
+                "event_type": "nyc_mayors_office_announcement",
+                "event_family": "nyc_mayors_office_announcement",
+                "source_livestream_after_time": "2026-05-13T20:30:00+00:00",
+                "event_date": "2026-05-15",
+                "target_phrase": "Education",
+            },
+        )
+
+        event = WhiteHouseEventMapper().map(market)
+
+        self.assertIsNotNone(event)
+        self.assertEqual(event.event_id, "KXMAMDANIMENTION-26MAY13B")
+        self.assertEqual(event.event_type, "nyc_mayors_office_announcement")
+        self.assertEqual(event.broadcast_network, "NYC Mayor's Office")
+        self.assertEqual(event.scheduled_start_time, "2026-05-13T20:30:00+00:00")
 
 
 if __name__ == "__main__":

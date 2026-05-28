@@ -51,7 +51,8 @@ def main(argv: list[str] | None = None) -> int:
             "record-outcome, import-outcomes, import-kalshi-outcomes, estimate-market, list-markets, "
             "list-whitehouse-mention-markets, backfill-whitehouse-official-transcripts, export-dataset, "
             "backfill-whitehouse-briefing-videos, sync-events, fetch-sources, build-transcript, "
-            "compile-rule, run-rule, build-word-frequencies, ingest-whitehouse-mention-historical-events",
+            "compile-rule, run-rule, build-word-frequencies, ingest-whitehouse-mention-historical-events, "
+            "backfill-mamdani-youtube-captions",
             file=sys.stderr,
         )
         return 1
@@ -212,6 +213,82 @@ def main(argv: list[str] | None = None) -> int:
             parser=_whitehouse_mention_market_parser_for_args(args),
         )
         print(json.dumps(engine.ingest_markets(ingestor), indent=2))
+        return 0
+
+    if command == "backfill-mamdani-youtube-captions":
+        db.initialize()
+        parser = _build_backfill_mamdani_youtube_captions_parser()
+        try:
+            args = parser.parse_args(argv)
+        except SystemExit as exc:
+            return int(exc.code)
+
+        client = KalshiPublicClient(client=HttpClient(allow_insecure_ssl=args.insecure_ssl))
+        event_tickers = list(args.event_tickers)
+        if not event_tickers:
+            event_tickers = _kalshi_event_tickers_for_series(
+                client,
+                series_ticker=args.series_ticker,
+                limit=args.limit,
+            )
+
+        market_parser = WhiteHouseMentionMarketParser(
+            speaker_rules=(get_speaker_profile(args.speaker_key),),
+            event_profile=get_event_source_profile(args.event_profile),
+        )
+        ingestor = KalshiEventTickerIngestor(
+            event_tickers,
+            client,
+            open_only=False,
+            parser=market_parser,
+            include_historical=True,
+            historical_pages_per_event=args.historical_pages_per_event,
+        )
+        markets = ingestor.fetch_open_markets()
+        for market in markets:
+            db.upsert_market(market)
+
+        mapped_event_ids = _map_markets_to_events(db, markets)
+        fetched_artifacts = 0
+        transcripts_built = 0
+        caption_transcripts_built = 0
+        events_with_captions = 0
+        errors = []
+
+        for event_id in mapped_event_ids:
+            try:
+                fetch_result = engine.fetch_sources(event_id)
+                fetched_artifacts += int(fetch_result["artifacts"])
+                built_for_event = 0
+                for row in db.list_artifacts_for_event(event_id):
+                    if row["artifact_type"] not in {"closed_captions", "official_transcript"} or not row["local_path"]:
+                        continue
+                    engine.build_transcript(row["artifact_id"])
+                    transcripts_built += 1
+                    built_for_event += 1
+                    if row["artifact_type"] == "closed_captions":
+                        caption_transcripts_built += 1
+                if built_for_event:
+                    events_with_captions += 1
+            except Exception as exc:
+                errors.append({"event_id": event_id, "error": str(exc)})
+
+        payload = {
+            "series_ticker": args.series_ticker,
+            "event_tickers": len(event_tickers),
+            "markets": len(markets),
+            "mapped_events": len(mapped_event_ids),
+            "fetched_artifacts": fetched_artifacts,
+            "events_with_captions": events_with_captions,
+            "transcripts_built": transcripts_built,
+            "caption_transcripts_built": caption_transcripts_built,
+            "speaker_key": args.speaker_key,
+            "event_profile": args.event_profile,
+            "event_ticker_sample": event_tickers[:10],
+            "mapped_event_ids": mapped_event_ids,
+            "errors": errors,
+        }
+        print(json.dumps(payload, indent=2))
         return 0
 
     if command == "map-market":
@@ -651,6 +728,64 @@ def _build_ingest_whitehouse_mention_category_parser() -> argparse.ArgumentParse
     parser.add_argument("--speaker-key", default="karoline_leavitt")
     parser.add_argument("--event-profile", default="white_house_press_briefing")
     return parser
+
+
+def _build_backfill_mamdani_youtube_captions_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="python3 -m mentions_engine.cli backfill-mamdani-youtube-captions",
+        description=(
+            "Ingest recent Zohran Mamdani Kalshi mention events and fetch the matching "
+            "official NYC Mayor's Office YouTube captions."
+        ),
+    )
+    parser.add_argument("event_tickers", nargs="*")
+    parser.add_argument("--series-ticker", default="KXMAMDANIMENTION")
+    parser.add_argument("--speaker-key", default="zohran_mamdani")
+    parser.add_argument("--event-profile", default="nyc_mayors_office_announcement")
+    parser.add_argument("--limit", type=int, default=5)
+    parser.add_argument("--historical-pages-per-event", type=int, default=1)
+    parser.add_argument("--insecure-ssl", action="store_true")
+    return parser
+
+
+def _kalshi_event_tickers_for_series(
+    client: KalshiPublicClient,
+    *,
+    series_ticker: str,
+    limit: int,
+) -> list[str]:
+    event_tickers: list[str] = []
+    cursor = None
+    while len(event_tickers) < limit:
+        page = client.fetch_events_page(
+            series_ticker=series_ticker,
+            limit=min(200, limit - len(event_tickers)),
+            cursor=cursor,
+        )
+        event_tickers.extend(event["event_ticker"] for event in page.get("events", []) or [])
+        cursor = page.get("cursor")
+        if not cursor:
+            break
+    return event_tickers[:limit]
+
+
+def _map_markets_to_events(db: Database, markets) -> list[str]:
+    mapped_event_ids: list[str] = []
+    seen: set[str] = set()
+    mappers = event_mappers()
+    for market in markets:
+        if market.event_id in seen:
+            continue
+        mapper = next((candidate for candidate in mappers if candidate.supports(market)), None)
+        if mapper is None:
+            continue
+        event = mapper.map(market)
+        if event is None:
+            continue
+        db.upsert_event(event)
+        mapped_event_ids.append(event.event_id)
+        seen.add(event.event_id)
+    return mapped_event_ids
 
 
 def _local_whitehouse_mention_event_tickers(

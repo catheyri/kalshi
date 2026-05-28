@@ -32,7 +32,10 @@ class WhiteHouseTranscriptBuilder:
     name = "whitehouse"
 
     def supports(self, event: Event, artifact: SourceArtifact) -> bool:
-        if event.event_type != "white_house_press_briefing":
+        if event.event_type not in {
+            "white_house_press_briefing",
+            "nyc_mayors_office_announcement",
+        }:
             return False
         return artifact.artifact_type in {"official_transcript", "closed_captions"}
 

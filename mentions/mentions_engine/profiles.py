@@ -131,12 +131,75 @@ WHITE_HOUSE_PRESS_BRIEFING = EventSourceProfile(
 )
 
 
+ZOHRAN_MAMDANI = SpeakerProfile(
+    canonical_name="Zohran Mamdani",
+    key="zohran_mamdani",
+    aliases=(
+        "zohran mamdani",
+        "mayor zohran mamdani",
+        "mayor mamdani",
+        "mamdani",
+    ),
+    transcript_labels=(
+        "MAYOR MAMDANI",
+        "MAYOR ZOHRAN MAMDANI",
+        "ZOHRAN MAMDANI",
+    ),
+    caption_speaker_markers=(
+        ("mayor mamdani:", "MAYOR MAMDANI"),
+        ("mayor zohran mamdani:", "MAYOR MAMDANI"),
+        ("zohran mamdani:", "MAYOR MAMDANI"),
+    ),
+    discovery_slug_terms=("mamdani", "zohran-mamdani"),
+    market_series_tickers=("KXMAMDANIMENTION",),
+    stopwords=("zohran", "mamdani"),
+)
+
+
+NYC_MAYORS_OFFICE_ANNOUNCEMENT = EventSourceProfile(
+    key="nyc_mayors_office_announcement",
+    event_type="nyc_mayors_office_announcement",
+    category="government",
+    subcategory="nyc_mayors_office_announcement",
+    source_family="nyc_mayors_office",
+    event_family="nyc_mayors_office_announcement",
+    broadcast_network="NYC Mayor's Office",
+    venue="New York City",
+    source_priority="official_youtube_video_then_official_transcript_then_asr",
+    broadcast_priority="official_youtube_first",
+    transcript_url_patterns=("transcript", "mamdani"),
+    transcript_title_patterns=("transcript", "mamdani"),
+    video_url_patterns=("@nycmayorsoffice", "youtube.com/watch"),
+    video_title_patterns=(
+        "mayor mamdani",
+        "mamdani",
+        "press conference",
+        "announcement",
+        "presents",
+        "releases",
+        "launches",
+        "hosts",
+        "delivers",
+    ),
+    mention_context_phrases=(
+        "announcement",
+        "nyc mayor's office announcement",
+        "mayor's office announcement",
+        "next nyc mayor's office announcement",
+        "livestream",
+    ),
+    utterance_context_phrases=WHITE_HOUSE_PRESS_BRIEFING.utterance_context_phrases,
+)
+
+
 SPEAKER_PROFILES = {
     KAROLINE_LEAVITT.speaker_key: KAROLINE_LEAVITT,
+    ZOHRAN_MAMDANI.speaker_key: ZOHRAN_MAMDANI,
 }
 
 EVENT_SOURCE_PROFILES = {
     WHITE_HOUSE_PRESS_BRIEFING.key: WHITE_HOUSE_PRESS_BRIEFING,
+    NYC_MAYORS_OFFICE_ANNOUNCEMENT.key: NYC_MAYORS_OFFICE_ANNOUNCEMENT,
 }
 
 
