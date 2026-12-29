@@ -1,10 +1,10 @@
 {
-  "version": "1.1.0",
+  "version": "2.0.0",
   "cohort": "diagnostic",
-  "created_at_utc": "2026-12-29T09:30:09.331449+00:00",
-  "engine_sha256": "036a839db57c5c1babff3588a5cc728bca0f2c98e64bc9b1580ffad0e25cca5f",
-  "validator_sha256": "a64c2be81c9c4d89def5f4862a373d51f308591897fff9adc44ccc2de51014e7",
-  "selection_sha256": "4f482b4f2050ac60738530eba36867444ba14bb48689d2dcfdd60f3f7d5cdb68",
+  "created_at_utc": "2026-12-29T17:43:00.273862+00:00",
+  "engine_sha256": "9cfa46379aac12c0fa9c862014173516be5796f534c991d0c8231efed89991bf",
+  "validator_sha256": "6c9ef9bb08741bad499b7205c30b4fac494259c5ef9217c61f6f8518e7562c01",
+  "selection_sha256": "abee45434eeb1aed48f8e7450fad4cae9854771f6ff9c8a661db9862b1375537",
   "inventory_path": "data/bulk/inventories/20261229T044500029324Z",
   "inputs": [
     {
@@ -136,7 +136,10 @@
   ],
   "summary": {
     "games": 11,
-    "eligible_for_pace": 5,
+    "eligible_for_pace": 7,
+    "eligible_for_possession_features": 0,
+    "count_invariant_eligible": 7,
+    "clock_window_eligible": 0,
     "scoring_matches_box": 11,
     "core_box_stats_match": 11,
     "event_score_conserved": 11,
@@ -145,23 +148,16 @@
     "special_foul_games": 1,
     "games_with_repairs": 11,
     "blocker_game_counts": {
-      "unobserved_change_of_control": 5,
       "large_provider_count_gap": 2,
-      "rebound_without_live_miss": 1,
-      "defensive_rebound_by_offense": 1,
-      "incomplete_free_throw_trip": 1,
-      "orphan_free_throw": 1,
-      "special_foul_requires_review": 1
+      "no_consistent_event_order": 4,
+      "incomplete_ft_trip": 1
     },
     "repair_game_counts": {
-      "deadball_offensive_control_retained": 5,
-      "same_clock_rebound_after_free_throw": 5,
-      "same_clock_free_throw_number_order": 8,
-      "and_one_clock_drift_grouped": 5,
-      "deadball_defensive_control_award": 2,
-      "same_clock_rebound_after_field_goal": 8,
-      "free_throw_clock_drift_grouped": 4,
-      "and_one_free_throw_before_basket": 1
+      "ft_attempt_number_order": 8,
+      "same_clock_constraint_order": 6,
+      "and_one_grouped": 11,
+      "ft_clock_drift_grouped": 4,
+      "flagrant_ft_retained_control": 1
     }
   },
   "games": [
@@ -204,6 +200,9 @@
           "box_estimate": 63.225
         }
       },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
       "pace_per_40": 60.5,
       "diagnostic_count_average_per_40": 60.5,
       "comparisons": {
@@ -232,100 +231,77 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            99,
             101,
+            99,
             104
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_rebound_after_free_throw",
+          "code": "and_one_grouped",
           "event_ids": [
-            162,
-            160
+            62,
+            65
           ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "same_clock_rebound_after_free_throw",
-          "event_ids": [
-            215,
-            214
-          ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
-        },
-        {
-          "code": "same_clock_rebound_after_free_throw",
-          "event_ids": [
-            289,
-            288
-          ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
-        },
-        {
-          "code": "same_clock_rebound_after_free_throw",
-          "event_ids": [
-            313,
-            314,
-            312
-          ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
-        },
-        {
-          "code": "and_one_clock_drift_grouped",
+          "code": "and_one_grouped",
           "event_ids": [
             195,
             200
           ],
-          "detail": "Same shooter and explicit one-FT shooting foul with no intervening live action; raw clocks retained."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "deadball_defensive_control_award",
+          "code": "and_one_grouped",
           "event_ids": [
-            9
+            211,
+            215
           ],
-          "detail": "Defensive dead-ball award after live miss, confirmed by next offensive action."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "deadball_defensive_control_award",
+          "code": "and_one_grouped",
           "event_ids": [
-            83
+            226,
+            231
           ],
-          "detail": "Defensive dead-ball award after live miss, confirmed by next offensive action."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "deadball_offensive_control_retained",
+          "code": "and_one_grouped",
           "event_ids": [
-            128
+            285,
+            289
           ],
-          "detail": "Offensive dead-ball award after live miss, confirmed by next offensive action."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "deadball_offensive_control_retained",
+          "code": "same_clock_constraint_order",
           "event_ids": [
-            143
+            161,
+            162,
+            160,
+            166
           ],
-          "detail": "Offensive dead-ball award after live miss, confirmed by next offensive action."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         },
         {
-          "code": "deadball_offensive_control_retained",
+          "code": "same_clock_constraint_order",
           "event_ids": [
-            236
+            309,
+            313,
+            314,
+            312
           ],
-          "detail": "Offensive dead-ball award after live miss, confirmed by next offensive action."
-        },
-        {
-          "code": "deadball_defensive_control_award",
-          "event_ids": [
-            248
-          ],
-          "detail": "Defensive dead-ball award after live miss, confirmed by next offensive action."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/036a839db57c/401606134.json"
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401606134.json"
     },
     {
       "game_id": "401604202",
@@ -366,6 +342,9 @@
           "box_estimate": 65.8
         }
       },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
       "pace_per_40": 66.0,
       "diagnostic_count_average_per_40": 66.0,
       "comparisons": {
@@ -394,24 +373,48 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            369,
-            370
+            370,
+            369
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "and_one_grouped",
+          "event_ids": [
+            130,
+            132
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            279,
+            290
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            338,
+            341
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
           "event_ids": [
             79,
             78
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/036a839db57c/401604202.json"
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401604202.json"
     },
     {
       "game_id": "401583721",
@@ -452,6 +455,9 @@
           "box_estimate": 73.75
         }
       },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
       "pace_per_40": 73.5,
       "diagnostic_count_average_per_40": 73.5,
       "comparisons": {
@@ -480,56 +486,119 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            449,
-            451
+            451,
+            449
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            471,
-            473
+            473,
+            471
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            517,
-            521
+            521,
+            517
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "and_one_grouped",
+          "event_ids": [
+            14,
+            17
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            109,
+            112
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            239,
+            246
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            256,
+            257
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            289,
+            292
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            358,
+            365
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            396,
+            399
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            453,
+            458
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
           "event_ids": [
             59,
             58
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "same_clock_constraint_order",
           "event_ids": [
             531,
-            530
+            530,
+            533
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/036a839db57c/401583721.json"
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401583721.json"
     },
     {
       "game_id": "401720878",
       "season": 2025,
-      "eligible_for_pace": false,
-      "blockers": [
-        "unobserved_change_of_control"
-      ],
+      "eligible_for_pace": true,
+      "blockers": [],
       "teams": {
         "home": {
           "name": "Idaho St.",
@@ -564,7 +633,10 @@
           "box_estimate": 65.175
         }
       },
-      "pace_per_40": null,
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": 65.0,
       "diagnostic_count_average_per_40": 65.0,
       "comparisons": {
         "ncaa_provider_possessions": {
@@ -592,86 +664,71 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            404,
+            406,
             405,
-            406
+            404
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_free_throw_number_order",
-          "event_ids": [
-            470,
-            471
-          ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
-        },
-        {
-          "code": "same_clock_rebound_after_free_throw",
+          "code": "ft_attempt_number_order",
           "event_ids": [
             471,
-            470,
-            469
+            470
           ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "and_one_grouped",
+          "event_ids": [
+            280,
+            283
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            44,
+            42,
+            41,
+            45,
+            48
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
           "event_ids": [
             179,
-            178
+            178,
+            181
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "same_clock_constraint_order",
           "event_ids": [
             305,
             304
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         },
         {
-          "code": "deadball_defensive_control_award",
+          "code": "same_clock_constraint_order",
           "event_ids": [
-            184
+            465,
+            471,
+            470,
+            469
           ],
-          "detail": "Defensive dead-ball award after live miss, confirmed by next offensive action."
-        },
-        {
-          "code": "deadball_defensive_control_award",
-          "event_ids": [
-            287
-          ],
-          "detail": "Defensive dead-ball award after live miss, confirmed by next offensive action."
-        },
-        {
-          "code": "deadball_offensive_control_retained",
-          "event_ids": [
-            455
-          ],
-          "detail": "Offensive dead-ball award after live miss, confirmed by next offensive action."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         }
       ],
-      "issues": [
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            41
-          ],
-          "detail": "Expected Southern Ore.; observed Idaho St."
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            442
-          ],
-          "detail": "Expected Southern Ore.; observed Idaho St."
-        }
-      ],
-      "artifact": "data/possession/diagnostic/036a839db57c/401720878.json"
+      "issues": [],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401720878.json"
     },
     {
       "game_id": "401714313",
@@ -679,8 +736,7 @@
       "eligible_for_pace": false,
       "blockers": [
         "large_provider_count_gap",
-        "rebound_without_live_miss",
-        "unobserved_change_of_control"
+        "no_consistent_event_order"
       ],
       "teams": {
         "home": {
@@ -716,6 +772,9 @@
           "box_estimate": 64.3
         }
       },
+      "ordering_status": "unresolved",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
       "pace_per_40": null,
       "diagnostic_count_average_per_40": 68.5,
       "comparisons": {
@@ -744,166 +803,90 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            223,
-            225
+            225,
+            223
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            433,
             435,
+            433,
             438
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "free_throw_clock_drift_grouped",
+          "code": "ft_clock_drift_grouped",
           "event_ids": [
             144,
             147
           ],
-          "detail": "Numbered same-shooter trip with no intervening live action; canonical action anchored to first FT. Raw clocks retained."
+          "detail": "Consecutive numbered attempts, same shooter/team, no live action at an intervening clock; retain raw timestamps."
         },
         {
-          "code": "same_clock_rebound_after_free_throw",
+          "code": "and_one_grouped",
           "event_ids": [
-            167,
-            166
+            165,
+            167
           ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "and_one_clock_drift_grouped",
+          "code": "and_one_grouped",
           "event_ids": [
             442,
             447
           ],
-          "detail": "Same shooter and explicit one-FT shooting foul with no intervening live action; raw clocks retained."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "and_one_grouped",
           "event_ids": [
-            154,
-            153
+            457,
+            462
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
-        },
-        {
-          "code": "same_clock_rebound_after_field_goal",
-          "event_ids": [
-            220,
-            219
-          ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
-        },
-        {
-          "code": "same_clock_rebound_after_field_goal",
-          "event_ids": [
-            384,
-            383
-          ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
-        },
-        {
-          "code": "same_clock_rebound_after_field_goal",
-          "event_ids": [
-            500,
-            499
-          ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
-        },
-        {
-          "code": "deadball_offensive_control_retained",
-          "event_ids": [
-            50
-          ],
-          "detail": "Offensive dead-ball award after live miss, confirmed by next offensive action."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         }
       ],
       "issues": [
         {
-          "code": "unobserved_change_of_control",
+          "code": "no_consistent_event_order",
           "event_ids": [
             10
           ],
-          "detail": "Expected UC Davis; observed CSU Bakersfield"
-        },
-        {
-          "code": "rebound_without_live_miss",
-          "event_ids": [
-            416
-          ],
-          "detail": null
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            416
-          ],
-          "detail": "Expected UC Davis; observed CSU Bakersfield"
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            417
-          ],
-          "detail": "Expected CSU Bakersfield; observed UC Davis"
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            442
-          ],
-          "detail": "Expected UC Davis; observed CSU Bakersfield"
-        },
-        {
-          "code": "rebound_without_live_miss",
-          "event_ids": [
-            448
-          ],
-          "detail": null
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            449
-          ],
-          "detail": "Expected CSU Bakersfield; observed UC Davis"
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            466
-          ],
-          "detail": "Expected UC Davis; observed CSU Bakersfield"
-        },
-        {
-          "code": "rebound_without_live_miss",
-          "event_ids": [
-            467
-          ],
-          "detail": null
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            473
-          ],
-          "detail": "Expected CSU Bakersfield; observed UC Davis"
+          "detail": {
+            "period": 1,
+            "time": 86.0,
+            "incoming_states": [
+              [
+                1,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "fg",
+                "team": "CSU Bakersfield",
+                "event_ids": [
+                  10
+                ]
+              }
+            ]
+          }
         }
       ],
-      "artifact": "data/possession/diagnostic/036a839db57c/401714313.json"
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401714313.json"
     },
     {
       "game_id": "401727130",
       "season": 2025,
       "eligible_for_pace": false,
       "blockers": [
-        "unobserved_change_of_control"
+        "no_consistent_event_order"
       ],
       "teams": {
         "home": {
@@ -939,6 +922,9 @@
           "box_estimate": 72.55
         }
       },
+      "ordering_status": "unresolved",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
       "pace_per_40": null,
       "diagnostic_count_average_per_40": 75.5,
       "comparisons": {
@@ -967,98 +953,66 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "free_throw_clock_drift_grouped",
+          "code": "ft_clock_drift_grouped",
           "event_ids": [
             446,
             453
           ],
-          "detail": "Numbered same-shooter trip with no intervening live action; canonical action anchored to first FT. Raw clocks retained."
+          "detail": "Consecutive numbered attempts, same shooter/team, no live action at an intervening clock; retain raw timestamps."
         },
         {
-          "code": "and_one_clock_drift_grouped",
+          "code": "and_one_grouped",
           "event_ids": [
             27,
             34
           ],
-          "detail": "Same shooter and explicit one-FT shooting foul with no intervening live action; raw clocks retained."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "and_one_free_throw_before_basket",
+          "code": "and_one_grouped",
+          "event_ids": [
+            241,
+            246
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
           "event_ids": [
             401,
             400
           ],
-          "detail": "Same shooter, adjacent live actions, explicit one-FT shooting foul; keep one possession and original events."
-        },
-        {
-          "code": "same_clock_rebound_after_field_goal",
-          "event_ids": [
-            13,
-            12
-          ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
-        },
-        {
-          "code": "same_clock_rebound_after_field_goal",
-          "event_ids": [
-            156,
-            155
-          ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
-        },
-        {
-          "code": "deadball_offensive_control_retained",
-          "event_ids": [
-            200
-          ],
-          "detail": "Offensive dead-ball award after live miss, confirmed by next offensive action."
-        },
-        {
-          "code": "deadball_offensive_control_retained",
-          "event_ids": [
-            339
-          ],
-          "detail": "Offensive dead-ball award after live miss, confirmed by next offensive action."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         }
       ],
       "issues": [
         {
-          "code": "unobserved_change_of_control",
+          "code": "no_consistent_event_order",
           "event_ids": [
             78
           ],
-          "detail": "Expected South Carolina St.; observed N.C. Central"
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            190
-          ],
-          "detail": "Expected N.C. Central; observed South Carolina St."
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            209
-          ],
-          "detail": "Expected N.C. Central; observed South Carolina St."
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            350
-          ],
-          "detail": "Expected South Carolina St.; observed N.C. Central"
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            431
-          ],
-          "detail": "Expected South Carolina St.; observed N.C. Central"
+          "detail": {
+            "period": 1,
+            "time": 408.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "fg",
+                "team": "N.C. Central",
+                "event_ids": [
+                  78
+                ]
+              }
+            ]
+          }
         }
       ],
-      "artifact": "data/possession/diagnostic/036a839db57c/401727130.json"
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401727130.json"
     },
     {
       "game_id": "401824948",
@@ -1099,6 +1053,9 @@
           "box_estimate": 75.75
         }
       },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
       "pace_per_40": 75.5,
       "diagnostic_count_average_per_40": 75.5,
       "comparisons": {
@@ -1127,40 +1084,56 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "free_throw_clock_drift_grouped",
+          "code": "ft_clock_drift_grouped",
           "event_ids": [
             47,
             51
           ],
-          "detail": "Numbered same-shooter trip with no intervening live action; canonical action anchored to first FT. Raw clocks retained."
+          "detail": "Consecutive numbered attempts, same shooter/team, no live action at an intervening clock; retain raw timestamps."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "and_one_grouped",
+          "event_ids": [
+            183,
+            186
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            449,
+            450
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
           "event_ids": [
             55,
             54
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "same_clock_constraint_order",
           "event_ids": [
             304,
             303
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "same_clock_constraint_order",
           "event_ids": [
             509,
             508
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/036a839db57c/401824948.json"
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401824948.json"
     },
     {
       "game_id": "401812785",
@@ -1201,6 +1174,9 @@
           "box_estimate": 65.65
         }
       },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
       "pace_per_40": 66.0,
       "diagnostic_count_average_per_40": 66.0,
       "comparisons": {
@@ -1229,64 +1205,103 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            55,
-            56
+            56,
+            55
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            177,
-            179
+            179,
+            177
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            331,
-            332
+            332,
+            331
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_rebound_after_free_throw",
+          "code": "and_one_grouped",
           "event_ids": [
+            171,
+            174
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            232,
+            233
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            277,
+            280
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            391,
+            393
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            170,
+            169,
+            171,
+            174,
+            173
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            329,
             332,
             331,
             330
           ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
-          "event_ids": [
-            170,
-            169
-          ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
-        },
-        {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "same_clock_constraint_order",
           "event_ids": [
             337,
-            336
+            336,
+            338,
+            340,
+            341
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/036a839db57c/401812785.json"
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401812785.json"
     },
     {
       "game_id": "401830012",
       "season": 2026,
       "eligible_for_pace": false,
       "blockers": [
-        "unobserved_change_of_control"
+        "no_consistent_event_order"
       ],
       "teams": {
         "home": {
@@ -1322,6 +1337,9 @@
           "box_estimate": 78.125
         }
       },
+      "ordering_status": "unresolved",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
       "pace_per_40": null,
       "diagnostic_count_average_per_40": 79.0,
       "comparisons": {
@@ -1350,43 +1368,111 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "free_throw_clock_drift_grouped",
+          "code": "ft_clock_drift_grouped",
           "event_ids": [
             324,
             325
           ],
-          "detail": "Numbered same-shooter trip with no intervening live action; canonical action anchored to first FT. Raw clocks retained."
+          "detail": "Consecutive numbered attempts, same shooter/team, no live action at an intervening clock; retain raw timestamps."
         },
         {
-          "code": "and_one_clock_drift_grouped",
+          "code": "and_one_grouped",
           "event_ids": [
             239,
             248
           ],
-          "detail": "Same shooter and explicit one-FT shooting foul with no intervening live action; raw clocks retained."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            277,
+            280
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            384,
+            387
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         }
       ],
       "issues": [
         {
-          "code": "unobserved_change_of_control",
+          "code": "no_consistent_event_order",
           "event_ids": [
-            375
+            367,
+            369,
+            374,
+            372,
+            375,
+            376,
+            377
           ],
-          "detail": "Expected Cornell; observed Dartmouth"
+          "detail": {
+            "period": 2,
+            "time": 390.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "foul",
+                "team": "Cornell",
+                "event_ids": [
+                  367
+                ]
+              },
+              {
+                "kind": "ft_trip",
+                "team": "Dartmouth",
+                "event_ids": [
+                  369,
+                  374
+                ]
+              },
+              {
+                "kind": "foul",
+                "team": "Cornell",
+                "event_ids": [
+                  372
+                ]
+              },
+              {
+                "kind": "ft_trip",
+                "team": "Dartmouth",
+                "event_ids": [
+                  375,
+                  376
+                ]
+              },
+              {
+                "kind": "dreb",
+                "team": "Cornell",
+                "event_ids": [
+                  377
+                ]
+              }
+            ]
+          }
         }
       ],
-      "artifact": "data/possession/diagnostic/036a839db57c/401830012.json"
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401830012.json"
     },
     {
       "game_id": "401828716",
       "season": 2026,
       "eligible_for_pace": false,
       "blockers": [
-        "defensive_rebound_by_offense",
-        "incomplete_free_throw_trip",
+        "incomplete_ft_trip",
         "large_provider_count_gap",
-        "orphan_free_throw",
-        "unobserved_change_of_control"
+        "no_consistent_event_order"
       ],
       "teams": {
         "home": {
@@ -1422,6 +1508,9 @@
           "box_estimate": 72.775
         }
       },
+      "ordering_status": "unresolved",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
       "pace_per_40": null,
       "diagnostic_count_average_per_40": 75.0,
       "comparisons": {
@@ -1450,160 +1539,126 @@
       "special_foul_game": false,
       "repairs": [
         {
-          "code": "same_clock_free_throw_number_order",
-          "event_ids": [
-            222,
-            223
-          ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
-        },
-        {
-          "code": "same_clock_rebound_after_free_throw",
-          "event_ids": [
-            158,
-            157
-          ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
-        },
-        {
-          "code": "same_clock_rebound_after_free_throw",
+          "code": "ft_attempt_number_order",
           "event_ids": [
             223,
-            222,
-            221
+            222
           ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "same_clock_rebound_after_free_throw",
+          "code": "and_one_grouped",
           "event_ids": [
-            500,
-            501,
-            499
+            14,
+            17
           ],
-          "detail": "Move rebound after its terminal missed FT in derived action order."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "and_one_grouped",
           "event_ids": [
-            139,
-            138
+            258,
+            259
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "and_one_grouped",
           "event_ids": [
-            241,
-            240
+            288,
+            289
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "and_one_grouped",
           "event_ids": [
-            248,
-            247
+            337,
+            340
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "same_clock_rebound_after_field_goal",
+          "code": "and_one_grouped",
           "event_ids": [
-            442,
-            441
+            366,
+            369
           ],
-          "detail": "Rebound preceded its adjacent same-clock miss without an earlier unresolved miss."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            371,
+            374
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            433,
+            438
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            525,
+            528
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         }
       ],
       "issues": [
         {
-          "code": "incomplete_free_throw_trip",
+          "code": "incomplete_ft_trip",
           "event_ids": [
             148
           ],
           "detail": null
         },
         {
-          "code": "orphan_free_throw",
+          "code": "incomplete_ft_trip",
           "event_ids": [
             153
           ],
           "detail": null
         },
         {
-          "code": "unobserved_change_of_control",
+          "code": "no_consistent_event_order",
           "event_ids": [
             127
           ],
-          "detail": "Expected Morgan St.; observed Howard"
-        },
-        {
-          "code": "defensive_rebound_by_offense",
-          "event_ids": [
-            129
-          ],
-          "detail": null
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            130
-          ],
-          "detail": "Expected Morgan St.; observed Howard"
-        },
-        {
-          "code": "defensive_rebound_by_offense",
-          "event_ids": [
-            134
-          ],
-          "detail": null
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            139
-          ],
-          "detail": "Expected Howard; observed Morgan St."
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            153
-          ],
-          "detail": "Expected Howard; observed Morgan St."
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            207
-          ],
-          "detail": "Expected Howard; observed Morgan St."
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            248
-          ],
-          "detail": "Expected Morgan St.; observed Howard"
-        },
-        {
-          "code": "unobserved_change_of_control",
-          "event_ids": [
-            249
-          ],
-          "detail": "Expected Howard; observed Morgan St."
+          "detail": {
+            "period": 1,
+            "time": 626.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "fg",
+                "team": "Howard",
+                "event_ids": [
+                  127
+                ]
+              }
+            ]
+          }
         }
       ],
-      "artifact": "data/possession/diagnostic/036a839db57c/401828716.json"
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401828716.json"
     },
     {
       "game_id": "401708421",
       "season": 2025,
-      "eligible_for_pace": false,
-      "blockers": [
-        "special_foul_requires_review"
-      ],
+      "eligible_for_pace": true,
+      "blockers": [],
       "teams": {
         "home": {
           "name": "Kentucky",
@@ -1638,7 +1693,10 @@
           "box_estimate": 73.725
         }
       },
-      "pace_per_40": null,
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": 73.5,
       "diagnostic_count_average_per_40": 73.5,
       "comparisons": {
         "ncaa_provider_possessions": {
@@ -1666,39 +1724,73 @@
       "special_foul_game": true,
       "repairs": [
         {
-          "code": "same_clock_free_throw_number_order",
+          "code": "ft_attempt_number_order",
           "event_ids": [
-            209,
-            210
+            210,
+            209
           ],
-          "detail": "Unique numbered attempts by one shooter at one clock, sorted by attempt number."
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
         },
         {
-          "code": "and_one_clock_drift_grouped",
+          "code": "and_one_grouped",
+          "event_ids": [
+            46,
+            51
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            106,
+            109
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            119,
+            120
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
           "event_ids": [
             133,
             136
           ],
-          "detail": "Same shooter and explicit one-FT shooting foul with no intervening live action; raw clocks retained."
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
         },
         {
-          "code": "deadball_offensive_control_retained",
+          "code": "and_one_grouped",
           "event_ids": [
-            356
+            345,
+            352
           ],
-          "detail": "Offensive dead-ball award after live miss, confirmed by next offensive action."
-        }
-      ],
-      "issues": [
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
         {
-          "code": "special_foul_requires_review",
+          "code": "and_one_grouped",
           "event_ids": [
+            388,
+            393
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "flagrant_ft_retained_control",
+          "event_ids": [
+            262,
+            263,
             260
           ],
-          "detail": "flagrant"
+          "detail": "Unique flagrant penalty and numbered FT trip; offended team receives the throw-in, including after a missed final FT."
         }
       ],
-      "artifact": "data/possession/diagnostic/036a839db57c/401708421.json"
+      "issues": [],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401708421.json"
     }
   ]
 }

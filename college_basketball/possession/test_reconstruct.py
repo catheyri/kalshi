@@ -38,7 +38,7 @@ class ReconstructionTests(unittest.TestCase):
                                     text="Porter, freethrow 2of2 missed"),
                               event("Defensive Rebound", "B", clock="03:42")]))
         self.assertEqual(r["event_assignments"][1], r["event_assignments"][3])
-        self.assertEqual(r["repairs"][0]["code"], "free_throw_clock_drift_grouped")
+        self.assertEqual(r["repairs"][0]["code"], "ft_clock_drift_grouped")
         self.assertTrue(r["boundary_eligible"])
 
     def test_reversed_and_one_requires_shooter_and_foul_evidence(self):
@@ -67,7 +67,7 @@ class ReconstructionTests(unittest.TestCase):
         r = reconstruct(game([event("Free Throw", result="missed", value=1, text="Player, freethrow 1of2 missed"),
                               event("Defensive Rebound", "B", clock="18:59")]))
         self.assertTrue(r["boundary_eligible"])
-        self.assertEqual(r["possessions"][0]["end_reason"], "defensive_rebound")
+        self.assertEqual(r["possessions"][0]["end_reason"], "dreb")
 
     def test_deadball_rebound_does_not_switch_control(self):
         r = reconstruct(game([event("Free Throw", result="missed", value=1, text="Player, freethrow 1of2 missed"),
@@ -86,7 +86,7 @@ class ReconstructionTests(unittest.TestCase):
         r = reconstruct(game([event("Defensive Rebound", "B"),
                               event("Free Throw", result="missed", value=1, text="Player, freethrow 1of1 missed")]))
         self.assertTrue(r["boundary_eligible"])
-        self.assertEqual(r["repairs"][0]["code"], "same_clock_rebound_after_free_throw")
+        self.assertEqual(r["repairs"][0]["code"], "same_clock_constraint_order")
 
     def test_prior_offensive_rebound_not_moved_past_free_throws(self):
         r = reconstruct(game([event("Layup", clock="19:05", result="missed", value=2),
@@ -109,7 +109,7 @@ class ReconstructionTests(unittest.TestCase):
                               event("Deadball Rebound", "B", clock="18:59", text="Team, rebound defensivedeadball"),
                               event("Turnover", "B", clock="18:50")]))
         self.assertTrue(r["boundary_eligible"])
-        self.assertEqual(r["possessions"][0]["end_reason"], "deadball_defensive_award")
+        self.assertEqual(r["possessions"][0]["end_reason"], "deadball")
 
     def test_held_ball_retention_resolves_miss(self):
         r = reconstruct(game([event("Layup", result="missed", value=2),
@@ -122,7 +122,7 @@ class ReconstructionTests(unittest.TestCase):
         r = reconstruct(game([event("Layup", result="made", value=2),
                               event("Three Point Jumper", clock="18:30", result="made", value=3)]))
         self.assertEqual(r["scoring"]["A"], 5)
-        self.assertIn("unobserved_change_of_control", r["issue_counts"])
+        self.assertIn("no_consistent_event_order", r["issue_counts"])
         self.assertFalse(r["boundary_eligible"])
 
     def test_technical_points_credit_scorer_without_changing_owner(self):
@@ -133,7 +133,7 @@ class ReconstructionTests(unittest.TestCase):
                               event("Layup", clock="18:50", result="made", value=2)]))
         self.assertEqual(r["possessions"][0]["points"], {"A": 2, "B": 2})
         self.assertEqual(r["scoring"], r["allocated_scoring"])
-        self.assertIn("special_foul_requires_review", r["issue_counts"])
+        self.assertTrue(r["boundary_eligible"])
         self.assertEqual(len([p for p in r["possessions"] if p["period"] == 1]), 2)
 
     def test_own_basket_mislabeled_as_turnover_credits_opponent(self):
@@ -185,6 +185,132 @@ class ReconstructionTests(unittest.TestCase):
             self.assertEqual(r["counts"], {"A": 22, "B": 20})
             self.assertEqual(r["scoring"], r["allocated_scoring"])
             self.assertEqual(sum(p["duration_seconds"] for p in r["possessions"]), 2400)
+
+    def test_all_same_clock_permutations_preserve_known_count(self):
+        # Three shots and two rebounds, not just an adjacent reversal.
+        actions = [event("Layup", result="missed", value=2), event("Offensive Rebound"),
+                   event("Layup", result="missed", value=2), event("Defensive Rebound", "B"),
+                   event("Layup", "B", result="made", value=2)]
+        import itertools
+        for order in itertools.permutations(actions):
+            r = reconstruct(game([event("won Jumpball", clock="20:00")] + list(order)))
+            self.assertTrue(r["boundary_eligible"])
+            self.assertEqual(r["counts"], {"A": 3, "B": 1})
+
+    def test_extra_live_rebound_cannot_be_discarded(self):
+        r = reconstruct(game([event("Layup", result="missed", value=2),
+                              event("Defensive Rebound", "B"), event("Defensive Rebound", "B")]))
+        self.assertFalse(r["boundary_eligible"])
+
+    def test_search_limit_fails_closed(self):
+        r = reconstruct(game([event("Turnover", "A" if i % 2 == 0 else "B") for i in range(13)]))
+        self.assertIn("ordering_search_limit", r["issue_counts"])
+        self.assertFalse(r["boundary_eligible"])
+
+    def test_multiple_feasible_counts_fail_closed(self):
+        r = reconstruct(game([event("won Jumpball", clock="20:00"),
+                              event("Jumpball (held ball)", clock="19:00"),
+                              event("Jumpball (held ball)", clock="18:00"),
+                              event("Layup", clock="17:00", result="made", value=2)]))
+        self.assertIn("ambiguous_possession_count", r["issue_counts"])
+
+    def test_technical_statistical_turnover_does_not_transfer_control(self):
+        r = reconstruct(game([event("won Jumpball", clock="20:00"),
+                              event("Turnover", text="Player, turnover offensive"),
+                              event("Commits Foul", text="Player, foul technical classa;2freethrow;"),
+                              event("Free Throw", "B", result="made", value=1, text="Other, freethrow 1of2 made"),
+                              event("Free Throw", "B", result="made", value=1, text="Other, freethrow 2of2 made"),
+                              event("Layup", clock="18:50", result="made", value=2)]))
+        self.assertTrue(r["boundary_eligible"])
+        self.assertEqual(r["counts"], {"A": 2, "B": 1})
+        self.assertEqual(r["possessions"][0]["points"], {"A": 2, "B": 2})
+        self.assertIsNotNone(r["event_assignments"][2])
+
+    def test_offsetting_technicals_do_not_require_fictitious_free_throws(self):
+        r = reconstruct(game([event("won Jumpball", clock="20:00"),
+                              event("Commits Foul", text="Player, foul technical classa;2freethrow;"),
+                              event("Commits Foul", "B", text="Other, foul technical classa;2freethrow;"),
+                              event("Turnover", clock="18:50")]))
+        self.assertTrue(r["boundary_eligible"])
+
+    def test_ambiguous_mixed_penalties_stay_excluded(self):
+        r = reconstruct(game([event("Commits Foul", "B", text="Other, foul technical classa;2freethrow;"),
+                              event("Commits Foul", "B", text="Other, foul personal shooting;2freethrow;"),
+                              event("Free Throw", result="made", value=1, text="Player, freethrow 1of2 made"),
+                              event("Free Throw", result="made", value=1, text="Player, freethrow 2of2 made")]))
+        self.assertIn("mixed_foul_ft_assignment", r["issue_counts"])
+
+    def test_defensive_flagrant_retains_possession_after_final_ft_miss(self):
+        r = reconstruct(game([event("won Jumpball", clock="20:00"),
+                              event("Commits Foul", "B", text="Other, foul personal flagrant1;2freethrow;"),
+                              event("Free Throw", result="made", value=1, text="Player, freethrow 1of2 made"),
+                              event("Free Throw", result="missed", value=1, text="Player, freethrow 2of2 missed"),
+                              event("Layup", clock="18:40", result="made", value=2)]))
+        self.assertTrue(r["boundary_eligible"])
+        self.assertEqual(r["possessions"][0]["points"]["A"], 3)
+
+    def test_nullified_and_one_has_no_invented_fta_or_extra_possession(self):
+        r = reconstruct(game([event("Layup", result="made", value=2),
+                              event("Commits Foul", "B", clock="18:56", text="Other, foul personal shooting;1freethrow;"),
+                              event("Turnover", clock="18:56", text="Teammate, turnover laneviolation"),
+                              event("Layup", "B", clock="18:40", result="made", value=2)]))
+        self.assertTrue(r["boundary_eligible"])
+        self.assertEqual(r["event_assignments"][1], r["event_assignments"][3])
+        self.assertEqual(r["scoring"], {"A": 2, "B": 2})
+
+    def test_ft_stoppage_late_offensive_rebound_recovers_counts_only(self):
+        data = game([event("Layup", clock="19:01", result="missed", value=2),
+                     event("Commits Foul", "B", text="Other, foul personal shooting;2freethrow;"),
+                     event("Free Throw", result="made", value=1, text="Player, freethrow 1of2 made"),
+                     event("Free Throw", result="made", value=1, text="Player, freethrow 2of2 made"),
+                     event("Offensive Rebound", clock="18:59"),
+                     event("Layup", "B", clock="18:40", result="made", value=2)])
+        before = deepcopy(data)
+        r = reconstruct(data)
+        self.assertEqual(data, before)
+        self.assertTrue(r["boundary_eligible"])
+        self.assertTrue(r["uncertain_event_clocks"])
+        self.assertFalse(r["exact_event_order"])
+        self.assertEqual(r["counts"], {"A": 3, "B": 1})
+        data[4]["clock"] = "18:50"  # Outside the five-second FT window.
+        self.assertFalse(reconstruct(data)["boundary_eligible"])
+
+    def test_later_foul_clock_still_links_explicit_and_one(self):
+        r = reconstruct(game([event("Layup", result="made", value=2),
+                              event("Commits Foul", "B", clock="18:55", text="Other, foul personal shooting;1freethrow;"),
+                              event("Free Throw", clock="18:55", result="made", value=1, text="Player, freethrow 1of1 made")]))
+        self.assertTrue(r["boundary_eligible"])
+        self.assertEqual(r["possessions"][0]["points"]["A"], 3)
+
+    def test_horn_deadball_does_not_allow_a_second_initial_possession(self):
+        r = reconstruct(game([event("Layup", clock="00:00", result="missed", value=2),
+                              event("Deadball Rebound", "B", clock="00:00", text="Team, rebound defensivedeadball"),
+                              event("Free Throw", clock="00:00", result="missed", value=1, text="Player, freethrow 1of1 missed"),
+                              event("Offensive Rebound", clock="00:00")]))
+        self.assertTrue(r["boundary_eligible"])
+        self.assertEqual(r["counts"], {"A": 2, "B": 0})
+
+    def test_loose_ball_foul_after_miss_can_award_opponent_bonus(self):
+        r = reconstruct(game([event("Layup", result="missed", value=2),
+                              event("Commits Foul", clock="18:58", text="Player, foul personal oneandone;"),
+                              event("Free Throw", "B", clock="18:58", result="made", value=1, text="Other, freethrow 1of2 made"),
+                              event("Free Throw", "B", clock="18:58", result="made", value=1, text="Other, freethrow 2of2 made")]))
+        self.assertTrue(r["boundary_eligible"])
+        self.assertEqual(r["counts"], {"A": 3, "B": 1})
+
+    def test_missing_second_of_explicit_two_shot_award_is_not_one_and_one(self):
+        r = reconstruct(game([event("Commits Foul", "B", text="Other, foul personal shooting;2freethrow;"),
+                              event("Free Throw", result="missed", value=1, text="Player, freethrow 1of2 missed"),
+                              event("Defensive Rebound", "B", clock="18:59")]))
+        self.assertIn("incomplete_ft_trip", r["issue_counts"])
+        self.assertFalse(r["boundary_eligible"])
+
+    def test_rounded_horn_allows_observed_steal_and_shot_but_no_phantom_inbound(self):
+        r = reconstruct(game([event("won Jumpball", clock="20:00"),
+                              event("Turnover", clock="00:00"), event("Steal", "B", clock="00:00"),
+                              event("Layup", "B", clock="00:00", result="made", value=2)]))
+        self.assertTrue(r["boundary_eligible"])
+        self.assertEqual(r["counts"], {"A": 2, "B": 1})
 
 
 if __name__ == "__main__":

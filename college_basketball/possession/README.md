@@ -1,93 +1,93 @@
 # NCAA event possession reconstruction
 
-Version **1.1.0** builds our own possessions from NCAA-derived events and keeps the source files unchanged. It is independent of the golf project and does not consume the provider's possession numbers, possession owners, possession durations, free-throw-trip IDs, and-one labels, or rebuilt running scores.
+Version **2.0.0** reconstructs possessions from NCAA-derived event facts, independently of the golf project and upstream possession labels. The fresh **1,000-game** test accepts **606 games (60.6%)** for game-level pace. See the [validation report](validation_report.md) and [exclusion audit](exclusion_review.json).
 
-The [validation report](validation_report.md) covers development, known problem cases, and two successive 300-game random evaluations. The final, fresh holdout reconciles scoring in all 300 games, but only **69 pass the conservative pace gate**. This is a research implementation with explicit exclusions, not a complete team-pace training dataset.
+**300 was the previous validation sample, not the downloaded dataset.** The local archive has **102,693 NCAA PBP games across 18 season labels, 2010–2027**, with 2027 partial. Seasons 2024–2026 contain 18,833 NCAA games. A complete archive inventory is in the exclusion audit. Validation samples deliberately include unavailable reference data and do not replace failures.
 
-## Reconstruction rules
+## Inputs and reconstruction
 
-The state machine in [reconstruct.py](reconstruct.py) reads event team/name, description, type, result, shot value, period, clock, and source play number. Team names identify the two sides within a game; absent ESPN IDs do not discard scoring events. Cross-source box comparisons separately match ESPN team IDs, with a unique-opponent fallback when only one side has an ID.
+[reconstruct.py](reconstruct.py) reads event team, description, type, result, shot value, period, clock and original play number. It does not read provider possession numbers/owners/durations, FT-trip IDs, and-one flags or rebuilt scores. [ordering.py](ordering.py) supplies the v2 control-state search. Boxes and provider counts are only used afterward by [validate.py](validate.py).
 
-- Made baskets, completed ordinary free-throw trips, turnovers, and defensive rebounds end possessions. Offensive rebounds continue the existing possession. A missed final free throw remains live until resolved.
-- Numbered free throws are grouped by shooter/team/period. Unique attempt numbers at a shared clock can be reordered. Small clock drift can be grouped only without intervening live play; its original timestamps remain in source data and the repair log.
-- A made basket plus a numbered single free throw is one possession when the shooter and nearby shooting-foul evidence agree. A reversed free-throw/basket sequence can be repaired. Clock differences above two seconds require an explicit one-free-throw award; the maximum grouping window is 15 seconds.
-- A rebound immediately before its same-clock miss can move after that miss when its direction agrees and no preceding unresolved miss already explains it. Ambiguous multi-action sequences are not generally reordered.
-- Dead-ball rebounds between free throws do not change possession. An explicit offensive/defensive dead-ball award after a live miss can establish control when the next offensive action agrees. A held-ball award can be inferred from the next observed control action.
-- Points are credited to the scoring team, including points scored while the other team owns the possession. Each possession has separate home and away points. Explicit own-basket text overrides the archive's erroneous turnover classification for scoring and credits the opponent; that game's boundaries remain excluded pending review.
-- Technical/flagrant-foul games remain excluded from pace in this version. Clear supplemental foul shots preserve the existing possession, but mixed foul administration and retained-ball awards are not treated as fully validated.
+The new search consumes every live/scoring action and retains all feasible control states and count vectors across each period. Same-clock actions may be reordered, but a game needs **one possible per-team count vector for every period**. Distinct paths that finish with the same owner but different counts cannot be collapsed. Search limits fail closed. A representative path is exported when counts agree; its exact chronology is not asserted.
 
-NCAA statistical accounting allows team points without a corresponding ordinary field goal, and distinguishes dead-ball rebounds from player control. That is why field-goal/free-throw arithmetic alone cannot validate every score and why a rebound label must be interpreted in context. See the NCAA's [basketball statistics manual, field goals and rebounds](https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/Stats_Manuals/Basketball.pdf), particularly Section 1, Article 8 and Section 3. The implementation's conservative exclusions are our research policy, not a claim that NCAA rules prohibit counting those games.
+Rules include:
 
-## Counting convention and timing
+- Made FGs, ordinary terminal FTs, live turnovers and defensive rebounds end possessions. Offensive rebounds continue them; final missed FTs remain live.
+- Unique numbered FT attempts are sorted and grouped. Consecutive same-shooter attempts with clock drift can be grouped within 15 seconds only without intervening live action at another clock. Incomplete explicit two-shot awards cannot masquerade as missed bonus front ends.
+- Same-player FGM plus single FT is an and-one only with matching shooting-foul evidence. Larger clock differences require an explicit one-shot award and no intervening live clock. A narrowly identified lane violation can nullify the only FT: retain the FGM and turnover, count one ending, invent no FTA.
+- Ordinary technical FTs score for the shooter without changing live control. A uniquely matched technical-related statistical turnover stays in the raw box check but does not create a live transfer. Equal opposing technical penalties can cancel. Unambiguous flagrant/contact-deadball penalties retain the offended team's throw-in; mixed or unassociated penalties stay excluded.
+- Held balls already represented by a unique turnover plus matching steal are not counted twice. Loose-ball fouls and dead-ball awards can resolve a pending miss; the search keeps alternatives and requires agreement in the final counts.
+- A defensive rebound, turnover and ensuing shot can all share a rounded `00:00`. Explicit subsequent offense may establish a possession; an unobserved final inbound does not add one.
 
-Each period starts with the team established by its first observed control action, assigned a period-start time of zero. After a clear change or entitlement, the next possession starts immediately if clock time remains. If it has no further recorded events, it ends at the horn. A made basket exactly at the horn does not create a phantom next possession. Offensive rebounds do not add possessions.
+If strict clock ordering fails, a second pass may treat a rebound within **five seconds of a FT stoppage** as a timestamp uncertainty window. It keeps every event and all feasible orders, requires invariant counts, and marks the game `uncertain_event_clocks`. Overlapping windows cannot exceed ten seconds; shot/turnover-only stretches are not widened. Original event clocks remain untouched. Canonical exported action times use the window end. This is a documented bounded-error assumption, not independent proof of the real chronology.
 
-Periods 1–2 are 20 minutes; subsequent periods are five minutes. This supplies the denominator for `40 * mean(team possession counts) / game_minutes`. Summed possession durations cover the full game, including silent endings. Those durations contain inferred boundaries and repairs to source ordering: **they are not validated shot-clock or time-to-shot measurements**. Possession conventions can differ from provider counts, especially at period endings.
+Points always go to the scoring team, including technical points during the opponent's possession. Explicit wrong-basket text credits the opposite team without inventing an ordinary FGA; those boundaries still require review. A possession can contain points for both teams. Include `supplemental_scoring` when reconciling points outside a live possession.
 
-## Quality gate
+The NCAA [statistics manual](https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/Stats_Manuals/Basketball.pdf), Section 4 A.R. 6–7 and 11–13, explains nullified FT attempts and statistical technical-foul turnovers. The [2024–25 men's rules](https://nbcsports.brightspotcdn.com/15/c2/e15320424538aa0c375182350c65/ncaa-2024-25-mens-rules.pdf), Rule 10 penalties, distinguish retained-ball penalties and offsetting fouls. These rules motivate the handling; the bounds and exclusions are our research choices. Validation covers men's seasons ending 2024–2026, not every historical rules era.
 
-`check_game()` in [validate.py](validate.py) compares reconstructed scoring against team-ID-matched ESPN boxes and schedule scores. It also checks FGA, FGM, 3PA, 3PM, FTA, FTM, and turnovers, verifies period count and full-duration coverage, and requires each period's team counts to differ by at most one.
+## Pace eligibility and limitations
 
-Any unresolved reconstruction issue blocks pace. Missing/ambiguous identity, scoring/stat disagreements, or a large reference-count difference also block it. The frozen thresholds are over two possessions per 40 versus either available provider, or over five versus the box heuristic `FGA - ORB + TO + 0.475*FTA`. These are review triggers, not targets used to alter our counts. Reference-count comparisons can be absent; independent box/schedule validation is required.
+All prior external gates remain in force:
 
-`eligible_for_pace` means these automated checks passed. It is **not a manually verified true-possession label**. Ineligible games have null `pace_per_40`. A separately named diagnostic count average remains in the audit JSON for debugging and must not be used as approved pace.
+1. Both teams' allocated points must equal ESPN box and schedule scores, joined by team identity rather than home/away labels.
+2. Raw FGA, FGM, 3PA, 3PM, FTA, FTM and turnovers must match team boxes.
+3. Completed-game and period metadata, full-duration accounting and per-period count balance must pass.
+4. No unresolved reconstruction issue; differences greater than two possessions per 40 versus either available provider or five versus the box heuristic trigger review. These references are not targets for changing counts.
 
-Lineup names/IDs and assists are not repaired by inventing missing players or choosing one source arbitrarily. Their completeness/disagreement is reported separately. This reconstruction does not certify lineup modeling. The original incomplete Bakersfield lineup and unresolved control changes remain visible and excluded where relevant.
+`pace_per_40 = 40 * mean(team possession counts) / game_minutes`, with 20-minute halves and five-minute overtimes. Possessions cover the period from first inferred control through silent endings. Duration coverage is an accounting check, **not validation of shot-clock duration**.
 
-## Run and inspect
+`eligible_for_pace` certifies these automated checks, not manually observed ground truth. Failed games have null approved pace. All 606 accepted test games have count-invariant but non-unique event paths; **none is approved for detailed possession features**. Filter `eligible_for_possession_features` separately; this flag is not a lineup-quality certificate. Administrative event order and missing lineups remain unasserted.
 
-Uses the basketball environment and its existing pinned DuckDB dependency:
+Acceptance differs by game type (41.9% of special-foul games versus 70.3% of other games in the holdout). This is useful research coverage but still a selected subset. Do not train an unqualified all-team pace model from accepted games without investigating missingness. The source feeds can share upstream errors; matching ESPN is corroboration, not fully independent ground truth.
+
+## Reproduce
+
+Use only the basketball environment:
 
 ```sh
-college_basketball/.venv/bin/python -m pip install -r college_basketball/data_collection/requirements.txt
 college_basketball/.venv/bin/python -m unittest discover -s college_basketball/possession -p 'test_*.py' -v
-college_basketball/.venv/bin/python college_basketball/possession/validate.py --cohort diagnostic
 college_basketball/.venv/bin/python college_basketball/possession/validate.py --cohort development
 college_basketball/.venv/bin/python college_basketball/possession/validate.py --cohort regression
+college_basketball/.venv/bin/python college_basketball/possession/validate.py --cohort diagnostic
 college_basketball/.venv/bin/python college_basketball/possession/validate.py --cohort holdout
+college_basketball/.venv/bin/python college_basketball/possession/review_exclusions.py
 ```
 
-The holdout command verifies the engine, validator, and selection hashes against [frozen_engine.json](frozen_engine.json). Changing any of them requires a new documented evaluation, not silently replacing the freeze to preserve the appearance of an untouched test set. Source Parquet hashes are verified on every run. To reproduce the collected snapshot after a data refresh, pass `--manifest college_basketball/<inventory_path>/manifest.json`, using `inventory_path` from the results.
+Dependencies remain in `college_basketball/data_collection/requirements.txt`. The holdout checks [frozen_engine.json](frozen_engine.json) against the combined `reconstruct.py`/`ordering.py` hash, validator hash and [selection hash](validation_sample.json). All source Parquet hashes are verified. Use `--manifest college_basketball/<inventory_path>/manifest.json` from the report to reproduce a prior downloaded snapshot.
 
-For a single in-memory game, call `reconstruct(ncaa_event_rows)` and then `check_game(tables)` with the downloaded NCAA events, provider possession/team-box tables, and ESPN events/boxes/schedule. The pure reconstructor alone does not authorize a pace estimate; the cross-source gate is required.
+A changed engine or gate requires a new evaluation version and fresh test games, not replacement of this freeze while claiming the same untouched test. Version 2 was frozen after 60 development games, 600 previously inspected regression games and 55 tests. Its 1,000 held-out games were selected before development (seed 20270101; 333/333/334 by season), excluding all previously inspected games. No holdout-driven changes were made.
 
-Per-game artifacts and Parquet exports are ignored by Git:
+Ignored local artifacts:
 
 ```text
-college_basketball/data/possession/<cohort>/<engine-sha-prefix>/
-  <game-id>.json            # possessions, scoring, assignments, issues, repairs, gate
-  <game-id>_evidence.json   # raw event excerpts around issues and repairs
-  games.parquet            # eligibility and nullable pace
-  possessions.parquet      # both eligible and excluded rows; filter explicitly
-  game_export.json
-  possession_export.json
+college_basketball/data/possession/<cohort>/9cfa46379aac/
+  <game-id>.json            # full reconstruction, scoring, assignments and quality
+  <game-id>_evidence.json   # original event excerpts around repairs/issues
+  games.parquet            # nullable pace, eligibility, ordering and clock flags
+  possessions.parquet      # representative/diagnostic paths; filter explicitly
 ```
 
-Each event assignment references the original play number. A possession's score fields can contain points for either team; never blindly attribute their combined sum to `offense`. The general JSON schema also supports `supplemental_scoring` outside a live possession; it must be included when reconciling such games. None of the final holdout games required that separate ledger.
-
-The current holdout exports contain 42,179 reconstructed possessions, of which 9,477 belong to the 69 eligible games. The directory is `data/possession/holdout/036a839db57c/`. Reruns with the same engine/cohort refresh those derived files; tracked reports retain input provenance, and the raw source assets remain versioned.
+The holdout export contains 139,693 possession rows; 83,206 belong to the 606 pace-eligible games. Unresolved games retain legacy diagnostic paths solely for inspection; they cannot supply approved pace. The 998-game count in some summary checks excludes two games without ESPN boxes; internal scoring is conserved in all 1,000 reconstructions.
 
 ```python
 import json
 from pathlib import Path
 import duckdb
-
 root = Path("college_basketball")
 report = json.loads((root / "possession/holdout_results.json").read_text())
 folder = root / Path(report["games"][0]["artifact"]).parent
-db = duckdb.connect()
-db.read_parquet(str(folder / "games.parquet")).create_view("games")
-print(db.execute("SELECT * FROM games WHERE eligible_for_pace LIMIT 10").fetchall())
+c = duckdb.connect()
+c.read_parquet(str(folder / "games.parquet")).create_view("games")
+print(c.execute("SELECT * FROM games WHERE eligible_for_pace LIMIT 10").fetchall())
 ```
 
-## Provenance and evaluation history
+## Evaluation history
 
-- [Fresh holdout results](holdout_results.json): the final 300-game untouched evaluation of version 1.1.
-- [Frozen selection](validation_sample.json): 60 development, 300 initial-test-now-regression, and 300 fresh holdout games, with fixed seeds and exclusions.
-- [Regression results](regression_results.json): version 1.1 rerun on the initial test set; these are not fresh holdout evidence.
-- [Diagnostic results](diagnostic_results.json): the original 10 games plus the known Auburn–Kentucky flagrant-scoring case; never used in random-sample rates.
-- [Original version 1.0 evaluation](evaluations/v1_0_0/holdout_results.json): preserved failures that motivated version 1.1. Original engine/validator code is in commit `5492272`.
+- [Current fresh holdout](holdout_results.json): 1,000 games, version 2.0.
+- [Regression results](regression_results.json): 600 prior test games, not fresh evidence.
+- [Exclusion comparison and 15 targeted cases](exclusion_review.json): all prior games accounted for, source excerpts and explicit uncertainty.
+- [Development](development_results.json) and [known diagnostics](diagnostic_results.json): never pooled into untouched test rates.
+- [Archived version 1.1](evaluations/v1_1_0/validation_report.md): 69/300 fresh acceptance; original code commit `9171b28`.
+- [Archived version 1.0](evaluations/v1_0_0/holdout_results.json): original code commit `5492272`.
 
-The two versions' random test sets are disjoint. The final holdout also excludes development games and all known diagnostic games. Do not pool regression and holdout results into a single claim of untouched accuracy.
-
-Data remains attributed to the SportsDataverse NCAA-derived and ESPN-derived archives; exact source URLs and hashes are in every results file. No source files, golf code, or golf environments were modified.
+No raw source files or golf code/environments were changed. Data attribution remains SportsDataverse's NCAA-derived and ESPN-derived archives; exact URLs and hashes are recorded in the result files.

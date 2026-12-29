@@ -1,104 +1,112 @@
-# Possession reconstruction validation — version 1.1.0
+# Possession reconstruction v2: exclusion review and fresh validation
 
-**Scoring reconciles in all 300 fresh holdout games. Only 69 games pass the conservative pace gate.** The implementation fixes identifiable ordering/scoring problems and records unresolved ones. It is suitable for further possession research; the accepted subset is too selective to treat as a representative team-pace training dataset.
+Version 2 accepts **606/1,000 fresh games (60.6%)** for game-level pace. On the same 600 previously tested games, acceptance rises from **131/600 (21.8%) to 355/600 (59.2%)**. External score/stat/count-disagreement thresholds were not relaxed.
 
-## Evaluation design
+The earlier **300 games were a validation sample**, not our inventory. We already have **102,693 NCAA PBP games**, with 18 season labels (2010–2027, 2027 partial). The three completed seasons used here contain **18,833 NCAA games**. NCAA inventory counts include games outside the completed ESPN-linked sampling frame; these are different denominators.
 
-Used the downloaded 2023–24, 2024–25, and 2025–26 men's seasons. Sampling starts from completed ESPN schedules, without filtering on PBP availability or replacing inconvenient games.
+## What the excluded games revealed
 
-1. The original ten diagnostic games and a known Auburn–Kentucky flagrant-scoring game are kept separate from random evaluation.
-2. Seed `20261230` selected 20 development and 100 initially held-out games per season. Engine 1.0 and validation thresholds were frozen before inspecting that test set.
-3. That first test exposed two explicit own baskets misclassified upstream as turnovers, and one cross-source home/away reversal. We preserved the first evaluation, added own-basket scoring and team-ID matching, and reclassified its 300 games as regression data.
-4. Seed `20261231` selected a **new 100 games per season**, excluding all previously inspected development/test/diagnostic games. Engine 1.1, validator, and sample hashes were frozen before this new test. No further engine or validator tuning followed it.
+[exclusion_review.json](exclusion_review.json) compares all 600 previously tested games and preserves source excerpts for 15 targeted cases. It distinguishes confirmed source conflicts from unresolved reconstruction questions. The cases were chosen to investigate recurring failure types, not to estimate manual ground-truth accuracy.
 
-The final test contains **145,459 NCAA event rows**, 280 regulation games, 18 single-overtime games, one double-overtime game, and one triple-overtime game. All 300 had NCAA events and usable independent boxes. Source hashes, selected IDs, per-game outcomes, and issue/repair references are in [holdout_results.json](holdout_results.json).
+| Disposition of prior 600 games | Games |
+|---|---:|
+| Previously excluded, recovered through reconstruction rules | 192 |
+| Previously excluded, recovered with bounded FT-clock repair | 34 |
+| Accepted by both versions | 129 |
+| Still excluded with confirmed event/box-stat conflict | 3 |
+| Still excluded; source defect versus remaining rule gap unresolved | 240 |
+| Previously accepted, now withheld for count/and-one ambiguity | 2 |
 
-## Fresh holdout results
+All **129 games accepted by both versions have unchanged per-team counts**. There are 226 newly accepted games and two new exclusions, a net gain of 224. The two new exclusions are Nebraska–Wisconsin `401600363` (ambiguous and-one association) and Southern Illinois–Indiana State `401601900` (multiple first-half count vectors).
+
+Representative findings:
+
+| Case | Diagnosis and treatment |
+|---|---|
+| Vanderbilt–Kentucky `401597171` | An ordinary technical creates a statistical turnover while Vanderbilt remains entitled to ordinary FTs. Fixed control logic; keep the turnover in the box check. |
+| Purdue–Michigan `401600346` | Flagrant FTs retain Purdue's ball. Fixed retained-possession handling. |
+| Davidson–Wright State `401589373` | Held-ball transfers already have turnover/steal records. Fixed double counting. |
+| Jacksonville–Georgia Southern `401594619` | Same-player basket and explicit and-one foul/FT clocks differ by five seconds. Bounded association fixes the sequence. |
+| Denver–Idaho State `401594599` | Offensive rebound is timestamped after the and-one and opposing defensive rebound it must precede under the accepted control path. Recovered using a bounded FT-stoppage window; exact timing remains unapproved. ESPN repeats the same bad clocks. |
+| Western Kentucky–FIU `401744546` | Turnover, steal and made three share a rounded `00:00`. Fixed horn handling recognizes observed offense without inventing an empty inbound possession. |
+| Grambling–Arkansas-Pine Bluff `401606615` | UAPB raw turnovers 11 versus ESPN box 10: confirmed cross-source conflict, still excluded. |
+| UMES–Cairn `401604793` | Cairn raw FGA/3PA 56/17 versus box 53/16 despite matching scores: confirmed conflict, still excluded. |
+| Charleston Southern–UNC Asheville `401601241` | Both teams have one extra raw turnover versus boxes: confirmed conflict, still excluded. |
+| Alcorn–Alabama State `401600118` | Recorded Alcorn turnover/opposing steal followed by Alcorn shooting with no return of control. Both feeds repeat it; source omission or remaining semantics unresolved. |
+| King–ETSU `401604369` | Basket, non-shooting foul eight seconds later, then another shot by the scoring team. Needs original gamebook/video to distinguish retained-ball foul timing from missing control. |
+| Drexel–UNCW `401600623` | A made 1-of-1 FT followed by a lane-violation turnover may conceal a nullified additional attempt. Recorded attempt/award numbering is insufficient; still excluded. |
+
+A successful local repair does not approve an entire game: Canisius–Mount St. Mary's `401594257` has a recoverable late-rebound pattern but other unresolved failures. A failed control search is **not itself proof of bad data**.
+
+## Engine changes
+
+The v1 sequential state machine has been replaced, for approved counts, with a complete constrained search over same-clock live actions. It keeps all feasible states/count vectors across a period and accepts only invariant per-team counts. It never invents a missing live event or drops an inconvenient recorded shot, rebound, FT or turnover. A matched technical turnover is reinterpreted as statistical rather than live; its original event is retained.
+
+Common repairs cover numbered FTs and and-ones, ordinary technicals, statistical technical turnovers, unambiguous retained-ball penalties, offsetting technicals, held-ball turnover correspondence, loose-ball foul awards, nullified one-shot and-ones and rounded horn sequences. If strict ordering fails, FT/rebound windows allow at most five seconds on either side of the stoppage, at most ten seconds after merging; all feasible orders must still agree on counts. Raw clocks and repair evidence are preserved.
+
+This separates confidence in **counts** from confidence in **event timing/ownership**. All accepted fresh games have multiple feasible event paths; no game is certified for detailed possession features. The representative possession export must not be treated as uniquely observed chronology.
+
+The [NCAA statistics manual](https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/Stats_Manuals/Basketball.pdf), Section 4 A.R. 6–7, 11–13, supports the distinction between nullified FT attempts, technical statistical turnovers and live control changes. The [2024–25 men's rules](https://nbcsports.brightspotcdn.com/15/c2/e15320424538aa0c375182350c65/ncaa-2024-25-mens-rules.pdf), Rule 10 penalties, supports retained-ball and offsetting-foul handling. The timing bounds are explicit reconstruction assumptions, not NCAA rules.
+
+## Untouched test design
+
+- Fresh selection: **1,000 games**, seed **20270101**, 333/333/334 from seasons ending 2024/2025/2026.
+- Selection was recorded before engine development and excludes the 60 development games, all 600 prior test games and known diagnostics.
+- Sampling uses completed ESPN schedule IDs, without filtering on PBP/box availability or replacing failed games. Post-exclusion candidate populations were 6,020 / 6,068 / 6,076.
+- Before inspecting test outcomes, the engine bundle, validator and selection were frozen in [frozen_engine.json](frozen_engine.json). Source-file SHA-256 hashes are recorded and checked on every run.
+- No changes to engine, validator, selection or eligibility thresholds were made after the fresh results. Regression, development and diagnostics are reported separately.
+
+The frozen engine bundle is `9cfa46379aac12c0fa9c862014173516be5796f534c991d0c8231efed89991bf`. Historical v1.1 results are preserved under [evaluations/v1_1_0](evaluations/v1_1_0/validation_report.md).
+
+## Fresh results
 
 | Check | Result |
-| --- | ---: |
-| Reconstructed scoring matches both teams' ESPN boxes and schedule | **300 / 300 games** |
-| Every event point conserved in reconstructed possessions | **300 / 300** |
-| Core shooting/turnover statistics match boxes | **298 / 300** |
-| Pass all pace gates | **69 / 300 (23%)** |
-| Excluded from pace | **231 / 300** |
-| Overtime games passing pace gate | **9 / 20** |
-| Games with documented repairs | **298 / 300** |
-| Naive provider possession points grouped by owner match boxes | **258 / 300** |
+|---|---:|
+| Pace-eligible games | **606 / 1,000 (60.6%)** |
+| Both teams' allocated scoring matches box and schedule | 997 / 1,000 |
+| Scoring mismatch | 1 |
+| Missing ESPN box references, unassessed | 2 |
+| Core box statistics match | 987 / 1,000 |
+| Core-stat discrepancies | 11 |
+| Internal event-to-allocated-point conservation | 1,000 / 1,000 |
+| Overtime games accepted | 27 / 50 |
+| Technical/flagrant games accepted | 143 / 341 |
+| Accepted games needing bounded FT-clock repair | 57 |
+| Accepted games with detailed possession-feature eligibility | 0 |
 
-The reconstructed scoring therefore reconciles **42 additional games** compared with naive provider possession-owner scoring. This is primarily a scoring-attribution improvement, not proof of correct possession counts. All 300 games in this final cohort conserve points within the possession records themselves; none needed the optional outside-possession supplemental ledger.
+The acceptance fraction has an approximate 95% Wilson interval of **57.5%–63.6%** for this sampling frame. This measures acceptance coverage, not accuracy of accepted counts. All 606 accepted games pass every external score/stat gate and count-uniqueness requirement. The 394 exclusions retain null approved pace.
 
-| Season | Games | Score matches | Pace gate passes |
-| --- | ---: | ---: | ---: |
-| 2023–24 | 100 | 100 | 27 |
-| 2024–25 | 100 | 100 | 22 |
-| 2025–26 | 100 | 100 | 20 |
+| Season ending | Accepted | Sample | Coverage |
+|---|---:|---:|---:|
+| 2024 | 207 | 333 | 62.2% |
+| 2025 | 196 | 333 | 58.9% |
+| 2026 | 203 | 334 | 60.8% |
 
-Among the accepted games, mean absolute differences per 40 minutes are 0.56 versus NCAA provider counts, 0.44 versus ESPN provider counts, and 0.59 versus the box-score estimate. These are **conditional diagnostics, not accuracy estimates**: large reference disagreements are themselves one of the exclusion rules, and neither provider nor the box estimate is a gold-standard possession annotation.
+The complete raw sample has 484,264 events. The validator's `rows` sum is 483,251 because two games exit before reference-dependent quality fields are populated. Similarly, its `event_score_conserved` summary is 998 assessed games; inspection of all 1,000 reconstruction artifacts confirms conservation in every game. No missing-reference game is counted as eligible.
 
-## What was fixed
+The prior provider's naive possession-owner points match both team scores in 855 games, versus 997 reconciled by our scoring allocation. This is a score-accounting comparison, not a ground-truth comparison of possession counts.
 
-- **Split free throws:** same-shooter numbered trips stay together when only administrative events intervene, including bounded source-clock drift. The known NC Central attempts at 3:49 and 3:44 now share one reconstructed possession.
-- **Reversed and-ones:** the known NC Central free throw at 8:39 and same-player basket at 8:38 now share one possession, supported by the explicit one-free-throw shooting foul. Three fresh holdout games also triggered this repair.
-- **Same-clock order:** reordered identifiable FT attempt numbers and shot/rebound pairs. Raw events remain unchanged; the derived action order and original event IDs are auditable.
-- **Scoring ownership:** points follow the scoring team, even when foul shots occur during the opponent's possession. The known Auburn–Kentucky case now totals Auburn 94, Kentucky 78, rather than 92–80 from naive attribution. Its complex foul boundaries remain excluded from pace.
-- **Own baskets:** initial-test games `401828154` (Memphis–North Texas) and `401824356` (Northeastern–Boston University) contain explicit `2pt wrongbasket ... made` descriptions that the upstream parser labeled `Turnover` with no shot value/result. The revised scorer restores the opponent's two points. Own-basket boundaries remain flagged for review; this repair was tested in regression because the fresh sample happened not to contain an own basket.
-- **Team identity:** initial-test Villanova–Wisconsin `401823567` reverses home/away roles between NCAA and ESPN. Validation now uses team IDs instead of positional labels. The fresh holdout independently contained another reversal, Furman–Coastal Carolina `401582112`, which reconciles after ID matching.
-- **Game length:** period-ending entitlements are explicit; silent final seconds no longer shorten the pace denominator. Overtime uses five-minute periods. We verified full-duration coverage and withheld pace whenever that invariant failed.
+### Fresh failures preserved for the next version
 
-The original Bakersfield lineup gaps and assist disagreements are not guessed away. Missing lineup identities are measured separately; this is not a lineup reconstruction or certification system.
+- **Southern Miss–Bowling Green `401720999` and BYU–Kansas State `401725735`:** ESPN schedule rows exist but the downloaded ESPN team-box table has zero rows. They are not replaced in the sample.
+- **Loyola Chicago–VCU `401724351`:** VCU reconstructs to 83 versus box/schedule 84. At second-half 8:24, NCAA play 407 says `3pt layup` but its structured shot value/type classify it as a two-point layup. ESPN play 247 is a made three by Zeb Jackson. This is a structured-field/text conflict and a future normalization case, not an invented missing point. The frozen v2 engine leaves it excluded; it also has a technical-penalty issue.
+- Contact-deadball technicals with associated offensive turnovers still need separate handling from ordinary technical statistical turnovers. Three fresh games exhibit that overlap (`401573417`, `401745817`, `401828434`); all remain excluded. This is a remaining reconstruction gap, not established bad source data.
+- **311 games** have no feasible complete control path under current ordering/window rules; **12** have multiple feasible count vectors; **3** hit a search-size limit. These are unresolved, not automatically source errors.
+- FT/penalty blockers include incomplete trips (**42**), unresolved technical penalties (**32**), mixed ordinary/technical assignment (**28**), retained-ball ambiguity (**28**) and duplicate/ambiguous FT numbering (**24**).
+- **159** differ substantially from at least one provider count; **14** differ substantially from the box heuristic. Counts overlap with other failures. **31** are excluded solely by provider-count disagreement, an explicit next review target rather than a reason to silently loosen the gate.
 
-## Remaining exclusions
+Special-foul acceptance is **41.9%**, compared with **70.3%** for other games. Before broad team-pace modeling, address that selection bias and establish independent manual count audits. Original NCAA/school gamebooks or video are preferable for unresolved sequences because NCAA and ESPN archives sometimes repeat the same upstream defect. Older seasons also need rules-era validation.
 
-Counts overlap because one game can have several issues:
+## Validation and artifacts
 
-| Pace blocker | Games |
-| --- | ---: |
-| Unexplained change of control | 206 |
-| Rebound without an established live miss | 149 |
-| Technical/flagrant-foul game awaiting boundary review | 95 |
-| Large disagreement with a provider's count | 56 |
-| Defensive rebound attributed to the current offense | 53 |
-| Orphaned numbered free throw | 35 |
-| Another shot after a miss with no resolved rebound/award | 34 |
-| Incomplete FT trip | 22 |
-| Steal without a paired turnover | 21 |
-| Large box-estimate discrepancy | 5 |
-| Core box-stat mismatch | 2 |
-| Per-period possession imbalance | 1 |
-| Unresolved held ball at period end | 1 |
+**55 tests passed:** 40 reconstruction/gate tests, 8 original audit tests and 7 downloader tests. New tests cover all 120 permutations of a same-clock multi-action sequence, count ambiguity, extra live events that cannot be discarded, search limits, special-foul semantics, lane violations, FT-clock bounds, horn rounding and unchanged raw inputs. External score/stat failures still withhold pace.
 
-These are detector outcomes, not verified counts of source errors. Some represent unsupported ordering or rule cases in our conservative engine. For example, a defensive rebound followed by the other team's offensive action can reflect a missing turnover, a mislabeled rebound, or a foul/retained-ball sequence. The engine records that ambiguity instead of inventing a transition.
+| Other cohort | Accepted | Purpose |
+|---|---:|---|
+| Development | 39 / 60 | Rule development only |
+| Prior tests, now regression | 355 / 600 | Paired before/after comparison |
+| Known diagnostic cases | 7 / 11 | Original problems plus Auburn–Kentucky |
 
-The two core-stat discrepancies are:
+[holdout_results.json](holdout_results.json), [regression_results.json](regression_results.json), [development_results.json](development_results.json), [diagnostic_results.json](diagnostic_results.json) and [exclusion_review.json](exclusion_review.json) contain per-game findings, input provenance and evidence references.
 
-- `401604793`, Maryland Eastern Shore–Cairn: Cairn has 56 FGA / 17 three-point attempts in NCAA events versus 53 / 16 in ESPN boxes. Points still agree.
-- `401601241`, Charleston Southern–UNC Asheville: events contain one more turnover for each team than the ESPN boxes. Points still agree.
-
-No unsupported fixes were applied to those games. No ineligible game has a non-null approved `pace_per_40` in the exported game table.
-
-## Validation history and limits
-
-| Cohort | Games | Scoring matches | Pace gate passes | Role |
-| --- | ---: | ---: | ---: | --- |
-| Development | 60 | 60 | 14 | Used to build rules |
-| Initial test, version 1.0 | 300 | 297 | 62 | Exposed own-basket and identity problems |
-| Same initial games, version 1.1 | 300 | 300 | 62 | Regression only |
-| Fresh test, version 1.1 | 300 | 300 | 69 | Untouched final evaluation |
-| Known diagnostic cases | 11 | 11 | 5 | Targeted regressions, outside random rates |
-
-The initial three scoring failures consisted of two real parser omissions and one validation identity mismatch; they should not all be described as missing NCAA points. The complete initial results and hashes are retained under [evaluations/v1_0_0](evaluations/v1_0_0/holdout_results.json).
-
-Twenty-five automated tests passed, covering offensive-rebound continuity, FT/and-one order, live versus dead-ball rebounds, turnover/steal pairing, silent endings, overtime, technical scoring, own baskets, missing metadata, box mismatches, and neutral-site identity. Metamorphic checks verify that poisoned upstream possession labels do not affect our results and that input records are not modified. Additional artifact checks confirmed disjoint samples, frozen code hashes, real-case repairs, full scoring conservation for the eligible exports, and zero leaked pace values for excluded games.
-
-There is no independently hand-labeled full-game possession gold set here. Passing the gate is evidence of internal and cross-source consistency, not a guarantee of every boundary. Excluding 77% of this sample—especially all technical/flagrant games—can bias team and style estimates. **Do not train a general team-pace model from this accepted subset without addressing coverage and selection bias.** The next substantial work is adjudicating unresolved sequences against school gamebooks/other feeds and improving special-foul and same-clock control ordering, followed by another fresh evaluation.
-
-## Artifacts
-
-- [Implementation and usage](README.md)
-- [Final holdout results](holdout_results.json)
-- [Frozen engine/validator/sample hashes](frozen_engine.json)
-- [Known-case results](diagnostic_results.json)
-- [Source survey and raw-data collection](../data_collection/README.md)
-
-Local final exports: `college_basketball/data/possession/holdout/036a839db57c/games.parquet` and `possessions.parquet`. There are **42,179** reconstructed possession rows, **9,477** belonging to accepted games. Raw and derived bulk data stay Git-ignored and separate from golf.
+The ignored local directory `college_basketball/data/possession/holdout/9cfa46379aac/` contains all 1,000 game reconstructions plus Parquet exports: **139,693** representative/diagnostic possession rows, **83,206** from approved games. `games.parquet` exposes nullable pace plus count-order/timing flags; `possessions.parquet` carries separate pace and possession-feature eligibility. Raw data remains unchanged. No golf files were modified.

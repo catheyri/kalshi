@@ -29,6 +29,13 @@ def sha(path):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
+def engine_hash():
+    digest = hashlib.sha256()
+    for name in ["reconstruct.py", "ordering.py"]:
+        digest.update(name.encode() + b"\0" + (HERE / name).read_bytes())
+    return digest.hexdigest()
+
+
 def save(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + ".tmp")
@@ -138,6 +145,9 @@ def check_game(tables):
     candidate = sum(result["counts"].values()) / 2 * 40 / result["game_minutes"] if result.get("game_minutes") else None
     quality = {
         "eligible_for_pace": eligible, "blockers": sorted(set(blockers)), "teams": teams,
+        "ordering_status": result.get("ordering_status", "unresolved"),
+        "uncertain_event_clocks": result.get("uncertain_event_clocks", False),
+        "eligible_for_possession_features": eligible and result.get("exact_event_order", False),
         "pace_per_40": candidate if eligible else None,
         "diagnostic_count_average_per_40": candidate,
         "comparisons": diagnostics,
@@ -169,12 +179,12 @@ def main():
     for f in files:
         if sha(ROOT / f["path"]) != f["sha256"]:
             raise ValueError(f"Changed input: {f['path']}")
-    engine_sha = sha(HERE / "reconstruct.py")
+    engine_sha = engine_hash()
     if args.cohort == "holdout":
         frozen = json.loads((HERE / "frozen_engine.json").read_text())
         if frozen["engine_sha256"] != engine_sha or frozen["validator_sha256"] != sha(Path(__file__)) or frozen["selection_sha256"] != sha(HERE / "validation_sample.json"):
             raise ValueError("Freeze engine, validator, and selection before held-out validation; changes require a new evaluation version")
-    c = duckdb.connect(config={"threads": 2, "memory_limit": "1GB"})
+    c = duckdb.connect(config={"threads": 2, "memory_limit": "1GB", "temp_directory": str(ROOT / "data/possession/tmp")})
     c.execute("CREATE TABLE selected_games(season INTEGER, game_id VARCHAR)")
     c.executemany("INSERT INTO selected_games VALUES (?,?)", [(g["season"], g["game_id"]) for g in games])
     for dataset in DATASETS:
@@ -203,12 +213,16 @@ def main():
                 **{k: p[k] for k in ["possession_id", "period", "offense", "start_seconds", "end_seconds", "start_reason", "end_reason", "duration_seconds"]},
                 "home": result["home"], "away": result["away"], "home_points": p["points"][result["home"]],
                 "away_points": p["points"][result["away"]], "event_ids": p["event_ids"],
+                "eligible_for_possession_features": quality.get("eligible_for_possession_features", False),
                 "eligible_for_pace": quality["eligible_for_pace"]})
         if i % 25 == 0 or i == len(games):
             print(f"{args.cohort}: {i}/{len(games)} checked", flush=True)
     save(cache / "possession_export.json", exported_possessions)
     save(cache / "game_export.json", [{"game_id": g["game_id"], "season": g["season"],
         "eligible_for_pace": g["eligible_for_pace"], "pace_per_40": g.get("pace_per_40"),
+        "eligible_for_possession_features": g.get("eligible_for_possession_features", False),
+        "ordering_status": g.get("ordering_status", "unresolved"),
+        "uncertain_event_clocks": g.get("uncertain_event_clocks", False),
         "blockers": g["blockers"], "artifact": g["artifact"]} for g in records])
     for name in ["possession", "game"]:
         source = str(cache / (name + "_export.json")).replace("'", "''")
@@ -218,6 +232,9 @@ def main():
     eligible = [g for g in records if g["eligible_for_pace"]]
     summary = {
         "games": len(records), "eligible_for_pace": len(eligible),
+        "eligible_for_possession_features": sum(g.get("eligible_for_possession_features", False) for g in records),
+        "count_invariant_eligible": sum(g.get("ordering_status") == "count_invariant" for g in eligible),
+        "clock_window_eligible": sum(g.get("uncertain_event_clocks", False) for g in eligible),
         "scoring_matches_box": sum(len(g["teams"]) == 2 and all(t["score_match"] for t in g["teams"].values()) for g in records),
         "core_box_stats_match": sum(len(g["teams"]) == 2 and all(not t["box_stat_errors"] for t in g["teams"].values()) for g in records),
         "event_score_conserved": sum(g.get("event_score_conserved", False) for g in records),

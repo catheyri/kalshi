@@ -1,0 +1,14 @@
+{
+  "version": "1.1.0",
+  "frozen_at_utc": "2026-12-29T09:30:13.758948+00:00",
+  "engine_sha256": "036a839db57c5c1babff3588a5cc728bca0f2c98e64bc9b1580ffad0e25cca5f",
+  "validator_sha256": "a64c2be81c9c4d89def5f4862a373d51f308591897fff9adc44ccc2de51014e7",
+  "selection_sha256": "4f482b4f2050ac60738530eba36867444ba14bb48689d2dcfdd60f3f7d5cdb68",
+  "holdout_games": 300,
+  "prior_evaluation": "evaluations/v1_0_0/holdout_results.json",
+  "changes_after_initial_holdout": [
+    "Explicit wrong-basket scoring credits the opposing team and remains boundary-quarantined.",
+    "Box/schedule validation joins team identities rather than matching source home/away roles."
+  ],
+  "statement": "Engine and validator frozen after tests and regression on the initial holdout. The new 300-game holdout excludes all previously inspected games; its outcomes have not been inspected."
+}

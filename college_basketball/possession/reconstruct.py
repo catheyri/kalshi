@@ -1,14 +1,16 @@
-"""Conservative possession reconstruction from NCAA event facts, version 1.
+"""Possession reconstruction from NCAA event facts with auditable exclusions.
 
 No upstream possession numbers, ownership, durations, FT-trip IDs, running scores,
 or derived and-one flags are inputs. Unknown sequences are diagnosed, not filled
 with fabricated shots/rebounds. Box scores are used only by the validator.
+V2 ordering lives in ordering.py; the legacy state machine supplies diagnostic
+records only when V2 fails, never an approved fallback pace estimate.
 """
 
 from collections import Counter, defaultdict
 import re
 
-VERSION = "1.1.0"
+VERSION = "2.0.0"
 FIELD_GOALS = {"Three Point Jumper", "Two Point Jumper", "Layup", "Dunk", "Hook", "Tip In"}
 ADMIN = {"Enters Game", "Leaves Game", "Draw Foul", "Commits Foul", "Blocked Shot",
          "Timeout", "Media Timeout", "Second Timeout", "Team Timeout", "media Timeout",
@@ -249,7 +251,7 @@ def build_actions(events, issue, repair):
     return actions
 
 
-def reconstruct(rows):
+def reconstruct_legacy(rows):
     issues, repairs, possessions, supplemental = [], [], [], []
 
     def issue(code, event_ids=None, detail=None):
@@ -437,4 +439,76 @@ def reconstruct(rows):
             "boundary_eligible": not issues, "possessions": possessions,
             "supplemental_scoring": supplemental,
             "event_assignments": event_assignments,
+            "issue_counts": dict(Counter(x["code"] for x in issues))}
+
+
+def reconstruct(rows):
+    """V2: require a feasible complete event path and unique period counts."""
+    from ordering import prepare, solve, materialize, ft_stoppage_windows
+    if not rows:
+        return reconstruct_legacy(rows)
+    issues, repairs = [], []
+    def issue(code, event_ids=None, detail=None):
+        if code != "special_foul_requires_review":
+            issues.append({"code": code, "event_ids": event_ids or [], "detail": detail})
+    def repair(code, events, detail):
+        repairs.append({"code": code, "event_ids": [e["id"] for e in events], "detail": detail})
+    teams = [rows[0]["home"], rows[0]["away"]]
+    if teams[0] == teams[1] or any([r["home"], r["away"]] != teams for r in rows):
+        issue("inconsistent_game_identity")
+    events = normalize(rows, issue)
+    periods = sorted({e["period"] for e in events})
+    if not periods or periods != list(range(1, max(periods) + 1)) or max(periods) < 2:
+        issue("missing_period")
+    for e in events:
+        if e["team"] not in teams and e["kind"] not in ["admin", "deadball", "held"]:
+            issue("unknown_event_team", [e["id"]])
+        if e["kind"] == "own_basket":
+            repair("own_basket_scoring_credit", [e], "Explicit own-basket scoring credited to the opposite team; boundary remains under review.")
+    actions = prepare(events, issue, repair)
+    ordering_issues, ordering_repairs = [], []
+    def ordering_issue(code, event_ids=None, detail=None):
+        ordering_issues.append({"code": code, "event_ids": event_ids or [], "detail": detail})
+    def ordering_repair(code, events, detail):
+        ordering_repairs.append({"code": code, "event_ids": [e["id"] for e in events], "detail": detail})
+    solution = solve(actions, teams, periods, ordering_issue, ordering_repair)
+    strict_diagnostics = list(ordering_issues)
+    uncertain_clocks = False
+    if solution is None and {x["code"] for x in ordering_issues} == {"no_consistent_event_order"}:
+        window_repairs = []
+        widened = ft_stoppage_windows(actions, lambda code, es, detail: window_repairs.append(
+            {"code": code, "event_ids": [e["id"] for e in es], "detail": detail}))
+        if widened is not None:
+            ordering_issues, ordering_repairs = [], []
+            solution = solve(widened, teams, periods, ordering_issue, ordering_repair)
+            if solution is not None:
+                uncertain_clocks = True
+                repairs.extend(window_repairs)
+    issues.extend(ordering_issues)
+    repairs.extend(ordering_repairs)
+    if solution is None:
+        result = reconstruct_legacy(rows)
+        result["legacy_issues"] = result["issues"]
+        result.update(issues=issues, repairs=repairs, boundary_eligible=False,
+                      ordering_status="unresolved", exact_event_order=False,
+                      issue_counts=dict(Counter(x["code"] for x in issues)))
+        return result
+    possessions, assignments, supplemental = materialize(solution, events, teams)
+    scoring = {t: sum(e["points"] for e in events if e["team"] == t) for t in teams}
+    allocated = {t: sum(p["points"][t] for p in possessions) + sum(e["points"] for e in supplemental if e["team"] == t) for t in teams}
+    if scoring != allocated:
+        issue("scoring_not_conserved", detail={"events": scoring, "allocated": allocated})
+    counts = {t: sum(p["offense"] == t for p in possessions) for t in teams}
+    if [counts[t] for t in teams] != [sum(p[i] for p in solution["period_counts"]) for i in range(2)]:
+        issue("count_materialization_mismatch")
+    if any(p["duration_seconds"] < 0 for p in possessions):
+        issue("invalid_durations")
+    return {"version": VERSION, "home": teams[0], "away": teams[1], "periods": periods,
+            "game_minutes": sum(period_length(p) for p in periods) / 60,
+            "counts": counts, "scoring": scoring, "allocated_scoring": allocated,
+            "issues": issues, "repairs": repairs, "boundary_eligible": not issues,
+            "ordering_status": "count_invariant" if solution["order_ambiguous"] or uncertain_clocks else "unique",
+            "uncertain_event_clocks": uncertain_clocks, "strict_order_diagnostics": strict_diagnostics,
+            "exact_event_order": not solution["order_ambiguous"] and not uncertain_clocks, "period_count_proof": solution["period_counts"],
+            "possessions": possessions, "event_assignments": assignments, "supplemental_scoring": supplemental,
             "issue_counts": dict(Counter(x["code"] for x in issues))}
