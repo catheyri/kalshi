@@ -36,6 +36,29 @@ def save(path, value):
     temporary.replace(path)
 
 
+def match_boxes(raw, boxes):
+    """Match identities independently of home/away labels at neutral sites.
+
+    A lower-division opponent may have no crosswalk ID. If exactly one team is
+    mapped unambiguously, the other box is the unique remaining opponent.
+    """
+    matched = {}
+    for side in ["home", "away"]:
+        team_id = raw[0].get(side + "_espn_team_id")
+        candidates = [b for b in boxes if team_id is not None and str(b["team_id"]) == str(team_id)]
+        if len(candidates) == 1:
+            matched[side] = candidates[0]
+    if len(matched) == 1 and len(boxes) == 2:
+        side = "away" if "home" in matched else "home"
+        used = next(iter(matched.values()))["team_id"]
+        remaining = [b for b in boxes if b["team_id"] != used]
+        if len(remaining) == 1 and raw[0].get(side + "_espn_team_id") is None:
+            matched[side] = remaining[0]
+    if len(matched) != 2 or matched["home"]["team_id"] == matched["away"]["team_id"]:
+        return None
+    return matched
+
+
 def check_game(tables):
     raw = tables["ncaa_pbp"]
     result = reconstruct(raw)
@@ -47,16 +70,18 @@ def check_game(tables):
     if len(tables["espn_team_box"]) != 2 or len(tables["espn_schedule"]) != 1:
         return result, {"eligible_for_pace": False, "blockers": ["missing_or_ambiguous_box_or_schedule"], "teams": {}}
     schedule = tables["espn_schedule"][0]
+    matched_boxes = match_boxes(raw, tables["espn_team_box"])
+    if matched_boxes is None:
+        return result, {"eligible_for_pace": False, "blockers": ["unresolved_team_identity"], "teams": {}}
     if not schedule["status_type_completed"]:
         blockers.append("game_not_completed")
     if schedule.get("status_period") is None or int(schedule["status_period"]) != max(result.get("periods") or [0]):
         blockers.append("period_count_disagreement")
     for side in ["home", "away"]:
-        box = [b for b in tables["espn_team_box"] if b["team_home_away"] == side]
-        if len(box) != 1:
-            blockers.append("ambiguous_team_box")
-            continue
-        box = box[0]
+        box = matched_boxes[side]
+        espn_side = box["team_home_away"]
+        if espn_side not in ["home", "away"] or str(schedule.get(espn_side + "_id")) != str(box["team_id"]):
+            blockers.append("box_schedule_team_identity_mismatch")
         name = raw[0][side]
         rows = [x for x in raw if x["event_team"] == name]
         stats = {
@@ -66,10 +91,10 @@ def check_game(tables):
             "tpm": sum(x["event_type"] == "Three Point Jumper" and x["event_result"] == "made" for x in rows),
             "fta": sum(x["event_type"] == "Free Throw" for x in rows),
             "ftm": sum(x["event_type"] == "Free Throw" and x["event_result"] == "made" for x in rows),
-            "to": sum(x["event_type"] == "Turnover" for x in rows),
+            "to": sum(x["event_type"] == "Turnover" and "wrongbasket" not in (x["event_description"] or "").lower() for x in rows),
         }
         stat_errors = {k: {"events": v, "box": box[BOX_STATS[k]]} for k, v in stats.items() if v != box[BOX_STATS[k]]}
-        score_match = result["allocated_scoring"][name] == box["team_score"] == int(schedule[side + "_score"])
+        score_match = espn_side in ["home", "away"] and result["allocated_scoring"][name] == box["team_score"] == int(schedule[espn_side + "_score"])
         if not score_match:
             blockers.append("score_mismatch")
         if stat_errors:
@@ -79,6 +104,7 @@ def check_game(tables):
         nb = [b for b in tables["ncaa_team_box"] if b["team"] == name]
         teams[side] = {
             "name": name, "box_name": box["team_display_name"], "box_score": box["team_score"],
+            "espn_team_id": box["team_id"], "espn_home_away": espn_side,
             "reconstructed_score": result["allocated_scoring"][name], "score_match": score_match,
             "reconstructed_possessions": result["counts"][name], "ncaa_provider_possessions": len(old) if old else None,
             "ncaa_provider_naive_points": sum(p["pts"] for p in old) if old else None,
@@ -117,6 +143,7 @@ def check_game(tables):
         "comparisons": diagnostics,
         "periods": result.get("periods"), "duration_coverage_seconds": duration,
         "rows": len(raw), "event_score_conserved": result["scoring"] == result["allocated_scoring"],
+        "source_home_away_reversed": matched_boxes["home"]["team_home_away"] != "home",
         "lineup_complete_rows": sum(all(x.get(f"{s}_{i}") and x.get(f"{s}_{i}_player_id") for s in ["home", "away"] for i in range(1, 6)) for x in raw),
         "special_foul_game": any("technical" in (x["event_description"] or "").lower() or "flagrant" in (x["event_description"] or "").lower() for x in raw),
         "repairs": result["repairs"], "issues": result["issues"],
@@ -126,7 +153,7 @@ def check_game(tables):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cohort", choices=["development", "holdout", "diagnostic"], default="development")
+    parser.add_argument("--cohort", choices=["development", "holdout", "diagnostic", "regression"], default="development")
     parser.add_argument("--manifest", type=Path, default=ROOT / "data/bulk/manifest.json")
     args = parser.parse_args()
     selection = json.loads((HERE / "validation_sample.json").read_text())

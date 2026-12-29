@@ -1,10 +1,10 @@
 {
-  "seed": 20261230,
-  "method": "From completed ESPN schedules sorted by game ID, exclude original 10 diagnostic games. Per season, sample 120 without replacement: first 20 development, remaining 100 held-out validation. No PBP availability filter. No replacements.",
+  "seed": 20261231,
+  "method": "Version 1.1 fresh holdout: 100 completed ESPN-scheduled games per season, sorted IDs, random.Random(20261231), excluding all prior development, initial holdout, original diagnostic games and known Auburn/Kentucky case. Development cohort retained. Initial holdout is now regression only. No availability filtering or replacement.",
   "populations": {
-    "2024": 6240,
-    "2025": 6289,
-    "2026": 6296
+    "2024": 6120,
+    "2025": 6168,
+    "2026": 6176
   },
   "original_diagnostic_ids": [
     "401583721",
@@ -441,6 +441,2108 @@
     }
   ],
   "holdout": [
+    {
+      "season": 2024,
+      "game_id": "401587237",
+      "date": "2023-11-25T20:00Z",
+      "home": "Eastern Illinois Panthers",
+      "away": "Eureka Red Devils"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587249",
+      "date": "2023-12-30T01:30Z",
+      "home": "Southeast Missouri State Redhawks",
+      "away": "Southern Indiana Screaming Eagles"
+    },
+    {
+      "season": 2024,
+      "game_id": "401625643",
+      "date": "2024-03-09T02:00Z",
+      "home": "San Diego Toreros",
+      "away": "Pepperdine Waves"
+    },
+    {
+      "season": 2024,
+      "game_id": "401604793",
+      "date": "2023-11-11T20:00Z",
+      "home": "Maryland-Eastern Shore Hawks",
+      "away": "Cairn University Highlanders"
+    },
+    {
+      "season": 2024,
+      "game_id": "401573473",
+      "date": "2023-12-29T02:00Z",
+      "home": "UC Davis Aggies",
+      "away": "UC Santa Barbara Gauchos"
+    },
+    {
+      "season": 2024,
+      "game_id": "401597167",
+      "date": "2024-02-03T18:00Z",
+      "home": "Georgia Bulldogs",
+      "away": "South Carolina Gamecocks"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587180",
+      "date": "2024-02-24T23:00Z",
+      "home": "Dartmouth Big Green",
+      "away": "Princeton Tigers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401625633",
+      "date": "2024-03-09T17:00Z",
+      "home": "Merrimack Warriors",
+      "away": "Le Moyne Dolphins"
+    },
+    {
+      "season": 2024,
+      "game_id": "401574568",
+      "date": "2023-12-06T00:00Z",
+      "home": "Kansas State Wildcats",
+      "away": "Villanova Wildcats"
+    },
+    {
+      "season": 2024,
+      "game_id": "401601830",
+      "date": "2024-01-07T00:00Z",
+      "home": "Illinois State Redbirds",
+      "away": "Southern Illinois Salukis"
+    },
+    {
+      "season": 2024,
+      "game_id": "401588310",
+      "date": "2023-11-19T03:00Z",
+      "home": "Nevada Wolf Pack",
+      "away": "Portland Pilots"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581725",
+      "date": "2023-12-30T01:00Z",
+      "home": "Northwestern Wildcats",
+      "away": "Jackson State Tigers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401579087",
+      "date": "2024-01-30T01:00Z",
+      "home": "Texas A&M-Commerce Lions",
+      "away": "Texas A&M-Corpus Christi Islanders"
+    },
+    {
+      "season": 2024,
+      "game_id": "401579032",
+      "date": "2023-11-18T21:00Z",
+      "home": "Loyola Chicago Ramblers",
+      "away": "New Orleans Privateers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401573509",
+      "date": "2024-01-21T00:00Z",
+      "home": "UC San Diego Tritons",
+      "away": "Hawai'i Rainbow Warriors"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587171",
+      "date": "2023-12-13T21:00Z",
+      "home": "Princeton Tigers",
+      "away": "Bryn Athyn Lions"
+    },
+    {
+      "season": 2024,
+      "game_id": "401593772",
+      "date": "2023-11-30T00:00Z",
+      "home": "Temple Owls",
+      "away": "La Salle Explorers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401600089",
+      "date": "2024-01-27T17:00Z",
+      "home": "Holy Cross Crusaders",
+      "away": "Lehigh Mountain Hawks"
+    },
+    {
+      "season": 2024,
+      "game_id": "401599520",
+      "date": "2024-02-08T01:30Z",
+      "home": "Providence Friars",
+      "away": "Creighton Bluejays"
+    },
+    {
+      "season": 2024,
+      "game_id": "401601873",
+      "date": "2024-02-01T01:00Z",
+      "home": "Evansville Purple Aces",
+      "away": "UIC Flames"
+    },
+    {
+      "season": 2024,
+      "game_id": "401584400",
+      "date": "2023-11-10T00:00Z",
+      "home": "Stonehill Skyhawks",
+      "away": "Army Black Knights"
+    },
+    {
+      "season": 2024,
+      "game_id": "401588682",
+      "date": "2024-02-17T02:00Z",
+      "home": "Toledo Rockets",
+      "away": "Ohio Bobcats"
+    },
+    {
+      "season": 2024,
+      "game_id": "401600123",
+      "date": "2024-02-17T22:30Z",
+      "home": "Alabama State Hornets",
+      "away": "Arkansas-Pine Bluff Golden Lions"
+    },
+    {
+      "season": 2024,
+      "game_id": "401578967",
+      "date": "2024-01-15T20:00Z",
+      "home": "Northwestern State Demons",
+      "away": "Houston Christian Huskies"
+    },
+    {
+      "season": 2024,
+      "game_id": "401600294",
+      "date": "2023-12-02T00:00Z",
+      "home": "Indiana Hoosiers",
+      "away": "Maryland Terrapins"
+    },
+    {
+      "season": 2024,
+      "game_id": "401580097",
+      "date": "2024-03-01T01:00Z",
+      "home": "South Dakota Coyotes",
+      "away": "North Dakota State Bison"
+    },
+    {
+      "season": 2024,
+      "game_id": "401574551",
+      "date": "2023-11-29T02:30Z",
+      "home": "Alabama Crimson Tide",
+      "away": "Clemson Tigers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401598899",
+      "date": "2023-12-07T00:00Z",
+      "home": "Presbyterian Blue Hose",
+      "away": "Florida A&M Rattlers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401579101",
+      "date": "2023-11-24T21:00Z",
+      "home": "Samford Bulldogs",
+      "away": "Merrimack Warriors"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581165",
+      "date": "2023-11-23T19:56Z",
+      "home": "Butler Bulldogs",
+      "away": "Florida Atlantic Owls"
+    },
+    {
+      "season": 2024,
+      "game_id": "401600363",
+      "date": "2024-02-02T01:30Z",
+      "home": "Nebraska Cornhuskers",
+      "away": "Wisconsin Badgers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401573455",
+      "date": "2024-02-23T02:00Z",
+      "home": "Montana State Bobcats",
+      "away": "Portland State Vikings"
+    },
+    {
+      "season": 2024,
+      "game_id": "401594517",
+      "date": "2024-02-08T00:00Z",
+      "home": "American University Eagles",
+      "away": "Loyola Maryland Greyhounds"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581678",
+      "date": "2024-01-18T01:00Z",
+      "home": "Texas State Bobcats",
+      "away": "Louisiana Ragin' Cajuns"
+    },
+    {
+      "season": 2024,
+      "game_id": "401582113",
+      "date": "2023-11-17T19:30Z",
+      "home": "Wyoming Cowboys",
+      "away": "Charleston Cougars"
+    },
+    {
+      "season": 2024,
+      "game_id": "401594015",
+      "date": "2023-12-02T21:00Z",
+      "home": "Northern Colorado Bears",
+      "away": "Cal State Northridge Matadors"
+    },
+    {
+      "season": 2024,
+      "game_id": "401593771",
+      "date": "2023-11-18T19:00Z",
+      "home": "La Salle Explorers",
+      "away": "Southern Indiana Screaming Eagles"
+    },
+    {
+      "season": 2024,
+      "game_id": "401588656",
+      "date": "2024-01-27T18:00Z",
+      "home": "Western Michigan Broncos",
+      "away": "Central Michigan Chippewas"
+    },
+    {
+      "season": 2024,
+      "game_id": "401573545",
+      "date": "2024-02-16T03:00Z",
+      "home": "Cal Poly Mustangs",
+      "away": "Hawai'i Rainbow Warriors"
+    },
+    {
+      "season": 2024,
+      "game_id": "401600812",
+      "date": "2024-02-07T03:00Z",
+      "home": "San Jos\u00e9 State Spartans",
+      "away": "Fresno State Bulldogs"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587732",
+      "date": "2024-02-11T00:00Z",
+      "home": "Wright State Raiders",
+      "away": "Oakland Golden Grizzlies"
+    },
+    {
+      "season": 2024,
+      "game_id": "401582112",
+      "date": "2023-11-17T23:30Z",
+      "home": "Furman Paladins",
+      "away": "Coastal Carolina Chanticleers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581767",
+      "date": "2023-12-09T18:00Z",
+      "home": "Western Michigan Broncos",
+      "away": "Youngstown State Penguins"
+    },
+    {
+      "season": 2024,
+      "game_id": "401574424",
+      "date": "2024-01-12T01:30Z",
+      "home": "Central Arkansas Bears",
+      "away": "Eastern Kentucky Colonels"
+    },
+    {
+      "season": 2024,
+      "game_id": "401574571",
+      "date": "2023-11-13T23:30Z",
+      "home": "St. John's Red Storm",
+      "away": "Michigan Wolverines"
+    },
+    {
+      "season": 2024,
+      "game_id": "401603461",
+      "date": "2024-02-07T00:00Z",
+      "home": "Houston Cougars",
+      "away": "Oklahoma State Cowboys"
+    },
+    {
+      "season": 2024,
+      "game_id": "401593869",
+      "date": "2023-11-11T00:00Z",
+      "home": "Florida Gulf Coast Eagles",
+      "away": "Ave Maria Gyrenes"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587317",
+      "date": "2024-02-16T01:30Z",
+      "home": "SIU Edwardsville Cougars",
+      "away": "Lindenwood Lions"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587642",
+      "date": "2023-12-03T00:00Z",
+      "home": "Green Bay Phoenix",
+      "away": "Milwaukee Panthers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581721",
+      "date": "2023-12-10T19:00Z",
+      "home": "Northwestern Wildcats",
+      "away": "Detroit Mercy Titans"
+    },
+    {
+      "season": 2024,
+      "game_id": "401625533",
+      "date": "2024-03-14T01:00Z",
+      "home": "UC Riverside Highlanders",
+      "away": "Cal State Bakersfield Roadrunners"
+    },
+    {
+      "season": 2024,
+      "game_id": "401601854",
+      "date": "2024-01-21T01:00Z",
+      "home": "Northern Iowa Panthers",
+      "away": "Southern Illinois Salukis"
+    },
+    {
+      "season": 2024,
+      "game_id": "401601279",
+      "date": "2024-02-29T00:00Z",
+      "home": "High Point Panthers",
+      "away": "Winthrop Eagles"
+    },
+    {
+      "season": 2024,
+      "game_id": "401574448",
+      "date": "2024-02-23T00:00Z",
+      "home": "Eastern Kentucky Colonels",
+      "away": "North Alabama Lions"
+    },
+    {
+      "season": 2024,
+      "game_id": "401588316",
+      "date": "2023-12-16T00:00Z",
+      "home": "Elon Phoenix",
+      "away": "Bridgewater College (VA) Eagles"
+    },
+    {
+      "season": 2024,
+      "game_id": "401597888",
+      "date": "2023-12-21T19:00Z",
+      "home": "Texas Tech Red Raiders",
+      "away": "UT Arlington Mavericks"
+    },
+    {
+      "season": 2024,
+      "game_id": "401573522",
+      "date": "2024-02-02T03:00Z",
+      "home": "Cal State Fullerton Titans",
+      "away": "Hawai'i Rainbow Warriors"
+    },
+    {
+      "season": 2024,
+      "game_id": "401576145",
+      "date": "2023-12-23T00:00Z",
+      "home": "VCU Rams",
+      "away": "Maryland-Eastern Shore Hawks"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581679",
+      "date": "2024-01-20T21:00Z",
+      "home": "South Alabama Jaguars",
+      "away": "Louisiana Ragin' Cajuns"
+    },
+    {
+      "season": 2024,
+      "game_id": "401583731",
+      "date": "2023-12-22T20:00Z",
+      "home": "Texas Longhorns",
+      "away": "Texas A&M-Corpus Christi Islanders"
+    },
+    {
+      "season": 2024,
+      "game_id": "401597297",
+      "date": "2023-11-12T00:00Z",
+      "home": "UNLV Rebels",
+      "away": "Stetson Hatters"
+    },
+    {
+      "season": 2024,
+      "game_id": "401583821",
+      "date": "2024-01-12T01:30Z",
+      "home": "Alabama State Hornets",
+      "away": "Jackson State Tigers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401574207",
+      "date": "2023-11-07T01:00Z",
+      "home": "Tulsa Golden Hurricane",
+      "away": "Central Arkansas Bears"
+    },
+    {
+      "season": 2024,
+      "game_id": "401573622",
+      "date": "2024-02-10T19:00Z",
+      "home": "Florida International Panthers",
+      "away": "Middle Tennessee Blue Raiders"
+    },
+    {
+      "season": 2024,
+      "game_id": "401597212",
+      "date": "2024-02-29T02:00Z",
+      "home": "Ole Miss Rebels",
+      "away": "Alabama Crimson Tide"
+    },
+    {
+      "season": 2024,
+      "game_id": "401577648",
+      "date": "2023-11-10T23:00Z",
+      "home": "Duquesne Dukes",
+      "away": "Charleston Cougars"
+    },
+    {
+      "season": 2024,
+      "game_id": "401604806",
+      "date": "2023-11-14T23:00Z",
+      "home": "Incarnate Word Cardinals",
+      "away": "Schreiner Mountaineers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401600108",
+      "date": "2024-02-17T20:00Z",
+      "home": "Alabama A&M Bulldogs",
+      "away": "Mississippi Valley State Delta Devils"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581086",
+      "date": "2023-12-09T17:00Z",
+      "home": "Massachusetts Minutemen",
+      "away": "UMass Lowell River Hawks"
+    },
+    {
+      "season": 2024,
+      "game_id": "401597832",
+      "date": "2023-11-22T00:00Z",
+      "home": "Davidson Wildcats",
+      "away": "Boston University Terriers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401592391",
+      "date": "2023-11-23T21:00Z",
+      "home": "Arizona Wildcats",
+      "away": "Michigan State Spartans"
+    },
+    {
+      "season": 2024,
+      "game_id": "401573566",
+      "date": "2024-03-03T03:00Z",
+      "home": "UC Irvine Anteaters",
+      "away": "Long Beach State Beach"
+    },
+    {
+      "season": 2024,
+      "game_id": "401589715",
+      "date": "2024-02-18T03:00Z",
+      "home": "Pepperdine Waves",
+      "away": "Portland Pilots"
+    },
+    {
+      "season": 2024,
+      "game_id": "401603495",
+      "date": "2024-02-24T21:00Z",
+      "home": "UCF Knights",
+      "away": "Texas Tech Red Raiders"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581576",
+      "date": "2023-11-21T22:00Z",
+      "home": "High Point Panthers",
+      "away": "Illinois State Redbirds"
+    },
+    {
+      "season": 2024,
+      "game_id": "401601241",
+      "date": "2024-01-27T22:30Z",
+      "home": "Charleston Southern Buccaneers",
+      "away": "UNC Asheville Bulldogs"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587298",
+      "date": "2024-02-02T01:30Z",
+      "home": "Tennessee Tech Golden Eagles",
+      "away": "Southern Indiana Screaming Eagles"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587736",
+      "date": "2024-02-15T00:00Z",
+      "home": "Cleveland State Vikings",
+      "away": "Milwaukee Panthers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401601265",
+      "date": "2024-02-17T21:30Z",
+      "home": "UNC Asheville Bulldogs",
+      "away": "Charleston Southern Buccaneers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587267",
+      "date": "2024-01-12T01:30Z",
+      "home": "Eastern Illinois Panthers",
+      "away": "Morehead State Eagles"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581494",
+      "date": "2024-01-05T01:00Z",
+      "home": "South Alabama Jaguars",
+      "away": "Appalachian State Mountaineers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401604105",
+      "date": "2024-01-04T00:00Z",
+      "home": "Virginia Cavaliers",
+      "away": "Louisville Cardinals"
+    },
+    {
+      "season": 2024,
+      "game_id": "401600095",
+      "date": "2023-11-29T01:00Z",
+      "home": "South Dakota Coyotes",
+      "away": "Waldorf College Warriors"
+    },
+    {
+      "season": 2024,
+      "game_id": "401587242",
+      "date": "2023-11-19T18:30Z",
+      "home": "William & Mary Tribe",
+      "away": "Lindenwood Lions"
+    },
+    {
+      "season": 2024,
+      "game_id": "401575874",
+      "date": "2023-11-20T22:00Z",
+      "home": "Gonzaga Bulldogs",
+      "away": "Purdue Boilermakers"
+    },
+    {
+      "season": 2024,
+      "game_id": "401599470",
+      "date": "2024-01-03T01:30Z",
+      "home": "St. John's Red Storm",
+      "away": "Butler Bulldogs"
+    },
+    {
+      "season": 2024,
+      "game_id": "401625607",
+      "date": "2024-03-12T22:00Z",
+      "home": "UMass Lowell River Hawks",
+      "away": "Bryant Bulldogs"
+    },
+    {
+      "season": 2024,
+      "game_id": "401601900",
+      "date": "2024-02-18T00:00Z",
+      "home": "Southern Illinois Salukis",
+      "away": "Indiana State Sycamores"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581664",
+      "date": "2024-02-24T19:00Z",
+      "home": "Georgia State Panthers",
+      "away": "Texas State Bobcats"
+    },
+    {
+      "season": 2024,
+      "game_id": "401638583",
+      "date": "2024-03-21T18:00Z",
+      "home": "Arizona Wildcats",
+      "away": "Long Beach State Beach"
+    },
+    {
+      "season": 2024,
+      "game_id": "401597390",
+      "date": "2024-02-01T00:00Z",
+      "home": "Lafayette Leopards",
+      "away": "American University Eagles"
+    },
+    {
+      "season": 2024,
+      "game_id": "401604236",
+      "date": "2024-03-10T01:00Z",
+      "home": "Virginia Cavaliers",
+      "away": "Georgia Tech Yellow Jackets"
+    },
+    {
+      "season": 2024,
+      "game_id": "401573392",
+      "date": "2023-12-30T21:00Z",
+      "home": "Weber State Wildcats",
+      "away": "Montana State Bobcats"
+    },
+    {
+      "season": 2024,
+      "game_id": "401581711",
+      "date": "2024-02-23T01:00Z",
+      "home": "Southern Miss Golden Eagles",
+      "away": "South Alabama Jaguars"
+    },
+    {
+      "season": 2024,
+      "game_id": "401573535",
+      "date": "2024-02-09T03:00Z",
+      "home": "Cal State Northridge Matadors",
+      "away": "Cal Poly Mustangs"
+    },
+    {
+      "season": 2024,
+      "game_id": "401575338",
+      "date": "2024-01-27T21:00Z",
+      "home": "Bellarmine Knights",
+      "away": "Jacksonville Dolphins"
+    },
+    {
+      "season": 2024,
+      "game_id": "401589455",
+      "date": "2024-01-26T00:00Z",
+      "home": "Long Island University Sharks",
+      "away": "Stonehill Skyhawks"
+    },
+    {
+      "season": 2024,
+      "game_id": "401597173",
+      "date": "2024-02-08T02:00Z",
+      "home": "Mississippi State Bulldogs",
+      "away": "Georgia Bulldogs"
+    },
+    {
+      "season": 2024,
+      "game_id": "401600681",
+      "date": "2024-01-26T00:00Z",
+      "home": "Hampton Pirates",
+      "away": "Charleston Cougars"
+    },
+    {
+      "season": 2024,
+      "game_id": "401602151",
+      "date": "2024-02-24T19:00Z",
+      "home": "Rice Owls",
+      "away": "East Carolina Pirates"
+    },
+    {
+      "season": 2025,
+      "game_id": "401722043",
+      "date": "2025-01-21T00:00Z",
+      "home": "Bethune-Cookman Wildcats",
+      "away": "Arkansas-Pine Bluff Golden Lions"
+    },
+    {
+      "season": 2025,
+      "game_id": "401722239",
+      "date": "2024-12-15T03:00Z",
+      "home": "Nevada Wolf Pack",
+      "away": "Texas Southern Tigers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401714539",
+      "date": "2025-01-11T21:00Z",
+      "home": "Marshall Thundering Herd",
+      "away": "Georgia Southern Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721443",
+      "date": "2025-02-20T23:30Z",
+      "home": "Ohio State Buckeyes",
+      "away": "Northwestern Wildcats"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706300",
+      "date": "2025-03-08T19:00Z",
+      "home": "Rider Broncs",
+      "away": "Niagara Purple Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401715976",
+      "date": "2025-02-15T22:30Z",
+      "home": "UT Rio Grande Valley Vaqueros",
+      "away": "Houston Christian Huskies"
+    },
+    {
+      "season": 2025,
+      "game_id": "401725684",
+      "date": "2025-01-23T00:00Z",
+      "home": "TCU Horned Frogs",
+      "away": "Kansas Jayhawks"
+    },
+    {
+      "season": 2025,
+      "game_id": "401708346",
+      "date": "2025-01-26T01:30Z",
+      "home": "Alabama Crimson Tide",
+      "away": "LSU Tigers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401700395",
+      "date": "2024-12-18T23:30Z",
+      "home": "La Salle Explorers",
+      "away": "Fairleigh Dickinson Knights"
+    },
+    {
+      "season": 2025,
+      "game_id": "401715318",
+      "date": "2024-11-09T00:00Z",
+      "home": "Ole Miss Rebels",
+      "away": "Grambling Tigers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401745972",
+      "date": "2025-03-20T18:00Z",
+      "home": "Houston Cougars",
+      "away": "SIU Edwardsville Cougars"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721821",
+      "date": "2024-12-07T19:00Z",
+      "home": "NJIT Highlanders",
+      "away": "Navy Midshipmen"
+    },
+    {
+      "season": 2025,
+      "game_id": "401722025",
+      "date": "2024-12-05T00:00Z",
+      "home": "Wagner Seahawks",
+      "away": "Coppin State Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401746077",
+      "date": "2025-03-29T22:09Z",
+      "home": "Florida Gators",
+      "away": "Texas Tech Red Raiders"
+    },
+    {
+      "season": 2025,
+      "game_id": "401732298",
+      "date": "2024-11-25T20:00Z",
+      "home": "George Washington Revolutionaries",
+      "away": "Illinois State Redbirds"
+    },
+    {
+      "season": 2025,
+      "game_id": "401700290",
+      "date": "2025-01-03T01:30Z",
+      "home": "UT Martin Skyhawks",
+      "away": "Little Rock Trojans"
+    },
+    {
+      "season": 2025,
+      "game_id": "401714485",
+      "date": "2025-01-25T19:00Z",
+      "home": "Robert Morris Colonials",
+      "away": "Oakland Golden Grizzlies"
+    },
+    {
+      "season": 2025,
+      "game_id": "401722521",
+      "date": "2025-02-08T21:00Z",
+      "home": "Valparaiso Beacons",
+      "away": "Murray State Racers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401715607",
+      "date": "2024-11-07T00:00Z",
+      "home": "UConn Huskies",
+      "away": "Sacred Heart Pioneers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401700346",
+      "date": "2025-02-07T00:30Z",
+      "home": "Morehead State Eagles",
+      "away": "Southeast Missouri State Redhawks"
+    },
+    {
+      "season": 2025,
+      "game_id": "401727873",
+      "date": "2025-01-09T00:00Z",
+      "home": "Gardner-Webb Runnin' Bulldogs",
+      "away": "Winthrop Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401743845",
+      "date": "2025-03-12T16:30Z",
+      "home": "Iowa State Cyclones",
+      "away": "Cincinnati Bearcats"
+    },
+    {
+      "season": 2025,
+      "game_id": "401722107",
+      "date": "2024-12-21T20:00Z",
+      "home": "Tulsa Golden Hurricane",
+      "away": "Mississippi Valley State Delta Devils"
+    },
+    {
+      "season": 2025,
+      "game_id": "401711760",
+      "date": "2024-12-14T21:15Z",
+      "home": "Stetson Hatters",
+      "away": "Florida International Panthers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401719339",
+      "date": "2024-12-05T00:00Z",
+      "home": "Bucknell Bison",
+      "away": "St. Bonaventure Bonnies"
+    },
+    {
+      "season": 2025,
+      "game_id": "401720447",
+      "date": "2024-12-10T00:00Z",
+      "home": "South Carolina State Bulldogs",
+      "away": "Charleston Southern Buccaneers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401715462",
+      "date": "2024-11-29T18:30Z",
+      "home": "DePaul Blue Demons",
+      "away": "Valparaiso Beacons"
+    },
+    {
+      "season": 2025,
+      "game_id": "401700199",
+      "date": "2025-01-18T22:00Z",
+      "home": "Jacksonville State Gamecocks",
+      "away": "Sam Houston Bearkats"
+    },
+    {
+      "season": 2025,
+      "game_id": "401716056",
+      "date": "2024-11-26T04:45Z",
+      "home": "North Carolina Tar Heels",
+      "away": "Dayton Flyers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721246",
+      "date": "2025-02-16T00:30Z",
+      "home": "Mississippi Valley State Delta Devils",
+      "away": "Alabama A&M Bulldogs"
+    },
+    {
+      "season": 2025,
+      "game_id": "401720937",
+      "date": "2025-02-28T03:00Z",
+      "home": "Sacramento State Hornets",
+      "away": "Montana Grizzlies"
+    },
+    {
+      "season": 2025,
+      "game_id": "401708338",
+      "date": "2025-01-18T20:30Z",
+      "home": "Vanderbilt Commodores",
+      "away": "Tennessee Volunteers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706971",
+      "date": "2024-11-06T01:00Z",
+      "home": "Kansas State Wildcats",
+      "away": "New Orleans Privateers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401725352",
+      "date": "2024-11-24T01:00Z",
+      "home": "Saint Mary's Gaels",
+      "away": "Cal Poly Mustangs"
+    },
+    {
+      "season": 2025,
+      "game_id": "401715980",
+      "date": "2025-03-01T21:30Z",
+      "home": "Northwestern State Demons",
+      "away": "Houston Christian Huskies"
+    },
+    {
+      "season": 2025,
+      "game_id": "401722218",
+      "date": "2024-12-07T21:00Z",
+      "home": "Boise State Broncos",
+      "away": "Washington State Cougars"
+    },
+    {
+      "season": 2025,
+      "game_id": "401711631",
+      "date": "2025-02-25T00:00Z",
+      "home": "Jacksonville Dolphins",
+      "away": "Eastern Kentucky Colonels"
+    },
+    {
+      "season": 2025,
+      "game_id": "401727871",
+      "date": "2025-01-04T21:30Z",
+      "home": "Radford Highlanders",
+      "away": "Winthrop Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706254",
+      "date": "2025-02-08T20:00Z",
+      "home": "Merrimack Warriors",
+      "away": "Canisius Golden Griffins"
+    },
+    {
+      "season": 2025,
+      "game_id": "401725817",
+      "date": "2024-11-28T00:30Z",
+      "home": "Samford Bulldogs",
+      "away": "Utah Valley Wolverines"
+    },
+    {
+      "season": 2025,
+      "game_id": "401722502",
+      "date": "2025-01-30T01:00Z",
+      "home": "Evansville Purple Aces",
+      "away": "Murray State Racers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401715475",
+      "date": "2024-12-28T17:00Z",
+      "home": "Georgetown Hoyas",
+      "away": "Coppin State Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706922",
+      "date": "2024-12-03T02:00Z",
+      "home": "Colorado Buffaloes",
+      "away": "Pacific Tigers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401727079",
+      "date": "2024-11-14T01:00Z",
+      "home": "Arkansas Razorbacks",
+      "away": "Troy Trojans"
+    },
+    {
+      "season": 2025,
+      "game_id": "401744255",
+      "date": "2025-03-15T01:00Z",
+      "home": "Utah Valley Wolverines",
+      "away": "Seattle U Redhawks"
+    },
+    {
+      "season": 2025,
+      "game_id": "401719130",
+      "date": "2025-02-05T01:30Z",
+      "home": "Xavier Musketeers",
+      "away": "Georgetown Hoyas"
+    },
+    {
+      "season": 2025,
+      "game_id": "401724867",
+      "date": "2025-02-13T00:00Z",
+      "home": "Wake Forest Demon Deacons",
+      "away": "Florida State Seminoles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401711749",
+      "date": "2024-12-08T00:00Z",
+      "home": "Georgia Southern Eagles",
+      "away": "North Florida Ospreys"
+    },
+    {
+      "season": 2025,
+      "game_id": "401726025",
+      "date": "2024-11-23T01:00Z",
+      "home": "Southern Indiana Screaming Eagles",
+      "away": "South Dakota Coyotes"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721178",
+      "date": "2024-12-18T22:00Z",
+      "home": "Binghamton Bearcats",
+      "away": "Mercyhurst Lakers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721911",
+      "date": "2025-02-19T23:00Z",
+      "home": "Army Black Knights",
+      "away": "American University Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401727907",
+      "date": "2025-02-06T00:00Z",
+      "home": "Presbyterian Blue Hose",
+      "away": "South Carolina Upstate Spartans"
+    },
+    {
+      "season": 2025,
+      "game_id": "401700419",
+      "date": "2024-11-13T00:00Z",
+      "home": "Clemson Tigers",
+      "away": "Eastern Kentucky Colonels"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721974",
+      "date": "2024-12-05T00:00Z",
+      "home": "Western Carolina Catamounts",
+      "away": "Bellarmine Knights"
+    },
+    {
+      "season": 2025,
+      "game_id": "401727354",
+      "date": "2025-02-26T00:00Z",
+      "home": "Lafayette Leopards",
+      "away": "Army Black Knights"
+    },
+    {
+      "season": 2025,
+      "game_id": "401725566",
+      "date": "2025-02-01T19:00Z",
+      "home": "UAB Blazers",
+      "away": "Charlotte 49ers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401709999",
+      "date": "2024-11-09T04:00Z",
+      "home": "UCLA Bruins",
+      "away": "New Mexico Lobos"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721791",
+      "date": "2024-11-15T21:30Z",
+      "home": "Sacred Heart Pioneers",
+      "away": "Holy Cross Crusaders"
+    },
+    {
+      "season": 2025,
+      "game_id": "401746062",
+      "date": "2025-03-27T23:09Z",
+      "home": "Alabama Crimson Tide",
+      "away": "BYU Cougars"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706905",
+      "date": "2024-11-25T23:00Z",
+      "home": "Virginia Tech Hokies",
+      "away": "Michigan Wolverines"
+    },
+    {
+      "season": 2025,
+      "game_id": "401715694",
+      "date": "2024-11-13T03:00Z",
+      "home": "Stanford Cardinal",
+      "away": "Northern Arizona Lumberjacks"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706319",
+      "date": "2025-01-15T00:00Z",
+      "home": "Ohio Bobcats",
+      "away": "Ball State Cardinals"
+    },
+    {
+      "season": 2025,
+      "game_id": "401719267",
+      "date": "2024-11-05T00:00Z",
+      "home": "NC State Wolfpack",
+      "away": "South Carolina Upstate Spartans"
+    },
+    {
+      "season": 2025,
+      "game_id": "401724514",
+      "date": "2024-11-21T16:00Z",
+      "home": "UIC Flames",
+      "away": "James Madison Dukes"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706374",
+      "date": "2025-02-19T00:00Z",
+      "home": "Ohio Bobcats",
+      "away": "Central Michigan Chippewas"
+    },
+    {
+      "season": 2025,
+      "game_id": "401725591",
+      "date": "2025-02-15T17:00Z",
+      "home": "Tulane Green Wave",
+      "away": "Rice Owls"
+    },
+    {
+      "season": 2025,
+      "game_id": "401718712",
+      "date": "2024-12-15T00:00Z",
+      "home": "Liberty Flames",
+      "away": "North Carolina A&T Aggies"
+    },
+    {
+      "season": 2025,
+      "game_id": "401745826",
+      "date": "2025-03-12T21:00Z",
+      "home": "McNeese Cowboys",
+      "away": "Lamar Cardinals"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721847",
+      "date": "2025-01-05T19:00Z",
+      "home": "American University Eagles",
+      "away": "Holy Cross Crusaders"
+    },
+    {
+      "season": 2025,
+      "game_id": "401743842",
+      "date": "2025-03-11T16:30Z",
+      "home": "Oklahoma State Cowboys",
+      "away": "Cincinnati Bearcats"
+    },
+    {
+      "season": 2025,
+      "game_id": "401711639",
+      "date": "2025-01-16T23:30Z",
+      "home": "Florida Gulf Coast Eagles",
+      "away": "West Georgia Wolves"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706282",
+      "date": "2025-03-01T00:00Z",
+      "home": "Merrimack Warriors",
+      "away": "Rider Broncs"
+    },
+    {
+      "season": 2025,
+      "game_id": "401711748",
+      "date": "2024-12-06T00:00Z",
+      "home": "North Florida Ospreys",
+      "away": "Warner University Royals"
+    },
+    {
+      "season": 2025,
+      "game_id": "401720801",
+      "date": "2025-02-06T23:00Z",
+      "home": "Maine Black Bears",
+      "away": "NJIT Highlanders"
+    },
+    {
+      "season": 2025,
+      "game_id": "401715887",
+      "date": "2024-11-30T19:00Z",
+      "home": "Southern Miss Golden Eagles",
+      "away": "Milwaukee Panthers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401729816",
+      "date": "2024-11-27T17:00Z",
+      "home": "Detroit Mercy Titans",
+      "away": "Rhode Island Rams"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706424",
+      "date": "2025-01-11T21:00Z",
+      "home": "East Tennessee State Buccaneers",
+      "away": "The Citadel Bulldogs"
+    },
+    {
+      "season": 2025,
+      "game_id": "401714311",
+      "date": "2025-01-03T04:59Z",
+      "home": "Hawai'i Rainbow Warriors",
+      "away": "UC Santa Barbara Gauchos"
+    },
+    {
+      "season": 2025,
+      "game_id": "401711615",
+      "date": "2025-02-27T00:00Z",
+      "home": "West Georgia Wolves",
+      "away": "Austin Peay Governors"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706344",
+      "date": "2025-01-29T00:00Z",
+      "home": "Kent State Golden Flashes",
+      "away": "Bowling Green Falcons"
+    },
+    {
+      "season": 2025,
+      "game_id": "401715642",
+      "date": "2024-12-17T01:00Z",
+      "home": "Texas Tech Red Raiders",
+      "away": "Oral Roberts Golden Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706514",
+      "date": "2025-01-11T19:00Z",
+      "home": "Omaha Mavericks",
+      "away": "South Dakota State Jackrabbits"
+    },
+    {
+      "season": 2025,
+      "game_id": "401719081",
+      "date": "2024-12-31T23:00Z",
+      "home": "Providence Friars",
+      "away": "Marquette Golden Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401726439",
+      "date": "2024-12-14T19:00Z",
+      "home": "Western Kentucky Hilltoppers",
+      "away": "Murray State Racers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721822",
+      "date": "2024-12-08T19:00Z",
+      "home": "Radford Highlanders",
+      "away": "Bucknell Bison"
+    },
+    {
+      "season": 2025,
+      "game_id": "401745776",
+      "date": "2025-03-12T17:00Z",
+      "home": "Rice Owls",
+      "away": "Charlotte 49ers"
+    },
+    {
+      "season": 2025,
+      "game_id": "401720825",
+      "date": "2025-01-25T19:00Z",
+      "home": "Bryant Bulldogs",
+      "away": "Binghamton Bearcats"
+    },
+    {
+      "season": 2025,
+      "game_id": "401722013",
+      "date": "2024-12-01T21:00Z",
+      "home": "Stonehill Skyhawks",
+      "away": "Quinnipiac Bobcats"
+    },
+    {
+      "season": 2025,
+      "game_id": "401744024",
+      "date": "2025-03-13T22:00Z",
+      "home": "Howard Bison",
+      "away": "Morgan State Bears"
+    },
+    {
+      "season": 2025,
+      "game_id": "401724356",
+      "date": "2025-01-09T00:00Z",
+      "home": "VCU Rams",
+      "away": "Fordham Rams"
+    },
+    {
+      "season": 2025,
+      "game_id": "401711656",
+      "date": "2025-01-24T00:00Z",
+      "home": "West Georgia Wolves",
+      "away": "Jacksonville Dolphins"
+    },
+    {
+      "season": 2025,
+      "game_id": "401714453",
+      "date": "2025-02-16T20:00Z",
+      "home": "Green Bay Phoenix",
+      "away": "Wright State Raiders"
+    },
+    {
+      "season": 2025,
+      "game_id": "401714581",
+      "date": "2025-02-01T21:30Z",
+      "home": "Southern Miss Golden Eagles",
+      "away": "Georgia Southern Eagles"
+    },
+    {
+      "season": 2025,
+      "game_id": "401708344",
+      "date": "2025-01-23T00:00Z",
+      "home": "South Carolina Gamecocks",
+      "away": "Florida Gators"
+    },
+    {
+      "season": 2025,
+      "game_id": "401726037",
+      "date": "2024-12-19T00:00Z",
+      "home": "Hampton Pirates",
+      "away": "Regent Royals"
+    },
+    {
+      "season": 2025,
+      "game_id": "401714584",
+      "date": "2025-02-06T02:00Z",
+      "home": "Marshall Thundering Herd",
+      "away": "Arkansas State Red Wolves"
+    },
+    {
+      "season": 2025,
+      "game_id": "401706897",
+      "date": "2024-12-11T00:00Z",
+      "home": "Syracuse Orange",
+      "away": "UAlbany Great Danes"
+    },
+    {
+      "season": 2025,
+      "game_id": "401746048",
+      "date": "2025-03-23T21:30Z",
+      "home": "Kentucky Wildcats",
+      "away": "Illinois Fighting Illini"
+    },
+    {
+      "season": 2025,
+      "game_id": "401720899",
+      "date": "2024-12-05T01:00Z",
+      "home": "South Dakota Coyotes",
+      "away": "Idaho State Bengals"
+    },
+    {
+      "season": 2025,
+      "game_id": "401721365",
+      "date": "2025-01-18T20:00Z",
+      "home": "USC Trojans",
+      "away": "Wisconsin Badgers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401826802",
+      "date": "2026-02-15T01:00Z",
+      "home": "Utah State Aggies",
+      "away": "Memphis Tigers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401827625",
+      "date": "2026-01-17T21:00Z",
+      "home": "UCF Knights",
+      "away": "Arizona Wildcats"
+    },
+    {
+      "season": 2026,
+      "game_id": "401831228",
+      "date": "2025-11-23T23:30Z",
+      "home": "Boston College Eagles",
+      "away": "Tulane Green Wave"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808252",
+      "date": "2026-02-21T23:00Z",
+      "home": "LSU Tigers",
+      "away": "Alabama Crimson Tide"
+    },
+    {
+      "season": 2026,
+      "game_id": "401823913",
+      "date": "2026-01-15T00:00Z",
+      "home": "Charleston Southern Buccaneers",
+      "away": "South Carolina Upstate Spartans"
+    },
+    {
+      "season": 2026,
+      "game_id": "401858787",
+      "date": "2026-02-19T01:00Z",
+      "home": "South Carolina State Bulldogs",
+      "away": "North Carolina Central Eagles"
+    },
+    {
+      "season": 2026,
+      "game_id": "401830628",
+      "date": "2025-12-28T22:30Z",
+      "home": "Austin Peay Governors",
+      "away": "Fisk Bulldogs"
+    },
+    {
+      "season": 2026,
+      "game_id": "401817141",
+      "date": "2025-11-04T01:00Z",
+      "home": "George Washington Revolutionaries",
+      "away": "Maine Black Bears"
+    },
+    {
+      "season": 2026,
+      "game_id": "401825569",
+      "date": "2026-03-08T21:00Z",
+      "home": "Nebraska Cornhuskers",
+      "away": "Iowa Hawkeyes"
+    },
+    {
+      "season": 2026,
+      "game_id": "401828381",
+      "date": "2026-01-19T20:00Z",
+      "home": "VCU Rams",
+      "away": "Saint Joseph's Hawks"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808515",
+      "date": "2026-01-20T01:00Z",
+      "home": "Northern Colorado Bears",
+      "away": "Montana State Bobcats"
+    },
+    {
+      "season": 2026,
+      "game_id": "401826767",
+      "date": "2025-11-06T00:00Z",
+      "home": "Vermont Catamounts",
+      "away": "Plattsburgh Cardinals"
+    },
+    {
+      "season": 2026,
+      "game_id": "401826849",
+      "date": "2025-12-21T00:30Z",
+      "home": "Tulane Green Wave",
+      "away": "Portland State Vikings"
+    },
+    {
+      "season": 2026,
+      "game_id": "401822834",
+      "date": "2025-11-22T00:00Z",
+      "home": "Siena Saints",
+      "away": "UAlbany Great Danes"
+    },
+    {
+      "season": 2026,
+      "game_id": "401820611",
+      "date": "2025-12-23T17:00Z",
+      "home": "Army Black Knights",
+      "away": "Binghamton Bearcats"
+    },
+    {
+      "season": 2026,
+      "game_id": "401806430",
+      "date": "2026-01-09T01:30Z",
+      "home": "Western Illinois Leathernecks",
+      "away": "Tennessee State Tigers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401828391",
+      "date": "2026-01-24T19:00Z",
+      "home": "Rhode Island Rams",
+      "away": "George Mason Patriots"
+    },
+    {
+      "season": 2026,
+      "game_id": "401823802",
+      "date": "2026-02-14T22:00Z",
+      "home": "San Jos\u00e9 State Spartans",
+      "away": "Grand Canyon Lopes"
+    },
+    {
+      "season": 2026,
+      "game_id": "401827434",
+      "date": "2025-11-18T23:30Z",
+      "home": "Rutgers Scarlet Knights",
+      "away": "American University Eagles"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808666",
+      "date": "2026-02-13T00:00Z",
+      "home": "James Madison Dukes",
+      "away": "Georgia State Panthers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401817636",
+      "date": "2026-01-24T18:00Z",
+      "home": "Robert Morris Colonials",
+      "away": "Green Bay Phoenix"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808507",
+      "date": "2026-02-01T03:00Z",
+      "home": "Sacramento State Hornets",
+      "away": "Montana Grizzlies"
+    },
+    {
+      "season": 2026,
+      "game_id": "401812409",
+      "date": "2026-02-20T00:00Z",
+      "home": "New Haven Chargers",
+      "away": "Stonehill Skyhawks"
+    },
+    {
+      "season": 2026,
+      "game_id": "401820686",
+      "date": "2026-01-21T00:00Z",
+      "home": "Miami Hurricanes",
+      "away": "Florida State Seminoles"
+    },
+    {
+      "season": 2026,
+      "game_id": "401820496",
+      "date": "2026-01-11T00:00Z",
+      "home": "Lamar Cardinals",
+      "away": "Incarnate Word Cardinals"
+    },
+    {
+      "season": 2026,
+      "game_id": "401829456",
+      "date": "2025-11-24T00:00Z",
+      "home": "Western Illinois Leathernecks",
+      "away": "North Dakota Fighting Hawks"
+    },
+    {
+      "season": 2026,
+      "game_id": "401820616",
+      "date": "2025-11-16T18:00Z",
+      "home": "Valparaiso Beacons",
+      "away": "Bryant Bulldogs"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808219",
+      "date": "2026-02-07T21:00Z",
+      "home": "Auburn Tigers",
+      "away": "Alabama Crimson Tide"
+    },
+    {
+      "season": 2026,
+      "game_id": "401818371",
+      "date": "2025-11-23T19:00Z",
+      "home": "Columbia Lions",
+      "away": "Longwood Lancers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808730",
+      "date": "2025-11-25T22:00Z",
+      "home": "McNeese Cowboys",
+      "away": "Middle Tennessee Blue Raiders"
+    },
+    {
+      "season": 2026,
+      "game_id": "401851238",
+      "date": "2026-03-04T17:00Z",
+      "home": "Bellarmine Knights",
+      "away": "Jacksonville Dolphins"
+    },
+    {
+      "season": 2026,
+      "game_id": "401822900",
+      "date": "2026-01-14T01:00Z",
+      "home": "Seton Hall Pirates",
+      "away": "UConn Huskies"
+    },
+    {
+      "season": 2026,
+      "game_id": "401809073",
+      "date": "2025-11-04T00:00Z",
+      "home": "Bucknell Bison",
+      "away": "Delaware Blue Hens"
+    },
+    {
+      "season": 2026,
+      "game_id": "401831200",
+      "date": "2025-11-26T19:30Z",
+      "home": "Arizona State Sun Devils",
+      "away": "USC Trojans"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808157",
+      "date": "2026-01-08T00:00Z",
+      "home": "Kentucky Wildcats",
+      "away": "Missouri Tigers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808179",
+      "date": "2026-01-17T20:30Z",
+      "home": "LSU Tigers",
+      "away": "Missouri Tigers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401820643",
+      "date": "2026-01-03T01:00Z",
+      "home": "Stanford Cardinal",
+      "away": "Louisville Cardinals"
+    },
+    {
+      "season": 2026,
+      "game_id": "401822879",
+      "date": "2026-01-01T01:00Z",
+      "home": "Georgetown Hoyas",
+      "away": "St. John's Red Storm"
+    },
+    {
+      "season": 2026,
+      "game_id": "401824067",
+      "date": "2025-12-22T00:00Z",
+      "home": "Pacific Tigers",
+      "away": "Nicholls Colonels"
+    },
+    {
+      "season": 2026,
+      "game_id": "401804937",
+      "date": "2026-02-19T00:30Z",
+      "home": "Sam Houston Bearkats",
+      "away": "Middle Tennessee Blue Raiders"
+    },
+    {
+      "season": 2026,
+      "game_id": "401823775",
+      "date": "2026-01-18T01:00Z",
+      "home": "San Diego State Aztecs",
+      "away": "New Mexico Lobos"
+    },
+    {
+      "season": 2026,
+      "game_id": "401818334",
+      "date": "2026-02-14T00:00Z",
+      "home": "Dartmouth Big Green",
+      "away": "Yale Bulldogs"
+    },
+    {
+      "season": 2026,
+      "game_id": "401830281",
+      "date": "2026-01-28T01:00Z",
+      "home": "UIC Flames",
+      "away": "Indiana State Sycamores"
+    },
+    {
+      "season": 2026,
+      "game_id": "401826841",
+      "date": "2025-12-23T00:00Z",
+      "home": "Temple Owls",
+      "away": "Princeton Tigers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401823352",
+      "date": "2025-11-08T00:00Z",
+      "home": "North Alabama Lions",
+      "away": "Lane College Dragons"
+    },
+    {
+      "season": 2026,
+      "game_id": "401823571",
+      "date": "2025-12-22T00:00Z",
+      "home": "Cal Poly Mustangs",
+      "away": "Idaho Vandals"
+    },
+    {
+      "season": 2026,
+      "game_id": "401813451",
+      "date": "2025-12-03T00:00Z",
+      "home": "Duquesne Dukes",
+      "away": "William & Mary Tribe"
+    },
+    {
+      "season": 2026,
+      "game_id": "401827056",
+      "date": "2025-12-20T19:00Z",
+      "home": "North Carolina Central Eagles",
+      "away": "Longwood Lancers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401824061",
+      "date": "2025-11-06T03:00Z",
+      "home": "Pacific Tigers",
+      "away": "Life Pacific Warriors"
+    },
+    {
+      "season": 2026,
+      "game_id": "401820830",
+      "date": "2025-12-22T19:00Z",
+      "home": "Butler Bulldogs",
+      "away": "NJIT Highlanders"
+    },
+    {
+      "season": 2026,
+      "game_id": "401826788",
+      "date": "2025-11-22T01:00Z",
+      "home": "Arkansas Razorbacks",
+      "away": "Jackson State Tigers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401827668",
+      "date": "2026-02-07T19:00Z",
+      "home": "Iowa State Cyclones",
+      "away": "Baylor Bears"
+    },
+    {
+      "season": 2026,
+      "game_id": "401813370",
+      "date": "2026-02-22T19:00Z",
+      "home": "Mount St. Mary's Mountaineers",
+      "away": "Canisius Golden Griffins"
+    },
+    {
+      "season": 2026,
+      "game_id": "401823810",
+      "date": "2025-11-22T02:00Z",
+      "home": "Colorado State Rams",
+      "away": "Denver Pioneers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401813304",
+      "date": "2026-01-31T00:00Z",
+      "home": "Manhattan Jaspers",
+      "away": "Rider Broncs"
+    },
+    {
+      "season": 2026,
+      "game_id": "401827657",
+      "date": "2026-01-31T21:00Z",
+      "home": "West Virginia Mountaineers",
+      "away": "Baylor Bears"
+    },
+    {
+      "season": 2026,
+      "game_id": "401822909",
+      "date": "2026-01-21T00:00Z",
+      "home": "St. John's Red Storm",
+      "away": "Seton Hall Pirates"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808939",
+      "date": "2026-01-17T22:00Z",
+      "home": "Incarnate Word Cardinals",
+      "away": "Northwestern State Demons"
+    },
+    {
+      "season": 2026,
+      "game_id": "401825386",
+      "date": "2025-11-23T19:00Z",
+      "home": "Georgia Tech Yellow Jackets",
+      "away": "West Georgia Wolves"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808620",
+      "date": "2026-01-17T18:00Z",
+      "home": "App State Mountaineers",
+      "away": "Old Dominion Monarchs"
+    },
+    {
+      "season": 2026,
+      "game_id": "401820162",
+      "date": "2026-01-08T00:00Z",
+      "home": "Navy Midshipmen",
+      "away": "Bucknell Bison"
+    },
+    {
+      "season": 2026,
+      "game_id": "401812267",
+      "date": "2025-12-18T01:00Z",
+      "home": "Alabama Crimson Tide",
+      "away": "South Florida Bulls"
+    },
+    {
+      "season": 2026,
+      "game_id": "401823858",
+      "date": "2025-11-09T23:00Z",
+      "home": "USC Trojans",
+      "away": "Manhattan Jaspers"
+    },
+    {
+      "season": 2026,
+      "game_id": "401817665",
+      "date": "2026-02-13T00:00Z",
+      "home": "Cleveland State Vikings",
+      "away": "Robert Morris Colonials"
+    },
+    {
+      "season": 2026,
+      "game_id": "401819893",
+      "date": "2025-12-02T01:00Z",
+      "home": "Kansas State Wildcats",
+      "away": "Bowling Green Falcons"
+    },
+    {
+      "season": 2026,
+      "game_id": "401827164",
+      "date": "2026-01-27T19:00Z",
+      "home": "Texas Southern Tigers",
+      "away": "Alabama State Hornets"
+    },
+    {
+      "season": 2026,
+      "game_id": "401817483",
+      "date": "2025-12-13T21:00Z",
+      "home": "Syracuse Orange",
+      "away": "Hofstra Pride"
+    },
+    {
+      "season": 2026,
+      "game_id": "401812119",
+      "date": "2026-01-16T00:00Z",
+      "home": "Vermont Catamounts",
+      "away": "Maine Black Bears"
+    },
+    {
+      "season": 2026,
+      "game_id": "401817594",
+      "date": "2025-12-18T00:00Z",
+      "home": "Robert Morris Colonials",
+      "away": "Youngstown State Penguins"
+    },
+    {
+      "season": 2026,
+      "game_id": "401851735",
+      "date": "2026-03-13T03:30Z",
+      "home": "Utah Tech Trailblazers",
+      "away": "Abilene Christian Wildcats"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808631",
+      "date": "2026-01-23T00:00Z",
+      "home": "Georgia State Panthers",
+      "away": "Southern Miss Golden Eagles"
+    },
+    {
+      "season": 2026,
+      "game_id": "401825591",
+      "date": "2025-11-27T01:00Z",
+      "home": "Northern Arizona Lumberjacks",
+      "away": "Southeast Missouri State Redhawks"
+    },
+    {
+      "season": 2026,
+      "game_id": "401820628",
+      "date": "2025-12-04T00:00Z",
+      "home": "Ohio Bobcats",
+      "away": "Maine Black Bears"
+    },
+    {
+      "season": 2026,
+      "game_id": "401812586",
+      "date": "2026-01-10T19:00Z",
+      "home": "Pennsylvania Quakers",
+      "away": "Brown Bears"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808630",
+      "date": "2026-01-23T00:00Z",
+      "home": "Georgia Southern Eagles",
+      "away": "Arkansas State Red Wolves"
+    },
+    {
+      "season": 2026,
+      "game_id": "401808592",
+      "date": "2026-01-01T18:00Z",
+      "home": "Coastal Carolina Chanticleers",
+      "away": "Georgia Southern Eagles"
+    },
+    {
+      "season": 2026,
+      "game_id": "401851408",
+      "date": "2026-03-12T01:00Z",
+      "home": "Sam Houston Bearkats",
+      "away": "New Mexico State Aggies"
+    },
+    {
+      "season": 2026,
+      "game_id": "401828211",
+      "date": "2026-02-05T01:00Z",
+      "home": "Rice Owls",
+      "away": "North Texas Mean Green"
+    },
+    {
+      "season": 2026,
+      "game_id": "401831380",
+      "date": "2025-11-30T21:00Z",
+      "home": "Western Illinois Leathernecks",
+      "away": "St. Ambrose Fighting Bees"
+    },
+    {
+      "season": 2026,
+      "game_id": "401805207",
+      "date": "2026-02-27T03:00Z",
+      "home": "California Baptist Lancers",
+      "away": "UT Arlington Mavericks"
+    },
+    {
+      "season": 2026,
+      "game_id": "401811990",
+      "date": "2025-12-31T19:00Z",
+      "home": "William & Mary Tribe",
+      "away": "Stony Brook Seawolves"
+    },
+    {
+      "season": 2026,
+      "game_id": "401819861",
+      "date": "2025-11-08T21:00Z",
+      "home": "Colorado Buffaloes",
+      "away": "Eastern Washington Eagles"
+    },
+    {
+      "season": 2026,
+      "game_id": "401809094",
+      "date": "2026-01-30T03:00Z",
+      "home": "UC San Diego Tritons",
+      "away": "UC Santa Barbara Gauchos"
+    },
+    {
+      "season": 2026,
+      "game_id": "401828336",
+      "date": "2025-11-08T18:00Z",
+      "home": "Florida A&M Rattlers",
+      "away": "Kennesaw State Owls"
+    },
+    {
+      "season": 2026,
+      "game_id": "401812147",
+      "date": "2026-02-07T21:00Z",
+      "home": "Bryant Bulldogs",
+      "away": "Maine Black Bears"
+    },
+    {
+      "season": 2026,
+      "game_id": "401807727",
+      "date": "2026-02-07T22:00Z",
+      "home": "Lipscomb Bisons",
+      "away": "Central Arkansas Bears"
+    },
+    {
+      "season": 2026,
+      "game_id": "401830321",
+      "date": "2026-01-07T02:00Z",
+      "home": "Colorado State Rams",
+      "away": "New Mexico Lobos"
+    },
+    {
+      "season": 2026,
+      "game_id": "401824068",
+      "date": "2025-11-04T02:00Z",
+      "home": "Pepperdine Waves",
+      "away": "Life Pacific Warriors"
+    },
+    {
+      "season": 2026,
+      "game_id": "401823226",
+      "date": "2025-11-12T00:00Z",
+      "home": "Florida Gulf Coast Eagles",
+      "away": "Georgia Southern Eagles"
+    },
+    {
+      "season": 2026,
+      "game_id": "401851473",
+      "date": "2026-03-12T22:00Z",
+      "home": "Norfolk State Spartans",
+      "away": "South Carolina State Bulldogs"
+    },
+    {
+      "season": 2026,
+      "game_id": "401827913",
+      "date": "2025-12-20T19:00Z",
+      "home": "Utah State Aggies",
+      "away": "Colorado State Rams"
+    },
+    {
+      "season": 2026,
+      "game_id": "401823527",
+      "date": "2025-12-03T02:00Z",
+      "home": "Pepperdine Waves",
+      "away": "Abilene Christian Wildcats"
+    },
+    {
+      "season": 2026,
+      "game_id": "401822725",
+      "date": "2025-11-22T17:00Z",
+      "home": "Georgetown Hoyas",
+      "away": "Wagner Seahawks"
+    },
+    {
+      "season": 2026,
+      "game_id": "401826934",
+      "date": "2025-11-29T21:00Z",
+      "home": "Weber State Wildcats",
+      "away": "Kansas City Roos"
+    },
+    {
+      "season": 2026,
+      "game_id": "401858187",
+      "date": "2026-03-12T17:30Z",
+      "home": "Toledo Rockets",
+      "away": "Bowling Green Falcons"
+    },
+    {
+      "season": 2026,
+      "game_id": "401809331",
+      "date": "2026-01-18T00:00Z",
+      "home": "VMI Keydets",
+      "away": "The Citadel Bulldogs"
+    },
+    {
+      "season": 2026,
+      "game_id": "401851308",
+      "date": "2026-03-11T20:00Z",
+      "home": "Butler Bulldogs",
+      "away": "Providence Friars"
+    },
+    {
+      "season": 2026,
+      "game_id": "401819890",
+      "date": "2025-11-18T01:00Z",
+      "home": "Kansas State Wildcats",
+      "away": "Tulsa Golden Hurricane"
+    },
+    {
+      "season": 2026,
+      "game_id": "401812348",
+      "date": "2026-02-21T19:00Z",
+      "home": "Stonehill Skyhawks",
+      "away": "Le Moyne Dolphins"
+    },
+    {
+      "season": 2026,
+      "game_id": "401826049",
+      "date": "2026-02-27T02:00Z",
+      "home": "UC Santa Barbara Gauchos",
+      "away": "UC Riverside Highlanders"
+    }
+  ],
+  "regression": [
     {
       "season": 2024,
       "game_id": "401625654",

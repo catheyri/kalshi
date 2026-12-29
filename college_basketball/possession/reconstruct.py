@@ -8,7 +8,7 @@ with fabricated shots/rebounds. Box scores are used only by the validator.
 from collections import Counter, defaultdict
 import re
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 FIELD_GOALS = {"Three Point Jumper", "Two Point Jumper", "Layup", "Dunk", "Hook", "Tip In"}
 ADMIN = {"Enters Game", "Leaves Game", "Draw Foul", "Commits Foul", "Blocked Shot",
          "Timeout", "Media Timeout", "Second Timeout", "Team Timeout", "media Timeout",
@@ -48,11 +48,20 @@ def normalize(rows, issue):
         kind = row.get("event_type") or ""
         text = row.get("event_description") or ""
         lower = text.lower()
+        actor = row.get("event_team")
+        team = actor
         result = row.get("event_result")
         if result not in ["made", "missed"]:
             result = "missed" if re.search(r"\bmissed\b", lower) else "made" if re.search(r"\bmade\b", lower) else None
         value = row.get("shot_value")
-        if kind in FIELD_GOALS:
+        if "wrongbasket" in lower and re.search(r"\b2pt\b", lower) and re.search(r"\bmade\b", lower):
+            # The archive sometimes misclassifies explicit own-basket text as a
+            # turnover with null shot_value/result. Credit the opposing team;
+            # do not manufacture a FGA/FGM or trust the possession boundary.
+            action, result, value = "own_basket", "made", 2
+            team = row["away"] if actor == row["home"] else row["home"] if actor == row["away"] else None
+            issue("own_basket_boundary_requires_review", [number])
+        elif kind in FIELD_GOALS:
             action = "fg"
             if value not in [2, 3] or result is None:
                 issue("unparsed_shot", [number])
@@ -88,7 +97,7 @@ def normalize(rows, issue):
         player = re.sub(r"\s+", " ", text.split(",", 1)[0].strip().lower()) if "," in text else row.get("player_1")
         points = value if result == "made" and value in [1, 2, 3] else 0
         events.append({"id": number, "period": period, "time": time, "clock": row.get("clock"),
-                       "type": kind, "kind": action, "text": text, "team": row.get("event_team"),
+                       "type": kind, "kind": action, "text": text, "team": team, "actor_team": actor,
                        "player": player, "result": result, "value": value, "points": points,
                        "attempt": attempt, "attempts": attempts, "special": special,
                        "award": int(award[1]) if award else None})
@@ -258,6 +267,9 @@ def reconstruct(rows):
         issue("inconsistent_game_identity")
     events = normalize(rows, issue)
     actions = build_actions(events, issue, repair)
+    for event in events:
+        if event["kind"] == "own_basket":
+            repair("own_basket_scoring_credit", [event], "Explicit made wrong-basket text credits two points to opponent of actor; raw source classification retained. Boundary quarantined.")
     periods = sorted({x["period"] for x in events})
     if not periods or periods != list(range(1, max(periods) + 1)) or max(periods) < 2:
         issue("missing_period")
@@ -360,6 +372,10 @@ def reconstruct(rows):
             if kind == "jump_win":
                 ensure(team, action)
                 attach(action)
+                continue
+            if kind == "own_basket":
+                attach(action)
+                transfer(action["actor_team"], time, "own_basket_boundary_unresolved")
                 continue
             if kind == "steal":
                 paired = last_transfer and last_transfer["reason"] == "turnover" and last_transfer["team"] == team and abs(last_transfer["time"] - time) <= 2

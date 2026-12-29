@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "cohort": "diagnostic",
-  "created_at_utc": "2026-12-29T09:26:03.735676+00:00",
-  "engine_sha256": "950615b0abe2210b369901ed7ec6ae40ee8a26dfcec802f5c3a2a0fa795ca1e5",
-  "validator_sha256": "59e8c10e1766aeb7d39f10b37d5d53f7ac7449b72742c5abc4701df0219e078b",
-  "selection_sha256": "17e5a80abbfd653f14500300949c8fd0b85548e083e725004621b9521f43456d",
+  "created_at_utc": "2026-12-29T09:30:09.331449+00:00",
+  "engine_sha256": "036a839db57c5c1babff3588a5cc728bca0f2c98e64bc9b1580ffad0e25cca5f",
+  "validator_sha256": "a64c2be81c9c4d89def5f4862a373d51f308591897fff9adc44ccc2de51014e7",
+  "selection_sha256": "4f482b4f2050ac60738530eba36867444ba14bb48689d2dcfdd60f3f7d5cdb68",
   "inventory_path": "data/bulk/inventories/20261229T044500029324Z",
   "inputs": [
     {
@@ -154,11 +154,11 @@
       "special_foul_requires_review": 1
     },
     "repair_game_counts": {
-      "same_clock_free_throw_number_order": 8,
+      "deadball_offensive_control_retained": 5,
       "same_clock_rebound_after_free_throw": 5,
+      "same_clock_free_throw_number_order": 8,
       "and_one_clock_drift_grouped": 5,
       "deadball_defensive_control_award": 2,
-      "deadball_offensive_control_retained": 5,
       "same_clock_rebound_after_field_goal": 8,
       "free_throw_clock_drift_grouped": 4,
       "and_one_free_throw_before_basket": 1
@@ -175,6 +175,8 @@
           "name": "South Alabama",
           "box_name": "South Alabama Jaguars",
           "box_score": 86,
+          "espn_team_id": 6,
+          "espn_home_away": "home",
           "reconstructed_score": 86,
           "score_match": true,
           "reconstructed_possessions": 60,
@@ -189,6 +191,8 @@
           "name": "SIUE",
           "box_name": "SIU Edwardsville Cougars",
           "box_score": 74,
+          "espn_team_id": 2565,
+          "espn_home_away": "away",
           "reconstructed_score": 74,
           "score_match": true,
           "reconstructed_possessions": 61,
@@ -223,6 +227,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 369,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 369,
       "special_foul_game": false,
       "repairs": [
@@ -320,7 +325,7 @@
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401606134.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401606134.json"
     },
     {
       "game_id": "401604202",
@@ -332,6 +337,8 @@
           "name": "Louisville",
           "box_name": "Louisville Cardinals",
           "box_score": 50,
+          "espn_team_id": 97,
+          "espn_home_away": "home",
           "reconstructed_score": 50,
           "score_match": true,
           "reconstructed_possessions": 66,
@@ -346,6 +353,8 @@
           "name": "Notre Dame",
           "box_name": "Notre Dame Fighting Irish",
           "box_score": 72,
+          "espn_team_id": 87,
+          "espn_home_away": "away",
           "reconstructed_score": 72,
           "score_match": true,
           "reconstructed_possessions": 66,
@@ -380,6 +389,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 424,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 424,
       "special_foul_game": false,
       "repairs": [
@@ -401,7 +411,7 @@
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401604202.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401604202.json"
     },
     {
       "game_id": "401583721",
@@ -413,6 +423,8 @@
           "name": "Queens (NC)",
           "box_name": "Queens University Royals",
           "box_score": 112,
+          "espn_team_id": 2511,
+          "espn_home_away": "home",
           "reconstructed_score": 112,
           "score_match": true,
           "reconstructed_possessions": 73,
@@ -427,6 +439,8 @@
           "name": "CarolinaU",
           "box_name": "Carolina University Bruins",
           "box_score": 64,
+          "espn_team_id": 108942,
+          "espn_home_away": "away",
           "reconstructed_score": 64,
           "score_match": true,
           "reconstructed_possessions": 74,
@@ -461,6 +475,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 534,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 0,
       "special_foul_game": false,
       "repairs": [
@@ -506,7 +521,7 @@
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401583721.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401583721.json"
     },
     {
       "game_id": "401720878",
@@ -520,6 +535,8 @@
           "name": "Idaho St.",
           "box_name": "Idaho State Bengals",
           "box_score": 87,
+          "espn_team_id": 304,
+          "espn_home_away": "home",
           "reconstructed_score": 87,
           "score_match": true,
           "reconstructed_possessions": 65,
@@ -534,6 +551,8 @@
           "name": "Southern Ore.",
           "box_name": "Southern Oregon Raiders",
           "box_score": 63,
+          "espn_team_id": 2584,
+          "espn_home_away": "away",
           "reconstructed_score": 63,
           "score_match": true,
           "reconstructed_possessions": 65,
@@ -568,6 +587,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 485,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 0,
       "special_foul_game": false,
       "repairs": [
@@ -651,7 +671,7 @@
           "detail": "Expected Southern Ore.; observed Idaho St."
         }
       ],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401720878.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401720878.json"
     },
     {
       "game_id": "401714313",
@@ -667,6 +687,8 @@
           "name": "CSU Bakersfield",
           "box_name": "Cal State Bakersfield Roadrunners",
           "box_score": 75,
+          "espn_team_id": 2934,
+          "espn_home_away": "home",
           "reconstructed_score": 75,
           "score_match": true,
           "reconstructed_possessions": 69,
@@ -681,6 +703,8 @@
           "name": "UC Davis",
           "box_name": "UC Davis Aggies",
           "box_score": 64,
+          "espn_team_id": 302,
+          "espn_home_away": "away",
           "reconstructed_score": 64,
           "score_match": true,
           "reconstructed_possessions": 68,
@@ -715,6 +739,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 523,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 122,
       "special_foul_game": false,
       "repairs": [
@@ -871,7 +896,7 @@
           "detail": "Expected CSU Bakersfield; observed UC Davis"
         }
       ],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401714313.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401714313.json"
     },
     {
       "game_id": "401727130",
@@ -885,6 +910,8 @@
           "name": "South Carolina St.",
           "box_name": "South Carolina State Bulldogs",
           "box_score": 87,
+          "espn_team_id": 2569,
+          "espn_home_away": "home",
           "reconstructed_score": 87,
           "score_match": true,
           "reconstructed_possessions": 75,
@@ -899,6 +926,8 @@
           "name": "N.C. Central",
           "box_name": "North Carolina Central Eagles",
           "box_score": 71,
+          "espn_team_id": 2428,
+          "espn_home_away": "away",
           "reconstructed_score": 71,
           "score_match": true,
           "reconstructed_possessions": 76,
@@ -933,6 +962,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 510,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 448,
       "special_foul_game": false,
       "repairs": [
@@ -1028,7 +1058,7 @@
           "detail": "Expected South Carolina St.; observed N.C. Central"
         }
       ],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401727130.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401727130.json"
     },
     {
       "game_id": "401824948",
@@ -1040,6 +1070,8 @@
           "name": "Lipscomb",
           "box_name": "Lipscomb Bisons",
           "box_score": 98,
+          "espn_team_id": 288,
+          "espn_home_away": "home",
           "reconstructed_score": 98,
           "score_match": true,
           "reconstructed_possessions": 76,
@@ -1054,6 +1086,8 @@
           "name": "Bryan",
           "box_name": "Bryan Lions",
           "box_score": 53,
+          "espn_team_id": 2081,
+          "espn_home_away": "away",
           "reconstructed_score": 53,
           "score_match": true,
           "reconstructed_possessions": 75,
@@ -1088,6 +1122,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 525,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 0,
       "special_foul_game": false,
       "repairs": [
@@ -1125,7 +1160,7 @@
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401824948.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401824948.json"
     },
     {
       "game_id": "401812785",
@@ -1137,6 +1172,8 @@
           "name": "UConn",
           "box_name": "UConn Huskies",
           "box_score": 79,
+          "espn_team_id": 41,
+          "espn_home_away": "home",
           "reconstructed_score": 79,
           "score_match": true,
           "reconstructed_possessions": 67,
@@ -1151,6 +1188,8 @@
           "name": "New Haven",
           "box_name": "New Haven Chargers",
           "box_score": 55,
+          "espn_team_id": 2441,
+          "espn_home_away": "away",
           "reconstructed_score": 55,
           "score_match": true,
           "reconstructed_possessions": 65,
@@ -1185,6 +1224,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 433,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 433,
       "special_foul_game": false,
       "repairs": [
@@ -1239,7 +1279,7 @@
         }
       ],
       "issues": [],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401812785.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401812785.json"
     },
     {
       "game_id": "401830012",
@@ -1253,6 +1293,8 @@
           "name": "Dartmouth",
           "box_name": "Dartmouth Big Green",
           "box_score": 90,
+          "espn_team_id": 159,
+          "espn_home_away": "home",
           "reconstructed_score": 90,
           "score_match": true,
           "reconstructed_possessions": 79,
@@ -1267,6 +1309,8 @@
           "name": "Cornell",
           "box_name": "Cornell Big Red",
           "box_score": 111,
+          "espn_team_id": 172,
+          "espn_home_away": "away",
           "reconstructed_score": 111,
           "score_match": true,
           "reconstructed_possessions": 79,
@@ -1301,6 +1345,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 547,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 547,
       "special_foul_game": false,
       "repairs": [
@@ -1330,7 +1375,7 @@
           "detail": "Expected Cornell; observed Dartmouth"
         }
       ],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401830012.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401830012.json"
     },
     {
       "game_id": "401828716",
@@ -1348,6 +1393,8 @@
           "name": "Morgan St.",
           "box_name": "Morgan State Bears",
           "box_score": 59,
+          "espn_team_id": 2415,
+          "espn_home_away": "home",
           "reconstructed_score": 59,
           "score_match": true,
           "reconstructed_possessions": 75,
@@ -1362,6 +1409,8 @@
           "name": "Howard",
           "box_name": "Howard Bison",
           "box_score": 84,
+          "espn_team_id": 47,
+          "espn_home_away": "away",
           "reconstructed_score": 84,
           "score_match": true,
           "reconstructed_possessions": 75,
@@ -1396,6 +1445,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 534,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 534,
       "special_foul_game": false,
       "repairs": [
@@ -1545,7 +1595,7 @@
           "detail": "Expected Howard; observed Morgan St."
         }
       ],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401828716.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401828716.json"
     },
     {
       "game_id": "401708421",
@@ -1559,6 +1609,8 @@
           "name": "Kentucky",
           "box_name": "Kentucky Wildcats",
           "box_score": 78,
+          "espn_team_id": 96,
+          "espn_home_away": "home",
           "reconstructed_score": 78,
           "score_match": true,
           "reconstructed_possessions": 73,
@@ -1573,6 +1625,8 @@
           "name": "Auburn",
           "box_name": "Auburn Tigers",
           "box_score": 94,
+          "espn_team_id": 2,
+          "espn_home_away": "away",
           "reconstructed_score": 94,
           "score_match": true,
           "reconstructed_possessions": 74,
@@ -1607,6 +1661,7 @@
       "duration_coverage_seconds": 2400.0,
       "rows": 539,
       "event_score_conserved": true,
+      "source_home_away_reversed": false,
       "lineup_complete_rows": 539,
       "special_foul_game": true,
       "repairs": [
@@ -1643,7 +1698,7 @@
           "detail": "flagrant"
         }
       ],
-      "artifact": "data/possession/diagnostic/950615b0abe2/401708421.json"
+      "artifact": "data/possession/diagnostic/036a839db57c/401708421.json"
     }
   ]
 }

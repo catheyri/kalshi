@@ -1,9 +1,14 @@
 {
-  "version": "1.0.0",
-  "frozen_at_utc": "2026-12-29T09:26:17.521679+00:00",
-  "engine_sha256": "950615b0abe2210b369901ed7ec6ae40ee8a26dfcec802f5c3a2a0fa795ca1e5",
-  "validator_sha256": "59e8c10e1766aeb7d39f10b37d5d53f7ac7449b72742c5abc4701df0219e078b",
-  "selection_sha256": "17e5a80abbfd653f14500300949c8fd0b85548e083e725004621b9521f43456d",
+  "version": "1.1.0",
+  "frozen_at_utc": "2026-12-29T09:30:13.758948+00:00",
+  "engine_sha256": "036a839db57c5c1babff3588a5cc728bca0f2c98e64bc9b1580ffad0e25cca5f",
+  "validator_sha256": "a64c2be81c9c4d89def5f4862a373d51f308591897fff9adc44ccc2de51014e7",
+  "selection_sha256": "4f482b4f2050ac60738530eba36867444ba14bb48689d2dcfdd60f3f7d5cdb68",
   "holdout_games": 300,
-  "statement": "Engine and gating thresholds frozen after synthetic, diagnostic, and 60-game development checks. Holdout outcomes have not been inspected. No tuning on the held-out cohort."
+  "prior_evaluation": "evaluations/v1_0_0/holdout_results.json",
+  "changes_after_initial_holdout": [
+    "Explicit wrong-basket scoring credits the opposing team and remains boundary-quarantined.",
+    "Box/schedule validation joins team identities rather than matching source home/away roles."
+  ],
+  "statement": "Engine and validator frozen after tests and regression on the initial holdout. The new 300-game holdout excludes all previously inspected games; its outcomes have not been inspected."
 }

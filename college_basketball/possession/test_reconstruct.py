@@ -136,6 +136,14 @@ class ReconstructionTests(unittest.TestCase):
         self.assertIn("special_foul_requires_review", r["issue_counts"])
         self.assertEqual(len([p for p in r["possessions"] if p["period"] == 1]), 2)
 
+    def test_own_basket_mislabeled_as_turnover_credits_opponent(self):
+        r = reconstruct(game([event("won Jumpball", "B", clock="20:00"),
+                              event("Turnover", "A", text="Team, 2pt wrongbasket pointsinthepaint; made")]))
+        self.assertEqual(r["scoring"], {"A": 0, "B": 2})
+        self.assertEqual(r["scoring"], r["allocated_scoring"])
+        self.assertIn("own_basket_boundary_requires_review", r["issue_counts"])
+        self.assertFalse(r["boundary_eligible"])
+
     def test_overtime_and_horn_do_not_create_phantom_possessions(self):
         r = reconstruct(game([event("Layup", clock="00:00", result="made", value=2),
                               event("Turnover", clock="00:00", period=2),
