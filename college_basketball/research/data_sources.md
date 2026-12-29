@@ -2,6 +2,8 @@
 
 Researched December 28, 2026 (America/Los_Angeles). Initial scope: men's NCAA Division I, with pregame game-winner, spread, and total modeling as the first use case. Women's coverage is distinguished below. Prices are public USD list prices observed during research, not purchases or quotes.
 
+**Follow-up:** the [play-by-play investigation](play_by_play_sources.md) found and downloaded a substantial NCAA-derived event archive and verified school JSON, HTML, and PDF routes. For pace modeling, that follow-up supersedes the initial box-score-first recommendation below: evaluate raw PBP as the core dataset, with box scores as checks and fallback.
+
 ## Recommendation
 
 There is enough accessible data to begin a basketball model without a large scraping project. Evaluate **CollegeBasketballData (CBBD)** as the main structured source, **ESPN / sportsdataverse** for checks and historical play-by-play, **Bart Torvik** as an external ratings benchmark, and an independent **Kalshi** collector for target-market data. Add **The Odds API** if timestamped sportsbook comparisons are part of the backtest. The source sections below provide evidence for these choices.

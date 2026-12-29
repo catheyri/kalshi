@@ -4,9 +4,11 @@ Independent research area for a potential college basketball model. Initial scop
 
 - [Data-source survey](research/data_sources.md): API and scraping options, coverage, costs, limitations, and recommended first dataset.
 - [Endpoint checks](research/endpoint_checks.md): small, unauthenticated requests made during the survey, with reproducible URLs and observed results.
+- [Play-by-play deep dive](research/play_by_play_sources.md): verified bulk events, school JSON/HTML/PDF sources, and possession/pace reconstruction requirements.
+- [Reproducible PBP audit](research/audit_play_by_play.py) and [results](research/play_by_play_audit.json): a full sampled season plus school/ESPN source checks.
 
 ## Project boundary
 
 Keep basketball code, dependencies, configuration, credentials, raw data, derived datasets, and models inside this directory. Do not import golf modules or reuse golf data, environments, databases, or collectors. Any future Kalshi collector should be independently implemented here.
 
-This branch contains research only: no model, bulk backfill, paid subscription, or scheduled collector has been created. Future local datasets belong in `data/`, which is ignored by this directory's `.gitignore`.
+This branch contains research and a source-audit script. One season of public play-by-play and possession data plus individual source samples is cached in `data/`; no model, paid subscription, or scheduled collector has been created. Local datasets belong in `data/`, which is ignored by this directory's `.gitignore`. Audit dependencies have their own `research/requirements.txt` and local `.venv/`.
