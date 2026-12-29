@@ -43,6 +43,111 @@ def _unmodeled_made_basket_foul_phases(actions, events):
     return evidence
 
 
+def _incoming_control_for_ledger_guard(actions, target, teams):
+    """Keep all already proved awards between the last live bucket and foul."""
+    from ordering import solve_bucket
+    live = ATTEMPT | {"oreb", "dreb", "held", "jump_win", "retained_ft"}
+    earlier = [a for a in actions if a["period"] == target["period"] and a["time"] < target["time"]]
+    times = [a["time"] for a in earlier if a["kind"] in live]
+    if not times:
+        return {}
+    suffix = [a for a in earlier if a["time"] >= max(times)]
+    if any(e["time"] >= target["time"] for a in suffix for e in a["events"]):
+        return {}  # A grouped future constituent cannot establish prior control.
+    states = {(-1, -1), (0, -1), (0, 0), (1, -1), (1, 1)}
+    for time in sorted({a["time"] for a in suffix}):
+        bucket = [a for a in suffix if a["time"] == time]
+        next_states = set()
+        for state in states:
+            outcomes = solve_bucket(state, bucket, teams, 1200 if target["period"] <= 2 else 300)
+            if outcomes is None:
+                return {}
+            next_states.update(key[:2] for key in outcomes)
+        states = next_states
+    return {"states": [list(state) for state in sorted(states)],
+            "event_ids": [e["id"] for a in suffix for e in a["events"]]}
+
+
+def _unmodeled_ordinary_award_phases(actions, events):
+    """Reject an observed FT award whose possible outgoing control is omitted.
+
+    An earlier ordinary endpoint may establish the fouler's incoming offense.
+    Multiple fouls or a later turnover can prevent the preparer from attaching
+    an award flag; that does not prove this earlier award was neutral. The
+    ledger cannot silently select the neutral phase to make identities agree.
+    This is only an exclusion, never an invented turnover or a preferred path.
+    """
+    evidence = []
+    for foul in actions:
+        if foul["kind"] != "foul" or foul.get("observed_foul_award") or foul.get("special"):
+            continue
+        text = foul["text"].casefold()
+        if any(word in text for word in ["offensive", "double", "simultaneous", "technical", "flagrant", "challenge"]):
+            continue
+        drawn = [e for e in events if e["type"] == "Draw Foul"
+                 and e["period"] == foul["period"] and e["team"] != foul["team"]
+                 and abs(e["time"] - foul["time"]) <= 2 and abs(e["id"] - foul["id"]) <= 4]
+        beneficiaries = {e["team"] for e in drawn}
+        if len(beneficiaries) != 1:
+            continue
+        beneficiary = next(iter(beneficiaries))
+        trips = [a for a in actions if a["kind"] == "ft_trip" and a["team"] == beneficiary
+                 and a["period"] == foul["period"] and abs(a["time"] - foul["time"]) <= 2]
+        if not trips:
+            continue
+        proof = _incoming_control_for_ledger_guard(actions, foul, [foul["team"], beneficiary])
+        if proof.get("states") != [[0, -1]]:
+            continue
+        bucket = [a for a in actions if (a["period"], a["time"]) == (foul["period"], foul["time"])]
+        turnovers = [a for a in bucket if a["kind"] == "to" and a["team"] == foul["team"]]
+        bucket_trips = [a for a in bucket if a["kind"] in {"ft_trip", "and_one", "retained_ft", "technical_ft", "deadball_ft"}]
+        steals = [e for e in events if e["kind"] == "steal" and e["team"] == beneficiary
+                  and (e["period"], e["time"]) == (foul["period"], foul["time"])
+                  and e["player"].strip().casefold() not in {"", "team"}]
+        if len(turnovers) == len(bucket_trips) == len(steals) == 1:
+            trip = bucket_trips[0]
+            other_live = [a for a in bucket if a["kind"] in ATTEMPT | {"oreb", "dreb", "held", "retained_ft"}
+                          and a is not turnovers[0] and a is not trip]
+            other_fouls = [a for a in bucket if a["kind"] == "foul" and a is not foul]
+            if (trip["kind"] == "ft_trip" and trip["team"] == beneficiary
+                    and foul["id"] in trip.get("must_follow_ids", [])
+                    and trip["events"] and all(e["kind"] == "ft" and "fromturnover" in e["text"].casefold()
+                                               for e in trip["events"])
+                    and not other_live and not other_fouls):
+                # Positive incoming opposing control rules out an earlier
+                # beneficiary turnover origin. The unique actual TO/steal is
+                # therefore before this explicitly tagged trip. Its matched
+                # foul must also precede the trip; placing the foul's award
+                # before the TO leaves the recorded TO with the wrong owner.
+                # The actual TO already supplies the sole outgoing ending.
+                continue
+        evidence.append({"foul_event_id": foul["id"], "drawn_event_ids": [e["id"] for e in drawn],
+                         "ft_event_ids": [e["id"] for a in trips for e in a["events"]],
+                         "incoming_control_proof": proof})
+    return evidence
+
+
+def _replay_rebound_conflicts(actions, events):
+    """An accepted out-of-bounds review may invalidate a recorded team rebound.
+
+    The event does not identify the final recipient, so do not reassign or
+    delete the rebound. Require a complete control graph rather than treating
+    every recorded rebound as an independently valid arithmetic endpoint.
+    """
+    evidence = []
+    for event in events:
+        text = event["text"].casefold()
+        if "headcoachchallenge" not in text or "outofbounds" not in text or "accepted" not in text:
+            continue
+        rebounds = [a for a in actions if a["kind"] in {"oreb", "dreb"}
+                    and a["period"] == event["period"] and abs(a["time"] - event["time"]) <= 2
+                    and a["player"].strip().casefold() == "team"]
+        if rebounds:
+            evidence.append({"challenge_event_id": event["id"],
+                             "rebound_event_ids": [e["id"] for a in rebounds for e in a["events"]]})
+    return evidence
+
+
 def _first_owners(actions, teams):
     jumps = [a for a in actions if a["kind"] == "jump_win" and a["team"] in teams]
     if jumps:
@@ -171,6 +276,28 @@ def _local_accounting_options(actions, teams, events, excluded_action_ids=frozen
             if any(a["kind"] in ATTEMPT and a["id"] not in [miss["id"], action["id"]]
                    and low < a["time"] < high for a in actions):
                 continue
+            # A later rebound, before any new attempt, still needs this miss.
+            # Resolving it now and also counting that rebound would use the
+            # same miss twice. A fixed two-second proximity test misses delayed
+            # rebound rows, including a live DREB after an own dead-ball row.
+            if kind != "fg":
+                following = [a for a in actions if a["time"] > high
+                             and a["kind"] in ATTEMPT | {"oreb", "dreb"}]
+                next_time = min((a["time"] for a in following), default=None)
+                if next_time is not None:
+                    next_bucket = [a for a in following if a["time"] == next_time]
+                    next_rebounds = [a for a in next_bucket if a["kind"] in {"oreb", "dreb"}]
+                    next_misses = [a for a in next_bucket if a["kind"] in {"fg", "ft_trip", "and_one"}
+                                   and a["result"] == "missed"]
+                    # A unique new miss and compatible rebound at the same
+                    # future clock already account for each other; that is not
+                    # a second use of the earlier miss (e.g. held throw-in,
+                    # later missed layup and DREB sharing a display clock).
+                    new_pair = (len(next_bucket) == 2 and len(next_rebounds) == len(next_misses) == 1
+                                and ((next_rebounds[0]["kind"] == "oreb") ==
+                                     (next_rebounds[0]["team"] == next_misses[0]["team"])))
+                    if next_rebounds and not new_pair:
+                        continue
             if gap > 5 and any(a["id"] not in [miss["id"], action["id"]] and low < a["time"] < high
                                and a["kind"] in ATTEMPT | {"oreb", "dreb", "technical_ft", "deadball_ft", "retained_ft"} for a in actions):
                 continue
@@ -409,11 +536,18 @@ def certify_counts(actions, events, teams, periods, *, accounted_held_awards=Fal
         unmodeled_baskets = _unmodeled_made_basket_foul_phases(aa, events)
         if unmodeled_baskets:
             return reject("unmodeled_made_basket_foul_phase", period=period, evidence=unmodeled_baskets)
+        unmodeled_awards = _unmodeled_ordinary_award_phases(aa, events)
+        if unmodeled_awards:
+            return reject("unmodeled_ordinary_foul_award_phase", period=period, evidence=unmodeled_awards)
+        replay_conflicts = _replay_rebound_conflicts(aa, events)
+        if replay_conflicts:
+            return reject("replay_rebound_control_requires_graph", period=period, evidence=replay_conflicts)
         if any(a.get("deadball_foul_award_conflict") for a in aa):
             return reject("deadball_foul_award_conflict", period=period)
         graph_only = [flag for flag in ["retained_technical_to_control_uncertain", "compound_ft_control_multiset",
                                         "isolated_made_ft_requires_reference", "rebound_technical_to_control_uncertain",
-                                        "basket_foul_phase_requires_graph", "multiple_coach_technical_count_multiset"]
+                                        "basket_foul_phase_requires_graph", "multiple_coach_technical_count_multiset",
+                                        "penalty_assignment_requires_full_graph"]
                       if any(a.get(flag) for a in aa)]
         if graph_only:
             return reject("full_graph_control_required", period=period, flags=graph_only)

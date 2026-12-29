@@ -51,8 +51,9 @@ def independent_ledger(rows, reference_events=None):
     events = normalize(rows, issue)
     actions = prepare(events, issue, lambda *args: None)
     actions, resolved = repair_actions(actions, events, issue, lambda *args: None)
-    from additional_control import ordinary_award_evidence
+    from additional_control import ordinary_award_evidence, resolved_one_shot_ambiguities
     actions = ordinary_award_evidence(actions, events, issue, lambda *args: None)
+    resolved.setdefault('ambiguous_and_one', set()).update(resolved_one_shot_ambiguities(actions))
     from basket_foul_phases import model_basket_foul_phases
     actions = model_basket_foul_phases(actions, events, lambda *args: None)
     from rebound_foul_awards import constrain_rebound_foul_awards

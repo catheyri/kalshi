@@ -1,0 +1,2852 @@
+{
+  "summary": {
+    "affected": 34,
+    "gains": [
+      "401808187"
+    ],
+    "losses": [],
+    "accepted_count_changes": [
+      "401724716"
+    ]
+  },
+  "results": [
+    {
+      "game_id": "401727935",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Winthrop": 75,
+          "UNC Asheville": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Winthrop": 75,
+          "UNC Asheville": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            474,
+            481,
+            476
+          ],
+          "detail": {
+            "event_ids": [
+              474,
+              481,
+              476
+            ],
+            "period": 2,
+            "right_anchor_kind": "to",
+            "original_rebound_clock": "01:19",
+            "canonical_rebound_clock": "01:20",
+            "interval_remaining_seconds": [
+              80.0,
+              84.0
+            ],
+            "reference_events": [
+              {
+                "id": 401727935112808642,
+                "sequence_number": 112808642,
+                "clock": "1:24",
+                "text": "Kasen Harrison missed Layup."
+              },
+              {
+                "id": 401727935112808661,
+                "sequence_number": 112808661,
+                "clock": "1:19",
+                "text": "Jordan Marsh Defensive Rebound."
+              },
+              {
+                "id": 401727935112809106,
+                "sequence_number": 112809106,
+                "clock": "1:20",
+                "text": "Jordan Marsh Turnover."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401706565",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "St. Thomas (MN)": 72,
+          "North Dakota": 71
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order",
+          "unresolved_penalty_assignment"
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "St. Thomas (MN)": 72,
+          "North Dakota": 71
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_provider_count_gap",
+          "native_rebound_interval_requires_complete_graph",
+          "no_consistent_event_order",
+          "unresolved_penalty_assignment"
+        ]
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            45,
+            54,
+            47
+          ],
+          "detail": {
+            "event_ids": [
+              45,
+              54,
+              47
+            ],
+            "period": 1,
+            "right_anchor_kind": "to",
+            "original_rebound_clock": "14:47",
+            "canonical_rebound_clock": "14:48",
+            "interval_remaining_seconds": [
+              888.0,
+              896.0
+            ],
+            "reference_events": [
+              {
+                "id": 401706565112641811,
+                "sequence_number": 112641811,
+                "clock": "14:56",
+                "text": "Mier Panoam missed Layup."
+              },
+              {
+                "id": 401706565112641892,
+                "sequence_number": 112641892,
+                "clock": "14:47",
+                "text": "Drake Dobbs Defensive Rebound."
+              },
+              {
+                "id": 401706565112641961,
+                "sequence_number": 112641961,
+                "clock": "14:48",
+                "text": "Drake Dobbs Turnover."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401724716",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Texas Southern": 69,
+          "Ark.-Pine Bluff": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Texas Southern": 69,
+          "Ark.-Pine Bluff": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            77,
+            85,
+            79
+          ],
+          "detail": {
+            "event_ids": [
+              77,
+              85,
+              79
+            ],
+            "period": 1,
+            "right_anchor_kind": "fg",
+            "original_rebound_clock": "11:40",
+            "canonical_rebound_clock": "11:42",
+            "interval_remaining_seconds": [
+              702.0,
+              707.0
+            ],
+            "reference_events": [
+              {
+                "id": 401724716112518259,
+                "sequence_number": 112518259,
+                "clock": "11:47",
+                "text": "Doctor Bradley missed Layup."
+              },
+              {
+                "id": 401724716112518303,
+                "sequence_number": 112518303,
+                "clock": "11:40",
+                "text": "Zytarious Mortle Defensive Rebound."
+              },
+              {
+                "id": 401724716112518316,
+                "sequence_number": 112518316,
+                "clock": "11:42",
+                "text": "Kavion McClain missed Three Point Jumper."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            232,
+            238,
+            233
+          ],
+          "detail": {
+            "event_ids": [
+              232,
+              238,
+              233
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "00:00",
+            "canonical_rebound_clock": "00:02",
+            "interval_remaining_seconds": [
+              2.0,
+              2.0
+            ],
+            "reference_events": [
+              {
+                "id": 401724716112522093,
+                "sequence_number": 112522093,
+                "clock": "0:02",
+                "text": "Kavion McClain missed Jumper."
+              },
+              {
+                "id": 401724716112522094,
+                "sequence_number": 112522094,
+                "clock": "0:00",
+                "text": "Grayson Carter Offensive Rebound."
+              },
+              {
+                "id": 401724716112522150,
+                "sequence_number": 112522150,
+                "clock": "0:02",
+                "text": "Foul on Klemen Vuga."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401744166",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Auburn": 64,
+          "Ole Miss": 64
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Auburn": 64,
+          "Ole Miss": 64
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            303,
+            316,
+            304
+          ],
+          "detail": {
+            "event_ids": [
+              303,
+              316,
+              304
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "13:44",
+            "canonical_rebound_clock": "13:45",
+            "interval_remaining_seconds": [
+              825.0,
+              827.0
+            ],
+            "reference_events": [
+              {
+                "id": 401744166113325302,
+                "sequence_number": 113325302,
+                "clock": "13:47",
+                "text": "Denver Jones missed Three Point Jumper."
+              },
+              {
+                "id": 401744166113325303,
+                "sequence_number": 113325303,
+                "clock": "13:44",
+                "text": "Jaemyn Brakefield Defensive Rebound."
+              },
+              {
+                "id": 401744166113325307,
+                "sequence_number": 113325307,
+                "clock": "13:45",
+                "text": "Foul on Chad Baker-Mazara."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401723699",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Coppin St.": 69,
+          "Norfolk St.": 69
+        },
+        "status": "unresolved",
+        "blockers": [
+          "incomplete_ft_trip",
+          "no_consistent_event_order"
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Coppin St.": 69,
+          "Norfolk St.": 69
+        },
+        "status": "unresolved",
+        "blockers": [
+          "native_rebound_interval_requires_complete_graph",
+          "no_consistent_event_order"
+        ]
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            346,
+            354,
+            347
+          ],
+          "detail": {
+            "event_ids": [
+              346,
+              354,
+              347
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "10:19",
+            "canonical_rebound_clock": "10:20",
+            "interval_remaining_seconds": [
+              620.0,
+              622.0
+            ],
+            "reference_events": [
+              {
+                "id": 401723699112427235,
+                "sequence_number": 112427235,
+                "clock": "10:22",
+                "text": "Sin'Cere McMahon missed Three Point Jumper."
+              },
+              {
+                "id": 401723699112427236,
+                "sequence_number": 112427236,
+                "clock": "10:19",
+                "text": "Khali Horton Defensive Rebound."
+              },
+              {
+                "id": 401723699112427263,
+                "sequence_number": 112427263,
+                "clock": "10:20",
+                "text": "Foul on Brian Moore Jr.."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401700247",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "FIU": 71,
+          "Kennesaw St.": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "FIU": 71,
+          "Kennesaw St.": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            103,
+            110,
+            104
+          ],
+          "detail": {
+            "event_ids": [
+              103,
+              110,
+              104
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "10:37",
+            "canonical_rebound_clock": "10:38",
+            "interval_remaining_seconds": [
+              638.0,
+              652.0
+            ],
+            "reference_events": [
+              {
+                "id": 401700247112621912,
+                "sequence_number": 112621912,
+                "clock": "10:52",
+                "text": "Frankquon Sherman missed Layup."
+              },
+              {
+                "id": 401700247112621986,
+                "sequence_number": 112621986,
+                "clock": "10:37",
+                "text": "Dante Wilcox Defensive Rebound."
+              },
+              {
+                "id": 401700247112621987,
+                "sequence_number": 112621987,
+                "clock": "10:38",
+                "text": "Foul on Frankquon Sherman."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401722115",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Texas Southern": 76,
+          "Mississippi Val.": 75
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Texas Southern": 76,
+          "Mississippi Val.": 75
+        },
+        "status": "unresolved",
+        "blockers": [
+          "native_rebound_interval_requires_complete_graph",
+          "no_consistent_event_order"
+        ]
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            135,
+            137,
+            136
+          ],
+          "detail": {
+            "event_ids": [
+              135,
+              137,
+              136
+            ],
+            "period": 1,
+            "right_anchor_kind": "to",
+            "original_rebound_clock": "06:06",
+            "canonical_rebound_clock": "06:07",
+            "interval_remaining_seconds": [
+              367.0,
+              368.0
+            ],
+            "reference_events": [
+              {
+                "id": 401722115112447112,
+                "sequence_number": 112447112,
+                "clock": "6:08",
+                "text": "Donovan Sanders missed Layup."
+              },
+              {
+                "id": 401722115112447114,
+                "sequence_number": 112447114,
+                "clock": "6:06",
+                "text": "Kolby Granger Defensive Rebound."
+              },
+              {
+                "id": 401722115112447190,
+                "sequence_number": 112447190,
+                "clock": "6:07",
+                "text": "Kolby Granger Turnover."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            168,
+            172,
+            170
+          ],
+          "detail": {
+            "event_ids": [
+              168,
+              172,
+              170
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "02:19",
+            "canonical_rebound_clock": "02:24",
+            "interval_remaining_seconds": [
+              144.0,
+              144.0
+            ],
+            "reference_events": [
+              {
+                "id": 401722115112448408,
+                "sequence_number": 112448408,
+                "clock": "2:24",
+                "text": "Moses Horne missed Layup."
+              },
+              {
+                "id": 401722115112448429,
+                "sequence_number": 112448429,
+                "clock": "2:19",
+                "text": "Alvin Stredic Offensive Rebound."
+              },
+              {
+                "id": 401722115112448455,
+                "sequence_number": 112448455,
+                "clock": "2:24",
+                "text": "Foul on Grayson Carter."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401745986",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Texas Tech": 72,
+          "UNCW": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Texas Tech": 72,
+          "UNCW": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            281,
+            288,
+            282
+          ],
+          "detail": {
+            "event_ids": [
+              281,
+              288,
+              282
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "15:39",
+            "canonical_rebound_clock": "15:40",
+            "interval_remaining_seconds": [
+              940.0,
+              942.0
+            ],
+            "reference_events": [
+              {
+                "id": 401745986113412566,
+                "sequence_number": 113412566,
+                "clock": "15:42",
+                "text": "Kerwin Walton missed Three Point Jumper."
+              },
+              {
+                "id": 401745986113412568,
+                "sequence_number": 113412568,
+                "clock": "15:39",
+                "text": "Bo Montgomery Defensive Rebound."
+              },
+              {
+                "id": 401745986113412571,
+                "sequence_number": 113412571,
+                "clock": "15:40",
+                "text": "Foul on JT Toppin."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401743773",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Clemson": 67,
+          "SMU": 66
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Clemson": 67,
+          "SMU": 66
+        },
+        "status": "unresolved",
+        "blockers": [
+          "native_rebound_interval_requires_complete_graph",
+          "no_consistent_event_order"
+        ]
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            398,
+            401,
+            399
+          ],
+          "detail": {
+            "event_ids": [
+              398,
+              401,
+              399
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "07:58",
+            "canonical_rebound_clock": "07:59",
+            "interval_remaining_seconds": [
+              479.0,
+              480.0
+            ],
+            "reference_events": [
+              {
+                "id": 401743773113316196,
+                "sequence_number": 113316196,
+                "clock": "8:00",
+                "text": "Chase Hunter missed Layup."
+              },
+              {
+                "id": 401743773113316197,
+                "sequence_number": 113316197,
+                "clock": "7:58",
+                "text": "Ian Schieffelin Offensive Rebound."
+              },
+              {
+                "id": 401743773113316198,
+                "sequence_number": 113316198,
+                "clock": "7:59",
+                "text": "Foul on Boopie Miller."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            464,
+            472,
+            466
+          ],
+          "detail": {
+            "event_ids": [
+              464,
+              472,
+              466
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "00:42",
+            "canonical_rebound_clock": "00:45",
+            "interval_remaining_seconds": [
+              45.0,
+              46.0
+            ],
+            "reference_events": [
+              {
+                "id": 401743773113316912,
+                "sequence_number": 113316912,
+                "clock": "0:46",
+                "text": "B.J. Edwards missed Layup."
+              },
+              {
+                "id": 401743773113316914,
+                "sequence_number": 113316914,
+                "clock": "0:42",
+                "text": "Matt Cross Offensive Rebound."
+              },
+              {
+                "id": 401743773113316916,
+                "sequence_number": 113316916,
+                "clock": "0:45",
+                "text": "Foul on Chase Hunter."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401720847",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Vermont": 63,
+          "Bryant": 63
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Vermont": 63,
+          "Bryant": 63
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            271,
+            276,
+            272
+          ],
+          "detail": {
+            "event_ids": [
+              271,
+              276,
+              272
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "12:40",
+            "canonical_rebound_clock": "12:41",
+            "interval_remaining_seconds": [
+              761.0,
+              766.0
+            ],
+            "reference_events": [
+              {
+                "id": 401720847112282434,
+                "sequence_number": 112282434,
+                "clock": "12:46",
+                "text": "Connor Withers missed Three Point Jumper."
+              },
+              {
+                "id": 401720847112282436,
+                "sequence_number": 112282436,
+                "clock": "12:40",
+                "text": "Nick Fiorillo Defensive Rebound."
+              },
+              {
+                "id": 401720847112282499,
+                "sequence_number": 112282499,
+                "clock": "12:41",
+                "text": "Foul on Kvonn Cramer."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401744253",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "California Baptist": 61,
+          "Tarleton St.": 61
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "California Baptist": 61,
+          "Tarleton St.": 61
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            161,
+            164,
+            162
+          ],
+          "detail": {
+            "event_ids": [
+              161,
+              164,
+              162
+            ],
+            "period": 1,
+            "right_anchor_kind": "to",
+            "original_rebound_clock": "01:55",
+            "canonical_rebound_clock": "01:56",
+            "interval_remaining_seconds": [
+              116.0,
+              118.0
+            ],
+            "reference_events": [
+              {
+                "id": 401744253113318239,
+                "sequence_number": 113318239,
+                "clock": "1:58",
+                "text": "Dominique Daniels Jr. missed Layup."
+              },
+              {
+                "id": 401744253113318240,
+                "sequence_number": 113318240,
+                "clock": "1:55",
+                "text": "Keitenn Bristow Defensive Rebound."
+              },
+              {
+                "id": 401744253113318241,
+                "sequence_number": 113318241,
+                "clock": "1:56",
+                "text": "Keitenn Bristow Turnover."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401708390",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Alabama": 78,
+          "Auburn": 78
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Alabama": 78,
+          "Auburn": 78
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            13,
+            16,
+            14
+          ],
+          "detail": {
+            "event_ids": [
+              13,
+              16,
+              14
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "18:37",
+            "canonical_rebound_clock": "18:38",
+            "interval_remaining_seconds": [
+              1118.0,
+              1120.0
+            ],
+            "reference_events": [
+              {
+                "id": 401708390111864457,
+                "sequence_number": 111864457,
+                "clock": "18:40",
+                "text": "Mark Sears missed Three Point Jumper."
+              },
+              {
+                "id": 401708390111864461,
+                "sequence_number": 111864461,
+                "clock": "18:37",
+                "text": "Chris Moore Defensive Rebound."
+              },
+              {
+                "id": 401708390111864598,
+                "sequence_number": 111864598,
+                "clock": "18:38",
+                "text": "Foul on Chris Youngblood."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            28,
+            35,
+            29
+          ],
+          "detail": {
+            "event_ids": [
+              28,
+              35,
+              29
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "17:43",
+            "canonical_rebound_clock": "17:44",
+            "interval_remaining_seconds": [
+              1064.0,
+              1065.0
+            ],
+            "reference_events": [
+              {
+                "id": 401708390111865561,
+                "sequence_number": 111865561,
+                "clock": "17:45",
+                "text": "Mark Sears missed Three Point Jumper."
+              },
+              {
+                "id": 401708390111865564,
+                "sequence_number": 111865564,
+                "clock": "17:43",
+                "text": "Grant Nelson Offensive Rebound."
+              },
+              {
+                "id": 401708390111865660,
+                "sequence_number": 111865660,
+                "clock": "17:44",
+                "text": "Foul on Denver Jones."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401711628",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Eastern Ky.": 71,
+          "Queens (NC)": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Eastern Ky.": 71,
+          "Queens (NC)": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            125,
+            136,
+            126
+          ],
+          "detail": {
+            "event_ids": [
+              125,
+              136,
+              126
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "07:27",
+            "canonical_rebound_clock": "07:29",
+            "interval_remaining_seconds": [
+              449.0,
+              451.0
+            ],
+            "reference_events": [
+              {
+                "id": 401711628111869293,
+                "sequence_number": 111869293,
+                "clock": "7:31",
+                "text": "Jaxon Pollard missed Layup."
+              },
+              {
+                "id": 401711628111869297,
+                "sequence_number": 111869297,
+                "clock": "7:27",
+                "text": "Jaxon Pollard Offensive Rebound."
+              },
+              {
+                "id": 401711628111869512,
+                "sequence_number": 111869512,
+                "clock": "7:29",
+                "text": "Foul on Jordan Crawford."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401813448",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Duquesne": 75,
+          "Loyola Maryland": 74
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Duquesne": 75,
+          "Loyola Maryland": 74
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            500,
+            507,
+            501
+          ],
+          "detail": {
+            "event_ids": [
+              500,
+              507,
+              501
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "05:08",
+            "canonical_rebound_clock": "05:09",
+            "interval_remaining_seconds": [
+              309.0,
+              310.0
+            ],
+            "reference_events": [
+              {
+                "id": 401813448114628346,
+                "sequence_number": 114628346,
+                "clock": "5:10",
+                "text": "David Dixon missed Dunk."
+              },
+              {
+                "id": 401813448114628357,
+                "sequence_number": 114628357,
+                "clock": "5:08",
+                "text": "Braeden Speed Defensive Rebound."
+              },
+              {
+                "id": 401813448114628412,
+                "sequence_number": 114628412,
+                "clock": "5:09",
+                "text": "Foul on Jimmie Williams."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401828406",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Duquesne": 66,
+          "Rhode Island": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Duquesne": 66,
+          "Rhode Island": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            268,
+            273,
+            269
+          ],
+          "detail": {
+            "event_ids": [
+              268,
+              273,
+              269
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "15:13",
+            "canonical_rebound_clock": "15:15",
+            "interval_remaining_seconds": [
+              915.0,
+              915.0
+            ],
+            "reference_events": [
+              {
+                "id": 401828406118296175,
+                "sequence_number": 118296175,
+                "clock": "15:15",
+                "text": "Brandon Hall misses layup"
+              },
+              {
+                "id": 401828406118296182,
+                "sequence_number": 118296182,
+                "clock": "15:13",
+                "text": "Keeyan Itejere Defensive Rebound."
+              },
+              {
+                "id": 401828406118296192,
+                "sequence_number": 118296192,
+                "clock": "15:15",
+                "text": "Foul on David Dixon."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            408,
+            413,
+            409
+          ],
+          "detail": {
+            "event_ids": [
+              408,
+              413,
+              409
+            ],
+            "period": 2,
+            "right_anchor_kind": "fg",
+            "original_rebound_clock": "05:03",
+            "canonical_rebound_clock": "05:05",
+            "interval_remaining_seconds": [
+              305.0,
+              307.0
+            ],
+            "reference_events": [
+              {
+                "id": 401828406118299247,
+                "sequence_number": 118299247,
+                "clock": "5:07",
+                "text": "Jimmie Williams misses layup"
+              },
+              {
+                "id": 401828406118299248,
+                "sequence_number": 118299248,
+                "clock": "5:03",
+                "text": "Jimmie Williams Offensive Rebound."
+              },
+              {
+                "id": 401828406118299249,
+                "sequence_number": 118299249,
+                "clock": "5:05",
+                "text": "Jimmie Williams misses tip in layup"
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401828548",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Eastern Ky.": 67,
+          "Miami (OH)": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Eastern Ky.": 67,
+          "Miami (OH)": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            210,
+            215,
+            212
+          ],
+          "detail": {
+            "event_ids": [
+              210,
+              215,
+              212
+            ],
+            "period": 1,
+            "right_anchor_kind": "to",
+            "original_rebound_clock": "02:15",
+            "canonical_rebound_clock": "02:16",
+            "interval_remaining_seconds": [
+              136.0,
+              138.0
+            ],
+            "reference_events": [
+              {
+                "id": 401828548115821558,
+                "sequence_number": 115821558,
+                "clock": "2:18",
+                "text": "Juan Cranford Jr. missed Jumper."
+              },
+              {
+                "id": 401828548115821608,
+                "sequence_number": 115821608,
+                "clock": "2:15",
+                "text": "Antwone Woolfolk Defensive Rebound."
+              },
+              {
+                "id": 401828548115821609,
+                "sequence_number": 115821609,
+                "clock": "2:16",
+                "text": "Antwone Woolfolk Turnover."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401856566",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Houston": 60,
+          "Illinois": 61
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Houston": 60,
+          "Illinois": 61
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            119,
+            126,
+            120
+          ],
+          "detail": {
+            "event_ids": [
+              119,
+              126,
+              120
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "07:25",
+            "canonical_rebound_clock": "07:26",
+            "interval_remaining_seconds": [
+              446.0,
+              448.0
+            ],
+            "reference_events": [
+              {
+                "id": 401856566120389206,
+                "sequence_number": 120389206,
+                "clock": "7:28",
+                "text": "Mercy Miller misses 24-foot three point jumper"
+              },
+              {
+                "id": 401856566120389208,
+                "sequence_number": 120389208,
+                "clock": "7:25",
+                "text": "Chris Cenac Jr. Offensive Rebound."
+              },
+              {
+                "id": 401856566120389213,
+                "sequence_number": 120389213,
+                "clock": "7:26",
+                "text": "Foul on Jake Davis."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401824389",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 67,
+          "American": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 67,
+          "American": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            312,
+            315,
+            313
+          ],
+          "detail": {
+            "event_ids": [
+              312,
+              315,
+              313
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "12:03",
+            "canonical_rebound_clock": "12:05",
+            "interval_remaining_seconds": [
+              725.0,
+              726.0
+            ],
+            "reference_events": [
+              {
+                "id": 401824389117844660,
+                "sequence_number": 117844660,
+                "clock": "12:06",
+                "text": "Aiden Disu misses 24-foot three point jumper"
+              },
+              {
+                "id": 401824389117844664,
+                "sequence_number": 117844664,
+                "clock": "12:03",
+                "text": "Greg Jones Defensive Rebound."
+              },
+              {
+                "id": 401824389117844712,
+                "sequence_number": 117844712,
+                "clock": "12:05",
+                "text": "Foul on John St. Germain III."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401851183",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Duke": 65,
+          "Virginia": 64
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Duke": 65,
+          "Virginia": 64
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            156,
+            163,
+            157
+          ],
+          "detail": {
+            "event_ids": [
+              156,
+              163,
+              157
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "05:30",
+            "canonical_rebound_clock": "05:31",
+            "interval_remaining_seconds": [
+              331.0,
+              333.0
+            ],
+            "reference_events": [
+              {
+                "id": 401851183120276360,
+                "sequence_number": 120276360,
+                "clock": "5:33",
+                "text": "Jacari White misses 23-foot three point step back jumpshot"
+              },
+              {
+                "id": 401851183120276361,
+                "sequence_number": 120276361,
+                "clock": "5:30",
+                "text": "Dame Sarr Defensive Rebound."
+              },
+              {
+                "id": 401851183120276362,
+                "sequence_number": 120276362,
+                "clock": "5:31",
+                "text": "Foul on Chance Mallory."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401814510",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Bowling Green": 73,
+          "Akron": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Bowling Green": 73,
+          "Akron": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            111,
+            118,
+            112
+          ],
+          "detail": {
+            "event_ids": [
+              111,
+              118,
+              112
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "11:08",
+            "canonical_rebound_clock": "11:09",
+            "interval_remaining_seconds": [
+              669.0,
+              672.0
+            ],
+            "reference_events": [
+              {
+                "id": 401814510117065192,
+                "sequence_number": 117065192,
+                "clock": "11:12",
+                "text": "Tavari Johnson misses 26-foot three point jumper"
+              },
+              {
+                "id": 401814510117065193,
+                "sequence_number": 117065193,
+                "clock": "11:08",
+                "text": "Javontae Campbell Defensive Rebound."
+              },
+              {
+                "id": 401814510117065197,
+                "sequence_number": 117065197,
+                "clock": "11:09",
+                "text": "Foul on Tavari Johnson."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401830218",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Bradley": 69,
+          "Evansville": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Bradley": 69,
+          "Evansville": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            324,
+            329,
+            325
+          ],
+          "detail": {
+            "event_ids": [
+              324,
+              329,
+              325
+            ],
+            "period": 2,
+            "right_anchor_kind": "fg",
+            "original_rebound_clock": "14:01",
+            "canonical_rebound_clock": "14:03",
+            "interval_remaining_seconds": [
+              843.0,
+              845.0
+            ],
+            "reference_events": [
+              {
+                "id": 401830218116477766,
+                "sequence_number": 116477766,
+                "clock": "14:05",
+                "text": "Leif Moeller misses 25-foot three point jumper"
+              },
+              {
+                "id": 401830218116477808,
+                "sequence_number": 116477808,
+                "clock": "14:01",
+                "text": "AJ Casey Offensive Rebound."
+              },
+              {
+                "id": 401830218116477809,
+                "sequence_number": 116477809,
+                "clock": "14:03",
+                "text": "AJ Casey makes layup"
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            386,
+            389,
+            387
+          ],
+          "detail": {
+            "event_ids": [
+              386,
+              389,
+              387
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "08:46",
+            "canonical_rebound_clock": "08:50",
+            "interval_remaining_seconds": [
+              530.0,
+              530.0
+            ],
+            "reference_events": [
+              {
+                "id": 401830218116480113,
+                "sequence_number": 116480113,
+                "clock": "8:50",
+                "text": "Demarion Burch misses 13-foot jumper"
+              },
+              {
+                "id": 401830218116480114,
+                "sequence_number": 116480114,
+                "clock": "8:46",
+                "text": "AJ Casey Defensive Rebound."
+              },
+              {
+                "id": 401830218116480122,
+                "sequence_number": 116480122,
+                "clock": "8:50",
+                "text": "Foul on Ahmet Jonovic."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401823359",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Eastern Ky.": 75,
+          "Western Ky.": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Eastern Ky.": 75,
+          "Western Ky.": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            290,
+            295,
+            291
+          ],
+          "detail": {
+            "event_ids": [
+              290,
+              295,
+              291
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "18:06",
+            "canonical_rebound_clock": "18:08",
+            "interval_remaining_seconds": [
+              1088.0,
+              1089.0
+            ],
+            "reference_events": [
+              {
+                "id": 401823359114086786,
+                "sequence_number": 114086786,
+                "clock": "18:09",
+                "text": "Terrion Murdix missed Layup."
+              },
+              {
+                "id": 401823359114086787,
+                "sequence_number": 114086787,
+                "clock": "18:06",
+                "text": "Teagan Moore Offensive Rebound."
+              },
+              {
+                "id": 401823359114086814,
+                "sequence_number": 114086814,
+                "clock": "18:08",
+                "text": "Foul on MJ Williams."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401813398",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Cincinnati": 74,
+          "Mount St. Mary's": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Cincinnati": 74,
+          "Mount St. Mary's": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            257,
+            264,
+            259
+          ],
+          "detail": {
+            "event_ids": [
+              257,
+              264,
+              259
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "18:12",
+            "canonical_rebound_clock": "18:13",
+            "interval_remaining_seconds": [
+              1093.0,
+              1095.0
+            ],
+            "reference_events": [
+              {
+                "id": 401813398114484979,
+                "sequence_number": 114484979,
+                "clock": "18:15",
+                "text": "Justin Amadi missed Dunk."
+              },
+              {
+                "id": 401813398114484984,
+                "sequence_number": 114484984,
+                "clock": "18:12",
+                "text": "Justin Amadi Offensive Rebound."
+              },
+              {
+                "id": 401813398114484985,
+                "sequence_number": 114484985,
+                "clock": "18:13",
+                "text": "Foul on Shon Abaev."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401809366",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "UNC Greensboro": 70,
+          "VMI": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "UNC Greensboro": 70,
+          "VMI": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            89,
+            100,
+            90
+          ],
+          "detail": {
+            "event_ids": [
+              89,
+              100,
+              90
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "11:33",
+            "canonical_rebound_clock": "11:34",
+            "interval_remaining_seconds": [
+              694.0,
+              695.0
+            ],
+            "reference_events": [
+              {
+                "id": 401809366118750345,
+                "sequence_number": 118750345,
+                "clock": "11:35",
+                "text": "Donald Whitehead Jr. misses 24-foot three point jumper"
+              },
+              {
+                "id": 401809366118750373,
+                "sequence_number": 118750373,
+                "clock": "11:33",
+                "text": "Clinton Efinda Offensive Rebound."
+              },
+              {
+                "id": 401809366118750407,
+                "sequence_number": 118750407,
+                "clock": "11:34",
+                "text": "Foul on TJ Johnson."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401808187",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Texas A&M": 73,
+          "Mississippi St.": 71
+        },
+        "status": "unresolved",
+        "blockers": [
+          "native_rebound_interval_requires_complete_graph",
+          "no_consistent_event_order"
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Texas A&M": 71,
+          "Mississippi St.": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            159,
+            179,
+            160
+          ],
+          "detail": {
+            "event_ids": [
+              159,
+              179,
+              160
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "07:12",
+            "canonical_rebound_clock": "07:51",
+            "interval_remaining_seconds": [
+              471.0,
+              479.0
+            ],
+            "reference_events": [
+              {
+                "id": 401808187117707292,
+                "sequence_number": 117707292,
+                "clock": "7:59",
+                "text": "Jayden Epps misses 3-foot jumper"
+              },
+              {
+                "id": 401808187117707330,
+                "sequence_number": 117707330,
+                "clock": "7:12",
+                "text": "Rashaun Agee Defensive Rebound."
+              },
+              {
+                "id": 401808187117707366,
+                "sequence_number": 117707366,
+                "clock": "7:51",
+                "text": "Foul on Shawn Jones Jr.."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            543,
+            550,
+            544
+          ],
+          "detail": {
+            "event_ids": [
+              543,
+              550,
+              544
+            ],
+            "period": 2,
+            "right_anchor_kind": "fg",
+            "original_rebound_clock": "02:16",
+            "canonical_rebound_clock": "02:17",
+            "interval_remaining_seconds": [
+              137.0,
+              139.0
+            ],
+            "reference_events": [
+              {
+                "id": 401808187117716204,
+                "sequence_number": 117716204,
+                "clock": "2:19",
+                "text": "Brandon Walker misses layup"
+              },
+              {
+                "id": 401808187117716205,
+                "sequence_number": 117716205,
+                "clock": "2:16",
+                "text": "Brandon Walker Offensive Rebound."
+              },
+              {
+                "id": 401808187117716206,
+                "sequence_number": 117716206,
+                "clock": "2:17",
+                "text": "Brandon Walker makes 0-foot tip in layup"
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401808215",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Alabama": 78,
+          "Texas A&M": 78
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Alabama": 78,
+          "Texas A&M": 78
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            91,
+            96,
+            92
+          ],
+          "detail": {
+            "event_ids": [
+              91,
+              96,
+              92
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "11:57",
+            "canonical_rebound_clock": "11:58",
+            "interval_remaining_seconds": [
+              718.0,
+              719.0
+            ],
+            "reference_events": [
+              {
+                "id": 401808215118380688,
+                "sequence_number": 118380688,
+                "clock": "11:59",
+                "text": "Houston Mallette misses 26-foot three point jumper"
+              },
+              {
+                "id": 401808215118380770,
+                "sequence_number": 118380770,
+                "clock": "11:57",
+                "text": "Aiden Sherrell Offensive Rebound."
+              },
+              {
+                "id": 401808215118380831,
+                "sequence_number": 118380831,
+                "clock": "11:58",
+                "text": "Foul on Federiko Federiko."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            392,
+            403,
+            393
+          ],
+          "detail": {
+            "event_ids": [
+              392,
+              403,
+              393
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "12:56",
+            "canonical_rebound_clock": "12:57",
+            "interval_remaining_seconds": [
+              777.0,
+              779.0
+            ],
+            "reference_events": [
+              {
+                "id": 401808215118403394,
+                "sequence_number": 118403394,
+                "clock": "12:59",
+                "text": "Rashaun Agee misses 24-foot three point jumper"
+              },
+              {
+                "id": 401808215118403395,
+                "sequence_number": 118403395,
+                "clock": "12:56",
+                "text": "Rylan Griffen Offensive Rebound."
+              },
+              {
+                "id": 401808215118403451,
+                "sequence_number": 118403451,
+                "clock": "12:57",
+                "text": "Foul on Amari Allen."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401829482",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "St. Thomas (MN)": 75,
+          "Kansas City": 75
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "St. Thomas (MN)": 75,
+          "Kansas City": 75
+        },
+        "status": "unresolved",
+        "blockers": [
+          "native_rebound_interval_requires_complete_graph",
+          "no_consistent_event_order"
+        ]
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            127,
+            132,
+            128
+          ],
+          "detail": {
+            "event_ids": [
+              127,
+              132,
+              128
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "08:19",
+            "canonical_rebound_clock": "08:23",
+            "interval_remaining_seconds": [
+              503.0,
+              504.0
+            ],
+            "reference_events": [
+              {
+                "id": 401829482118305073,
+                "sequence_number": 118305073,
+                "clock": "8:24",
+                "text": "Karmello Branch misses 27-foot three point jumper"
+              },
+              {
+                "id": 401829482118305074,
+                "sequence_number": 118305074,
+                "clock": "8:19",
+                "text": "Isaiah Johnson-Arigu Defensive Rebound."
+              },
+              {
+                "id": 401829482118305105,
+                "sequence_number": 118305105,
+                "clock": "8:23",
+                "text": "Foul on Jayson Petty."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401823784",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "San Diego St.": 69,
+          "Utah St.": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "San Diego St.": 69,
+          "Utah St.": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            283,
+            288,
+            284
+          ],
+          "detail": {
+            "event_ids": [
+              283,
+              288,
+              284
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "17:38",
+            "canonical_rebound_clock": "17:40",
+            "interval_remaining_seconds": [
+              1060.0,
+              1063.0
+            ],
+            "reference_events": [
+              {
+                "id": 401823784119517681,
+                "sequence_number": 119517681,
+                "clock": "17:43",
+                "text": "Reese Dixon-Waters misses driving layup"
+              },
+              {
+                "id": 401823784119517682,
+                "sequence_number": 119517682,
+                "clock": "17:38",
+                "text": "Magoon Gwath Offensive Rebound."
+              },
+              {
+                "id": 401823784119517683,
+                "sequence_number": 119517683,
+                "clock": "17:40",
+                "text": "Foul on Mason Falslev."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            327,
+            336,
+            328
+          ],
+          "detail": {
+            "event_ids": [
+              327,
+              336,
+              328
+            ],
+            "period": 2,
+            "right_anchor_kind": "fg",
+            "original_rebound_clock": "15:01",
+            "canonical_rebound_clock": "15:03",
+            "interval_remaining_seconds": [
+              903.0,
+              905.0
+            ],
+            "reference_events": [
+              {
+                "id": 401823784119517895,
+                "sequence_number": 119517895,
+                "clock": "15:05",
+                "text": "Mason Falslev misses layup"
+              },
+              {
+                "id": 401823784119517897,
+                "sequence_number": 119517897,
+                "clock": "15:01",
+                "text": "Tucker Anderson Offensive Rebound."
+              },
+              {
+                "id": 401823784119517898,
+                "sequence_number": 119517898,
+                "clock": "15:03",
+                "text": "Tucker Anderson makes layup"
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401823940",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Winthrop": 75,
+          "Longwood": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Winthrop": 75,
+          "Longwood": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            281,
+            290,
+            282
+          ],
+          "detail": {
+            "event_ids": [
+              281,
+              290,
+              282
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "01:43",
+            "canonical_rebound_clock": "01:44",
+            "interval_remaining_seconds": [
+              104.0,
+              107.0
+            ],
+            "reference_events": [
+              {
+                "id": 401823940118568794,
+                "sequence_number": 118568794,
+                "clock": "1:47",
+                "text": "Tommy Kamarad misses 26-foot three point jumper"
+              },
+              {
+                "id": 401823940118568882,
+                "sequence_number": 118568882,
+                "clock": "1:43",
+                "text": "Elijah Jones Defensive Rebound."
+              },
+              {
+                "id": 401823940118569003,
+                "sequence_number": 118569003,
+                "clock": "1:44",
+                "text": "Foul on Kareem Rozier."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401851249",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Central Ark.": 71,
+          "FGCU": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Central Ark.": 71,
+          "FGCU": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            526,
+            531,
+            527
+          ],
+          "detail": {
+            "event_ids": [
+              526,
+              531,
+              527
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "00:17",
+            "canonical_rebound_clock": "00:19",
+            "interval_remaining_seconds": [
+              19.0,
+              21.0
+            ],
+            "reference_events": [
+              {
+                "id": 401851249120062711,
+                "sequence_number": 120062711,
+                "clock": "0:21",
+                "text": "Darren Williams misses 24-foot three point jumper"
+              },
+              {
+                "id": 401851249120062717,
+                "sequence_number": 120062717,
+                "clock": "0:17",
+                "text": "Ty Robinson Defensive Rebound."
+              },
+              {
+                "id": 401851249120062722,
+                "sequence_number": 120062722,
+                "clock": "0:19",
+                "text": "Foul on Jordan Ellerbee."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401817191",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Saint Louis": 78,
+          "Bethune-Cookman": 78
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Saint Louis": 78,
+          "Bethune-Cookman": 78
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            95,
+            99,
+            97
+          ],
+          "detail": {
+            "event_ids": [
+              95,
+              99,
+              97
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "11:54",
+            "canonical_rebound_clock": "11:55",
+            "interval_remaining_seconds": [
+              715.0,
+              718.0
+            ],
+            "reference_events": [
+              {
+                "id": 401817191116031886,
+                "sequence_number": 116031886,
+                "clock": "11:58",
+                "text": "Arterio Morris misses 8-foot jumper"
+              },
+              {
+                "id": 401817191116031891,
+                "sequence_number": 116031891,
+                "clock": "11:54",
+                "text": "Arterio Morris Offensive Rebound."
+              },
+              {
+                "id": 401817191116031952,
+                "sequence_number": 116031952,
+                "clock": "11:55",
+                "text": "Foul on Quentin Jones."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401823528",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Abilene Christian": 63,
+          "New Mexico St.": 64
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Abilene Christian": 63,
+          "New Mexico St.": 64
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            119,
+            126,
+            120
+          ],
+          "detail": {
+            "event_ids": [
+              119,
+              126,
+              120
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "07:56",
+            "canonical_rebound_clock": "07:57",
+            "interval_remaining_seconds": [
+              477.0,
+              478.0
+            ],
+            "reference_events": [
+              {
+                "id": 401823528115555395,
+                "sequence_number": 115555395,
+                "clock": "7:58",
+                "text": "Elijah Elliott missed Jumper."
+              },
+              {
+                "id": 401823528115555397,
+                "sequence_number": 115555397,
+                "clock": "7:56",
+                "text": "Kyrese Mullen Offensive Rebound."
+              },
+              {
+                "id": 401823528115555420,
+                "sequence_number": 115555420,
+                "clock": "7:57",
+                "text": "Foul on Rich Smith."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401808209",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Georgia": 76,
+          "Texas A&M": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Georgia": 76,
+          "Texas A&M": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            359,
+            370,
+            360
+          ],
+          "detail": {
+            "event_ids": [
+              359,
+              370,
+              360
+            ],
+            "period": 2,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "16:13",
+            "canonical_rebound_clock": "16:15",
+            "interval_remaining_seconds": [
+              975.0,
+              975.0
+            ],
+            "reference_events": [
+              {
+                "id": 401808209118179841,
+                "sequence_number": 118179841,
+                "clock": "16:15",
+                "text": "Rashaun Agee misses layup"
+              },
+              {
+                "id": 401808209118179842,
+                "sequence_number": 118179842,
+                "clock": "16:13",
+                "text": "Jeremiah Wilkinson Defensive Rebound."
+              },
+              {
+                "id": 401808209118179942,
+                "sequence_number": 118179942,
+                "clock": "16:15",
+                "text": "Foul on Rashaun Agee."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        },
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            487,
+            495,
+            488
+          ],
+          "detail": {
+            "event_ids": [
+              487,
+              495,
+              488
+            ],
+            "period": 2,
+            "right_anchor_kind": "fg",
+            "original_rebound_clock": "06:59",
+            "canonical_rebound_clock": "07:01",
+            "interval_remaining_seconds": [
+              421.0,
+              422.0
+            ],
+            "reference_events": [
+              {
+                "id": 401808209118190290,
+                "sequence_number": 118190290,
+                "clock": "7:02",
+                "text": "Blue Cain misses driving layup"
+              },
+              {
+                "id": 401808209118190292,
+                "sequence_number": 118190292,
+                "clock": "6:59",
+                "text": "Dylan James Offensive Rebound."
+              },
+              {
+                "id": 401808209118190294,
+                "sequence_number": 118190294,
+                "clock": "7:01",
+                "text": "Dylan James misses tip in layup"
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401812368",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "LIU": 71,
+          "Saint Francis": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "LIU": 71,
+          "Saint Francis": 72
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "proofs": [
+        {
+          "code": "cross_source_rebound_interval",
+          "event_ids": [
+            17,
+            21,
+            19
+          ],
+          "detail": {
+            "event_ids": [
+              17,
+              21,
+              19
+            ],
+            "period": 1,
+            "right_anchor_kind": "foul",
+            "original_rebound_clock": "17:58",
+            "canonical_rebound_clock": "17:59",
+            "interval_remaining_seconds": [
+              1079.0,
+              1082.0
+            ],
+            "reference_events": [
+              {
+                "id": 401812368117150956,
+                "sequence_number": 117150956,
+                "clock": "18:02",
+                "text": "Gestin Liberis misses driving layup"
+              },
+              {
+                "id": 401812368117150958,
+                "sequence_number": 117150958,
+                "clock": "17:58",
+                "text": "Jomo Goings Defensive Rebound."
+              },
+              {
+                "id": 401812368117151014,
+                "sequence_number": 117151014,
+                "clock": "17:59",
+                "text": "Foul on Ahmad Harrison."
+              }
+            ],
+            "evidence_basis": "exact_raw_identity_clock_and_native_sequence",
+            "scope": "Only a named rebound outside the corroborated miss-to-shot interval is aligned. All raw clocks, statistics, player identities and other live-event clocks remain unchanged; predecessor constraints retain the observed interval order."
+          }
+        }
+      ]
+    }
+  ],
+  "production_recheck": [
+    {
+      "game_id": "401724716",
+      "eligible": true,
+      "counts": {
+        "Texas Southern": 69,
+        "Ark.-Pine Bluff": 69
+      },
+      "status": "count_invariant",
+      "blockers": []
+    },
+    {
+      "game_id": "401808187",
+      "eligible": true,
+      "counts": {
+        "Texas A&M": 71,
+        "Mississippi St.": 69
+      },
+      "status": "count_invariant",
+      "blockers": []
+    }
+  ],
+  "independent_boundary_review": {
+    "game_id": "401724716",
+    "reviewer": "audit",
+    "source_ncaa_ids": [
+      232,
+      238,
+      233,
+      237,
+      236,
+      235
+    ],
+    "native_reference_sequence": [
+      112522093,
+      112522094,
+      112522150,
+      112522163,
+      112522164,
+      112522165
+    ],
+    "finding": "Named OREB238 resolves FG232 before its own drawn ordinary foul and second-chance FT award. The final missed FT and opposing TeamDREB retain their original00:02, supporting residual opposing entitlement. The previous69/68 phase was incorrect;69/69 follows the source-supported order. Only the rebound timestamp is corrected; timeline uncertainty remains."
+  }
+}

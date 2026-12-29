@@ -1,0 +1,736 @@
+{
+  "scope": "Every19 accepted count-certified games in completed frozen1000-game v3.1 holdout, including source neighborhoods, period boundaries and proof assumptions. Root separately reviews2 accepted reference overrides. No frozen outcomes changed.",
+  "frozen_bundle": {
+    "engine_files": [
+      "additional_control.py",
+      "basket_foul_phases.py",
+      "control_repairs.py",
+      "count_ledger.py",
+      "cross_source.py",
+      "deadball_awards.py",
+      "endpoint_time.py",
+      "event_alignment.py",
+      "fetch_reference_summaries.py",
+      "held_awards.py",
+      "held_control_evidence.py",
+      "held_rebound_awards.py",
+      "hybrid_counts.py",
+      "isolated_ft.py",
+      "ordering.py",
+      "ordinary_ft_phase_order.py",
+      "penalties.py",
+      "penalty_control_repairs.py",
+      "prefix_control_evidence.py",
+      "rebound_clock_windows.py",
+      "rebound_foul_awards.py",
+      "reconstruct.py",
+      "reference_adapter.py",
+      "source_control_dependencies.py",
+      "source_normalization.py"
+    ],
+    "engine_sha256": "715c8e64526079a4031378b467a3d8bbd7d7bca31d4c8e3c01a6a19c53b0d57d",
+    "validator_files": [
+      "evaluate_v3_1.py",
+      "validate.py"
+    ],
+    "validator_sha256": "d62790abe0e1ef2c9410422a7677e2793572ab5809fa29561219372a903bb899",
+    "selection_sha256": "368464edb126e2da286704f4ca3206c4a92b559b5a72786659c237942b3dc092",
+    "bulk_manifest_sha256": "09937d069e66b046fd5433b9e9be89bf99ae76b26462dd40870209e6a354f30c",
+    "reference_inputs_sha256": "499ab1bf7c4ae090c157371decb9de822fb77737f19335913bbe57899c17d34a"
+  },
+  "packet_sha256": "f2418e6f35e2f3d487cf4d3b4663bae77ca2911d72bdeb341605d3ba5a9494c9",
+  "reviewed_count_certified_games": 19,
+  "accepted_reference_override_game_ids": [
+    "401722070",
+    "401722387"
+  ],
+  "reference_override_review_owner": "root",
+  "excluded_eligible_certificate_games": 0,
+  "confirmed_unsupported_certificate_games": [
+    "401823906",
+    "401828282"
+  ],
+  "additional_unresolved_control_assumption_games": [
+    "401604757"
+  ],
+  "source_probe": {
+    "path": "fresh_certificate_foul_counterexamples_v3_1.json",
+    "sha256": "34248c79596f08c7e41dfc3c3a55aa50a7de10998cca173acd17a7d63fa1e497"
+  },
+  "records": [
+    {
+      "game_id": "401575509",
+      "teams": [
+        "Texas A&M",
+        "East Texas A&M"
+      ],
+      "frozen_counts": {
+        "Texas A&M": 63,
+        "East Texas A&M": 63
+      },
+      "period_counts": [
+        [
+          29,
+          30
+        ],
+        [
+          34,
+          33
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "complete_event_graph"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Both periods have complete invariant graph proofs; no arithmetic-only period is used.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401575509.json",
+      "artifact_sha256": "006507cabfa691a06993911729334af26c3f91e63eae0cbff7b89c3c15962e14"
+    },
+    {
+      "game_id": "401589750",
+      "teams": [
+        "Coppin St.",
+        "N.C. Central"
+      ],
+      "frozen_counts": {
+        "Coppin St.": 62,
+        "N.C. Central": 62
+      },
+      "period_counts": [
+        [
+          32,
+          32
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers"
+        },
+        {
+          "period": 2,
+          "method": "complete_event_graph"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Coppin TO190 and NCC ten-second TO191 have reversed source clocks after Coppin made188. Reversing the two actual turnovers restores alternating control without changing counts; final NCC make00:02 leaves Coppin entitlement.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401589750.json",
+      "artifact_sha256": "abf8c2121e8430d477d72c48bd41a33a7953d37588d128b0061989723f523102"
+    },
+    {
+      "game_id": "401594212",
+      "teams": [
+        "Elon",
+        "IU Indy"
+      ],
+      "frozen_counts": {
+        "Elon": 64,
+        "IU Indy": 64
+      },
+      "period_counts": [
+        [
+          33,
+          33
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "IU Indy DREB418 is delayed past its made basket416 and Elon made417. All actual endpoints and final Elon OREBs are retained; chronology remains uncertain.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401594212.json",
+      "artifact_sha256": "e5436cf678ba1fe595555708e11d2b644f4f9c90067fbc5a9834087f6cf9ed44"
+    },
+    {
+      "game_id": "401596826",
+      "teams": [
+        "Loyola Chicago",
+        "Duquesne"
+      ],
+      "frozen_counts": {
+        "Loyola Chicago": 79,
+        "Duquesne": 80
+      },
+      "period_counts": [
+        [
+          42,
+          43
+        ],
+        [
+          37,
+          37
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers"
+        },
+        {
+          "period": 2,
+          "method": "complete_event_graph"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Loyola OREB110 is delayed beyond its second-chance FT trip107/108 and Duquesne DREB109. Final Duquesne miss/OREB at00:01 is unfinished.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401596826.json",
+      "artifact_sha256": "94152db9f1bb94c73bcb5986706e5392be4b3bc686f22450a7f56ca6933f7daf"
+    },
+    {
+      "game_id": "401597138",
+      "teams": [
+        "Auburn",
+        "Ole Miss"
+      ],
+      "frozen_counts": {
+        "Auburn": 64,
+        "Ole Miss": 65
+      },
+      "period_counts": [
+        [
+          29,
+          30
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Explicit second-chance misses351/352 and same-clock retained foul/deadball allow continuation before the second attempt. Defensive deadball235 awards opponent control after miss234. Exact foul/rebound phases remain uncertain.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401597138.json",
+      "artifact_sha256": "dee44612d64adf58c01cf8c9596c7663d15fa88704ee401d42c743e5b652efe8"
+    },
+    {
+      "game_id": "401598016",
+      "teams": [
+        "Abilene Christian",
+        "Prairie View"
+      ],
+      "frozen_counts": {
+        "Abilene Christian": 75,
+        "Prairie View": 74
+      },
+      "period_counts": [
+        [
+          36,
+          36
+        ],
+        [
+          39,
+          38
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Abilene OREB352 is delayed beyond second-chance miss350 and opposing DREB351. Named DREB392 followed by Prairie View foul393 positively ends its control; certificate includes that ending.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401598016.json",
+      "artifact_sha256": "25991838901afa833a8407bbcd2593f96edd0f62ad8025d60dfbc47e7a36e4cb"
+    },
+    {
+      "game_id": "401598903",
+      "teams": [
+        "Florida A&M",
+        "Grambling"
+      ],
+      "frozen_counts": {
+        "Florida A&M": 59,
+        "Grambling": 59
+      },
+      "period_counts": [
+        [
+          29,
+          29
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers"
+        },
+        {
+          "period": 2,
+          "method": "complete_event_graph"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "FAMU OREB93 is orphaned after Grambling miss91/FAMU DREB92 and must belong to an earlier own miss. Arithmetic agrees without adjustments; this is not a proved exact path. Horn DREB199/TO198 consumes recorded control.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401598903.json",
+      "artifact_sha256": "38eb3ec9fbd4af199ec3c302b396896556267146af9513de38d6726455a393f3"
+    },
+    {
+      "game_id": "401599558",
+      "teams": [
+        "DePaul",
+        "St. John's (NY)"
+      ],
+      "frozen_counts": {
+        "DePaul": 69,
+        "St. John's (NY)": 70
+      },
+      "period_counts": [
+        [
+          35,
+          35
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers"
+        },
+        {
+          "period": 2,
+          "method": "complete_event_graph"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "St Johns OREB81 is delayed beyond second-chance made80 after miss79. Move observed rebound before the make without changing endpoints. Final DePaul miss and St Johns horn DREB add no positive-clock entitlement.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401599558.json",
+      "artifact_sha256": "c93176ad3b20ee1c6b2ddb5d6a65dbd7cdccaf4379ac69e62b7f3167305cd345"
+    },
+    {
+      "game_id": "401600248",
+      "teams": [
+        "Chicago St.",
+        "East-West U."
+      ],
+      "frozen_counts": {
+        "Chicago St.": 83,
+        "East-West U.": 82
+      },
+      "period_counts": [
+        [
+          40,
+          40
+        ],
+        [
+          43,
+          42
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Chicago OREB497 is delayed beyond second-chance make496 after miss495. East-West miss452, loose-ball foul453 and own deadball455 precede actual offensive TO456; one continuation reduction is supported. Final Chicago DREB leaves unfinished control.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401600248.json",
+      "artifact_sha256": "5d1569a009fede765a8374a070fec25daebf2f18e7cb2afb75bde8fa9898028a"
+    },
+    {
+      "game_id": "401601258",
+      "teams": [
+        "Longwood",
+        "Winthrop"
+      ],
+      "frozen_counts": {
+        "Longwood": 70,
+        "Winthrop": 69
+      },
+      "period_counts": [
+        [
+          32,
+          31
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Two Longwood misses367/368 and OREBs369/375 straddle made-final FT trip371/374. Both rebounds and all attempts remain; final shot-clock/ordinary turnovers were inspected.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401601258.json",
+      "artifact_sha256": "f7fc359532a59c0802f20e1830a5e34db2c3f4715e666f5c74f94c2a69dcb1ee"
+    },
+    {
+      "game_id": "401603134",
+      "teams": [
+        "Virginia",
+        "West Virginia"
+      ],
+      "frozen_counts": {
+        "Virginia": 61,
+        "West Virginia": 60
+      },
+      "period_counts": [
+        [
+          32,
+          32
+        ],
+        [
+          29,
+          28
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "West Virginia OREB366 is delayed after TO365 following FT miss364; it can precede the actual turnover. Virginia horn OREB/FT/DREB adds no post-horn entitlement.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401603134.json",
+      "artifact_sha256": "2ce721995db325e6e95033592f2e687802035d5937638ad0aec095522b506635"
+    },
+    {
+      "game_id": "401604232",
+      "teams": [
+        "Duke",
+        "North Carolina"
+      ],
+      "frozen_counts": {
+        "Duke": 71,
+        "North Carolina": 70
+      },
+      "period_counts": [
+        [
+          34,
+          34
+        ],
+        [
+          37,
+          36
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "complete_event_graph"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Both periods have complete invariant graph proofs; no arithmetic-only period is used.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401604232.json",
+      "artifact_sha256": "1242a38136d6d5bb60a2f406b638fc52654306563e88586338368595f3715a08"
+    },
+    {
+      "game_id": "401604757",
+      "teams": [
+        "Ark.-Pine Bluff",
+        "Ark. Baptist"
+      ],
+      "frozen_counts": {
+        "Ark.-Pine Bluff": 78,
+        "Ark. Baptist": 78
+      },
+      "period_counts": [
+        [
+          38,
+          39
+        ],
+        [
+          40,
+          39
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "unsupported_control_assumption_requires_review",
+      "source_review": "UAPB make28519:57 precedes Arkansas Baptist foul28819:27 awarding UAPB FTs290/291, but certificate omits the outgoing award. Enabling it exposes another contradictory DREB332/TO333 cluster. Drawn player and FT shooter differ. Correct aggregate count remains unproved; compensating errors cannot be ruled out.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401604757.json",
+      "artifact_sha256": "4c548298e00a350ca627caf0f10094b9b4bdfcdc0eb1e6de6d7208ae5d2dc32d"
+    },
+    {
+      "game_id": "401720784",
+      "teams": [
+        "Dartmouth",
+        "Sacred Heart"
+      ],
+      "frozen_counts": {
+        "Dartmouth": 76,
+        "Sacred Heart": 76
+      },
+      "period_counts": [
+        [
+          35,
+          36
+        ],
+        [
+          41,
+          40
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers"
+        },
+        {
+          "period": 2,
+          "method": "complete_event_graph"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Dartmouth OREB40 is delayed beyond second-chance miss38 and opposing DREB39. Sacred Heart miss202/ownDB203/shot-clockTO204 is one possession with reduction included. Final Dartmouth make leaves opposing entitlement.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401720784.json",
+      "artifact_sha256": "b7e9594924843a38aa98450b638456287c6aad6e7bb9bdd804c9919a1ff7c0f2"
+    },
+    {
+      "game_id": "401726017",
+      "teams": [
+        "Delaware",
+        "Robert Morris"
+      ],
+      "frozen_counts": {
+        "Delaware": 77,
+        "Robert Morris": 76
+      },
+      "period_counts": [
+        [
+          38,
+          38
+        ],
+        [
+          39,
+          38
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Two Delaware misses308/310 and OREBs311/312 require one rebound before the second miss; subsequent miss313/OREB314 remain. Final horn FT administration inspected.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401726017.json",
+      "artifact_sha256": "6d5874b369904a4f2c0d83fb373f8ced396d0bc11fe3dd226421bf55e74908bd"
+    },
+    {
+      "game_id": "401809226",
+      "teams": [
+        "UNC Greensboro",
+        "Chattanooga"
+      ],
+      "frozen_counts": {
+        "UNC Greensboro": 67,
+        "Chattanooga": 67
+      },
+      "period_counts": [
+        [
+          32,
+          32
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "Chattanooga misses444/445 and delayed OREB454 straddle opposing DREB446 and FT trip453/455. Move OREB before second miss; later Chattanooga DREB456 resolves FT miss. Exact order unproved.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401809226.json",
+      "artifact_sha256": "299b5f34f862968c4a45b89fa84e955328c6aa9105cc289b84016a76386638b7"
+    },
+    {
+      "game_id": "401812158",
+      "teams": [
+        "NJIT",
+        "UAlbany"
+      ],
+      "frozen_counts": {
+        "NJIT": 60,
+        "UAlbany": 61
+      },
+      "period_counts": [
+        [
+          30,
+          30
+        ],
+        [
+          30,
+          31
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "no_counterexample_located",
+      "source_review": "UAlbany misses250/251 and OREBs252/258 straddle made-final FT trip255/257. Delayed rebound explains arithmetic; final NJIT make leaves UAlbany entitlement.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401812158.json",
+      "artifact_sha256": "71a9ee4a6b9a1908550d914de0838d6f651bb6241453a19bb2e3343733efe285"
+    },
+    {
+      "game_id": "401823906",
+      "teams": [
+        "Charleston So.",
+        "High Point"
+      ],
+      "frozen_counts": {
+        "Charleston So.": 82,
+        "High Point": 81
+      },
+      "period_counts": [
+        [
+          36,
+          36
+        ],
+        [
+          37,
+          36
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers"
+        },
+        {
+          "period": 2,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 3,
+          "method": "complete_event_graph"
+        }
+      ],
+      "review_status": "confirmed_unsupported_certificate",
+      "source_review": "Frozen P1 certificate36/36 omits supported ordinary foul-award phases. Enabling actual fouls176/216 under existing transition rules yields complete vectors36/36 and37/37. ESPN native sequence places Charleston FT181 before HP FT179 at7:53, supporting the additional award phase. No source edits.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401823906.json",
+      "artifact_sha256": "959096fe20a23e204cda80bbd4694c957edc96d98c6c2428ae51ee1523fc18c0"
+    },
+    {
+      "game_id": "401828282",
+      "teams": [
+        "Oral Roberts",
+        "Tulsa"
+      ],
+      "frozen_counts": {
+        "Oral Roberts": 72,
+        "Tulsa": 72
+      },
+      "period_counts": [
+        [
+          38,
+          38
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "period_proof_methods": [
+        {
+          "period": 1,
+          "method": "complete_event_graph"
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers"
+        }
+      ],
+      "review_status": "confirmed_unsupported_certificate",
+      "source_review": "Selected support reduces FG381 via foul382 and final FT miss387 via ownDB388; opposing live DREB389 follows3s later without another shot. DB388 cannot retain control after that FT while DREB389 also resolves the same miss. Assigning DB388 to prior FG duplicates its reduction. Accepted challenge440 accompanies stale opposing TeamDREB441 before next OR basket444. Selected72/72 witness is unsupported; corrected count not asserted.",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401828282.json",
+      "artifact_sha256": "317f84e68db8df2b38cda9804e6bf9fa510339e7537b894ff43a6e8f01550fc9"
+    }
+  ],
+  "limits": "No counterexample located is not video ground truth or proof of complete source data. Failed chronology can conceal compensating bookkeeping errors despite exact scoring/box totals. Findings do not modify or promote any frozen outcome."
+}

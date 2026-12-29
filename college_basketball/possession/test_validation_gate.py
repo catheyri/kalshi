@@ -27,6 +27,26 @@ def fixture():
 
 
 class GateTests(unittest.TestCase):
+    def test_native_rebound_interval_requires_complete_graph_and_live_rebounds(self):
+        tables = fixture()
+        for box in tables['espn_team_box']:
+            box['defensive_rebounds'] = 0
+        result = reconstruct(tables['ncaa_pbp'])
+        result['repairs'].append({'code': 'cross_source_rebound_interval', 'event_ids': [], 'detail': 'Gate fixture'})
+        with patch('validate.reconstruct', return_value=result):
+            self.assertTrue(check_game(tables)[1]['eligible_for_pace'])
+            bad = deepcopy(tables)
+            bad['espn_team_box'][0]['defensive_rebounds'] = 1
+            q = check_game(bad)[1]
+            self.assertFalse(q['eligible_for_pace'])
+            self.assertIn('native_rebound_box_mismatch', q['blockers'])
+            result.update(ordering_status='count_certified', count_certificate={'eligible': True},
+                          period_count_proof=[(1, 1), (1, 0)])
+            q = check_game(tables)[1]
+            self.assertFalse(q['eligible_for_pace'])
+            self.assertIn('native_rebound_interval_requires_complete_graph', q['blockers'])
+            self.assertIsNone(q['pace_per_40'])
+
     def test_isolated_ft_requires_full_graph_exact_issue_identity_and_all_core(self):
         tables = fixture()
         result = reconstruct(tables['ncaa_pbp'])

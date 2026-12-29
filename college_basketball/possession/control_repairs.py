@@ -81,6 +81,10 @@ def repair_actions(actions, events, issue, repair):
                       and e["type"] == "Commits Foul" and not e["special"] and low - 30 <= e["time"] <= high + 2
                       and (e["award"] == first["attempts"] or (first["attempts"] == 2 and "oneandone" in e["text"].lower()))]
             same_player = len({e["player"] for e in shots}) == 1
+            if same_player:
+                from penalties import _drawn
+                if any(_drawn(f, events) == shots[0]['player'] for f in awards):
+                    awards = [f for f in awards if _drawn(f, events) in [None, shots[0]['player']]]
             stopped_awards=_explicit_stopped_awards(shots,events,first['attempts']) if same_player and not other_live else []
             if len(stopped_awards)==1 and (not awards or high-low>15):awards=stopped_awards
             if other_live or special or ((not same_player or high - low > 15) and len(awards) != 1):
@@ -100,8 +104,11 @@ def repair_actions(actions, events, issue, repair):
                        "result": shots[-1]["result"], "time": low}
         if stopped_ids:replacement['stoppage_award_ids']=stopped_ids
         replacements.append(replacement)
-        repair("complementary_ft_numbers_across_clocks", shots + awards,
-               "Unique complete attempt-number sequence, same team/period, no intervening live action except a direction-consistent rebound within5s after the explicitly final missed FT, and no special penalty. Drift beyond15s or shooter change needs one explicit ordinary award; retain original clocks/players and anchor to earliest FT.")
+        award_drawn = [e for e in events if e['type'] == 'Draw Foul' and
+                       (e['period'], e['team'], e['player']) == (shots[0]['period'], shots[0]['team'], shots[0]['player'])
+                       and any(abs(e['id'] - foul['id']) <= 4 and abs(e['time'] - foul['time']) <= 2 for foul in awards)]
+        repair("complementary_ft_numbers_across_clocks", shots + awards + award_drawn,
+               "Unique complete attempt-number sequence, same team/period, no intervening live action except a direction-consistent rebound within5s after the explicitly final missed FT, and no special penalty. Drift beyond15s or shooter change needs one explicit ordinary award; an explicit different drawn shooter distinguishes a separate award. Retain original clocks/players and anchor to earliest FT.")
         if stopped_ids and any(low-e['time']>30 for e in awards):
             repair('explicit_ordinary_stoppage_with_clock_drift',shots+awards,
                    'Exact complementary attempt numbers, one shooter, explicit ordinary award and matching Draw Foul identify one source stoppage; only administrative/deadball rows intervene from the foul through its final FT. Displayed clock drift is retained as source uncertainty; no live event is crossed or removed.')
@@ -283,6 +290,8 @@ def repair_actions(actions, events, issue, repair):
             jump["time"] = 0
             repair("opening_jump_clock_drift", jump["events"] + earlier[0]["events"],
                    "Unique opening jump within first ten seconds is stamped after the winner's first shot; anchor jump to period start, retain raw clock.")
+    from defensive_lane_violation import classify_defensive_lane_credits
+    result = classify_defensive_lane_credits(result, events, repair)
     return sorted(result, key=lambda a: (a["period"], a["time"], a["id"])), resolved
 
 

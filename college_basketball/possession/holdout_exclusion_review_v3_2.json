@@ -1,0 +1,1106 @@
+{
+  "games": 1000,
+  "eligible": 885,
+  "additional_for98": 95,
+  "overlapping_blocker_counts": {
+    "ambiguous_possession_count": 14,
+    "large_box_estimate_gap": 7,
+    "large_provider_count_gap": 21,
+    "no_consistent_event_order": 84,
+    "unresolved_penalty_assignment": 6,
+    "penalty_assignment_no_consistent_variant": 1,
+    "deadball_foul_award_conflict": 6,
+    "held_rebound_box_mismatch": 1,
+    "ambiguous_and_one": 4,
+    "ambiguous_numbered_ft_group": 1,
+    "incomplete_ft_trip": 6,
+    "box_stat_mismatch": 4,
+    "held_control_box_mismatch": 1,
+    "native_rebound_interval_requires_complete_graph": 7
+  },
+  "excluded_games": [
+    {
+      "game_id": "401602098",
+      "season": 2024,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401602098.json"
+    },
+    {
+      "game_id": "401577599",
+      "season": 2024,
+      "blockers": [
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401577599.json"
+    },
+    {
+      "game_id": "401587694",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401587694.json"
+    },
+    {
+      "game_id": "401573387",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401573387.json"
+    },
+    {
+      "game_id": "401584339",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401584339.json"
+    },
+    {
+      "game_id": "401587203",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401587203.json"
+    },
+    {
+      "game_id": "401574102",
+      "season": 2024,
+      "blockers": [
+        "large_box_estimate_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401574102.json"
+    },
+    {
+      "game_id": "401588625",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401588625.json"
+    },
+    {
+      "game_id": "401597422",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401597422.json"
+    },
+    {
+      "game_id": "401594628",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401594628.json"
+    },
+    {
+      "game_id": "401575751",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401575751.json"
+    },
+    {
+      "game_id": "401588720",
+      "season": 2024,
+      "blockers": [
+        "large_provider_count_gap"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401588720.json"
+    },
+    {
+      "game_id": "401589451",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401589451.json"
+    },
+    {
+      "game_id": "401604434",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401604434.json"
+    },
+    {
+      "game_id": "401579068",
+      "season": 2024,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order",
+        "penalty_assignment_no_consistent_variant"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401579068.json"
+    },
+    {
+      "game_id": "401600070",
+      "season": 2024,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401600070.json"
+    },
+    {
+      "game_id": "401574190",
+      "season": 2024,
+      "blockers": [
+        "large_box_estimate_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401574190.json"
+    },
+    {
+      "game_id": "401597375",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401597375.json"
+    },
+    {
+      "game_id": "401604285",
+      "season": 2024,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401604285.json"
+    },
+    {
+      "game_id": "401600067",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401600067.json"
+    },
+    {
+      "game_id": "401625694",
+      "season": 2024,
+      "blockers": [
+        "deadball_foul_award_conflict"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401625694.json"
+    },
+    {
+      "game_id": "401594613",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401594613.json"
+    },
+    {
+      "game_id": "401594305",
+      "season": 2024,
+      "blockers": [
+        "held_rebound_box_mismatch"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401594305.json"
+    },
+    {
+      "game_id": "401587704",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401587704.json"
+    },
+    {
+      "game_id": "401607449",
+      "season": 2024,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401607449.json"
+    },
+    {
+      "game_id": "401602100",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401602100.json"
+    },
+    {
+      "game_id": "401603007",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401603007.json"
+    },
+    {
+      "game_id": "401594053",
+      "season": 2024,
+      "blockers": [
+        "ambiguous_and_one",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401594053.json"
+    },
+    {
+      "game_id": "401579111",
+      "season": 2024,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401579111.json"
+    },
+    {
+      "game_id": "401581510",
+      "season": 2024,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401581510.json"
+    },
+    {
+      "game_id": "401579113",
+      "season": 2024,
+      "blockers": [
+        "ambiguous_and_one",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401579113.json"
+    },
+    {
+      "game_id": "401593877",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401593877.json"
+    },
+    {
+      "game_id": "401602106",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401602106.json"
+    },
+    {
+      "game_id": "401581196",
+      "season": 2024,
+      "blockers": [
+        "large_provider_count_gap"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401581196.json"
+    },
+    {
+      "game_id": "401630539",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401630539.json"
+    },
+    {
+      "game_id": "401600677",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401600677.json"
+    },
+    {
+      "game_id": "401641110",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401641110.json"
+    },
+    {
+      "game_id": "401588619",
+      "season": 2024,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401588619.json"
+    },
+    {
+      "game_id": "401721353",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401721353.json"
+    },
+    {
+      "game_id": "401722041",
+      "season": 2025,
+      "blockers": [
+        "ambiguous_possession_count",
+        "large_provider_count_gap"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401722041.json"
+    },
+    {
+      "game_id": "401720803",
+      "season": 2025,
+      "blockers": [
+        "ambiguous_numbered_ft_group",
+        "incomplete_ft_trip",
+        "unresolved_penalty_assignment"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401720803.json"
+    },
+    {
+      "game_id": "401725797",
+      "season": 2025,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401725797.json"
+    },
+    {
+      "game_id": "401727837",
+      "season": 2025,
+      "blockers": [
+        "box_stat_mismatch"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401727837.json"
+    },
+    {
+      "game_id": "401722199",
+      "season": 2025,
+      "blockers": [
+        "deadball_foul_award_conflict",
+        "large_provider_count_gap"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401722199.json"
+    },
+    {
+      "game_id": "401724526",
+      "season": 2025,
+      "blockers": [
+        "box_stat_mismatch"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401724526.json"
+    },
+    {
+      "game_id": "401720664",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401720664.json"
+    },
+    {
+      "game_id": "401721409",
+      "season": 2025,
+      "blockers": [
+        "held_control_box_mismatch"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401721409.json"
+    },
+    {
+      "game_id": "401721114",
+      "season": 2025,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401721114.json"
+    },
+    {
+      "game_id": "401706156",
+      "season": 2025,
+      "blockers": [
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401706156.json"
+    },
+    {
+      "game_id": "401727307",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401727307.json"
+    },
+    {
+      "game_id": "401727255",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401727255.json"
+    },
+    {
+      "game_id": "401722002",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401722002.json"
+    },
+    {
+      "game_id": "401714605",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401714605.json"
+    },
+    {
+      "game_id": "401723734",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401723734.json"
+    },
+    {
+      "game_id": "401723748",
+      "season": 2025,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401723748.json"
+    },
+    {
+      "game_id": "401725514",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401725514.json"
+    },
+    {
+      "game_id": "401721925",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401721925.json"
+    },
+    {
+      "game_id": "401700270",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401700270.json"
+    },
+    {
+      "game_id": "401722262",
+      "season": 2025,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401722262.json"
+    },
+    {
+      "game_id": "401706283",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401706283.json"
+    },
+    {
+      "game_id": "401708375",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401708375.json"
+    },
+    {
+      "game_id": "401721370",
+      "season": 2025,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401721370.json"
+    },
+    {
+      "game_id": "401720864",
+      "season": 2025,
+      "blockers": [
+        "incomplete_ft_trip"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401720864.json"
+    },
+    {
+      "game_id": "401720581",
+      "season": 2025,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401720581.json"
+    },
+    {
+      "game_id": "401720577",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401720577.json"
+    },
+    {
+      "game_id": "401706499",
+      "season": 2025,
+      "blockers": [
+        "ambiguous_and_one",
+        "incomplete_ft_trip",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401706499.json"
+    },
+    {
+      "game_id": "401706720",
+      "season": 2025,
+      "blockers": [
+        "deadball_foul_award_conflict"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401706720.json"
+    },
+    {
+      "game_id": "401722540",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401722540.json"
+    },
+    {
+      "game_id": "401727097",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401727097.json"
+    },
+    {
+      "game_id": "401729762",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401729762.json"
+    },
+    {
+      "game_id": "401721042",
+      "season": 2025,
+      "blockers": [
+        "ambiguous_and_one",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401721042.json"
+    },
+    {
+      "game_id": "401722084",
+      "season": 2025,
+      "blockers": [
+        "box_stat_mismatch",
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401722084.json"
+    },
+    {
+      "game_id": "401714504",
+      "season": 2025,
+      "blockers": [
+        "ambiguous_possession_count",
+        "deadball_foul_award_conflict"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401714504.json"
+    },
+    {
+      "game_id": "401714252",
+      "season": 2025,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401714252.json"
+    },
+    {
+      "game_id": "401722334",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401722334.json"
+    },
+    {
+      "game_id": "401700280",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401700280.json"
+    },
+    {
+      "game_id": "401721249",
+      "season": 2025,
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401721249.json"
+    },
+    {
+      "game_id": "401808921",
+      "season": 2026,
+      "blockers": [
+        "large_provider_count_gap",
+        "native_rebound_interval_requires_complete_graph",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401808921.json"
+    },
+    {
+      "game_id": "401804866",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401804866.json"
+    },
+    {
+      "game_id": "401825185",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401825185.json"
+    },
+    {
+      "game_id": "401817529",
+      "season": 2026,
+      "blockers": [
+        "incomplete_ft_trip",
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "native_rebound_interval_requires_complete_graph",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401817529.json"
+    },
+    {
+      "game_id": "401820491",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401820491.json"
+    },
+    {
+      "game_id": "401827103",
+      "season": 2026,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401827103.json"
+    },
+    {
+      "game_id": "401806511",
+      "season": 2026,
+      "blockers": [
+        "deadball_foul_award_conflict"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401806511.json"
+    },
+    {
+      "game_id": "401805175",
+      "season": 2026,
+      "blockers": [
+        "native_rebound_interval_requires_complete_graph",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401805175.json"
+    },
+    {
+      "game_id": "401806505",
+      "season": 2026,
+      "blockers": [
+        "incomplete_ft_trip",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401806505.json"
+    },
+    {
+      "game_id": "401825205",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401825205.json"
+    },
+    {
+      "game_id": "401806424",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401806424.json"
+    },
+    {
+      "game_id": "401814597",
+      "season": 2026,
+      "blockers": [
+        "ambiguous_possession_count",
+        "native_rebound_interval_requires_complete_graph"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401814597.json"
+    },
+    {
+      "game_id": "401826068",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401826068.json"
+    },
+    {
+      "game_id": "401826773",
+      "season": 2026,
+      "blockers": [
+        "box_stat_mismatch"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401826773.json"
+    },
+    {
+      "game_id": "401818430",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401818430.json"
+    },
+    {
+      "game_id": "401819908",
+      "season": 2026,
+      "blockers": [
+        "native_rebound_interval_requires_complete_graph",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401819908.json"
+    },
+    {
+      "game_id": "401804863",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401804863.json"
+    },
+    {
+      "game_id": "401807761",
+      "season": 2026,
+      "blockers": [
+        "large_provider_count_gap"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401807761.json"
+    },
+    {
+      "game_id": "401812582",
+      "season": 2026,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401812582.json"
+    },
+    {
+      "game_id": "401856528",
+      "season": 2026,
+      "blockers": [
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "native_rebound_interval_requires_complete_graph",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401856528.json"
+    },
+    {
+      "game_id": "401808890",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401808890.json"
+    },
+    {
+      "game_id": "401809332",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401809332.json"
+    },
+    {
+      "game_id": "401812643",
+      "season": 2026,
+      "blockers": [
+        "native_rebound_interval_requires_complete_graph"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401812643.json"
+    },
+    {
+      "game_id": "401829440",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401829440.json"
+    },
+    {
+      "game_id": "401829236",
+      "season": 2026,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401829236.json"
+    },
+    {
+      "game_id": "401823588",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401823588.json"
+    },
+    {
+      "game_id": "401809159",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401809159.json"
+    },
+    {
+      "game_id": "401823257",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401823257.json"
+    },
+    {
+      "game_id": "401827504",
+      "season": 2026,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401827504.json"
+    },
+    {
+      "game_id": "401808625",
+      "season": 2026,
+      "blockers": [
+        "incomplete_ft_trip",
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401808625.json"
+    },
+    {
+      "game_id": "401826738",
+      "season": 2026,
+      "blockers": [
+        "deadball_foul_award_conflict"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401826738.json"
+    },
+    {
+      "game_id": "401806462",
+      "season": 2026,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401806462.json"
+    },
+    {
+      "game_id": "401822327",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401822327.json"
+    },
+    {
+      "game_id": "401827593",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401827593.json"
+    },
+    {
+      "game_id": "401824885",
+      "season": 2026,
+      "blockers": [
+        "ambiguous_possession_count"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401824885.json"
+    },
+    {
+      "game_id": "401820627",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": false,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401820627.json"
+    },
+    {
+      "game_id": "401826778",
+      "season": 2026,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401826778.json"
+    },
+    {
+      "game_id": "401813282",
+      "season": 2026,
+      "blockers": [
+        "unresolved_penalty_assignment"
+      ],
+      "special_foul_game": true,
+      "artifact": "data/possession/v3_2/holdout/65ea6fbf63df/401813282.json"
+    }
+  ]
+}

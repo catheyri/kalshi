@@ -1,0 +1,90 @@
+[
+  {
+    "game_id": "401587308",
+    "eligible": true,
+    "counts": {
+      "Morehead St.": 68,
+      "SIUE": 67
+    },
+    "blockers": [],
+    "ordering_status": "count_invariant",
+    "repairs": [
+      {
+        "code": "defensive_lane_violation_statistical_credit",
+        "event_ids": [
+          375,
+          377,
+          376,
+          372,
+          371
+        ],
+        "detail": "Explicit defensive lane violation lies within one same-clock complete numbered ordinary FT award with a uniquely matched drawn shooter. Preserve the actual TO/FTA/points; the violation does not end another live possession. Competing phases, special penalties and incomplete attempts do not qualify."
+      }
+    ]
+  },
+  {
+    "game_id": "401573616",
+    "eligible": true,
+    "counts": {
+      "Louisiana Tech": 71,
+      "Western Ky.": 70
+    },
+    "blockers": [],
+    "ordering_status": "count_invariant",
+    "repairs": [
+      {
+        "code": "defensive_lane_violation_statistical_credit",
+        "event_ids": [
+          323,
+          322,
+          324,
+          318,
+          319
+        ],
+        "detail": "Explicit defensive lane violation lies within one same-clock complete numbered ordinary FT award with a uniquely matched drawn shooter. Preserve the actual TO/FTA/points; the violation does not end another live possession. Competing phases, special penalties and incomplete attempts do not qualify."
+      }
+    ]
+  },
+  {
+    "game_id": "401808489",
+    "eligible": true,
+    "counts": {
+      "Northern Colo.": 65,
+      "Idaho St.": 66
+    },
+    "blockers": [],
+    "ordering_status": "count_invariant",
+    "repairs": [
+      {
+        "code": "complementary_ft_numbers_across_clocks",
+        "event_ids": [
+          453,
+          463,
+          454
+        ],
+        "detail": "Unique complete attempt-number sequence, same team/period, no intervening live action except a direction-consistent rebound within5s after the explicitly final missed FT, and no special penalty. Drift beyond15s or shooter change needs one explicit ordinary award; retain original clocks/players and anchor to earliest FT."
+      }
+    ]
+  },
+  {
+    "game_id": "401708390",
+    "eligible": true,
+    "counts": {
+      "Alabama": 78,
+      "Auburn": 78
+    },
+    "blockers": [],
+    "ordering_status": "count_invariant",
+    "repairs": [
+      {
+        "code": "unique_one_shot_award_count_group",
+        "event_ids": [
+          491,
+          493,
+          492
+        ],
+        "detail": "Unique ordinary one-shot award and made basket, no intervening live clock. Different listed shooter requires <=5s; same-scorer drift bounded60s. Retain original player/clock facts, certify count only."
+      }
+    ]
+  }
+]

@@ -222,6 +222,42 @@ def _near(foul, trip, events):
                    (e['type']=='Commits Foul' or e['kind'] in ['fg','ft','oreb','dreb','to','steal','held','jump_win','own_basket']) for e in events)
 
 
+def _other_complete_ordinary_awards(competing, trip, events):
+    """Positive complete awards keep a retained replacement identity separate."""
+    consumed = {e['id'] for e in trip['events']}
+    used = set()
+    for foul in competing:
+        n = foul.get('award') or (2 if 'oneandone' in foul['text'].lower() else None)
+        player = _drawn(foul, events)
+        if foul['special'] or n not in [1, 2, 3] or player is None:
+            return False
+        groups = defaultdict(list)
+        for e in events:
+            if (e['kind'] == 'ft' and e['id'] not in consumed and e['period'] == foul['period']
+                    and e['team'] != foul['team'] and e['player'] == player
+                    and e.get('attempts') == n and abs(e['time'] - foul['time']) <= 5):
+                groups[e['time']].append(e)
+        complete = [shots for shots in groups.values() if len(shots) == n
+                    and sorted(e.get('attempt') or 0 for e in shots) == list(range(1, n + 1))]
+        if len(complete) != 1 or used.intersection(e['id'] for e in complete[0]):
+            return False
+        used.update(e['id'] for e in complete[0])
+    return True
+
+
+def _ordinary_cluster_near(foul, trip, events):
+    if abs(foul['time'] - trip['time']) <= 2:
+        return True
+    n = foul.get('award') or (2 if 'oneandone' in foul['text'].lower() else None)
+    if (abs(foul['time'] - trip['time']) > 5 or n != trip.get('attempts')
+            or _drawn(foul, events) != trip['player']):
+        return False
+    low, high = sorted((foul['id'], min(e['id'] for e in trip['events'])))
+    return not any(e['period'] == foul['period'] and low < e['id'] < high
+                   and (e['kind'] in ['fg', 'oreb', 'dreb', 'to', 'held', 'jump_win', 'own_basket']
+                        or (e['type'] == 'Commits Foul' and not e['special'])) for e in events)
+
+
 def _matches(foul, trip, events, *, allow_replacement=False):
     if foul['team'] == trip['team'] or foul['period'] != trip['period'] or not _near(foul,trip,events):
         return False
@@ -236,13 +272,20 @@ def _matches(foul, trip, events, *, allow_replacement=False):
     if not foul['special'] or 'foul personal' in foul['text'].lower():
         shooter = _drawn(foul, events)
         if shooter is not None and trip['player'] != shooter:
-            if allow_replacement and not foul['special'] and foul['time']==trip['time']:
-                return True
+            if allow_replacement and not foul['special'] and abs(foul['time']-trip['time'])<=2:
+                low, high = sorted((foul['time'], trip['time']))
+                if not any(e['period']==foul['period'] and low<e['time']<high
+                           and e['kind'] in ['fg','ft','oreb','dreb','to','held','jump_win','own_basket'] for e in events):
+                    return True
             competing = [e for e in events if e['id']!=foul['id'] and e['type']=='Commits Foul'
                          and e['period']==foul['period'] and e['team']==foul['team']
                          and abs(e['time']-foul['time'])<=5
                          and (e['special'] or e.get('award') or 'oneandone' in e['text'].lower())]
-            if not retained(foul) or competing:
+            replacement_proven = (retained(foul) and foul['time'] == trip['time']
+                and len(trip['events']) == trip['attempts']
+                and sorted(e['attempt'] or 0 for e in trip['events']) == list(range(1, trip['attempts'] + 1))
+                and _other_complete_ordinary_awards(competing, trip, events))
+            if not retained(foul) or (competing and not replacement_proven):
                 return False
     return True
 
@@ -510,7 +553,9 @@ def classify_trips(events, trips, issue, repair):
     for f in sorted(active,key=lambda e:(e['period'],e['time'],e['id'])):
         linked=[]
         for i,cluster in enumerate(clusters):
-            if any(g['period']==f['period'] and (abs(g['time']-f['time'])<=10 or
+            if any(g['period']==f['period'] and ((abs(g['time']-f['time'])<=10 and not any(
+                   e['period']==f['period'] and min(g['time'],f['time'])<e['time']<max(g['time'],f['time'])
+                   and e['kind'] in ['fg','oreb','dreb','to','held','jump_win','own_basket'] for e in events)) or
                    any(t['kind']!='and_one' and _near(g,t,events) and _near(f,t,events) for t in trips)) for g in cluster):
                 linked.append(i)
         merged=[f]+[g for i in linked for g in clusters[i]]
@@ -527,7 +572,7 @@ def classify_trips(events, trips, issue, repair):
         personals = [e for e in events if e['type'] == 'Commits Foul' and not e['special'] and e['period'] == p
                      and (e.get('award') or 'oneandone' in e['text'].lower() or
                           ('offensive' not in e['text'].lower() and any(_drawn(e,events)==t['player'] for t in group_trips)))
-                     and any(abs(e['time']-t['time']) <= 2 for t in group_trips)]
+                     and any(_ordinary_cluster_near(e,t,events) for t in group_trips)]
         # And-one FTs have already been consumed by their scoring action.
         personals = [f for f in personals if not any(t['kind']=='and_one' and _matches(f,t,events) for t in trips)]
         # A later ordinary foul may be close in clock time while its exact
@@ -679,27 +724,43 @@ def classify_trips(events, trips, issue, repair):
             # cancellation vs administration is material to statistical TOs.
             administered = sorted(role_key(f) for _,f in assignment if f['special'])
             return (tuple(controls),tuple(canceled),tuple(administered))
-        if len({signature(s) for s in solutions}) != 1:
+        variant_required = len({signature(s) for s in solutions}) != 1
+        chosen_index = None
+        if len(solutions) > 1:
+            from penalty_variants import select_assignment
+            chosen_index = select_assignment(special, solutions, effective_kind)
+        if variant_required and chosen_index is None:
             issue('ambiguous_penalty_assignment', [f['id'] for f in special], detail={'feasible_assignments':len(solutions)})
             continue
-        assignment,pairs = solutions[0]
+        graph_branch = chosen_index is not None
+        chosen_index = 0 if chosen_index is None else chosen_index
+        assignment,pairs = solutions[chosen_index]
         if (len(assignment)==2 and len({t['player'] for t,_ in assignment})==1
             and {t['kind'] for t,_ in assignment}=={'ft_trip'} and {bool(f['special']) for _,f in assignment}=={True,False}
             and not any(t.get('compound_ft_control_multiset') for t,_ in assignment)
             and any(f['special'] and not retained(f) for _,f in assignment)):
             repair('penalty_administration_order',[e for t,_ in assignment for e in t['events']]+[f for _,f in assignment],
                    'NCAA Rule 8-6-3 resumes ordinary personal free throws after ordinary technical administration; source-numbered cycles and foul occurrence position disambiguate same-shooter trips.')
-        if len(solutions)>1:
+        if graph_branch:
+            repair('penalty_assignment_graph_branch', [e for t,_ in assignment for e in t['events']]+special,
+                   'One explicit branch of the complete source penalty-assignment tree. This branch alone cannot qualify counts; the reconstruction wrapper must evaluate every complete assignment and retain all feasible per-period count vectors. No ledger fallback.')
+        elif len(solutions)>1:
             repair('penalty_assignment_control_invariant', [e for t,_ in assignment for e in t['events']],
                    'All complete foul-to-trip matchings yield the same team/time/control/final-result multiset; exact shooter trip chronology is not asserted.')
         for t,f in assignment:
+            if graph_branch:
+                t['penalty_assignment_requires_full_graph']=True
+                t['penalty_assignment_identity_uncertain']=True
+            if not f['special'] and abs(f['time']-t['time'])>2 and _ordinary_cluster_near(f,t,events):
+                repair('ordinary_award_stoppage_clock_drift',t['events']+[f],
+                       'A unique named ordinary foul award matches the complete recorded attempt count within5s. Only stopped-clock administration lies between the foul and the first actual FT in source order; no live shot, rebound, turnover, held ball or other ordinary foul is crossed. Preserve raw clocks and attempt facts.')
             if t.get('compound_ft_control_multiset'):
                 t['penalty_assignment_identity_uncertain']=True
             t['kind'] = effective_kind(t,f,assignment)
             if not f['special'] and _drawn(f,events) not in [None,t['player']]:
                 t['penalty_shooter_identity_uncertain']=True
                 repair('ordinary_penalty_shooter_identity_uncertain',t['events']+[f],
-                       'A unique explicit ordinary award for this team, exact clock and complete recorded attempt count account for this team FT trip within a fully solved special-penalty administration. The foul-drawn player differs from the shooter; preserve both identities without inferring replacement cause. All feasible complete assignments must have the same control signature.')
+                       'A unique explicit ordinary award for this team and complete recorded attempt count identify this FT trip within a fully solved special-penalty administration. At most2s of FT clock drift has no intervening live clock. The foul-drawn player differs from the shooter; preserve both identities without inferring replacement cause. Every supported complete assignment must satisfy the full count proof.')
             if t['kind']=='deadball_ft':
                 repair('ordinary_ft_before_retained_award',t['events']+[f],
                        'Ordinary and retained-ball awards were both assessed before either explicitly final FT; no live interleaving or turnover across administration. Ordinary FTs remain deadball until the retained award completes.')

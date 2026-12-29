@@ -1,0 +1,212 @@
+{
+  "scope": "Read-only source-supported foul-award probes after the completed frozen holdout. No raw events, statistics, clocks or frozen results were changed. Enabling existing observed-foul semantics tests whether an omitted positive control ending invalidates the scalar certificate.",
+  "frozen_engine_sha256": "715c8e64526079a4031378b467a3d8bbd7d7bca31d4c8e3c01a6a19c53b0d57d",
+  "bundle_unchanged": true,
+  "findings": [
+    {
+      "game_id": "401823906",
+      "period": 1,
+      "teams": [
+        "Charleston So.",
+        "High Point"
+      ],
+      "variants": [
+        {
+          "actual_foul_awards_enabled": [],
+          "counts": null,
+          "issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                216,
+                219,
+                220,
+                221
+              ],
+              "detail": {
+                "period": 1,
+                "time": 844.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "foul",
+                    "team": "Charleston So.",
+                    "event_ids": [
+                      216
+                    ]
+                  },
+                  {
+                    "kind": "dreb",
+                    "team": "Charleston So.",
+                    "event_ids": [
+                      219
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "High Point",
+                    "event_ids": [
+                      220,
+                      221
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "actual_foul_awards_enabled": [
+            216
+          ],
+          "counts": [
+            [
+              36,
+              36
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "actual_foul_awards_enabled": [
+            176,
+            216
+          ],
+          "counts": null,
+          "issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "event_ids": [],
+              "detail": {
+                "period": 1,
+                "possible_counts": [
+                  [
+                    36,
+                    36
+                  ],
+                  [
+                    37,
+                    37
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401604757",
+      "period": 2,
+      "teams": [
+        "Ark.-Pine Bluff",
+        "Ark. Baptist"
+      ],
+      "variants": [
+        {
+          "actual_foul_awards_enabled": [],
+          "counts": null,
+          "issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                287,
+                288,
+                289,
+                290,
+                291
+              ],
+              "detail": {
+                "period": 2,
+                "time": 33.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "deadball",
+                    "team": "Ark.-Pine Bluff",
+                    "event_ids": [
+                      287
+                    ]
+                  },
+                  {
+                    "kind": "foul",
+                    "team": "Ark. Baptist",
+                    "event_ids": [
+                      288
+                    ]
+                  },
+                  {
+                    "kind": "dreb",
+                    "team": "Ark. Baptist",
+                    "event_ids": [
+                      289
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "Ark.-Pine Bluff",
+                    "event_ids": [
+                      290,
+                      291
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "actual_foul_awards_enabled": [
+            288
+          ],
+          "counts": null,
+          "issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                332,
+                333
+              ],
+              "detail": {
+                "period": 2,
+                "time": 257.0,
+                "incoming_states": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "dreb",
+                    "team": "Ark.-Pine Bluff",
+                    "event_ids": [
+                      332
+                    ]
+                  },
+                  {
+                    "kind": "to",
+                    "team": "Ark. Baptist",
+                    "event_ids": [
+                      333
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

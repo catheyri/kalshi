@@ -254,7 +254,7 @@ def cached_turnover_reference(tables, cache_dir=None):
     schedule=tables['espn_schedule'][0]
     try:gid=_identity(schedule['game_id'])
     except (KeyError,ValueError,TypeError):return deepcopy(original),[],[]
-    directory=Path(cache_dir) if cache_dir is not None else ROOT/'data/penalty_review/espn_summaries_v3_1'
+    directory=Path(cache_dir) if cache_dir is not None else ROOT/'data/penalty_review/espn_summaries_v3_2'
     path=directory/f'{gid}.json';meta_path=directory/f'{gid}.meta.json'
     if not path.exists() or not meta_path.exists():return deepcopy(original),[],[]
     try:

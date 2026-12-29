@@ -1,0 +1,49 @@
+{
+  "game_id": "401724716",
+  "scope": "Independent read-only source review before frozen v3.2 evaluation. This is an already inspected development game.",
+  "before_counts": [
+    69,
+    68
+  ],
+  "after_counts": [
+    69,
+    69
+  ],
+  "conclusion": "The correction is supported under the existing positive-clock residual-entitlement convention. Exact rebound time remains uncertain.",
+  "source_evidence": {
+    "ncaa_event_ids_in_causal_order": [
+      232,
+      238,
+      233,
+      237,
+      236,
+      235
+    ],
+    "espn_native_sequences": [
+      112522093,
+      112522094,
+      112522150,
+      112522163,
+      112522164,
+      112522165
+    ],
+    "only_inconsistent_clock": {
+      "event_id": 238,
+      "event": "named offensive rebound",
+      "raw_clock": "00:00",
+      "corroborated_interval_remaining_seconds": [
+        2,
+        2
+      ]
+    },
+    "unchanged_positive_clocks": [
+      "foul23300:02",
+      "firstFT23700:02",
+      "lastFT23600:02",
+      "opponentTeamDREB23500:02"
+    ],
+    "corroboration": "Named rebounder is the drawn and FT player; both source FTs explicitly carry second-chance labels. Native sequence is unique and preserves miss\u2192OREB\u2192ordinaryfoul\u2192actualFTs\u2192opponentDREB."
+  },
+  "limits": "No video or precise actual rebound time is asserted. Raw source clocks and all recorded shots/rebounds remain preserved; the interval annotation changes only constraint ordering.",
+  "paired_artifact_sha256": "4ca59315b524a74e33109a2fb6516e40c4c2917428f51b2805a2ecd6c546a708"
+}

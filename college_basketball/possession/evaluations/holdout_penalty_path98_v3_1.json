@@ -1,0 +1,4549 @@
+{
+  "version": "3.1.0",
+  "created_at_utc": "2026-12-29T22:30:18.001502+00:00",
+  "status": "Post-completion read-only development audit; frozen failed result unchanged. Production candidates require a new evaluation version.",
+  "frozen_engine_sha256": "715c8e64526079a4031378b467a3d8bbd7d7bca31d4c8e3c01a6a19c53b0d57d",
+  "frozen_validator_sha256": "d62790abe0e1ef2c9410422a7677e2793572ab5809fa29561219372a903bb899",
+  "completed_cohort": "holdout",
+  "selected_games": 1000,
+  "eligible": 872,
+  "excluded": 128,
+  "additional_needed_to_exceed90": 29,
+  "additional_needed_for98": 108,
+  "scope": "All30 primary FT/penalty exclusions plus two secondary defensive lane-violation prototypes.",
+  "demonstrated_primary_complete_graph_candidates": 11,
+  "demonstrated_secondary_complete_graph_candidates": 2,
+  "candidate_limit": "Targeted read-only development evidence, not fresh validation or a paired full-cohort regression pass. Matching extensions still require narrow production guards. No original source event/statistic/score or evaluation denominator was changed.",
+  "games": [
+    {
+      "game_id": "401594294",
+      "season": 2024,
+      "home": "Fairfield",
+      "away": "Saint Peter's",
+      "blockers": [
+        "ambiguous_penalty_assignment"
+      ],
+      "ordering_status": "count_invariant",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401594294.json",
+      "family": "assignment_variants",
+      "classification": "demonstrated",
+      "finding": "Both paid/offset technical assignments preserve all FT/TO facts and give68/68.",
+      "source_events": [
+        {
+          "event_id": 355,
+          "period": 2,
+          "clock": "05:42",
+          "team": "Saint Peter's",
+          "type": "Three Point Jumper",
+          "text": "Brent Bland, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 356,
+          "period": 2,
+          "clock": "05:38",
+          "team": "Fairfield",
+          "type": "Defensive Rebound",
+          "text": "Jalen Leach, rebound defensive"
+        },
+        {
+          "event_id": 357,
+          "period": 2,
+          "clock": "05:32",
+          "team": "Fairfield",
+          "type": "Layup",
+          "text": "Birima Seck, 2pt layup pointsinthepaint;  made - Jalen Leach, assist"
+        },
+        {
+          "event_id": 358,
+          "period": 2,
+          "clock": "05:10",
+          "team": "Saint Peter's",
+          "type": "Three Point Jumper",
+          "text": "Marcus Randolph, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 359,
+          "period": 2,
+          "clock": "05:07",
+          "team": "Saint Peter's",
+          "type": "Offensive Rebound",
+          "text": "Brent Bland, rebound offensive"
+        },
+        {
+          "event_id": 360,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Fairfield",
+          "type": "Commits Foul",
+          "text": "Birima Seck, foul technical classa;"
+        },
+        {
+          "event_id": 361,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Saint Peter's",
+          "type": "Commits Foul",
+          "text": "Roy Clarke, foul technical classa;"
+        },
+        {
+          "event_id": 362,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Fairfield",
+          "type": "Turnover",
+          "text": "Caleb Fields, turnover offensive"
+        },
+        {
+          "event_id": 363,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Fairfield",
+          "type": "Commits Foul",
+          "text": "Caleb Fields, foul technical classa;2freethrow;"
+        },
+        {
+          "event_id": 364,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Saint Peter's",
+          "type": "Free Throw",
+          "text": "Roy Clarke, freethrow 1of2 2ndchance;  made"
+        },
+        {
+          "event_id": 365,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Fairfield",
+          "type": "Commits Foul",
+          "text": "Peyton Smith, foul personal 2freethrow;"
+        },
+        {
+          "event_id": 366,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Saint Peter's",
+          "type": "Free Throw",
+          "text": "Roy Clarke, freethrow 2of2 2ndchance;  made"
+        },
+        {
+          "event_id": 367,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Saint Peter's",
+          "type": "Draw Foul",
+          "text": "Corey Washington, foulon"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401587268",
+      "season": 2024,
+      "home": "Southeast Mo. St.",
+      "away": "Lindenwood",
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401587268.json",
+      "family": "penalty_cluster_spans_live_play",
+      "classification": "demonstrated",
+      "finding": "AdminT378 precedes actual travel379 andFG380; contactTs382/383 are later. Split source phases:70/70, with unadministered-marker warning preserved.",
+      "source_events": [
+        {
+          "event_id": 373,
+          "period": 2,
+          "clock": "06:58",
+          "team": "Southeast Mo. St.",
+          "type": "Steal",
+          "text": "Aquan Smart, steal"
+        },
+        {
+          "event_id": 374,
+          "period": 2,
+          "clock": "06:52",
+          "team": "Southeast Mo. St.",
+          "type": "Layup",
+          "text": "Aquan Smart, 2pt layup fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "event_id": 375,
+          "period": 2,
+          "clock": "06:49",
+          "team": "Southeast Mo. St.",
+          "type": "Offensive Rebound",
+          "text": "David Idada, rebound offensive"
+        },
+        {
+          "event_id": 376,
+          "period": 2,
+          "clock": "06:47",
+          "team": "Southeast Mo. St.",
+          "type": "Three Point Jumper",
+          "text": "Rob Martin, 3pt jumpshot 2ndchance;fromturnover;  missed"
+        },
+        {
+          "event_id": 377,
+          "period": 2,
+          "clock": "06:44",
+          "team": "Lindenwood",
+          "type": "Defensive Rebound",
+          "text": "Jeremiah Talton, rebound defensive"
+        },
+        {
+          "event_id": 378,
+          "period": 2,
+          "clock": "06:24",
+          "team": "Southeast Mo. St.",
+          "type": "Commits Foul",
+          "text": "Team, foul adminTechnical administrative;"
+        },
+        {
+          "event_id": 379,
+          "period": 2,
+          "clock": "06:20",
+          "team": "Lindenwood",
+          "type": "Turnover",
+          "text": "Darius Beane, turnover travel"
+        },
+        {
+          "event_id": 380,
+          "period": 2,
+          "clock": "06:19",
+          "team": "Southeast Mo. St.",
+          "type": "Two Point Jumper",
+          "text": "Rob Martin, 2pt jumpshot fromturnover;  made"
+        },
+        {
+          "event_id": 381,
+          "period": 2,
+          "clock": "06:18",
+          "team": "Lindenwood",
+          "type": "Turnover",
+          "text": "Darius Beane, turnover offensive"
+        },
+        {
+          "event_id": 382,
+          "period": 2,
+          "clock": "06:18",
+          "team": "Lindenwood",
+          "type": "Commits Foul",
+          "text": "Darius Beane, foul technical contactdeadball;"
+        },
+        {
+          "event_id": 383,
+          "period": 2,
+          "clock": "06:18",
+          "team": "Southeast Mo. St.",
+          "type": "Commits Foul",
+          "text": "Aquan Smart, foul technical contactdeadball;"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401600431",
+      "season": 2024,
+      "home": "Michigan",
+      "away": "Nebraska",
+      "blockers": [
+        "ambiguous_penalty_assignment"
+      ],
+      "ordering_status": "count_invariant",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401600431.json",
+      "family": "assignment_variants",
+      "classification": "demonstrated",
+      "finding": "Both paid/offset technical assignments give70/70.",
+      "source_events": [
+        {
+          "event_id": 271,
+          "period": 2,
+          "clock": "11:32",
+          "team": "Michigan",
+          "type": "Defensive Rebound",
+          "text": "Nimari Burnett, rebound defensive"
+        },
+        {
+          "event_id": 272,
+          "period": 2,
+          "clock": "11:15",
+          "team": "Michigan",
+          "type": "Layup",
+          "text": "Tarris Reed Jr., 2pt layup pointsinthepaint;  made - Nimari Burnett, assist"
+        },
+        {
+          "event_id": 273,
+          "period": 2,
+          "clock": "10:56",
+          "team": "Nebraska",
+          "type": "Three Point Jumper",
+          "text": "Jamarques Lawrence, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 274,
+          "period": 2,
+          "clock": "10:55",
+          "team": "Michigan",
+          "type": "Defensive Rebound",
+          "text": "Tarris Reed Jr., rebound defensive"
+        },
+        {
+          "event_id": 275,
+          "period": 2,
+          "clock": "10:53",
+          "team": "Michigan",
+          "type": "Free Throw",
+          "text": "Youssef Khayat, freethrow 1of2   missed"
+        },
+        {
+          "event_id": 276,
+          "period": 2,
+          "clock": "10:53",
+          "team": "Nebraska",
+          "type": "Commits Foul",
+          "text": "Brice Williams, foul technical classa;2freethrow;"
+        },
+        {
+          "event_id": 277,
+          "period": 2,
+          "clock": "10:53",
+          "team": "Michigan",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 278,
+          "period": 2,
+          "clock": "10:53",
+          "team": "Michigan",
+          "type": "Draw Foul",
+          "text": "Tarris Reed Jr., foulon"
+        },
+        {
+          "event_id": 279,
+          "period": 2,
+          "clock": "10:53",
+          "team": "Nebraska",
+          "type": "Commits Foul",
+          "text": "Josiah Allick, foul personal"
+        },
+        {
+          "event_id": 282,
+          "period": 2,
+          "clock": "10:53",
+          "team": "Michigan",
+          "type": "Free Throw",
+          "text": "Youssef Khayat, freethrow 2of2   made"
+        },
+        {
+          "event_id": 283,
+          "period": 2,
+          "clock": "10:53",
+          "team": "Nebraska",
+          "type": "Commits Foul",
+          "text": "C.J. Wilcher, foul technical classa;"
+        },
+        {
+          "event_id": 284,
+          "period": 2,
+          "clock": "10:53",
+          "team": "Nebraska",
+          "type": "Turnover",
+          "text": "C.J. Wilcher, turnover offensive"
+        },
+        {
+          "event_id": 285,
+          "period": 2,
+          "clock": "10:53",
+          "team": "Michigan",
+          "type": "Commits Foul",
+          "text": "Nimari Burnett, foul technical classa;"
+        },
+        {
+          "event_id": 286,
+          "period": 2,
+          "clock": "10:25",
+          "team": "Michigan",
+          "type": "Draw Foul",
+          "text": "Tray Jackson, foulon"
+        },
+        {
+          "event_id": 287,
+          "period": 2,
+          "clock": "10:25",
+          "team": "Nebraska",
+          "type": "Commits Foul",
+          "text": "C.J. Wilcher, foul personal shooting;2freethrow;"
+        },
+        {
+          "event_id": 288,
+          "period": 2,
+          "clock": "10:25",
+          "team": "Michigan",
+          "type": "Free Throw",
+          "text": "Tray Jackson, freethrow 1of2   made"
+        },
+        {
+          "event_id": 289,
+          "period": 2,
+          "clock": "10:25",
+          "team": "Michigan",
+          "type": "Free Throw",
+          "text": "Tray Jackson, freethrow 2of2   made"
+        },
+        {
+          "event_id": 290,
+          "period": 2,
+          "clock": "10:04",
+          "team": "Michigan",
+          "type": "Commits Foul",
+          "text": "Youssef Khayat, foul personal shooting;2freethrow;"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401587917",
+      "season": 2024,
+      "home": "VMI",
+      "away": "The Citadel",
+      "blockers": [
+        "ambiguous_penalty_assignment",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401587917.json",
+      "family": "assignment_variants",
+      "classification": "demonstrated",
+      "finding": "Only technical386/388 plus ordinary392/393 survives actual rebounds; complete graph72/73.",
+      "source_events": [
+        {
+          "event_id": 380,
+          "period": 2,
+          "clock": "07:46",
+          "team": "VMI",
+          "type": "Draw Foul",
+          "text": "DJ Nussbaum, foulon"
+        },
+        {
+          "event_id": 383,
+          "period": 2,
+          "clock": "07:34",
+          "team": "VMI",
+          "type": "Three Point Jumper",
+          "text": "Brennan Watkins, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 384,
+          "period": 2,
+          "clock": "07:32",
+          "team": "The Citadel",
+          "type": "Defensive Rebound",
+          "text": "Team, rebound defensive team;"
+        },
+        {
+          "event_id": 385,
+          "period": 2,
+          "clock": "07:32",
+          "team": "VMI",
+          "type": "Commits Foul",
+          "text": "Taeshaud Jackson, foul technical classa;2freethrow;"
+        },
+        {
+          "event_id": 386,
+          "period": 2,
+          "clock": "07:32",
+          "team": "The Citadel",
+          "type": "Free Throw",
+          "text": "Elijah Morgan, freethrow 1of2   missed"
+        },
+        {
+          "event_id": 387,
+          "period": 2,
+          "clock": "07:32",
+          "team": "The Citadel",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 388,
+          "period": 2,
+          "clock": "07:32",
+          "team": "The Citadel",
+          "type": "Free Throw",
+          "text": "Elijah Morgan, freethrow 2of2   made"
+        },
+        {
+          "event_id": 389,
+          "period": 2,
+          "clock": "07:32",
+          "team": "VMI",
+          "type": "Commits Foul",
+          "text": "Taeshaud Jackson, foul personal oneandone;"
+        },
+        {
+          "event_id": 390,
+          "period": 2,
+          "clock": "07:32",
+          "team": "The Citadel",
+          "type": "Draw Foul",
+          "text": "Quentin Millora-Brown, foulon"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401582134",
+      "season": 2024,
+      "home": "Morgan St.",
+      "away": "UMBC",
+      "blockers": [
+        "ambiguous_numbered_ft_group",
+        "incomplete_ft_trip",
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "no_consistent_event_order",
+        "steal_without_unique_turnover"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401582134.json",
+      "family": "legacy_no_ordinal_schema",
+      "classification": "unresolved",
+      "finding": "Whole-game older uppercase comma-name format lacks FT ordinals/foul awards; additional steal and control failures. Generic schema support and independent grouping needed.",
+      "source_events": [
+        {
+          "event_id": 22,
+          "period": 1,
+          "clock": "16:58",
+          "team": "Morgan St.",
+          "type": "Two Point Jumper",
+          "text": "EDWARDS,TRENT missed Two Point Jumper"
+        },
+        {
+          "event_id": 23,
+          "period": 1,
+          "clock": "16:58",
+          "team": "UMBC",
+          "type": "Defensive Rebound",
+          "text": "VALENTINE,ACE Defensive Rebound"
+        },
+        {
+          "event_id": 24,
+          "period": 1,
+          "clock": "16:46",
+          "team": "UMBC",
+          "type": "Deadball Rebound",
+          "text": "TEAM Deadball Rebound"
+        },
+        {
+          "event_id": 25,
+          "period": 1,
+          "clock": "16:46",
+          "team": "Morgan St.",
+          "type": "Commits Foul",
+          "text": "OLIVER,CHRISTIAN Commits Foul"
+        },
+        {
+          "event_id": 26,
+          "period": 1,
+          "clock": "16:46",
+          "team": "UMBC",
+          "type": "Free Throw",
+          "text": "SMITH,KHYDARIUS missed Free Throw"
+        },
+        {
+          "event_id": 27,
+          "period": 1,
+          "clock": "16:46",
+          "team": "UMBC",
+          "type": "Free Throw",
+          "text": "SMITH,KHYDARIUS made Free Throw"
+        },
+        {
+          "event_id": 30,
+          "period": 1,
+          "clock": "16:25",
+          "team": "Morgan St.",
+          "type": "Two Point Jumper",
+          "text": "TABBS,WYNSTON made Two Point Jumper"
+        },
+        {
+          "event_id": 31,
+          "period": 1,
+          "clock": "16:13",
+          "team": "UMBC",
+          "type": "Layup",
+          "text": "SMITH,KHYDARIUS made Layup"
+        },
+        {
+          "event_id": 32,
+          "period": 1,
+          "clock": "16:02",
+          "team": "Morgan St.",
+          "type": "Layup",
+          "text": "SIMPKINS,AMAHRIE missed Layup"
+        },
+        {
+          "event_id": 33,
+          "period": 1,
+          "clock": "16:02",
+          "team": "UMBC",
+          "type": "Defensive Rebound",
+          "text": "SMITH,KHYDARIUS Defensive Rebound"
+        },
+        {
+          "event_id": 34,
+          "period": 1,
+          "clock": "15:56",
+          "team": "UMBC",
+          "type": "Three Point Jumper",
+          "text": "BANKS,MARCUS missed Three Point Jumper"
+        },
+        {
+          "event_id": 35,
+          "period": 1,
+          "clock": "15:56",
+          "team": "Morgan St.",
+          "type": "Defensive Rebound",
+          "text": "OLIVER,CHRISTIAN Defensive Rebound"
+        },
+        {
+          "event_id": 37,
+          "period": 1,
+          "clock": "15:47",
+          "team": "UMBC",
+          "type": "Commits Foul",
+          "text": "BANKS,MARCUS Commits Foul"
+        },
+        {
+          "event_id": 38,
+          "period": 1,
+          "clock": "15:47",
+          "team": "Morgan St.",
+          "type": "Free Throw",
+          "text": "TABBS,WYNSTON made Free Throw"
+        },
+        {
+          "event_id": 39,
+          "period": 1,
+          "clock": "15:47",
+          "team": "Morgan St.",
+          "type": "Free Throw",
+          "text": "TABBS,WYNSTON made Free Throw"
+        },
+        {
+          "event_id": 44,
+          "period": 1,
+          "clock": "15:30",
+          "team": "UMBC",
+          "type": "Layup",
+          "text": "BROWN,DION made Layup"
+        },
+        {
+          "event_id": 62,
+          "period": 1,
+          "clock": "13:53",
+          "team": "UMBC",
+          "type": "Offensive Rebound",
+          "text": "REESE,ASHTON Offensive Rebound"
+        },
+        {
+          "event_id": 63,
+          "period": 1,
+          "clock": "13:53",
+          "team": "UMBC",
+          "type": "Three Point Jumper",
+          "text": "REESE,ASHTON missed Three Point Jumper"
+        },
+        {
+          "event_id": 64,
+          "period": 1,
+          "clock": "13:47",
+          "team": "UMBC",
+          "type": "Three Point Jumper",
+          "text": "EMMOU,FRANCK missed Three Point Jumper"
+        },
+        {
+          "event_id": 65,
+          "period": 1,
+          "clock": "13:47",
+          "team": "Morgan St.",
+          "type": "Defensive Rebound",
+          "text": "UDEMADU,ALLEN Defensive Rebound"
+        },
+        {
+          "event_id": 66,
+          "period": 1,
+          "clock": "13:37",
+          "team": "UMBC",
+          "type": "Commits Foul",
+          "text": "JOHNSON,BRYCE Commits Foul"
+        },
+        {
+          "event_id": 67,
+          "period": 1,
+          "clock": "13:37",
+          "team": "Morgan St.",
+          "type": "Free Throw",
+          "text": "TOPPS,DEMAJION made Free Throw"
+        },
+        {
+          "event_id": 68,
+          "period": 1,
+          "clock": "13:37",
+          "team": "Morgan St.",
+          "type": "Free Throw",
+          "text": "TOPPS,DEMAJION missed Free Throw"
+        },
+        {
+          "event_id": 69,
+          "period": 1,
+          "clock": "13:37",
+          "team": "UMBC",
+          "type": "Defensive Rebound",
+          "text": "CHIBAMBE,ALPHA Defensive Rebound"
+        },
+        {
+          "event_id": 72,
+          "period": 1,
+          "clock": "13:31",
+          "team": "UMBC",
+          "type": "Layup",
+          "text": "SHORT,MARION missed Layup"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401594010",
+      "season": 2024,
+      "home": "Northern Colo.",
+      "away": "Northern N.M.",
+      "blockers": [
+        "incomplete_ft_trip",
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401594010.json",
+      "family": "contradictory_ft_labels",
+      "classification": "unresolved",
+      "finding": "1of2made444 plus same-shooter1of1made446 amid two bonus awards/different drawn players; earlier independent control failure310.",
+      "source_events": [
+        {
+          "event_id": 439,
+          "period": 2,
+          "clock": "02:17",
+          "team": "Northern Colo.",
+          "type": "Offensive Rebound",
+          "text": "Juju Ramirez, rebound offensive"
+        },
+        {
+          "event_id": 440,
+          "period": 2,
+          "clock": "02:17",
+          "team": "Northern N.M.",
+          "type": "Commits Foul",
+          "text": "Roberto Mendoza, foul personal oneandone;"
+        },
+        {
+          "event_id": 441,
+          "period": 2,
+          "clock": "02:17",
+          "team": "Northern Colo.",
+          "type": "Draw Foul",
+          "text": "Mekhi Cameron, foulon"
+        },
+        {
+          "event_id": 444,
+          "period": 2,
+          "clock": "02:17",
+          "team": "Northern Colo.",
+          "type": "Free Throw",
+          "text": "Juju Ramirez, freethrow 1of2 2ndchance;  made"
+        },
+        {
+          "event_id": 445,
+          "period": 2,
+          "clock": "02:17",
+          "team": "Northern Colo.",
+          "type": "Draw Foul",
+          "text": "Marcell McCreary, foulon"
+        },
+        {
+          "event_id": 446,
+          "period": 2,
+          "clock": "02:17",
+          "team": "Northern Colo.",
+          "type": "Free Throw",
+          "text": "Juju Ramirez, freethrow 1of1 2ndchance;  made"
+        },
+        {
+          "event_id": 447,
+          "period": 2,
+          "clock": "02:17",
+          "team": "Northern N.M.",
+          "type": "Commits Foul",
+          "text": "Tavaun Smith, foul personal oneandone;"
+        },
+        {
+          "event_id": 448,
+          "period": 2,
+          "clock": "02:17",
+          "team": "Northern Colo.",
+          "type": "Free Throw",
+          "text": "Marcell McCreary, freethrow 1of2   made"
+        },
+        {
+          "event_id": 449,
+          "period": 2,
+          "clock": "02:17",
+          "team": "Northern Colo.",
+          "type": "Free Throw",
+          "text": "Marcell McCreary, freethrow 2of2   made"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401577576",
+      "season": 2024,
+      "home": "Massachusetts",
+      "away": "South Fla.",
+      "blockers": [
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "count_invariant",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401577576.json",
+      "family": "unclassified_coach_charge",
+      "classification": "source_uncertain",
+      "finding": "Two Team coach charges553/555, only two actualFTs556/557; first lacks class/award. Cannot infer indirect charge or delete a duplicate.",
+      "source_events": [
+        {
+          "event_id": 548,
+          "period": 2,
+          "clock": "04:13",
+          "team": "Massachusetts",
+          "type": "Two Point Jumper",
+          "text": "Matt Cross, 2pt jumpshot 2ndchance;  missed"
+        },
+        {
+          "event_id": 549,
+          "period": 2,
+          "clock": "04:10",
+          "team": "Massachusetts",
+          "type": "Offensive Rebound",
+          "text": "Jayden Ndjigue, rebound offensive"
+        },
+        {
+          "event_id": 550,
+          "period": 2,
+          "clock": "04:07",
+          "team": "Massachusetts",
+          "type": "Three Point Jumper",
+          "text": "Jaylen Curry, 3pt jumpshot 2ndchance;  made - Jayden Ndjigue, assist"
+        },
+        {
+          "event_id": 551,
+          "period": 2,
+          "clock": "03:44",
+          "team": "South Fla.",
+          "type": "Layup",
+          "text": "Corey Walker Jr., 2pt layup pointsinthepaint;  made - Selton Miguel, assist"
+        },
+        {
+          "event_id": 552,
+          "period": 2,
+          "clock": "03:06",
+          "team": "Massachusetts",
+          "type": "Two Point Jumper",
+          "text": "Jayden Ndjigue, 2pt floatingjumpshot   made - Josh Cohen, assist"
+        },
+        {
+          "event_id": 553,
+          "period": 2,
+          "clock": "03:01",
+          "team": "South Fla.",
+          "type": "Commits Foul",
+          "text": "Team, foul coachTechnical"
+        },
+        {
+          "event_id": 554,
+          "period": 2,
+          "clock": "03:01",
+          "team": "South Fla.",
+          "type": "Turnover",
+          "text": "Team, turnover offensive team;"
+        },
+        {
+          "event_id": 555,
+          "period": 2,
+          "clock": "03:01",
+          "team": "South Fla.",
+          "type": "Commits Foul",
+          "text": "Team, foul coachTechnical classa;2freethrow;"
+        },
+        {
+          "event_id": 556,
+          "period": 2,
+          "clock": "03:01",
+          "team": "Massachusetts",
+          "type": "Free Throw",
+          "text": "Matt Cross, freethrow 1of2 fromturnover;  made"
+        },
+        {
+          "event_id": 557,
+          "period": 2,
+          "clock": "03:01",
+          "team": "Massachusetts",
+          "type": "Free Throw",
+          "text": "Matt Cross, freethrow 2of2 fromturnover;  made"
+        },
+        {
+          "event_id": 558,
+          "period": 2,
+          "clock": "02:37",
+          "team": "South Fla.",
+          "type": "Three Point Jumper",
+          "text": "Selton Miguel, 3pt jumpshot   made - Jayden Reid, assist"
+        },
+        {
+          "event_id": 559,
+          "period": 2,
+          "clock": "02:28",
+          "team": "South Fla.",
+          "type": "Draw Foul",
+          "text": "Corey Walker Jr., foulon"
+        },
+        {
+          "event_id": 560,
+          "period": 2,
+          "clock": "02:28",
+          "team": "Massachusetts",
+          "type": "Turnover",
+          "text": "Matt Cross, turnover offensive"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401573460",
+      "season": 2024,
+      "home": "Montana St.",
+      "away": "Sacramento St.",
+      "blockers": [
+        "ambiguous_penalty_assignment",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401573460.json",
+      "family": "assignment_variants",
+      "classification": "partial",
+      "finding": "Penalty phase resolves in one complete assignment, but laterOREB463 still fails; no whole-game recovery.",
+      "source_events": [
+        {
+          "event_id": 254,
+          "period": 1,
+          "clock": "01:24",
+          "team": "Montana St.",
+          "type": "Defensive Rebound",
+          "text": "Jaden Geron, rebound defensive"
+        },
+        {
+          "event_id": 255,
+          "period": 1,
+          "clock": "01:13",
+          "team": "Montana St.",
+          "type": "Two Point Jumper",
+          "text": "Eddie Turner III, 2pt turnaroundjumpshot pointsinthepaint;  made"
+        },
+        {
+          "event_id": 256,
+          "period": 1,
+          "clock": "00:58",
+          "team": "Montana St.",
+          "type": "Commits Foul",
+          "text": "Brian Goracke, foul personal shooting;2freethrow;"
+        },
+        {
+          "event_id": 257,
+          "period": 1,
+          "clock": "00:58",
+          "team": "Sacramento St.",
+          "type": "Free Throw",
+          "text": "Zee Hamoda, freethrow 1of2   missed"
+        },
+        {
+          "event_id": 258,
+          "period": 1,
+          "clock": "00:58",
+          "team": "Sacramento St.",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 259,
+          "period": 1,
+          "clock": "00:58",
+          "team": "Montana St.",
+          "type": "Commits Foul",
+          "text": "Brian Goracke, foul technical classa;2freethrow;"
+        },
+        {
+          "event_id": 260,
+          "period": 1,
+          "clock": "00:58",
+          "team": "Sacramento St.",
+          "type": "Draw Foul",
+          "text": "Akol Mawein, foulon"
+        },
+        {
+          "event_id": 261,
+          "period": 1,
+          "clock": "00:58",
+          "team": "Sacramento St.",
+          "type": "Free Throw",
+          "text": "Zee Hamoda, freethrow 2of2   made"
+        },
+        {
+          "event_id": 264,
+          "period": 1,
+          "clock": "00:58",
+          "team": "Sacramento St.",
+          "type": "Free Throw",
+          "text": "Akol Mawein, freethrow 1of2   made"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401579013",
+      "season": 2024,
+      "home": "East Texas A&M",
+      "away": "McNeese",
+      "blockers": [
+        "unadministered_ordinary_technical_marker",
+        "unadministered_technical_turnover_control_unproven"
+      ],
+      "ordering_status": "count_invariant",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401579013.json",
+      "family": "unpaid_technical_to",
+      "classification": "source_uncertain",
+      "finding": "Opposing T/TO pairs339/340 and341/342 are15s apart; second lacks independent prior-owner proof. No blanket cancellation or invented transfer.",
+      "source_events": [
+        {
+          "event_id": 336,
+          "period": 2,
+          "clock": "12:08",
+          "team": "McNeese",
+          "type": "Free Throw",
+          "text": "Shahada Wells, freethrow 2of2   made"
+        },
+        {
+          "event_id": 337,
+          "period": 2,
+          "clock": "11:50",
+          "team": "East Texas A&M",
+          "type": "Layup",
+          "text": "Kalen Williams, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "event_id": 338,
+          "period": 2,
+          "clock": "11:45",
+          "team": "McNeese",
+          "type": "Defensive Rebound",
+          "text": "Antavion Collum, rebound defensive"
+        },
+        {
+          "event_id": 339,
+          "period": 2,
+          "clock": "11:44",
+          "team": "McNeese",
+          "type": "Commits Foul",
+          "text": "Javohn Garcia, foul technical classa;"
+        },
+        {
+          "event_id": 340,
+          "period": 2,
+          "clock": "11:44",
+          "team": "McNeese",
+          "type": "Turnover",
+          "text": "Javohn Garcia, turnover offensive"
+        },
+        {
+          "event_id": 341,
+          "period": 2,
+          "clock": "11:29",
+          "team": "East Texas A&M",
+          "type": "Turnover",
+          "text": "Kalen Williams, turnover offensive"
+        },
+        {
+          "event_id": 342,
+          "period": 2,
+          "clock": "11:29",
+          "team": "East Texas A&M",
+          "type": "Commits Foul",
+          "text": "Kalen Williams, foul technical classa;"
+        },
+        {
+          "event_id": 343,
+          "period": 2,
+          "clock": "11:24",
+          "team": "McNeese",
+          "type": "Layup",
+          "text": "DJ Richards, 2pt layup fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "event_id": 344,
+          "period": 2,
+          "clock": "11:20",
+          "team": "East Texas A&M",
+          "type": "Defensive Rebound",
+          "text": "Zondrick Garrett, rebound defensive"
+        },
+        {
+          "event_id": 345,
+          "period": 2,
+          "clock": "11:08",
+          "team": "East Texas A&M",
+          "type": "Three Point Jumper",
+          "text": "Tommie Lewis, 3pt jumpshot   made - James \"Pop\" Weathers, assist"
+        },
+        {
+          "event_id": 346,
+          "period": 2,
+          "clock": "10:53",
+          "team": "McNeese",
+          "type": "Three Point Jumper",
+          "text": "Shahada Wells, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 347,
+          "period": 2,
+          "clock": "10:52",
+          "team": "McNeese",
+          "type": "Offensive Rebound",
+          "text": "Christian Shumate, rebound offensive"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401597419",
+      "season": 2024,
+      "home": "Utah Valley",
+      "away": "Southern Miss.",
+      "blockers": [
+        "ambiguous_numbered_ft_group",
+        "incomplete_ft_trip",
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "no_consistent_event_order",
+        "steal_without_unique_turnover"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401597419.json",
+      "family": "legacy_no_ordinal_schema",
+      "classification": "unresolved",
+      "finding": "Whole-game old text lacks FT ordinals/award detail; additional steals/control failures. No invented ordinal labels.",
+      "source_events": [
+        {
+          "event_id": 48,
+          "period": 1,
+          "clock": "14:16",
+          "team": "Utah Valley",
+          "type": "Defensive Rebound",
+          "text": "DOUGHTY,K'MANI Defensive Rebound"
+        },
+        {
+          "event_id": 49,
+          "period": 1,
+          "clock": "14:12",
+          "team": "Utah Valley",
+          "type": "Turnover",
+          "text": "DOUGHTY,K'MANI Turnover"
+        },
+        {
+          "event_id": 50,
+          "period": 1,
+          "clock": "14:03",
+          "team": "Southern Miss.",
+          "type": "Offensive Rebound",
+          "text": "MONTGOMERY,COBIE Offensive Rebound"
+        },
+        {
+          "event_id": 51,
+          "period": 1,
+          "clock": "14:03",
+          "team": "Southern Miss.",
+          "type": "Two Point Jumper",
+          "text": "ARNOLD,MO missed Two Point Jumper"
+        },
+        {
+          "event_id": 52,
+          "period": 1,
+          "clock": "14:01",
+          "team": "Utah Valley",
+          "type": "Commits Foul",
+          "text": "TOOLSON,TANNER Commits Foul"
+        },
+        {
+          "event_id": 53,
+          "period": 1,
+          "clock": "14:01",
+          "team": "Southern Miss.",
+          "type": "Free Throw",
+          "text": "MONTGOMERY,COBIE made Free Throw"
+        },
+        {
+          "event_id": 54,
+          "period": 1,
+          "clock": "14:01",
+          "team": "Southern Miss.",
+          "type": "Free Throw",
+          "text": "MONTGOMERY,COBIE made Free Throw"
+        },
+        {
+          "event_id": 59,
+          "period": 1,
+          "clock": "13:44",
+          "team": "Utah Valley",
+          "type": "Three Point Jumper",
+          "text": "TOOLSON,TANNER missed Three Point Jumper"
+        },
+        {
+          "event_id": 96,
+          "period": 1,
+          "clock": "11:00",
+          "team": "Utah Valley",
+          "type": "Commits Foul",
+          "text": "DOUGHTY,K'MANI Commits Foul"
+        },
+        {
+          "event_id": 97,
+          "period": 1,
+          "clock": "11:00",
+          "team": "Southern Miss.",
+          "type": "Free Throw",
+          "text": "CROWLEY,AUSTIN made Free Throw"
+        },
+        {
+          "event_id": 98,
+          "period": 1,
+          "clock": "11:00",
+          "team": "Utah Valley",
+          "type": "Turnover",
+          "text": "DOUGHTY,K'MANI Turnover"
+        },
+        {
+          "event_id": 99,
+          "period": 1,
+          "clock": "11:00",
+          "team": "Southern Miss.",
+          "type": "Free Throw",
+          "text": "CROWLEY,AUSTIN made Free Throw"
+        },
+        {
+          "event_id": 100,
+          "period": 1,
+          "clock": "10:46",
+          "team": "Utah Valley",
+          "type": "Turnover",
+          "text": "DOUGHTY,K'MANI Turnover"
+        },
+        {
+          "event_id": 103,
+          "period": 1,
+          "clock": "10:28",
+          "team": "Southern Miss.",
+          "type": "Turnover",
+          "text": "IWUAKOR,VICTOR Turnover"
+        },
+        {
+          "event_id": 104,
+          "period": 1,
+          "clock": "10:27",
+          "team": "Utah Valley",
+          "type": "Steal",
+          "text": "TOOLSON,TANNER Steal"
+        },
+        {
+          "event_id": 115,
+          "period": 1,
+          "clock": "09:33",
+          "team": "Southern Miss.",
+          "type": "Two Point Jumper",
+          "text": "IVORY,DONOVAN missed Two Point Jumper"
+        },
+        {
+          "event_id": 116,
+          "period": 1,
+          "clock": "09:33",
+          "team": "Utah Valley",
+          "type": "Defensive Rebound",
+          "text": "DORIUS,TREVIN Defensive Rebound"
+        },
+        {
+          "event_id": 117,
+          "period": 1,
+          "clock": "09:17",
+          "team": "Southern Miss.",
+          "type": "Commits Foul",
+          "text": "IWUAKOR,VICTOR Commits Foul"
+        },
+        {
+          "event_id": 118,
+          "period": 1,
+          "clock": "09:17",
+          "team": "Utah Valley",
+          "type": "Free Throw",
+          "text": "TOOLSON,TANNER made Free Throw"
+        },
+        {
+          "event_id": 119,
+          "period": 1,
+          "clock": "09:17",
+          "team": "Utah Valley",
+          "type": "Free Throw",
+          "text": "TOOLSON,TANNER made Free Throw"
+        },
+        {
+          "event_id": 122,
+          "period": 1,
+          "clock": "09:00",
+          "team": "Southern Miss.",
+          "type": "Two Point Jumper",
+          "text": "IWUAKOR,VICTOR missed Two Point Jumper"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401600106",
+      "season": 2024,
+      "home": "Southern U.",
+      "away": "Alabama A&M",
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401600106.json",
+      "family": "ordinary_award_clock_drift",
+      "classification": "demonstrated",
+      "finding": "Unique BrandonDavis ordinary award458/459 at4:48 precedes complete technical/ordinary cycles4:45;2s collector cutoff is too narrow for evidenced uninterrupted3s stoppage.72/71.",
+      "source_events": [
+        {
+          "event_id": 456,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Alabama A&M",
+          "type": "Turnover",
+          "text": "Chad  Moodie, turnover offensive"
+        },
+        {
+          "event_id": 457,
+          "period": 2,
+          "clock": "05:05",
+          "team": "Southern U.",
+          "type": "Draw Foul",
+          "text": "Delang Muon, foulon"
+        },
+        {
+          "event_id": 458,
+          "period": 2,
+          "clock": "04:48",
+          "team": "Alabama A&M",
+          "type": "Commits Foul",
+          "text": "Cameron Tucker, foul personal shooting;2freethrow;"
+        },
+        {
+          "event_id": 459,
+          "period": 2,
+          "clock": "04:48",
+          "team": "Southern U.",
+          "type": "Draw Foul",
+          "text": "Brandon Davis, foulon"
+        },
+        {
+          "event_id": 460,
+          "period": 2,
+          "clock": "04:45",
+          "team": "Southern U.",
+          "type": "Free Throw",
+          "text": "Brandon Davis, freethrow 1of2 fromturnover;  missed"
+        },
+        {
+          "event_id": 461,
+          "period": 2,
+          "clock": "04:45",
+          "team": "Alabama A&M",
+          "type": "Commits Foul",
+          "text": "Team, foul coachTechnical classa;2freethrow;"
+        },
+        {
+          "event_id": 462,
+          "period": 2,
+          "clock": "04:45",
+          "team": "Southern U.",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 463,
+          "period": 2,
+          "clock": "04:45",
+          "team": "Southern U.",
+          "type": "Free Throw",
+          "text": "Brandon Davis, freethrow 2of2 fromturnover;  made"
+        },
+        {
+          "event_id": 464,
+          "period": 2,
+          "clock": "04:45",
+          "team": "Southern U.",
+          "type": "Free Throw",
+          "text": "Brandon Davis, freethrow 1of2 fromturnover;  made"
+        },
+        {
+          "event_id": 465,
+          "period": 2,
+          "clock": "04:45",
+          "team": "Southern U.",
+          "type": "Free Throw",
+          "text": "Brandon Davis, freethrow 2of2 fromturnover;  made"
+        },
+        {
+          "event_id": 466,
+          "period": 2,
+          "clock": "04:36",
+          "team": "Alabama A&M",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401602349",
+      "season": 2024,
+      "home": "Alcorn",
+      "away": "Texas Southern",
+      "blockers": [
+        "incomplete_ft_trip",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401602349.json",
+      "family": "ft_fragments_across_live_play",
+      "classification": "source_uncertain",
+      "finding": "FT86/98 at10:30/9:57 straddle opponent shot/rebound and another shot. ESPN repeats clocks without ordinals.",
+      "source_events": [
+        {
+          "event_id": 81,
+          "period": 1,
+          "clock": "10:41",
+          "team": "Alcorn",
+          "type": "Draw Foul",
+          "text": "Jeremiah Kendall, foulon"
+        },
+        {
+          "event_id": 82,
+          "period": 1,
+          "clock": "10:33",
+          "team": "Alcorn",
+          "type": "Commits Foul",
+          "text": "Alex Tsynkevich, foul personal"
+        },
+        {
+          "event_id": 83,
+          "period": 1,
+          "clock": "10:33",
+          "team": "Texas Southern",
+          "type": "Draw Foul",
+          "text": "PJ Henry, foulon"
+        },
+        {
+          "event_id": 86,
+          "period": 1,
+          "clock": "10:30",
+          "team": "Alcorn",
+          "type": "Free Throw",
+          "text": "Jeremiah Kendall, freethrow 1of2 2ndchance;  made"
+        },
+        {
+          "event_id": 91,
+          "period": 1,
+          "clock": "10:26",
+          "team": "Texas Southern",
+          "type": "Three Point Jumper",
+          "text": "Jonathan Cisse, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 93,
+          "period": 1,
+          "clock": "10:23",
+          "team": "Alcorn",
+          "type": "Draw Foul",
+          "text": "Jeremiah Gambrell, foulon"
+        },
+        {
+          "event_id": 94,
+          "period": 1,
+          "clock": "10:23",
+          "team": "Alcorn",
+          "type": "Defensive Rebound",
+          "text": "Djahi Binet, rebound defensive"
+        },
+        {
+          "event_id": 95,
+          "period": 1,
+          "clock": "10:07",
+          "team": "Alcorn",
+          "type": "Layup",
+          "text": "Dekedran Thorn, 2pt layup pointsinthepaint;blocked;  missed"
+        },
+        {
+          "event_id": 96,
+          "period": 1,
+          "clock": "10:07",
+          "team": "Texas Southern",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound defensivedeadball"
+        },
+        {
+          "event_id": 97,
+          "period": 1,
+          "clock": "10:07",
+          "team": "Texas Southern",
+          "type": "Blocked Shot",
+          "text": "Jahmar Young Jr., block"
+        },
+        {
+          "event_id": 98,
+          "period": 1,
+          "clock": "09:57",
+          "team": "Alcorn",
+          "type": "Free Throw",
+          "text": "Jeremiah Kendall, freethrow 2of2 2ndchance;  made"
+        },
+        {
+          "event_id": 101,
+          "period": 1,
+          "clock": "09:51",
+          "team": "Texas Southern",
+          "type": "Three Point Jumper",
+          "text": "Jonathan Cisse, 3pt pullupjumpshot   missed"
+        },
+        {
+          "event_id": 102,
+          "period": 1,
+          "clock": "09:47",
+          "team": "Texas Southern",
+          "type": "Offensive Rebound",
+          "text": "Jahmar Young Jr., rebound offensive"
+        },
+        {
+          "event_id": 103,
+          "period": 1,
+          "clock": "09:45",
+          "team": "Texas Southern",
+          "type": "Turnover",
+          "text": "Jahmar Young Jr., turnover badpass"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401706496",
+      "season": 2025,
+      "home": "Mercer",
+      "away": "Western Caro.",
+      "blockers": [
+        "ambiguous_numbered_ft_group",
+        "incomplete_ft_trip",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401706496.json",
+      "family": "fragment_competes_with_complete_cycle",
+      "classification": "hypothesis",
+      "finding": "FirstFT4620:50 can pair withterminal4690:49 alongside completecycle473/474 and opposingFT/rebounds. Needs exhaustive partitions/phase orders.",
+      "source_events": [
+        {
+          "event_id": 457,
+          "period": 2,
+          "clock": "00:54",
+          "team": "Mercer",
+          "type": "Commits Foul",
+          "text": "Brady Shoulders, foul personal oneandone;"
+        },
+        {
+          "event_id": 458,
+          "period": 2,
+          "clock": "00:52",
+          "team": "Mercer",
+          "type": "Draw Foul",
+          "text": "Ahmad Robinson, foulon"
+        },
+        {
+          "event_id": 459,
+          "period": 2,
+          "clock": "00:52",
+          "team": "Western Caro.",
+          "type": "Commits Foul",
+          "text": "Ice Emery, foul personal 2freethrow;"
+        },
+        {
+          "event_id": 462,
+          "period": 2,
+          "clock": "00:50",
+          "team": "Mercer",
+          "type": "Free Throw",
+          "text": "Ahmad Robinson, freethrow 1of2 fastbreak;  made"
+        },
+        {
+          "event_id": 465,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Western Caro.",
+          "type": "Free Throw",
+          "text": "Brandon Morgan, freethrow 1of1 fastbreak;  missed"
+        },
+        {
+          "event_id": 466,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Western Caro.",
+          "type": "Draw Foul",
+          "text": "Brandon Morgan, foulon"
+        },
+        {
+          "event_id": 467,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Mercer",
+          "type": "Commits Foul",
+          "text": "Brady Shoulders, foul personal oneandone;"
+        },
+        {
+          "event_id": 468,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Mercer",
+          "type": "Defensive Rebound",
+          "text": "Ahmad Robinson, rebound defensive"
+        },
+        {
+          "event_id": 469,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Mercer",
+          "type": "Free Throw",
+          "text": "Ahmad Robinson, freethrow 2of2 fastbreak;  missed"
+        },
+        {
+          "event_id": 470,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Western Caro.",
+          "type": "Defensive Rebound",
+          "text": "Brandon Morgan, rebound defensive"
+        },
+        {
+          "event_id": 471,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Western Caro.",
+          "type": "Commits Foul",
+          "text": "Brandon Morgan, foul personal 2freethrow;"
+        },
+        {
+          "event_id": 472,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Mercer",
+          "type": "Draw Foul",
+          "text": "Ahmad Robinson, foulon"
+        },
+        {
+          "event_id": 473,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Mercer",
+          "type": "Free Throw",
+          "text": "Ahmad Robinson, freethrow 1of2 fastbreak;  made"
+        },
+        {
+          "event_id": 474,
+          "period": 2,
+          "clock": "00:49",
+          "team": "Mercer",
+          "type": "Free Throw",
+          "text": "Ahmad Robinson, freethrow 2of2 fastbreak;  made"
+        },
+        {
+          "event_id": 475,
+          "period": 2,
+          "clock": "00:41",
+          "team": "Western Caro.",
+          "type": "Free Throw",
+          "text": "Cord Stansberry, freethrow 1of1 fastbreak;  missed"
+        },
+        {
+          "event_id": 476,
+          "period": 2,
+          "clock": "00:41",
+          "team": "Western Caro.",
+          "type": "Draw Foul",
+          "text": "Cord Stansberry, foulon"
+        },
+        {
+          "event_id": 477,
+          "period": 2,
+          "clock": "00:41",
+          "team": "Mercer",
+          "type": "Commits Foul",
+          "text": "Tyler Johnson, foul personal oneandone;"
+        },
+        {
+          "event_id": 478,
+          "period": 2,
+          "clock": "00:41",
+          "team": "Mercer",
+          "type": "Defensive Rebound",
+          "text": "Ahmad Robinson, rebound defensive"
+        },
+        {
+          "event_id": 479,
+          "period": 2,
+          "clock": "00:00",
+          "team": "Mercer",
+          "type": "Turnover",
+          "text": "Team, turnover shotclock team;"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401722137",
+      "season": 2025,
+      "home": "Southern U.",
+      "away": "Champion Chris.",
+      "blockers": [
+        "incomplete_ft_trip",
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401722137.json",
+      "family": "reversed_ft_fragments_across_live_play",
+      "classification": "source_uncertain",
+      "finding": "Nunley2of2 event3936:12 precedes1of2 event4255:12 across many live actions; ESPN repeats both clocks.",
+      "source_events": [
+        {
+          "event_id": 388,
+          "period": 2,
+          "clock": "06:13",
+          "team": "Southern U.",
+          "type": "Free Throw",
+          "text": "AJ Barnes, freethrow 1of3 2ndchance;  made"
+        },
+        {
+          "event_id": 389,
+          "period": 2,
+          "clock": "06:13",
+          "team": "Southern U.",
+          "type": "Free Throw",
+          "text": "AJ Barnes, freethrow 2of3 2ndchance;  made"
+        },
+        {
+          "event_id": 390,
+          "period": 2,
+          "clock": "06:13",
+          "team": "Southern U.",
+          "type": "Free Throw",
+          "text": "AJ Barnes, freethrow 3of3 2ndchance;  made"
+        },
+        {
+          "event_id": 391,
+          "period": 2,
+          "clock": "06:12",
+          "team": "Champion Chris.",
+          "type": "Draw Foul",
+          "text": "EJ Anderson, foulon"
+        },
+        {
+          "event_id": 392,
+          "period": 2,
+          "clock": "06:12",
+          "team": "Southern U.",
+          "type": "Commits Foul",
+          "text": "Cam Amboree, foul personal"
+        },
+        {
+          "event_id": 393,
+          "period": 2,
+          "clock": "06:12",
+          "team": "Southern U.",
+          "type": "Free Throw",
+          "text": "Andre Nunley, freethrow 2of2   made"
+        },
+        {
+          "event_id": 396,
+          "period": 2,
+          "clock": "06:01",
+          "team": "Champion Chris.",
+          "type": "Layup",
+          "text": "Johnny Carswell, 2pt layup fromturnover;pointsinthepaint;  made"
+        },
+        {
+          "event_id": 397,
+          "period": 2,
+          "clock": "06:00",
+          "team": "Champion Chris.",
+          "type": "Two Point Jumper",
+          "text": "Joshua Walpole, 2pt jumpshot   missed"
+        },
+        {
+          "event_id": 420,
+          "period": 2,
+          "clock": "05:16",
+          "team": "Southern U.",
+          "type": "Commits Foul",
+          "text": "AJ Barnes, foul personal shooting;2freethrow;"
+        },
+        {
+          "event_id": 421,
+          "period": 2,
+          "clock": "05:14",
+          "team": "Southern U.",
+          "type": "Defensive Rebound",
+          "text": "AJ Barnes, rebound defensive"
+        },
+        {
+          "event_id": 422,
+          "period": 2,
+          "clock": "05:13",
+          "team": "Southern U.",
+          "type": "Layup",
+          "text": "PJ Dobuol, 2pt layup pointsinthepaint;  made"
+        },
+        {
+          "event_id": 423,
+          "period": 2,
+          "clock": "05:12",
+          "team": "Southern U.",
+          "type": "Draw Foul",
+          "text": "Andre Nunley, foulon"
+        },
+        {
+          "event_id": 424,
+          "period": 2,
+          "clock": "05:12",
+          "team": "Champion Chris.",
+          "type": "Commits Foul",
+          "text": "Malik Laurent, foul personal oneandone;"
+        },
+        {
+          "event_id": 425,
+          "period": 2,
+          "clock": "05:12",
+          "team": "Southern U.",
+          "type": "Free Throw",
+          "text": "Andre Nunley, freethrow 1of2   made"
+        },
+        {
+          "event_id": 426,
+          "period": 2,
+          "clock": "04:56",
+          "team": "Champion Chris.",
+          "type": "Three Point Jumper",
+          "text": "Cade Wilson, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 427,
+          "period": 2,
+          "clock": "04:51",
+          "team": "Southern U.",
+          "type": "Defensive Rebound",
+          "text": "Jayce Depron, rebound defensive"
+        },
+        {
+          "event_id": 430,
+          "period": 2,
+          "clock": "04:39",
+          "team": "Southern U.",
+          "type": "Layup",
+          "text": "AJ Barnes, 2pt layup pointsinthepaint;  made - Cam Amboree, assist"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401721723",
+      "season": 2025,
+      "home": "Columbia",
+      "away": "Yale",
+      "blockers": [
+        "incomplete_ft_trip",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401721723.json",
+      "family": "incomplete_ft_with_team_to",
+      "classification": "hypothesis",
+      "finding": "Two-shotfoul444, made1of2FT446, same-clockTeamTOother447. Possible terminal award violation but not explicit lane metadata; retain uncertainty and enumerate rather than assert cause.",
+      "source_events": [
+        {
+          "event_id": 442,
+          "period": 2,
+          "clock": "04:50",
+          "team": "Columbia",
+          "type": "Layup",
+          "text": "Avery Brown, 2pt drivinglayup pointsinthepaint;  made"
+        },
+        {
+          "event_id": 443,
+          "period": 2,
+          "clock": "04:24",
+          "team": "Yale",
+          "type": "Three Point Jumper",
+          "text": "John Poulakidas, 3pt jumpshot   made - Bez Mbeng, assist"
+        },
+        {
+          "event_id": 444,
+          "period": 2,
+          "clock": "04:09",
+          "team": "Yale",
+          "type": "Commits Foul",
+          "text": "John Poulakidas, foul personal shooting;2freethrow;"
+        },
+        {
+          "event_id": 445,
+          "period": 2,
+          "clock": "04:09",
+          "team": "Columbia",
+          "type": "Draw Foul",
+          "text": "Avery Brown, foulon"
+        },
+        {
+          "event_id": 446,
+          "period": 2,
+          "clock": "04:09",
+          "team": "Columbia",
+          "type": "Free Throw",
+          "text": "Avery Brown, freethrow 1of2   made"
+        },
+        {
+          "event_id": 447,
+          "period": 2,
+          "clock": "04:09",
+          "team": "Columbia",
+          "type": "Turnover",
+          "text": "Team, turnover other team;"
+        },
+        {
+          "event_id": 448,
+          "period": 2,
+          "clock": "03:53",
+          "team": "Yale",
+          "type": "Two Point Jumper",
+          "text": "Nick Townsend, 2pt floatingjumpshot fromturnover;pointsinthepaint;  made"
+        },
+        {
+          "event_id": 449,
+          "period": 2,
+          "clock": "03:36",
+          "team": "Columbia",
+          "type": "Two Point Jumper",
+          "text": "Avery Brown, 2pt jumpshot pointsinthepaint;  missed"
+        },
+        {
+          "event_id": 450,
+          "period": 2,
+          "clock": "03:32",
+          "team": "Yale",
+          "type": "Defensive Rebound",
+          "text": "Casey Simmons, rebound defensive"
+        },
+        {
+          "event_id": 451,
+          "period": 2,
+          "clock": "03:09",
+          "team": "Yale",
+          "type": "Two Point Jumper",
+          "text": "John Poulakidas, 2pt jumpshot pointsinthepaint;  missed"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401706565",
+      "season": 2025,
+      "home": "St. Thomas (MN)",
+      "away": "North Dakota",
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401706565.json",
+      "family": "flagrant_one_shot_conflict",
+      "classification": "source_uncertain",
+      "finding": "Flagrant1marker377 saysoneandone butactualFT380is1of1made; separate ordinary2FTaward381/389/390. Wrongclass/absent-nullifiedFT unresolved.",
+      "source_events": [
+        {
+          "event_id": 372,
+          "period": 2,
+          "clock": "08:23",
+          "team": "St. Thomas (MN)",
+          "type": "Layup",
+          "text": "Kendall Blue, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "event_id": 373,
+          "period": 2,
+          "clock": "08:18",
+          "team": "St. Thomas (MN)",
+          "type": "Offensive Rebound",
+          "text": "Ben Oosterbaan, rebound offensive"
+        },
+        {
+          "event_id": 374,
+          "period": 2,
+          "clock": "08:18",
+          "team": "St. Thomas (MN)",
+          "type": "Layup",
+          "text": "Ben Oosterbaan, 2pt tipinlayup 2ndchance;pointsinthepaint;  made"
+        },
+        {
+          "event_id": 375,
+          "period": 2,
+          "clock": "08:02",
+          "team": "North Dakota",
+          "type": "Three Point Jumper",
+          "text": "Mambourou Mara, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 376,
+          "period": 2,
+          "clock": "07:59",
+          "team": "St. Thomas (MN)",
+          "type": "Defensive Rebound",
+          "text": "Kendall Blue, rebound defensive"
+        },
+        {
+          "event_id": 377,
+          "period": 2,
+          "clock": "07:50",
+          "team": "St. Thomas (MN)",
+          "type": "Commits Foul",
+          "text": "Rich Byhre, foul personal flagrant1;oneandone;"
+        },
+        {
+          "event_id": 378,
+          "period": 2,
+          "clock": "07:50",
+          "team": "North Dakota",
+          "type": "Draw Foul",
+          "text": "Mambourou Mara, foulon"
+        },
+        {
+          "event_id": 379,
+          "period": 2,
+          "clock": "07:50",
+          "team": "St. Thomas (MN)",
+          "type": "Turnover",
+          "text": "Rich Byhre, turnover offensive"
+        },
+        {
+          "event_id": 380,
+          "period": 2,
+          "clock": "07:50",
+          "team": "North Dakota",
+          "type": "Free Throw",
+          "text": "Mambourou Mara, freethrow 1of1 fromturnover;  made"
+        },
+        {
+          "event_id": 381,
+          "period": 2,
+          "clock": "07:50",
+          "team": "St. Thomas (MN)",
+          "type": "Commits Foul",
+          "text": "Carter Bjerke, foul personal shooting;2freethrow;"
+        },
+        {
+          "event_id": 382,
+          "period": 2,
+          "clock": "07:50",
+          "team": "North Dakota",
+          "type": "Draw Foul",
+          "text": "Deng Mayar, foulon"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401706149",
+      "season": 2025,
+      "home": "Arizona",
+      "away": "Canisius",
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401706149.json",
+      "family": "mixed_flagrant2_class_a",
+      "classification": "source_uncertain",
+      "finding": "Opposing flagrant2charge447/ClassA450, only ArizonaFT448/449, plusTO451. Cannot cancel retained control by analogy.",
+      "source_events": [
+        {
+          "event_id": 445,
+          "period": 2,
+          "clock": "05:10",
+          "team": "Canisius",
+          "type": "Turnover",
+          "text": "William Scott Jr., turnover badpass"
+        },
+        {
+          "event_id": 446,
+          "period": 2,
+          "clock": "05:06",
+          "team": "Arizona",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 447,
+          "period": 2,
+          "clock": "05:06",
+          "team": "Canisius",
+          "type": "Commits Foul",
+          "text": "Jasman Sangha, foul technical flagrant2;2freethrow;"
+        },
+        {
+          "event_id": 448,
+          "period": 2,
+          "clock": "05:06",
+          "team": "Arizona",
+          "type": "Free Throw",
+          "text": "Henri Veesaar, freethrow 1of2 fastbreak;fromturnover;  missed"
+        },
+        {
+          "event_id": 449,
+          "period": 2,
+          "clock": "05:06",
+          "team": "Arizona",
+          "type": "Free Throw",
+          "text": "Henri Veesaar, freethrow 2of2 fastbreak;fromturnover;  made"
+        },
+        {
+          "event_id": 450,
+          "period": 2,
+          "clock": "05:06",
+          "team": "Arizona",
+          "type": "Commits Foul",
+          "text": "Henri Veesaar, foul technical classa;"
+        },
+        {
+          "event_id": 451,
+          "period": 2,
+          "clock": "05:06",
+          "team": "Arizona",
+          "type": "Turnover",
+          "text": "Henri Veesaar, turnover offensive"
+        },
+        {
+          "event_id": 454,
+          "period": 2,
+          "clock": "04:57",
+          "team": "Arizona",
+          "type": "Three Point Jumper",
+          "text": "Carter Bryant, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 455,
+          "period": 2,
+          "clock": "04:54",
+          "team": "Canisius",
+          "type": "Defensive Rebound",
+          "text": "Paul McMillan IV, rebound defensive"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401722029",
+      "season": 2025,
+      "home": "Wagner",
+      "away": "Penn St.-Fayette",
+      "blockers": [
+        "incomplete_ft_trip",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401722029.json",
+      "family": "ft_fragments_two_rebound_phase",
+      "classification": "hypothesis",
+      "finding": "WagnerFT86/88 straddle opponentFG87; opposite named rebounds89/90 follow. Bounded complete-trip/two-rebound phase enumeration may help; no recovery yet tested.",
+      "source_events": [
+        {
+          "event_id": 85,
+          "period": 1,
+          "clock": "11:19",
+          "team": "Wagner",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 86,
+          "period": 1,
+          "clock": "11:19",
+          "team": "Wagner",
+          "type": "Free Throw",
+          "text": "Zavier Fitch, freethrow 1of2   missed"
+        },
+        {
+          "event_id": 87,
+          "period": 1,
+          "clock": "11:09",
+          "team": "Penn St.-Fayette",
+          "type": "Two Point Jumper",
+          "text": "Dasilas Jones, 2pt jumpshot   missed"
+        },
+        {
+          "event_id": 88,
+          "period": 1,
+          "clock": "11:08",
+          "team": "Wagner",
+          "type": "Free Throw",
+          "text": "Zavier Fitch, freethrow 2of2   missed"
+        },
+        {
+          "event_id": 89,
+          "period": 1,
+          "clock": "11:05",
+          "team": "Penn St.-Fayette",
+          "type": "Defensive Rebound",
+          "text": "Emmanuel Dotson, rebound defensive"
+        },
+        {
+          "event_id": 90,
+          "period": 1,
+          "clock": "11:05",
+          "team": "Wagner",
+          "type": "Defensive Rebound",
+          "text": "Zavier Fitch, rebound defensive"
+        },
+        {
+          "event_id": 91,
+          "period": 1,
+          "clock": "11:03",
+          "team": "Wagner",
+          "type": "Dunk",
+          "text": "RJ Greene, 2pt dunk pointsinthepaint;fastbreak;  made - Javier Ezquerra, assist"
+        },
+        {
+          "event_id": 92,
+          "period": 1,
+          "clock": "10:50",
+          "team": "Penn St.-Fayette",
+          "type": "Three Point Jumper",
+          "text": "Jack Taylor, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 93,
+          "period": 1,
+          "clock": "10:46",
+          "team": "Wagner",
+          "type": "Defensive Rebound",
+          "text": "Di'Andre Howell-South, rebound defensive"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401723699",
+      "season": 2025,
+      "home": "Coppin St.",
+      "away": "Norfolk St.",
+      "blockers": [
+        "incomplete_ft_trip",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401723699.json",
+      "family": "ft_fragments_delayed_prior_rebound",
+      "classification": "partial_hypothesis",
+      "finding": "FT349/355 span ownDREB354 possibly resolving opponentmiss346; earlier independentDREB43 failure also remains.",
+      "source_events": [
+        {
+          "event_id": 344,
+          "period": 2,
+          "clock": "10:28",
+          "team": "Coppin St.",
+          "type": "Three Point Jumper",
+          "text": "Khali Horton, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 345,
+          "period": 2,
+          "clock": "10:26",
+          "team": "Norfolk St.",
+          "type": "Defensive Rebound",
+          "text": "Melo Baines, rebound defensive"
+        },
+        {
+          "event_id": 346,
+          "period": 2,
+          "clock": "10:22",
+          "team": "Norfolk St.",
+          "type": "Three Point Jumper",
+          "text": "Sin'Cere McMahon, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 347,
+          "period": 2,
+          "clock": "10:20",
+          "team": "Norfolk St.",
+          "type": "Commits Foul",
+          "text": "Brian Moore, Jr., foul personal shooting;2freethrow;"
+        },
+        {
+          "event_id": 348,
+          "period": 2,
+          "clock": "10:20",
+          "team": "Coppin St.",
+          "type": "Draw Foul",
+          "text": "Zahree Harrison, foulon"
+        },
+        {
+          "event_id": 349,
+          "period": 2,
+          "clock": "10:20",
+          "team": "Coppin St.",
+          "type": "Free Throw",
+          "text": "Zahree Harrison, freethrow 1of2 fastbreak;  made"
+        },
+        {
+          "event_id": 354,
+          "period": 2,
+          "clock": "10:19",
+          "team": "Coppin St.",
+          "type": "Defensive Rebound",
+          "text": "Khali Horton, rebound defensive"
+        },
+        {
+          "event_id": 355,
+          "period": 2,
+          "clock": "10:17",
+          "team": "Coppin St.",
+          "type": "Free Throw",
+          "text": "Zahree Harrison, freethrow 2of2 fastbreak;  made"
+        },
+        {
+          "event_id": 356,
+          "period": 2,
+          "clock": "09:49",
+          "team": "Norfolk St.",
+          "type": "Two Point Jumper",
+          "text": "Sin'Cere McMahon, 2pt jumpshot   missed"
+        },
+        {
+          "event_id": 357,
+          "period": 2,
+          "clock": "09:44",
+          "team": "Norfolk St.",
+          "type": "Offensive Rebound",
+          "text": "Melo Baines, rebound offensive"
+        },
+        {
+          "event_id": 358,
+          "period": 2,
+          "clock": "09:42",
+          "team": "Norfolk St.",
+          "type": "Three Point Jumper",
+          "text": "Terrance Jones, 3pt jumpshot 2ndchance;  missed"
+        },
+        {
+          "event_id": 359,
+          "period": 2,
+          "clock": "09:40",
+          "team": "Coppin St.",
+          "type": "Defensive Rebound",
+          "text": "Derrius Ward, rebound defensive"
+        },
+        {
+          "event_id": 360,
+          "period": 2,
+          "clock": "09:29",
+          "team": "Norfolk St.",
+          "type": "Commits Foul",
+          "text": "Jalen Myers, foul personal shooting;2freethrow;"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401721664",
+      "season": 2025,
+      "home": "Loyola Maryland",
+      "away": "Columbia",
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401721664.json",
+      "family": "retained_shooter_bijection",
+      "classification": "demonstrated",
+      "finding": "Retainedtrip533/536 shooterGeronimo differs fromdrawAvery532; separate ordinaryaward540/543/544 complete. Full award/FT bijection gives75/73 with identity uncertainty.",
+      "source_events": [
+        {
+          "event_id": 530,
+          "period": 2,
+          "clock": "00:35",
+          "team": "Loyola Maryland",
+          "type": "Turnover",
+          "text": "Milos Ilic, turnover lostball"
+        },
+        {
+          "event_id": 531,
+          "period": 2,
+          "clock": "00:35",
+          "team": "Columbia",
+          "type": "Steal",
+          "text": "Blair Thompson, steal"
+        },
+        {
+          "event_id": 532,
+          "period": 2,
+          "clock": "00:27",
+          "team": "Columbia",
+          "type": "Draw Foul",
+          "text": "Avery Brown, foulon"
+        },
+        {
+          "event_id": 533,
+          "period": 2,
+          "clock": "00:27",
+          "team": "Columbia",
+          "type": "Free Throw",
+          "text": "Geronimo Rubio De La Rosa, freethrow 1of2 fromturnover;  missed"
+        },
+        {
+          "event_id": 534,
+          "period": 2,
+          "clock": "00:27",
+          "team": "Columbia",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 535,
+          "period": 2,
+          "clock": "00:27",
+          "team": "Loyola Maryland",
+          "type": "Commits Foul",
+          "text": "Chris Kuzemka, foul personal flagrant1;2freethrow;"
+        },
+        {
+          "event_id": 536,
+          "period": 2,
+          "clock": "00:27",
+          "team": "Columbia",
+          "type": "Free Throw",
+          "text": "Geronimo Rubio De La Rosa, freethrow 2of2 fromturnover;  made"
+        },
+        {
+          "event_id": 539,
+          "period": 2,
+          "clock": "00:25",
+          "team": "Columbia",
+          "type": "Draw Foul",
+          "text": "Kenny Noland, foulon"
+        },
+        {
+          "event_id": 540,
+          "period": 2,
+          "clock": "00:25",
+          "team": "Loyola Maryland",
+          "type": "Commits Foul",
+          "text": "Jordan Stiemke, foul personal 2freethrow;"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401711613",
+      "season": 2025,
+      "home": "Queens (NC)",
+      "away": "Austin Peay",
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401711613.json",
+      "family": "later_ordinary_phase_absorbed",
+      "classification": "partial_hypothesis",
+      "finding": "Technical/ordinary498/499 havecycles502/503+504/507; later ordinary511/512/515 is3s away. EarlierFG179 also fails.",
+      "source_events": [
+        {
+          "event_id": 498,
+          "period": 2,
+          "clock": "01:01",
+          "team": "Queens (NC)",
+          "type": "Commits Foul",
+          "text": "Team, foul coachTechnical classa;2freethrow;"
+        },
+        {
+          "event_id": 499,
+          "period": 2,
+          "clock": "01:01",
+          "team": "Queens (NC)",
+          "type": "Commits Foul",
+          "text": "Kalib Mathews, foul personal oneandone;"
+        },
+        {
+          "event_id": 500,
+          "period": 2,
+          "clock": "01:01",
+          "team": "Austin Peay",
+          "type": "Draw Foul",
+          "text": "Javar Daniel, foulon"
+        },
+        {
+          "event_id": 501,
+          "period": 2,
+          "clock": "01:01",
+          "team": "Austin Peay",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 502,
+          "period": 2,
+          "clock": "01:01",
+          "team": "Austin Peay",
+          "type": "Free Throw",
+          "text": "Isaac Haney, freethrow 1of2   made"
+        },
+        {
+          "event_id": 503,
+          "period": 2,
+          "clock": "01:01",
+          "team": "Austin Peay",
+          "type": "Free Throw",
+          "text": "Isaac Haney, freethrow 2of2   missed"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401724784",
+      "season": 2025,
+      "home": "Pittsburgh",
+      "away": "California",
+      "blockers": [
+        "ambiguous_penalty_assignment"
+      ],
+      "ordering_status": "count_invariant",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401724784.json",
+      "family": "assignment_variants",
+      "classification": "demonstrated",
+      "finding": "Both paid/offset technical allocations yield64/64; preserve charge identity uncertainty.",
+      "source_events": [
+        {
+          "event_id": 210,
+          "period": 1,
+          "clock": "01:40",
+          "team": "Pittsburgh",
+          "type": "Three Point Jumper",
+          "text": "Brandin Cummings, 3pt stepbackjumpshot   made - Jaland Lowe, assist"
+        },
+        {
+          "event_id": 211,
+          "period": 1,
+          "clock": "01:23",
+          "team": "California",
+          "type": "Layup",
+          "text": "Andrej Stojakovic, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "event_id": 212,
+          "period": 1,
+          "clock": "01:20",
+          "team": "Pittsburgh",
+          "type": "Defensive Rebound",
+          "text": "Amsal Delalić, rebound defensive"
+        },
+        {
+          "event_id": 213,
+          "period": 1,
+          "clock": "01:18",
+          "team": "Pittsburgh",
+          "type": "Dunk",
+          "text": "Guillermo Diaz Graham, 2pt dunk pointsinthepaint;fastbreak;  made - Amsal Delalić, assist"
+        },
+        {
+          "event_id": 214,
+          "period": 1,
+          "clock": "01:17",
+          "team": "Pittsburgh",
+          "type": "Turnover",
+          "text": "Zack Austin, turnover offensive"
+        },
+        {
+          "event_id": 215,
+          "period": 1,
+          "clock": "01:17",
+          "team": "Pittsburgh",
+          "type": "Commits Foul",
+          "text": "Zack Austin, foul technical classa;"
+        },
+        {
+          "event_id": 217,
+          "period": 1,
+          "clock": "01:17",
+          "team": "California",
+          "type": "Commits Foul",
+          "text": "DJ Campbell, foul technical classa;"
+        },
+        {
+          "event_id": 218,
+          "period": 1,
+          "clock": "01:17",
+          "team": "California",
+          "type": "Turnover",
+          "text": "DJ Campbell, turnover offensive"
+        },
+        {
+          "event_id": 219,
+          "period": 1,
+          "clock": "01:17",
+          "team": "Pittsburgh",
+          "type": "Commits Foul",
+          "text": "Team, foul adminTechnical coachclassb;2freethrow;"
+        },
+        {
+          "event_id": 220,
+          "period": 1,
+          "clock": "01:17",
+          "team": "California",
+          "type": "Free Throw",
+          "text": "Andrej Stojakovic, freethrow 1of2 fromturnover;  made"
+        },
+        {
+          "event_id": 221,
+          "period": 1,
+          "clock": "01:17",
+          "team": "Pittsburgh",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound defensivedeadball"
+        },
+        {
+          "event_id": 222,
+          "period": 1,
+          "clock": "01:17",
+          "team": "California",
+          "type": "Free Throw",
+          "text": "Andrej Stojakovic, freethrow 2of2 fromturnover;  missed"
+        },
+        {
+          "event_id": 223,
+          "period": 1,
+          "clock": "01:08",
+          "team": "Pittsburgh",
+          "type": "Turnover",
+          "text": "Guillermo Diaz Graham, turnover offensive"
+        },
+        {
+          "event_id": 224,
+          "period": 1,
+          "clock": "01:08",
+          "team": "Pittsburgh",
+          "type": "Commits Foul",
+          "text": "Guillermo Diaz Graham, foul offensive"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401708390",
+      "season": 2025,
+      "home": "Alabama",
+      "away": "Auburn",
+      "blockers": [
+        "ambiguous_and_one"
+      ],
+      "ordering_status": "count_invariant",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401708390.json",
+      "family": "stale_resolved_and_one_issue",
+      "classification": "demonstrated",
+      "finding": "Production unique_one_shot_award_count_group already proves491+493; original ambiguous_and_one493 persists. Retiring only resolved issue gives78/78.",
+      "source_events": [
+        {
+          "event_id": 489,
+          "period": 2,
+          "clock": "04:54",
+          "team": "Alabama",
+          "type": "Free Throw",
+          "text": "Aden Holloway, freethrow 1of2   made"
+        },
+        {
+          "event_id": 490,
+          "period": 2,
+          "clock": "04:54",
+          "team": "Alabama",
+          "type": "Free Throw",
+          "text": "Aden Holloway, freethrow 2of2   made"
+        },
+        {
+          "event_id": 491,
+          "period": 2,
+          "clock": "04:43",
+          "team": "Auburn",
+          "type": "Layup",
+          "text": "Tahaad Pettiford, 2pt layup pointsinthepaint;  made"
+        },
+        {
+          "event_id": 492,
+          "period": 2,
+          "clock": "04:43",
+          "team": "Alabama",
+          "type": "Commits Foul",
+          "text": "Aden Holloway, foul personal shooting;1freethrow;"
+        },
+        {
+          "event_id": 493,
+          "period": 2,
+          "clock": "04:43",
+          "team": "Auburn",
+          "type": "Free Throw",
+          "text": "Tahaad Pettiford, freethrow 1of1   missed"
+        },
+        {
+          "event_id": 494,
+          "period": 2,
+          "clock": "04:43",
+          "team": "Auburn",
+          "type": "Draw Foul",
+          "text": "Tahaad Pettiford, foulon"
+        },
+        {
+          "event_id": 495,
+          "period": 2,
+          "clock": "04:42",
+          "team": "Alabama",
+          "type": "Defensive Rebound",
+          "text": "Grant Nelson, rebound defensive"
+        },
+        {
+          "event_id": 496,
+          "period": 2,
+          "clock": "04:35",
+          "team": "Alabama",
+          "type": "Layup",
+          "text": "Grant Nelson, 2pt layup pointsinthepaint;  made"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401719275",
+      "season": 2025,
+      "home": "USC Upstate",
+      "away": "South Carolina St.",
+      "blockers": [
+        "incomplete_ft_trip",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401719275.json",
+      "family": "ft_fragments_across_live_play",
+      "classification": "source_uncertain",
+      "finding": "DraytonJonesFT534/551 cross actualTO, opposingFTaward andshot. ESPN repeats6:34/6:14 clocks.",
+      "source_events": [
+        {
+          "event_id": 550,
+          "period": 2,
+          "clock": "06:23",
+          "team": "USC Upstate",
+          "type": "Free Throw",
+          "text": "Chico Johnson, freethrow 2of2   made"
+        },
+        {
+          "event_id": 551,
+          "period": 2,
+          "clock": "06:14",
+          "team": "South Carolina St.",
+          "type": "Free Throw",
+          "text": "Drayton Jones, freethrow 2of2   made"
+        },
+        {
+          "event_id": 552,
+          "period": 2,
+          "clock": "06:07",
+          "team": "South Carolina St.",
+          "type": "Layup",
+          "text": "Mitchell Taylor, 2pt drivinglayup pointsinthepaint;  made"
+        },
+        {
+          "event_id": 553,
+          "period": 2,
+          "clock": "05:51",
+          "team": "USC Upstate",
+          "type": "Three Point Jumper",
+          "text": "Chico Johnson, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 554,
+          "period": 2,
+          "clock": "05:48",
+          "team": "South Carolina St.",
+          "type": "Defensive Rebound",
+          "text": "Omar Croskey, rebound defensive"
+        },
+        {
+          "event_id": 555,
+          "period": 2,
+          "clock": "05:27",
+          "team": "South Carolina St.",
+          "type": "Layup",
+          "text": "Omar Croskey, 2pt layup pointsinthepaint;blocked;  missed"
+        },
+        {
+          "event_id": 556,
+          "period": 2,
+          "clock": "05:27",
+          "team": "USC Upstate",
+          "type": "Blocked Shot",
+          "text": "Chico Johnson, block"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401700231",
+      "season": 2025,
+      "home": "New Mexico St.",
+      "away": "Liberty",
+      "blockers": [
+        "incomplete_ft_trip",
+        "no_consistent_event_order"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401700231.json",
+      "family": "ft_fragments_across_live_play",
+      "classification": "source_uncertain",
+      "finding": "MaughmerFT468/473 crossactualTO470 andFG472; ESPN repeats1:44/1:29; earlierTO55 independently fails.",
+      "source_events": [
+        {
+          "event_id": 468,
+          "period": 2,
+          "clock": "01:44",
+          "team": "Liberty",
+          "type": "Free Throw",
+          "text": "Jayvon Maughmer, freethrow 1of2   missed"
+        },
+        {
+          "event_id": 469,
+          "period": 2,
+          "clock": "01:44",
+          "team": "Liberty",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 470,
+          "period": 2,
+          "clock": "01:38",
+          "team": "New Mexico St.",
+          "type": "Turnover",
+          "text": "Gabe Pickens, turnover badpass"
+        },
+        {
+          "event_id": 471,
+          "period": 2,
+          "clock": "01:38",
+          "team": "Liberty",
+          "type": "Steal",
+          "text": "Taelon Peter, steal"
+        },
+        {
+          "event_id": 472,
+          "period": 2,
+          "clock": "01:35",
+          "team": "Liberty",
+          "type": "Layup",
+          "text": "Taelon Peter, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made"
+        },
+        {
+          "event_id": 473,
+          "period": 2,
+          "clock": "01:29",
+          "team": "Liberty",
+          "type": "Free Throw",
+          "text": "Jayvon Maughmer, freethrow 2of2   made"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401806480",
+      "season": 2026,
+      "home": "Western Ill.",
+      "away": "Eastern Ill.",
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401806480.json",
+      "family": "unpaid_technicals_competing_live",
+      "classification": "source_uncertain",
+      "finding": "Ts240/242 crossactualFG241/ordinaryfoul; everyactualperiodFT not uniquely supported; earlier94/95 controlfailure persists.",
+      "source_events": [
+        {
+          "event_id": 235,
+          "period": 2,
+          "clock": "18:33",
+          "team": "Eastern Ill.",
+          "type": "Draw Foul",
+          "text": "Markus Blackwell, foulon"
+        },
+        {
+          "event_id": 236,
+          "period": 2,
+          "clock": "18:33",
+          "team": "Western Ill.",
+          "type": "Commits Foul",
+          "text": "Goanar Biliew, foul personal shooting;"
+        },
+        {
+          "event_id": 237,
+          "period": 2,
+          "clock": "18:33",
+          "team": "Eastern Ill.",
+          "type": "Offensive Rebound",
+          "text": "Kooper Jacobi, rebound offensive"
+        },
+        {
+          "event_id": 238,
+          "period": 2,
+          "clock": "18:33",
+          "team": "Eastern Ill.",
+          "type": "Layup",
+          "text": "Kooper Jacobi, 2pt layup pointsinthepaint;  made"
+        },
+        {
+          "event_id": 239,
+          "period": 2,
+          "clock": "18:33",
+          "team": "Eastern Ill.",
+          "type": "Two Point Jumper",
+          "text": "Markus Blackwell, 2pt jumpshot pointsinthepaint;  missed"
+        },
+        {
+          "event_id": 240,
+          "period": 2,
+          "clock": "18:33",
+          "team": "Western Ill.",
+          "type": "Commits Foul",
+          "text": "Lucas Lorenzen, foul technical classa;"
+        },
+        {
+          "event_id": 241,
+          "period": 2,
+          "clock": "18:33",
+          "team": "Western Ill.",
+          "type": "Layup",
+          "text": "Marcus Pigram, 2pt layup pointsinthepaint;  made - Makai Kvamme, assist"
+        },
+        {
+          "event_id": 242,
+          "period": 2,
+          "clock": "18:26",
+          "team": "Eastern Ill.",
+          "type": "Commits Foul",
+          "text": "Zion Fruster, foul technical classa;"
+        },
+        {
+          "event_id": 243,
+          "period": 2,
+          "clock": "18:26",
+          "team": "Eastern Ill.",
+          "type": "Draw Foul",
+          "text": "Preston Turner, foulon"
+        },
+        {
+          "event_id": 244,
+          "period": 2,
+          "clock": "18:26",
+          "team": "Western Ill.",
+          "type": "Commits Foul",
+          "text": "Lucas Lorenzen, foul personal"
+        },
+        {
+          "event_id": 245,
+          "period": 2,
+          "clock": "18:16",
+          "team": "Eastern Ill.",
+          "type": "Turnover",
+          "text": "Meechie White, turnover travel"
+        },
+        {
+          "event_id": 246,
+          "period": 2,
+          "clock": "17:58",
+          "team": "Western Ill.",
+          "type": "Three Point Jumper",
+          "text": "Francis Okwuosah, 3pt jumpshot fromturnover;  made - Antwaun Massey, assist"
+        },
+        {
+          "event_id": 247,
+          "period": 2,
+          "clock": "17:37",
+          "team": "Western Ill.",
+          "type": "Commits Foul",
+          "text": "Antwaun Massey, foul personal"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401819885",
+      "season": 2026,
+      "home": "Kansas",
+      "away": "Missouri",
+      "blockers": [
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "count_invariant",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401819885.json",
+      "family": "mixed_contact_class_a",
+      "classification": "source_uncertain",
+      "finding": "ContactT234/ClassAT237 overlap ordinarybonus233/238 andTO235/236; mixed cancellation/control unclear.",
+      "source_events": [
+        {
+          "event_id": 229,
+          "period": 1,
+          "clock": "02:11",
+          "team": "Missouri",
+          "type": "Three Point Jumper",
+          "text": "Mark Mitchell, 3pt jumpshot   missed"
+        },
+        {
+          "event_id": 230,
+          "period": 1,
+          "clock": "02:09",
+          "team": "Kansas",
+          "type": "Defensive Rebound",
+          "text": "Flory Bidunga, rebound defensive"
+        },
+        {
+          "event_id": 231,
+          "period": 1,
+          "clock": "02:09",
+          "team": "Missouri",
+          "type": "Commits Foul",
+          "text": "Nicholas Randall, foul personal oneandone;"
+        },
+        {
+          "event_id": 232,
+          "period": 1,
+          "clock": "02:09",
+          "team": "Kansas",
+          "type": "Draw Foul",
+          "text": "Flory Bidunga, foulon"
+        },
+        {
+          "event_id": 233,
+          "period": 1,
+          "clock": "02:09",
+          "team": "Kansas",
+          "type": "Free Throw",
+          "text": "Flory Bidunga, freethrow 1of2   made"
+        },
+        {
+          "event_id": 234,
+          "period": 1,
+          "clock": "02:09",
+          "team": "Kansas",
+          "type": "Commits Foul",
+          "text": "Jamari McDowell, foul technical contactdeadball;"
+        },
+        {
+          "event_id": 235,
+          "period": 1,
+          "clock": "02:09",
+          "team": "Missouri",
+          "type": "Turnover",
+          "text": "Anthony Robinson II, turnover offensive"
+        },
+        {
+          "event_id": 236,
+          "period": 1,
+          "clock": "02:09",
+          "team": "Kansas",
+          "type": "Turnover",
+          "text": "Jamari McDowell, turnover offensive"
+        },
+        {
+          "event_id": 237,
+          "period": 1,
+          "clock": "02:09",
+          "team": "Missouri",
+          "type": "Commits Foul",
+          "text": "Anthony Robinson II, foul technical classa;"
+        },
+        {
+          "event_id": 238,
+          "period": 1,
+          "clock": "02:09",
+          "team": "Kansas",
+          "type": "Free Throw",
+          "text": "Flory Bidunga, freethrow 2of2   made"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401851199",
+      "season": 2026,
+      "home": "Vermont",
+      "away": "Bryant",
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401851199.json",
+      "family": "retained_shooter_bijection",
+      "classification": "demonstrated",
+      "finding": "Explicit3FTordinary228 and2FTretained230 identify complete actual groups shot byTJHurley despiteflagrantdrawGus229.3s ordinary award association plus fullbijection gives58/57.",
+      "source_events": [
+        {
+          "event_id": 225,
+          "period": 2,
+          "clock": "16:30",
+          "team": "Bryant",
+          "type": "Defensive Rebound",
+          "text": "Keegan Harvey, rebound defensive"
+        },
+        {
+          "event_id": 226,
+          "period": 2,
+          "clock": "16:22",
+          "team": "Bryant",
+          "type": "Hook",
+          "text": "Timofei Rudovskii, 2pt hookshot   made"
+        },
+        {
+          "event_id": 227,
+          "period": 2,
+          "clock": "16:00",
+          "team": "Vermont",
+          "type": "Draw Foul",
+          "text": "TJ Hurley, foulon"
+        },
+        {
+          "event_id": 228,
+          "period": 2,
+          "clock": "16:00",
+          "team": "Bryant",
+          "type": "Commits Foul",
+          "text": "Ashley Sims, II, foul personal shooting;3freethrow;"
+        },
+        {
+          "event_id": 229,
+          "period": 2,
+          "clock": "15:57",
+          "team": "Vermont",
+          "type": "Draw Foul",
+          "text": "Gus Yalden, foulon"
+        },
+        {
+          "event_id": 230,
+          "period": 2,
+          "clock": "15:57",
+          "team": "Bryant",
+          "type": "Commits Foul",
+          "text": "Timofei Rudovskii, foul personal flagrant1;2freethrow;"
+        },
+        {
+          "event_id": 231,
+          "period": 2,
+          "clock": "15:57",
+          "team": "Vermont",
+          "type": "Free Throw",
+          "text": "TJ Hurley, freethrow 1of2   made"
+        },
+        {
+          "event_id": 234,
+          "period": 2,
+          "clock": "15:57",
+          "team": "Vermont",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 235,
+          "period": 2,
+          "clock": "15:57",
+          "team": "Vermont",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401808489",
+      "season": 2026,
+      "home": "Northern Colo.",
+      "away": "Idaho St.",
+      "blockers": [
+        "incomplete_ft_trip"
+      ],
+      "ordering_status": "count_invariant",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401808489.json",
+      "family": "long_drift_drawn_shooter",
+      "classification": "demonstrated",
+      "finding": "CompleteCheikhSowFT453/46337s apart, nointerveningliveclock; exactdrawnfoul454 distinguishes earlier completed JamisonGuerraaward450.65/66.",
+      "source_events": [
+        {
+          "event_id": 448,
+          "period": 2,
+          "clock": "01:58",
+          "team": "Idaho St.",
+          "type": "Defensive Rebound",
+          "text": "Blake Daberkow, rebound defensive"
+        },
+        {
+          "event_id": 449,
+          "period": 2,
+          "clock": "01:51",
+          "team": "Idaho St.",
+          "type": "Draw Foul",
+          "text": "Jamison Guerra, foulon"
+        },
+        {
+          "event_id": 450,
+          "period": 2,
+          "clock": "01:51",
+          "team": "Northern Colo.",
+          "type": "Commits Foul",
+          "text": "Brock Wisne, foul personal 2freethrow;"
+        },
+        {
+          "event_id": 451,
+          "period": 2,
+          "clock": "01:51",
+          "team": "Idaho St.",
+          "type": "Free Throw",
+          "text": "Jamison Guerra, freethrow 1of2   made"
+        },
+        {
+          "event_id": 452,
+          "period": 2,
+          "clock": "01:51",
+          "team": "Idaho St.",
+          "type": "Free Throw",
+          "text": "Jamison Guerra, freethrow 2of2   made"
+        },
+        {
+          "event_id": 453,
+          "period": 2,
+          "clock": "01:35",
+          "team": "Idaho St.",
+          "type": "Free Throw",
+          "text": "Cheikh Sow, freethrow 1of2 fastbreak;fromturnover;  missed"
+        },
+        {
+          "event_id": 454,
+          "period": 2,
+          "clock": "01:35",
+          "team": "Northern Colo.",
+          "type": "Commits Foul",
+          "text": "Brock Wisne, foul personal 2freethrow;"
+        },
+        {
+          "event_id": 455,
+          "period": 2,
+          "clock": "01:35",
+          "team": "Northern Colo.",
+          "type": "Turnover",
+          "text": "Brock Wisne, turnover lostball"
+        },
+        {
+          "event_id": 456,
+          "period": 2,
+          "clock": "01:35",
+          "team": "Idaho St.",
+          "type": "Deadball Rebound",
+          "text": "Team, rebound offensivedeadball"
+        },
+        {
+          "event_id": 457,
+          "period": 2,
+          "clock": "01:35",
+          "team": "Idaho St.",
+          "type": "Draw Foul",
+          "text": "Cheikh Sow, foulon"
+        },
+        {
+          "event_id": 461,
+          "period": 2,
+          "clock": "01:35",
+          "team": "Idaho St.",
+          "type": "Steal",
+          "text": "Cheikh Sow, steal"
+        },
+        {
+          "event_id": 463,
+          "period": 2,
+          "clock": "00:58",
+          "team": "Idaho St.",
+          "type": "Free Throw",
+          "text": "Cheikh Sow, freethrow 2of2 fastbreak;fromturnover;  made"
+        },
+        {
+          "event_id": 464,
+          "period": 2,
+          "clock": "00:34",
+          "team": "Northern Colo.",
+          "type": "Three Point Jumper",
+          "text": "Zach Bloch, 3pt jumpshot   made - Vincent Delano, assist"
+        },
+        {
+          "event_id": 465,
+          "period": 2,
+          "clock": "00:19",
+          "team": "Idaho St.",
+          "type": "Layup",
+          "text": "Jamison Guerra, 2pt layup pointsinthepaint;  made"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    },
+    {
+      "game_id": "401851621",
+      "season": 2026,
+      "home": "South Dakota",
+      "away": "Omaha",
+      "blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "ordering_status": "unresolved",
+      "artifact": "data/possession/v3_1/holdout/715c8e645260/401851621.json",
+      "family": "ordinary_replacement_clock_drift",
+      "classification": "demonstrated",
+      "finding": "Ts466/470 offset, ordinary2FTfoul467/drawnPaul469 and actualKhamaniFT477/478 two seconds later. Identity-uncertain completeaward association gives63/62.",
+      "source_events": [
+        {
+          "event_id": 461,
+          "period": 2,
+          "clock": "00:27",
+          "team": "South Dakota",
+          "type": "Offensive Rebound",
+          "text": "Vince Buzelis, rebound offensive"
+        },
+        {
+          "event_id": 462,
+          "period": 2,
+          "clock": "00:26",
+          "team": "South Dakota",
+          "type": "Hook",
+          "text": "Vince Buzelis, 2pt hookshot 2ndchance;  missed"
+        },
+        {
+          "event_id": 463,
+          "period": 2,
+          "clock": "00:22",
+          "team": "South Dakota",
+          "type": "Offensive Rebound",
+          "text": "Silas Bennion, rebound offensive"
+        },
+        {
+          "event_id": 464,
+          "period": 2,
+          "clock": "00:22",
+          "team": "South Dakota",
+          "type": "Layup",
+          "text": "Silas Bennion, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed"
+        },
+        {
+          "event_id": 465,
+          "period": 2,
+          "clock": "00:21",
+          "team": "Omaha",
+          "type": "Defensive Rebound",
+          "text": "Ja'Sean Glover, rebound defensive"
+        },
+        {
+          "event_id": 466,
+          "period": 2,
+          "clock": "00:11",
+          "team": "South Dakota",
+          "type": "Commits Foul",
+          "text": "Vince Buzelis, foul technical classa;"
+        },
+        {
+          "event_id": 467,
+          "period": 2,
+          "clock": "00:11",
+          "team": "South Dakota",
+          "type": "Commits Foul",
+          "text": "Vince Buzelis, foul personal 2freethrow;"
+        },
+        {
+          "event_id": 468,
+          "period": 2,
+          "clock": "00:11",
+          "team": "Omaha",
+          "type": "Turnover",
+          "text": "Paul Djobet, turnover offensive"
+        },
+        {
+          "event_id": 469,
+          "period": 2,
+          "clock": "00:11",
+          "team": "Omaha",
+          "type": "Draw Foul",
+          "text": "Paul Djobet, foulon"
+        },
+        {
+          "event_id": 470,
+          "period": 2,
+          "clock": "00:11",
+          "team": "Omaha",
+          "type": "Commits Foul",
+          "text": "Paul Djobet, foul technical classa;"
+        }
+      ],
+      "evidence_limit": "Local source windows; not independent scorer/video adjudication. Frozen core box counts match, which alone does not prove event roles."
+    }
+  ],
+  "prototypes": [
+    {
+      "path": "/tmp/v3_1_penalty_assignment_probe.json",
+      "sha256": "80a3233506b46f7fee3e7ba196033672ea2e8fc3863115e427dd286bf0b1eeb3",
+      "results": [
+        {
+          "game_id": "401594294",
+          "solutions": {
+            "(360, 361, 363)": [
+              {
+                "assignment": [
+                  [
+                    [
+                      364,
+                      366
+                    ],
+                    363,
+                    "technical_ft"
+                  ],
+                  [
+                    [
+                      372,
+                      373
+                    ],
+                    365,
+                    "ft_trip"
+                  ]
+                ],
+                "pairs": [
+                  [
+                    361,
+                    360
+                  ]
+                ]
+              },
+              {
+                "assignment": [
+                  [
+                    [
+                      364,
+                      366
+                    ],
+                    360,
+                    "technical_ft"
+                  ],
+                  [
+                    [
+                      372,
+                      373
+                    ],
+                    365,
+                    "ft_trip"
+                  ]
+                ],
+                "pairs": [
+                  [
+                    363,
+                    361
+                  ]
+                ]
+              }
+            ]
+          },
+          "variants": [
+            {
+              "choices": {
+                "(360, 361, 363)": 0
+              },
+              "eligible": true,
+              "counts": {
+                "Fairfield": 68,
+                "Saint Peter's": 68
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            },
+            {
+              "choices": {
+                "(360, 361, 363)": 1
+              },
+              "eligible": true,
+              "counts": {
+                "Fairfield": 68,
+                "Saint Peter's": 68
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            }
+          ]
+        },
+        {
+          "game_id": "401600431",
+          "solutions": {
+            "(276, 283, 285)": [
+              {
+                "assignment": [
+                  [
+                    [
+                      275,
+                      282
+                    ],
+                    276,
+                    "technical_ft"
+                  ]
+                ],
+                "pairs": [
+                  [
+                    285,
+                    283
+                  ]
+                ]
+              },
+              {
+                "assignment": [
+                  [
+                    [
+                      275,
+                      282
+                    ],
+                    283,
+                    "technical_ft"
+                  ]
+                ],
+                "pairs": [
+                  [
+                    285,
+                    276
+                  ]
+                ]
+              }
+            ]
+          },
+          "variants": [
+            {
+              "choices": {
+                "(276, 283, 285)": 0
+              },
+              "eligible": true,
+              "counts": {
+                "Michigan": 70,
+                "Nebraska": 70
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            },
+            {
+              "choices": {
+                "(276, 283, 285)": 1
+              },
+              "eligible": true,
+              "counts": {
+                "Michigan": 70,
+                "Nebraska": 70
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            }
+          ]
+        },
+        {
+          "game_id": "401587917",
+          "solutions": {
+            "(385,)": [
+              {
+                "assignment": [
+                  [
+                    [
+                      386,
+                      388
+                    ],
+                    385,
+                    "technical_ft"
+                  ],
+                  [
+                    [
+                      392,
+                      393
+                    ],
+                    389,
+                    "ft_trip"
+                  ]
+                ],
+                "pairs": []
+              },
+              {
+                "assignment": [
+                  [
+                    [
+                      386,
+                      388
+                    ],
+                    389,
+                    "ft_trip"
+                  ],
+                  [
+                    [
+                      392,
+                      393
+                    ],
+                    385,
+                    "technical_ft"
+                  ]
+                ],
+                "pairs": []
+              }
+            ]
+          },
+          "variants": [
+            {
+              "choices": {
+                "(385,)": 0
+              },
+              "eligible": true,
+              "counts": {
+                "VMI": 72,
+                "The Citadel": 73
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            },
+            {
+              "choices": {
+                "(385,)": 1
+              },
+              "eligible": false,
+              "counts": {
+                "VMI": 73,
+                "The Citadel": 74
+              },
+              "period_counts": null,
+              "status": "unresolved",
+              "blockers": [
+                "no_consistent_event_order"
+              ],
+              "issues": [
+                {
+                  "code": "no_consistent_event_order",
+                  "event_ids": [
+                    384,
+                    386,
+                    388,
+                    387,
+                    389,
+                    391,
+                    392,
+                    393
+                  ],
+                  "detail": {
+                    "period": 2,
+                    "time": 748.0,
+                    "incoming_states": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "actions": [
+                      {
+                        "kind": "dreb",
+                        "team": "The Citadel",
+                        "event_ids": [
+                          384
+                        ]
+                      },
+                      {
+                        "kind": "ft_trip",
+                        "team": "The Citadel",
+                        "event_ids": [
+                          386,
+                          388
+                        ]
+                      },
+                      {
+                        "kind": "deadball",
+                        "team": "The Citadel",
+                        "event_ids": [
+                          387
+                        ]
+                      },
+                      {
+                        "kind": "foul",
+                        "team": "VMI",
+                        "event_ids": [
+                          389
+                        ]
+                      },
+                      {
+                        "kind": "dreb",
+                        "team": "VMI",
+                        "event_ids": [
+                          391
+                        ]
+                      },
+                      {
+                        "kind": "technical_ft",
+                        "team": "The Citadel",
+                        "event_ids": [
+                          392,
+                          393
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "game_id": "401573460",
+          "solutions": {
+            "(259,)": [
+              {
+                "assignment": [
+                  [
+                    [
+                      257,
+                      261
+                    ],
+                    259,
+                    "technical_ft"
+                  ],
+                  [
+                    [
+                      264,
+                      266
+                    ],
+                    256,
+                    "ft_trip"
+                  ]
+                ],
+                "pairs": []
+              },
+              {
+                "assignment": [
+                  [
+                    [
+                      257,
+                      261
+                    ],
+                    256,
+                    "ft_trip"
+                  ],
+                  [
+                    [
+                      264,
+                      266
+                    ],
+                    259,
+                    "technical_ft"
+                  ]
+                ],
+                "pairs": []
+              }
+            ]
+          },
+          "variants": [
+            {
+              "choices": {
+                "(259,)": 0
+              },
+              "eligible": false,
+              "counts": {
+                "Montana St.": 69,
+                "Sacramento St.": 69
+              },
+              "period_counts": null,
+              "status": "unresolved",
+              "blockers": [
+                "no_consistent_event_order"
+              ],
+              "issues": [
+                {
+                  "code": "no_consistent_event_order",
+                  "event_ids": [
+                    463
+                  ],
+                  "detail": {
+                    "period": 2,
+                    "time": 1083.0,
+                    "incoming_states": [
+                      [
+                        1,
+                        -1
+                      ]
+                    ],
+                    "actions": [
+                      {
+                        "kind": "oreb",
+                        "team": "Sacramento St.",
+                        "event_ids": [
+                          463
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "choices": {
+                "(259,)": 1
+              },
+              "eligible": false,
+              "counts": {
+                "Montana St.": 69,
+                "Sacramento St.": 69
+              },
+              "period_counts": null,
+              "status": "unresolved",
+              "blockers": [
+                "no_consistent_event_order"
+              ],
+              "issues": [
+                {
+                  "code": "no_consistent_event_order",
+                  "event_ids": [
+                    256,
+                    257,
+                    261,
+                    258,
+                    264,
+                    266,
+                    265
+                  ],
+                  "detail": {
+                    "period": 1,
+                    "time": 1142.0,
+                    "incoming_states": [
+                      [
+                        1,
+                        -1
+                      ]
+                    ],
+                    "actions": [
+                      {
+                        "kind": "foul",
+                        "team": "Montana St.",
+                        "event_ids": [
+                          256
+                        ]
+                      },
+                      {
+                        "kind": "ft_trip",
+                        "team": "Sacramento St.",
+                        "event_ids": [
+                          257,
+                          261
+                        ]
+                      },
+                      {
+                        "kind": "deadball",
+                        "team": "Sacramento St.",
+                        "event_ids": [
+                          258
+                        ]
+                      },
+                      {
+                        "kind": "technical_ft",
+                        "team": "Sacramento St.",
+                        "event_ids": [
+                          264,
+                          266
+                        ]
+                      },
+                      {
+                        "kind": "dreb",
+                        "team": "Montana St.",
+                        "event_ids": [
+                          265
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "game_id": "401724784",
+          "solutions": {
+            "(215, 217, 219)": [
+              {
+                "assignment": [
+                  [
+                    [
+                      220,
+                      222
+                    ],
+                    219,
+                    "technical_ft"
+                  ]
+                ],
+                "pairs": [
+                  [
+                    217,
+                    215
+                  ]
+                ]
+              },
+              {
+                "assignment": [
+                  [
+                    [
+                      220,
+                      222
+                    ],
+                    215,
+                    "technical_ft"
+                  ]
+                ],
+                "pairs": [
+                  [
+                    219,
+                    217
+                  ]
+                ]
+              }
+            ]
+          },
+          "variants": [
+            {
+              "choices": {
+                "(215, 217, 219)": 0
+              },
+              "eligible": true,
+              "counts": {
+                "Pittsburgh": 64,
+                "California": 64
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            },
+            {
+              "choices": {
+                "(215, 217, 219)": 1
+              },
+              "eligible": true,
+              "counts": {
+                "Pittsburgh": 64,
+                "California": 64
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/tmp/v3_1_penalty_match_probe.json",
+      "sha256": "b391364517a77e84a09337baec4e352221d2df6a80bbcf86b6bed167aedd96b1",
+      "results": [
+        {
+          "game_id": "401600106",
+          "solutions": {},
+          "variants": [
+            {
+              "choices": {},
+              "eligible": true,
+              "counts": {
+                "Southern U.": 72,
+                "Alabama A&M": 71
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            }
+          ]
+        },
+        {
+          "game_id": "401721664",
+          "solutions": {},
+          "variants": [
+            {
+              "choices": {},
+              "eligible": true,
+              "counts": {
+                "Loyola Maryland": 75,
+                "Columbia": 73
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            }
+          ]
+        },
+        {
+          "game_id": "401851199",
+          "solutions": {},
+          "variants": [
+            {
+              "choices": {},
+              "eligible": true,
+              "counts": {
+                "Vermont": 58,
+                "Bryant": 57
+              },
+              "period_counts": null,
+              "status": "count_invariant",
+              "blockers": [],
+              "issues": []
+            }
+          ]
+        },
+        {
+          "game_id": "401711613",
+          "solutions": {},
+          "variants": [
+            {
+              "choices": {},
+              "eligible": false,
+              "counts": {
+                "Queens (NC)": 74,
+                "Austin Peay": 74
+              },
+              "period_counts": null,
+              "status": "unresolved",
+              "blockers": [
+                "no_consistent_event_order",
+                "unresolved_penalty_assignment"
+              ],
+              "issues": [
+                {
+                  "code": "unresolved_penalty_assignment",
+                  "event_ids": [
+                    498
+                  ],
+                  "detail": {
+                    "trip_event_ids": [
+                      [
+                        502,
+                        503
+                      ],
+                      [
+                        504,
+                        507
+                      ],
+                      [
+                        512,
+                        515
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "code": "no_consistent_event_order",
+                  "event_ids": [
+                    179
+                  ],
+                  "detail": {
+                    "period": 1,
+                    "time": 1029.0,
+                    "incoming_states": [
+                      [
+                        0,
+                        -1
+                      ]
+                    ],
+                    "actions": [
+                      {
+                        "kind": "fg",
+                        "team": "Austin Peay",
+                        "event_ids": [
+                          179
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "game_id": "401851621",
+          "solutions": {},
+          "variants": [
+            {
+              "choices": {},
+              "eligible": false,
+              "counts": {
+                "South Dakota": 64,
+                "Omaha": 63
+              },
+              "period_counts": null,
+              "status": "unresolved",
+              "blockers": [
+                "no_consistent_event_order",
+                "unresolved_penalty_assignment"
+              ],
+              "issues": [
+                {
+                  "code": "unresolved_penalty_assignment",
+                  "event_ids": [
+                    470,
+                    466
+                  ],
+                  "detail": {
+                    "trip_event_ids": [
+                      [
+                        477,
+                        478
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "code": "no_consistent_event_order",
+                  "event_ids": [
+                    477,
+                    478
+                  ],
+                  "detail": {
+                    "period": 2,
+                    "time": 1191.0,
+                    "incoming_states": [
+                      [
+                        0,
+                        -1
+                      ]
+                    ],
+                    "actions": [
+                      {
+                        "kind": "ft_trip",
+                        "team": "Omaha",
+                        "event_ids": [
+                          477,
+                          478
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/tmp/v3_1_penalty_small_probes.json",
+      "sha256": "67991deb7d9dbf656a72aeea1cbe2da3683ef5445de8249dad358f1644c28654",
+      "results": [
+        {
+          "mechanism": "Existing unique and-one grouping resolves its original preparatory ambiguity only",
+          "result": {
+            "game_id": "401708390",
+            "eligible": true,
+            "counts": {
+              "Alabama": 78,
+              "Auburn": 78
+            },
+            "ordering_status": "count_invariant",
+            "blockers": [],
+            "issues": []
+          }
+        },
+        {
+          "mechanism": "Explicit foul-drawn shooter distinguishes current long-drift ordinary award from earlier completed different-shooter award",
+          "result": {
+            "game_id": "401808489",
+            "eligible": true,
+            "counts": {
+              "Northern Colo.": 65,
+              "Idaho St.": 66
+            },
+            "ordering_status": "count_invariant",
+            "blockers": [],
+            "issues": []
+          }
+        },
+        {
+          "mechanism": "Unique complete ordinary replacement-shooter award with at-most2s FT clock drift during same offset-technical stoppage",
+          "result": {
+            "game_id": "401851621",
+            "eligible": true,
+            "counts": {
+              "South Dakota": 63,
+              "Omaha": 62
+            },
+            "ordering_status": "count_invariant",
+            "blockers": [],
+            "issues": []
+          }
+        }
+      ]
+    },
+    {
+      "path": "/tmp/v3_1_penalty_phase_probe.json",
+      "sha256": "25bbde5016764287e086bdb928de04f20e2d78da78c450ae468e889febb3db88",
+      "results": [
+        {
+          "game_id": "401587268",
+          "eligible": true,
+          "counts": {
+            "Southeast Mo. St.": 70,
+            "Lindenwood": 70
+          },
+          "status": "count_invariant",
+          "blockers": [],
+          "issues": [
+            {
+              "code": "unadministered_ordinary_technical_marker",
+              "event_ids": [
+                378
+              ],
+              "detail": {
+                "count_effect": "none under ordinary-technical point-of-interruption rule",
+                "requires_external_fta_reconciliation": true,
+                "requires_external_ftm_reconciliation": true,
+                "requires_external_score_reconciliation": true,
+                "requires_full_graph_control_proof": false,
+                "associated_turnover_ids": [],
+                "turnover_context": "none",
+                "period": 2,
+                "actual_ft_trips_supported": [
+                  {
+                    "ft_event_ids": [
+                      268,
+                      267
+                    ],
+                    "supporting_foul_id": 265
+                  },
+                  {
+                    "ft_event_ids": [
+                      277
+                    ],
+                    "supporting_foul_id": 272
+                  },
+                  {
+                    "ft_event_ids": [
+                      332,
+                      338
+                    ],
+                    "supporting_foul_id": 335
+                  },
+                  {
+                    "ft_event_ids": [
+                      348,
+                      349
+                    ],
+                    "supporting_foul_id": 340
+                  },
+                  {
+                    "ft_event_ids": [
+                      399
+                    ],
+                    "supporting_foul_id": 397
+                  },
+                  {
+                    "ft_event_ids": [
+                      432,
+                      433
+                    ],
+                    "supporting_foul_id": 430
+                  },
+                  {
+                    "ft_event_ids": [
+                      439,
+                      438
+                    ],
+                    "supporting_foul_id": 436
+                  },
+                  {
+                    "ft_event_ids": [
+                      445,
+                      449
+                    ],
+                    "supporting_foul_id": 448
+                  },
+                  {
+                    "ft_event_ids": [
+                      452
+                    ],
+                    "supporting_foul_id": 453
+                  },
+                  {
+                    "ft_event_ids": [
+                      458,
+                      461
+                    ],
+                    "supporting_foul_id": 457
+                  },
+                  {
+                    "ft_event_ids": [
+                      466
+                    ],
+                    "supporting_foul_id": 464
+                  },
+                  {
+                    "ft_event_ids": [
+                      484,
+                      486
+                    ],
+                    "supporting_foul_id": 483
+                  },
+                  {
+                    "ft_event_ids": [
+                      490,
+                      489
+                    ],
+                    "supporting_foul_id": 488
+                  },
+                  {
+                    "ft_event_ids": [
+                      505,
+                      504
+                    ],
+                    "supporting_foul_id": 506
+                  },
+                  {
+                    "ft_event_ids": [
+                      520,
+                      523
+                    ],
+                    "supporting_foul_id": 519
+                  },
+                  {
+                    "ft_event_ids": [
+                      527,
+                      528
+                    ],
+                    "supporting_foul_id": 526
+                  }
+                ],
+                "penalty_administration": "unresolved; no cancellation or missing attempt inferred"
+              }
+            }
+          ]
+        },
+        {
+          "game_id": "401806480",
+          "eligible": false,
+          "counts": {
+            "Western Ill.": 77,
+            "Eastern Ill.": 75
+          },
+          "status": "unresolved",
+          "blockers": [
+            "large_provider_count_gap",
+            "no_consistent_event_order",
+            "unresolved_penalty_assignment"
+          ],
+          "issues": [
+            {
+              "code": "unresolved_penalty_assignment",
+              "event_ids": [
+                242
+              ],
+              "detail": {
+                "reason": "Unadministered marker and not every actual FT has a unique supporting award"
+              }
+            },
+            {
+              "code": "unresolved_penalty_assignment",
+              "event_ids": [
+                240
+              ],
+              "detail": {
+                "reason": "Unadministered marker and not every actual FT has a unique supporting award"
+              }
+            },
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                94,
+                95
+              ],
+              "detail": {
+                "period": 1,
+                "time": 593.0,
+                "incoming_states": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "deadball",
+                    "team": "Eastern Ill.",
+                    "event_ids": [
+                      94
+                    ]
+                  },
+                  {
+                    "kind": "to",
+                    "team": "Western Ill.",
+                    "event_ids": [
+                      95
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/tmp/v3_1_penalty_control_probe.json",
+      "sha256": "657a334471ab8cba228da0f9d43508ce3d9e25ff5a432da62fc83043b729d8d8",
+      "results": [
+        {
+          "game_id": "401587308",
+          "eligible": true,
+          "counts": {
+            "Morehead St.": 68,
+            "SIUE": 67
+          },
+          "status": "count_invariant",
+          "blockers": [],
+          "issues": [],
+          "candidate_repairs": [
+            {
+              "code": "audit_defensive_lane_violation",
+              "event_ids": [
+                375,
+                377,
+                376,
+                372
+              ],
+              "detail": "Read-only candidate: actual defensive lane violation during unique complete opposing ordinary FT award."
+            }
+          ]
+        },
+        {
+          "game_id": "401573616",
+          "eligible": true,
+          "counts": {
+            "Louisiana Tech": 71,
+            "Western Ky.": 70
+          },
+          "status": "count_invariant",
+          "blockers": [],
+          "issues": [],
+          "candidate_repairs": [
+            {
+              "code": "audit_defensive_lane_violation",
+              "event_ids": [
+                323,
+                322,
+                324,
+                318
+              ],
+              "detail": "Read-only candidate: actual defensive lane violation during unique complete opposing ordinary FT award."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "effort_plan": [
+    {
+      "work": "Exhaustive assignments, live-phase cluster separation and positive award matching; tests and full-known paired audit",
+      "rough_time": "2–4 working days",
+      "demonstrated_primary_candidates": 11,
+      "secondary_candidates": 2,
+      "promised_fresh_recoveries": 0
+    },
+    {
+      "work": "Complete FT fragments interleaved with live/rebound phases and compound cycle partitions",
+      "rough_time": "3–7 working days",
+      "status": "Hypotheses require proof; no guaranteed gain."
+    },
+    {
+      "work": "Older schema parser and independent scorer/school event reconciliation",
+      "rough_time": "1–2 working weeks",
+      "status": "Source/schema dependent; no guaranteed gain."
+    },
+    {
+      "work": "Localized independent scorer/video review",
+      "rough_time": "20–60 minutes per stoppage when source exists",
+      "status": "No guaranteed98% outcome."
+    }
+  ],
+  "path98_arithmetic": {
+    "maximum_if_all30_primary_recovered": 902,
+    "remaining_to98_even_after_all30": 78,
+    "total_if13_demonstrated_candidates_survive_production_audit": 885,
+    "remaining_to98_after13": 95,
+    "conclusion": "Penalty work alone cannot establish98%. General control, actual ambiguity and independent source failures also need review; blockers overlap."
+  },
+  "constraints": [
+    "Frozen code/results/cache/selection stay preserved.",
+    "Every feasible full-assignment count vector must survive; never choose by desired total.",
+    "Unknown or search-limited branches block acceptance; ledger fallback cannot select among assignments.",
+    "Preserve administration and player-identity uncertainty when only scalar count is established."
+  ]
+}

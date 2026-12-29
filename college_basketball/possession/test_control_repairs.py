@@ -70,6 +70,32 @@ class ControlRepairTests(unittest.TestCase):
         self.assertEqual(trips[0]['stoppage_award_ids'],[1])
         self.assertIn('explicit_ordinary_stoppage_with_clock_drift',[r['code'] for r in repairs])
 
+    def test_different_drawn_shooter_separates_old_and_split_awards(self):
+        rows=game([event('Commits Foul','B',clock='19:00',text='Defender, foul personal 2freethrow;'),
+            event('Draw Foul',clock='19:00',text='Earlier, foulon'),
+            event('Free Throw',clock='19:00',result='made',value=1,text='Earlier, freethrow 1of2 made'),
+            event('Free Throw',clock='19:00',result='made',value=1,text='Earlier, freethrow 2of2 made'),
+            event('Free Throw',clock='18:44',result='missed',value=1,text='Current, freethrow 1of2 missed'),
+            event('Commits Foul','B',clock='18:44',text='Defender, foul personal 2freethrow;'),
+            event('Draw Foul',clock='18:44',text='Current, foulon'),
+            event('Free Throw',clock='18:07',result='made',value=1,text='Current, freethrow 2of2 made')])
+        _,issues,repairs,actions,_=evaluate(rows)
+        trip=next(a for a in actions if a['player']=='current' and a['kind']=='ft_trip')
+        self.assertEqual([e['attempt'] for e in trip['events']],[1,2])
+        self.assertFalse(any(x['code']=='incomplete_ft_trip'for x in issues))
+        rows[6]['event_description']='Unmatched, foulon'
+        _,issues,_,actions,_=evaluate(rows)
+        self.assertTrue(any(x['code']=='incomplete_ft_trip'for x in issues))
+
+    def test_unique_replacement_shooter_award_is_not_discarded(self):
+        rows=game([event('Commits Foul','B',clock='19:00',text='Defender, foul personal 2freethrow;'),
+            event('Draw Foul',clock='19:00',text='Injured, foulon'),
+            event('Free Throw',clock='19:00',result='missed',value=1,text='Replacement, freethrow 1of2 missed'),
+            event('Free Throw',clock='18:30',result='made',value=1,text='Replacement, freethrow 2of2 made')])
+        _,issues,_,actions,_=evaluate(rows)
+        self.assertEqual(len([a for a in actions if a['kind']=='ft_trip']),1)
+        self.assertFalse(any(x['code']=='incomplete_ft_trip'for x in issues))
+
     def test_live_play_after_old_award_blocks_long_fragment_pair(self):
         _,issues,_,actions,_=evaluate(game([
             event('Commits Foul','B',clock='19:00',text='Other, foul personal shooting;2freethrow;'),

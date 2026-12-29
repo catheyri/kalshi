@@ -271,6 +271,8 @@ class AdditionalControlTests(unittest.TestCase):
         grouped=next(a for a in result if a['kind']=='and_one')
         self.assertEqual([e['player'] for e in grouped['events']],['scorer','replacement'])
         self.assertEqual(sum(e['points'] for e in grouped['events']),2)
+        from additional_control import resolved_one_shot_ambiguities
+        self.assertEqual(resolved_one_shot_ambiguities(result),{grouped['id']})
 
     def test_long_explicit_one_shot_award_groups_without_extra_live_action(self):
         acts,es=prepare([event('Layup',result='made',value=2),

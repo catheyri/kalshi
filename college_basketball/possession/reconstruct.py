@@ -10,7 +10,7 @@ records only when V2 fails, never an approved fallback pace estimate.
 from collections import Counter, defaultdict
 import re
 
-VERSION = "3.1.0"
+VERSION = "3.2.0"
 FIELD_GOALS = {"Three Point Jumper", "Two Point Jumper", "Layup", "Dunk", "Hook", "Tip In"}
 ADMIN = {"Enters Game", "Leaves Game", "Draw Foul", "Commits Foul", "Blocked Shot",
          "Timeout", "Media Timeout", "Second Timeout", "Team Timeout", "media Timeout",
@@ -447,7 +447,7 @@ def reconstruct_legacy(rows):
             "issue_counts": dict(Counter(x["code"] for x in issues))}
 
 
-def reconstruct(rows, reference_events=None):
+def _reconstruct_once(rows, reference_events=None):
     """V2: require a feasible complete event path and unique period counts."""
     from ordering import prepare, solve, materialize, ft_stoppage_windows
     if not rows:
@@ -475,8 +475,9 @@ def reconstruct(rows, reference_events=None):
     actions = prepare(events, issue, repair)
     from control_repairs import repair_actions, control_windows
     actions, resolved = repair_actions(actions, events, issue, repair)
-    from additional_control import ordinary_award_evidence
+    from additional_control import ordinary_award_evidence, resolved_one_shot_ambiguities
     actions = ordinary_award_evidence(actions, events, issue, repair)
+    resolved.setdefault('ambiguous_and_one', set()).update(resolved_one_shot_ambiguities(actions))
     from basket_foul_phases import model_basket_foul_phases
     actions = model_basket_foul_phases(actions, events, repair)
     from rebound_foul_awards import constrain_rebound_foul_awards
@@ -561,7 +562,8 @@ def reconstruct(rows, reference_events=None):
     if solution is None:
         result = reconstruct_legacy(rows)
         result["legacy_issues"] = result["issues"]
-        if not preparation_issues:
+        from penalty_variants import full_graph_required
+        if not preparation_issues and not full_graph_required():
             from hybrid_counts import certify_periods
             certificate = certify_periods(actions, events, teams, periods)
             result["count_certificate"] = certificate
@@ -605,3 +607,9 @@ def reconstruct(rows, reference_events=None):
             "exact_event_order": not solution["order_ambiguous"] and not uncertain_clocks, "period_count_proof": solution["period_counts"],
             "possessions": possessions, "event_assignments": assignments, "supplemental_scoring": supplemental,
             "issue_counts": dict(Counter(x["code"] for x in issues))}
+
+
+def reconstruct(rows, reference_events=None):
+    """Require count invariance over all complete source penalty assignments."""
+    from penalty_variants import reconstruct_variants
+    return reconstruct_variants(_reconstruct_once, rows, reference_events)

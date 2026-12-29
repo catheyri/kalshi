@@ -1,9 +1,19 @@
-# Possession reconstruction: frozen v3.1 checkpoint
+# Frozen v3.2 validation
 
-Version 3.1 accepted **872/1,000 fresh games (87.2%)**, despite 90.19% development coverage. This misses the requested 90% target. The failed result is preserved in [the v3.1 report](evaluations/v3_1_0/validation_report.md), [results](v3_1_holdout_results.json), [freeze](freeze_v3_1.json) and [contract](methodology_v3_1.md). Further development requires another disjoint sample and freeze.
+**885/1,000 fresh games passed (88.5%).** This remains below the original above-90% target. Development stopped at the user's subsequent five-minute limit. Previous frozen fresh results remain 87.4% and 87.2%; all failures and denominators are preserved.
 
-All 872 automatic approvals have exact scoring/core-stat matches: 853 complete-graph counts and 19 conditional certificates. Source audits continue; automated consistency does not prove count accuracy. Detailed possession features remain unapproved. Technical/flagrant coverage is 78.99%, versus 91.39% for other games.
+Technical/flagrant coverage is **263/313 (84.03%)**, versus **622/687 (90.54%)** otherwise: a 6.51 percentage-point selection gap. Coverage measures automatic eligibility under the validation contract, not independently measured count accuracy. No pace model has been trained.
 
-300 was an earlier validation sample, not the inventory limit. The archive has 102,693 NCAA PBP games, including 18,833 from completed seasons 2024–2026.
+Scoring matches boxes and schedules in all 1,000 games. Core box statistics match in 996; every accepted game passes those gates. Export QA conserves all 147,147 points across 482,215 raw events and 139,063 possession rows, with zero export/gating violations. Approved games comprise 872 complete graphs and 13 conditional count certificates. There are 463 approvals with uncertain event clocks; detailed possession features remain unapproved. Fourteen total games have count-certified artifacts, including one excluded game; their possession rows stay diagnostic.
 
-Historical reports: [v3.0, 87.4% fresh](evaluations/v3_0_0/validation_report.md), [v2.0, 60.6% fresh](evaluations/v2_0_0/validation_report.md). Basketball code, data and dependencies remain separate from golf.
+The new version enumerates complete penalty assignments, handles supported award-time/replacement-shooter cases and defensive lane violations, and corrects delayed rebound intervals using exact native source identities and sequence evidence. It also withdraws unsupported arithmetic proofs for omitted ordinary-award phases and duplicate miss resolution. Recorded attempts, results, rebounds, turnovers and points remain intact. Numerical thresholds are unchanged from v3.1. The earlier v3 provider-count gate changed, so gains over the old 60.6% result are not solely parser improvements.
+
+All **533 possession tests plus 15 research/download tests pass**. Frozen engine/input hashes were verified before and after fresh evaluation. The full 3,671-game development rerun was intentionally interrupted to prioritize this completed fresh validation within the time limit: no full v3.2 development coverage, broad regression pass or new calibration is claimed. Fresh conditional certificates have not all received independent manual source review.
+
+There are 115 exclusions. Reaching 98% on this sample requires **95 more recoveries**. A reasonable next work plan is roughly 3–7 engineering days for remaining compound awards and source-supported event ordering, followed by 1–2 weeks for a reusable official-school/scorer reconciliation pipeline and another frozen validation. Difficult localized reviews may take 20–60 minutes when useful records/video exist. These are effort estimates, not promised recoveries; genuine source contradictions may prevent automatic 98% coverage. The residual selection gap must remain visible in any exploratory pace modeling.
+
+[Contract](methodology_v3_2.md), [freeze](freeze_v3_2.json), [selection](selection_v3_2.json), [fresh results](v3_2_holdout_results.json), [residual blockers](holdout_exclusion_review_v3_2.json), [export QA](evaluations/holdout_export_audit_v3_2.json), [prior certificate audit](evaluations/holdout_certificate_audit_v3_1.json), [penalty audit](evaluations/holdout_penalty_path98_v3_1.json), [native interval review](evaluations/native_rebound_interval_extension_review_v3_2.json), [interrupted development run](evaluations/development_audits/v3_2_known_interrupted.json).
+
+Engine SHA: `65ea6fbf63dfc17a71eebdbe964e2e43bf7e7ffd92882939516b9c590a5ba481`. Local artifacts and Parquet exports are under `college_basketball/data/possession/v3_2/holdout/65ea6fbf63df/`.
+
+300 was an earlier validation sample. The archive contains 102,693 NCAA PBP games, including 18,833 from completed seasons 2024–2026. Basketball remains isolated from golf.

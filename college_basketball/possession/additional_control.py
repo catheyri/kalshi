@@ -222,6 +222,7 @@ def ordinary_award_evidence(actions, events, issue, repair):
             trip['kind']='and_one';trip['events']=fg['events']+trip['events'];trip['time']=max(fg['time'],trip['time'])
             trip['allow_pending_miss']=fg.get('allow_pending_miss',False)
             trip['uncertain_control_start']=True
+            trip['resolved_ambiguous_and_one_ids']=[trip['id']]
             repair('unique_one_shot_award_count_group',trip['events']+[foul],
                    'Unique ordinary one-shot award and made basket, no intervening live clock. Different listed shooter requires <=5s; same-scorer drift bounded60s. Retain original player/clock facts, certify count only.')
     result=[a for a in result if a['id'] not in consumed]
@@ -434,3 +435,9 @@ def _link_foul_awards(actions,events,repair):
             foul['uncertain_control_start']=True
             repair('awarding_foul_before_own_ft_group',foul['events']+trip['events'],
                    'Unique ordinary award must precede its own FT administration. Align later action clock to matched group while preserving all raw event clocks and requiring causal order.')
+
+
+def resolved_one_shot_ambiguities(actions):
+    """Preparatory ambiguity IDs resolved by a uniquely evidenced actual group."""
+    return {event_id for action in actions if action['kind'] == 'and_one'
+            for event_id in action.get('resolved_ambiguous_and_one_ids', [])}

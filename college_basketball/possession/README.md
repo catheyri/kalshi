@@ -1,9 +1,9 @@
-# Possession reconstruction: frozen v3.1 checkpoint
+# Independent NCAA possession reconstruction
 
-Version 3.1 accepted **872/1,000 fresh games (87.2%)**, despite 90.19% development coverage. This misses the requested 90% target. The failed result is preserved in [the v3.1 report](evaluations/v3_1_0/validation_report.md), [results](v3_1_holdout_results.json), [freeze](freeze_v3_1.json) and [contract](methodology_v3_1.md). Further development requires another disjoint sample and freeze.
+Frozen v3.2 accepted **885/1,000 fresh games (88.5%)**, below the original 90% target. Technical/flagrant coverage is 84.03%, versus 90.54% otherwise. Every approval reconciles scoring and core box statistics. Detailed possession features remain unapproved; the broad development rerun was interrupted at the user's time limit.
 
-All 872 automatic approvals have exact scoring/core-stat matches: 853 complete-graph counts and 19 conditional certificates. Source audits continue; automated consistency does not prove count accuracy. Detailed possession features remain unapproved. Technical/flagrant coverage is 78.99%, versus 91.39% for other games.
+See the [validation report](validation_report.md), [methodology](methodology_v3_2.md), [fresh results](v3_2_holdout_results.json) and [remaining exclusions](holdout_exclusion_review_v3_2.json). Historical reports: [v3.1](evaluations/v3_1_0/validation_report.md), [v3.0](evaluations/v3_0_0/validation_report.md), [v2.0](evaluations/v2_0_0/validation_report.md).
 
-300 was an earlier validation sample, not the inventory limit. The archive has 102,693 NCAA PBP games, including 18,833 from completed seasons 2024–2026.
+Tests: `college_basketball/.venv/bin/python -m unittest discover -s college_basketball/possession -p 'test_*.py' -q`.
 
-Historical reports: [v3.0, 87.4% fresh](evaluations/v3_0_0/validation_report.md), [v2.0, 60.6% fresh](evaluations/v2_0_0/validation_report.md). Basketball code, data and dependencies remain separate from golf.
+Frozen reproduction: `college_basketball/.venv/bin/python college_basketball/possession/evaluate_v3_2.py --cohort holdout`. Changed code requires a separately frozen new sample. The v3.2 sample is now inspected. Code, dependencies and data remain separate from golf.

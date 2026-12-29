@@ -1,0 +1,3018 @@
+[
+  {
+    "game_id": "401722070",
+    "eligible": true,
+    "blockers": [],
+    "ledger": {
+      "eligible": true,
+      "method": "independent_attempt_endpoint_ledgers",
+      "period_counts": [
+        [
+          34,
+          35
+        ],
+        [
+          39,
+          40
+        ]
+      ],
+      "counts": {
+        "California Baptist": 73,
+        "Jackson St.": 75
+      },
+      "evidence": [
+        {
+          "period": 1,
+          "counts": [
+            34,
+            35
+          ],
+          "support": [
+            {
+              "attempt_base": [
+                34,
+                35
+              ],
+              "endpoint_base": [
+                34,
+                35
+              ],
+              "attempt_correction": [
+                0,
+                0
+              ],
+              "endpoint_correction": [
+                0,
+                0
+              ],
+              "retained_fg_event_ids": [],
+              "first_owner_candidates": [
+                1
+              ],
+              "last_owner": 1,
+              "local_adjustments": [],
+              "observed_foul_awards": [
+                {
+                  "foul_event_id": 108,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 642.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_adjustments": [
+                {
+                  "foul_event_id": 108,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 642.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_regions": {
+                "time": 653.0,
+                "state": [
+                  0,
+                  0
+                ],
+                "accounted_action_ids": [
+                  105,
+                  107,
+                  108,
+                  110
+                ],
+                "clock_repairs": [
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      42,
+                      43
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [258.0, 261.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      77,
+                      79,
+                      78,
+                      89
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [486.0, 491.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      151,
+                      152
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [805.0, 806.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      189,
+                      190,
+                      192,
+                      194,
+                      195
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [1028.0, 1033.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      212,
+                      213,
+                      217,
+                      215,
+                      224
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [1115.0, 1118.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "period": 2,
+          "counts": [
+            39,
+            40
+          ],
+          "support": [
+            {
+              "attempt_base": [
+                39,
+                40
+              ],
+              "endpoint_base": [
+                39,
+                40
+              ],
+              "attempt_correction": [
+                0,
+                0
+              ],
+              "endpoint_correction": [
+                0,
+                0
+              ],
+              "retained_fg_event_ids": [],
+              "first_owner_candidates": [
+                1
+              ],
+              "last_owner": 1,
+              "local_adjustments": [],
+              "observed_foul_awards": [
+                {
+                  "foul_event_id": 419,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 557.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_adjustments": [
+                {
+                  "foul_event_id": 419,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 557.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_regions": {
+                "time": 577.0,
+                "state": [
+                  0,
+                  -1
+                ],
+                "accounted_action_ids": [
+                  416,
+                  417,
+                  419,
+                  421,
+                  422,
+                  423
+                ],
+                "clock_repairs": [
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      276,
+                      278,
+                      283,
+                      285
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [107.0, 108.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      385,
+                      386,
+                      387,
+                      388
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [506.0, 510.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      473,
+                      474,
+                      476,
+                      479
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [795.0, 796.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "requires_live_rebound_box_match": true,
+      "held_awards_require_local_control_proof": true,
+      "exact_event_order": false,
+      "eligible_for_possession_features": false
+    },
+    "teams": {
+      "home": {
+        "name": "California Baptist",
+        "box_name": "California Baptist Lancers",
+        "box_score": 79,
+        "espn_team_id": 2856,
+        "espn_home_away": "home",
+        "reconstructed_score": 79,
+        "score_match": true,
+        "reconstructed_possessions": 73,
+        "ncaa_provider_possessions": 76,
+        "ncaa_provider_naive_points": 77,
+        "espn_provider_possessions": 77,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 75.1
+      },
+      "away": {
+        "name": "Jackson St.",
+        "box_name": "Jackson State Tigers",
+        "box_score": 73,
+        "espn_team_id": 2296,
+        "espn_home_away": "away",
+        "reconstructed_score": 73,
+        "score_match": true,
+        "reconstructed_possessions": 75,
+        "ncaa_provider_possessions": 77,
+        "ncaa_provider_naive_points": 75,
+        "espn_provider_possessions": 77,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 80.075
+      }
+    },
+    "issues": []
+  },
+  {
+    "game_id": "401722387",
+    "eligible": true,
+    "blockers": [],
+    "ledger": {
+      "eligible": true,
+      "method": "independent_attempt_endpoint_ledgers",
+      "period_counts": [
+        [
+          33,
+          33
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "counts": {
+        "UNLV": 65,
+        "New Mexico St.": 66
+      },
+      "evidence": [
+        {
+          "period": 1,
+          "counts": [
+            33,
+            33
+          ],
+          "support": [
+            {
+              "attempt_base": [
+                33,
+                33
+              ],
+              "endpoint_base": [
+                33,
+                33
+              ],
+              "attempt_correction": [
+                0,
+                0
+              ],
+              "endpoint_correction": [
+                0,
+                0
+              ],
+              "retained_fg_event_ids": [],
+              "first_owner_candidates": [
+                0
+              ],
+              "last_owner": 1,
+              "local_adjustments": [],
+              "observed_foul_awards": [
+                {
+                  "foul_event_id": 208,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 824.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_adjustments": [
+                {
+                  "foul_event_id": 120,
+                  "action_kind": "deadball",
+                  "preceding_bucket_time": 550.0,
+                  "before_state": [
+                    0,
+                    0
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    -1,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": [
+                    119
+                  ]
+                },
+                {
+                  "foul_event_id": 208,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 824.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_regions": {
+                "time": 851.0,
+                "state": [
+                  0,
+                  -1
+                ],
+                "accounted_action_ids": [
+                  119,
+                  120,
+                  121,
+                  122,
+                  207,
+                  208,
+                  209,
+                  211,
+                  213,
+                  214,
+                  216
+                ],
+                "clock_repairs": [
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      72,
+                      73,
+                      77
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [334.0, 337.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      93,
+                      94,
+                      106,
+                      107
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [484.0, 485.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      262,
+                      261,
+                      264,
+                      267
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [1104.0, 1105.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "period": 2,
+          "counts": [
+            32,
+            33
+          ],
+          "support": [
+            {
+              "attempt_base": [
+                32,
+                32
+              ],
+              "endpoint_base": [
+                32,
+                32
+              ],
+              "attempt_correction": [
+                0,
+                1
+              ],
+              "endpoint_correction": [
+                0,
+                1
+              ],
+              "retained_fg_event_ids": [],
+              "first_owner_candidates": [
+                1
+              ],
+              "last_owner": 1,
+              "local_adjustments": [],
+              "observed_foul_awards": [
+                {
+                  "foul_event_id": 543,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 1184.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_adjustments": [
+                {
+                  "foul_event_id": 543,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 1184.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_regions": {
+                "time": 1199.0,
+                "state": [
+                  1,
+                  1
+                ],
+                "accounted_action_ids": [
+                  540,
+                  541,
+                  542,
+                  543,
+                  548,
+                  549
+                ],
+                "clock_repairs": [
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      344,
+                      346,
+                      347,
+                      348,
+                      349
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [286.0, 289.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      372,
+                      374,
+                      376,
+                      375,
+                      381
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [387.0, 388.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      382,
+                      384,
+                      385,
+                      386,
+                      389
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [400.0, 401.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      396,
+                      397,
+                      399,
+                      400,
+                      398,
+                      402
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [442.0, 443.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      405,
+                      406,
+                      410,
+                      412,
+                      414,
+                      413,
+                      415
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [461.0, 466.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      420,
+                      421,
+                      422
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [520.0, 524.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      424,
+                      425,
+                      429,
+                      430,
+                      431
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [551.0, 557.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      450,
+                      451,
+                      452,
+                      454,
+                      457,
+                      458
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [764.0, 767.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      535,
+                      537,
+                      538,
+                      539
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [1174.0, 1176.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "requires_live_rebound_box_match": true,
+      "held_awards_require_local_control_proof": true,
+      "exact_event_order": false,
+      "eligible_for_possession_features": false
+    },
+    "teams": {
+      "home": {
+        "name": "UNLV",
+        "box_name": "UNLV Rebels",
+        "box_score": 72,
+        "espn_team_id": 2439,
+        "espn_home_away": "home",
+        "reconstructed_score": 72,
+        "score_match": true,
+        "reconstructed_possessions": 65,
+        "ncaa_provider_possessions": 67,
+        "ncaa_provider_naive_points": 71,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 65.95
+      },
+      "away": {
+        "name": "New Mexico St.",
+        "box_name": "New Mexico State Aggies",
+        "box_score": 65,
+        "espn_team_id": 166,
+        "espn_home_away": "away",
+        "reconstructed_score": 65,
+        "score_match": true,
+        "reconstructed_possessions": 66,
+        "ncaa_provider_possessions": 69,
+        "ncaa_provider_naive_points": 66,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 65.825
+      }
+    },
+    "issues": []
+  },
+  {
+    "game_id": "401581223",
+    "eligible": false,
+    "blockers": [
+      "large_provider_count_gap"
+    ],
+    "ledger": {
+      "eligible": false,
+      "reason": "full_graph_control_required",
+      "period": 2,
+      "flags": [
+        "compound_ft_control_multiset"
+      ]
+    },
+    "teams": {
+      "home": {
+        "name": "NJIT",
+        "box_name": "NJIT Highlanders",
+        "box_score": 71,
+        "espn_team_id": 2885,
+        "espn_home_away": "home",
+        "reconstructed_score": 71,
+        "score_match": true,
+        "reconstructed_possessions": 70,
+        "ncaa_provider_possessions": 71,
+        "ncaa_provider_naive_points": 69,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 70.625
+      },
+      "away": {
+        "name": "UMass Lowell",
+        "box_name": "UMass Lowell River Hawks",
+        "box_score": 64,
+        "espn_team_id": 2349,
+        "espn_home_away": "away",
+        "reconstructed_score": 64,
+        "score_match": true,
+        "reconstructed_possessions": 70,
+        "ncaa_provider_possessions": 74,
+        "ncaa_provider_naive_points": 66,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 71.4
+      }
+    },
+    "issues": []
+  },
+  {
+    "game_id": "401577590",
+    "eligible": false,
+    "blockers": [
+      "large_provider_count_gap"
+    ],
+    "ledger": {
+      "eligible": false,
+      "reason": "ledger_no_agreement",
+      "period": 1,
+      "possible_counts": [],
+      "accounting_diagnostics": [
+        {
+          "attempt_base": [
+            34,
+            36
+          ],
+          "endpoint_base": [
+            34,
+            35
+          ],
+          "retained_fg_event_ids": [],
+          "first_owners": [
+            1
+          ],
+          "boundary_options": [],
+          "adjustment_deltas": [
+            {
+              "attempt": [
+                0,
+                -1
+              ],
+              "endpoint": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "teams": {
+      "home": {
+        "name": "Kansas St.",
+        "box_name": "Kansas State Wildcats",
+        "box_score": 69,
+        "espn_team_id": 2306,
+        "espn_home_away": "home",
+        "reconstructed_score": 69,
+        "score_match": true,
+        "reconstructed_possessions": 65,
+        "ncaa_provider_possessions": 67,
+        "ncaa_provider_naive_points": 66,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 67.775
+      },
+      "away": {
+        "name": "Wichita St.",
+        "box_name": "Wichita State Shockers",
+        "box_score": 60,
+        "espn_team_id": 2724,
+        "espn_home_away": "away",
+        "reconstructed_score": 60,
+        "score_match": true,
+        "reconstructed_possessions": 66,
+        "ncaa_provider_possessions": 69,
+        "ncaa_provider_naive_points": 63,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 67.275
+      }
+    },
+    "issues": []
+  },
+  {
+    "game_id": "401713726",
+    "eligible": false,
+    "blockers": [
+      "large_provider_count_gap"
+    ],
+    "ledger": {
+      "eligible": false,
+      "reason": "full_graph_control_required",
+      "period": 2,
+      "flags": [
+        "compound_ft_control_multiset"
+      ]
+    },
+    "teams": {
+      "home": {
+        "name": "Col. of Charleston",
+        "box_name": "Charleston Cougars",
+        "box_score": 94,
+        "espn_team_id": 232,
+        "espn_home_away": "home",
+        "reconstructed_score": 94,
+        "score_match": true,
+        "reconstructed_possessions": 76,
+        "ncaa_provider_possessions": 79,
+        "ncaa_provider_naive_points": 92,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 78.0
+      },
+      "away": {
+        "name": "Hampton",
+        "box_name": "Hampton Pirates",
+        "box_score": 67,
+        "espn_team_id": 2261,
+        "espn_home_away": "away",
+        "reconstructed_score": 67,
+        "score_match": true,
+        "reconstructed_possessions": 76,
+        "ncaa_provider_possessions": 78,
+        "ncaa_provider_naive_points": 69,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 76.45
+      }
+    },
+    "issues": []
+  },
+  {
+    "game_id": "401721656",
+    "eligible": false,
+    "blockers": [
+      "large_provider_count_gap"
+    ],
+    "ledger": {
+      "eligible": false,
+      "reason": "ledger_no_agreement",
+      "period": 1,
+      "possible_counts": [],
+      "accounting_diagnostics": [
+        {
+          "attempt_base": [
+            39,
+            36
+          ],
+          "endpoint_base": [
+            37,
+            36
+          ],
+          "retained_fg_event_ids": [],
+          "first_owners": [
+            0
+          ],
+          "boundary_options": [
+            [
+              1,
+              [
+                0,
+                1
+              ],
+              [
+                [
+                  0,
+                  1
+                ]
+              ]
+            ]
+          ],
+          "adjustment_deltas": [
+            {
+              "attempt": [
+                0,
+                0
+              ],
+              "endpoint": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "attempt_base": [
+            39,
+            37
+          ],
+          "endpoint_base": [
+            37,
+            37
+          ],
+          "retained_fg_event_ids": [],
+          "first_owners": [
+            0
+          ],
+          "boundary_options": [
+            [
+              1,
+              [
+                0,
+                1
+              ],
+              [
+                [
+                  0,
+                  1
+                ]
+              ]
+            ]
+          ],
+          "adjustment_deltas": [
+            {
+              "attempt": [
+                0,
+                0
+              ],
+              "endpoint": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "attempt_base": [
+            39,
+            36
+          ],
+          "endpoint_base": [
+            37,
+            37
+          ],
+          "retained_fg_event_ids": [],
+          "first_owners": [
+            0
+          ],
+          "boundary_options": [
+            [
+              1,
+              [
+                0,
+                1
+              ],
+              [
+                [
+                  0,
+                  1
+                ]
+              ]
+            ]
+          ],
+          "adjustment_deltas": [
+            {
+              "attempt": [
+                0,
+                0
+              ],
+              "endpoint": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "teams": {
+      "home": {
+        "name": "Southern California",
+        "box_name": "USC Trojans",
+        "box_score": 98,
+        "espn_team_id": 30,
+        "espn_home_away": "home",
+        "reconstructed_score": 98,
+        "score_match": true,
+        "reconstructed_possessions": 78,
+        "ncaa_provider_possessions": 81,
+        "ncaa_provider_naive_points": 98,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 82.825
+      },
+      "away": {
+        "name": "UT Arlington",
+        "box_name": "UT Arlington Mavericks",
+        "box_score": 95,
+        "espn_team_id": 250,
+        "espn_home_away": "away",
+        "reconstructed_score": 95,
+        "score_match": true,
+        "reconstructed_possessions": 78,
+        "ncaa_provider_possessions": 80,
+        "ncaa_provider_naive_points": 95,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 76.925
+      }
+    },
+    "issues": []
+  },
+  {
+    "game_id": "401600111",
+    "eligible": false,
+    "blockers": [
+      "box_stat_mismatch",
+      "no_consistent_event_order"
+    ],
+    "ledger": {
+      "eligible": false,
+      "reason": "ledger_no_agreement",
+      "period": 1,
+      "possible_counts": [],
+      "accounting_diagnostics": [
+        {
+          "attempt_base": [
+            37,
+            36
+          ],
+          "endpoint_base": [
+            37,
+            36
+          ],
+          "retained_fg_event_ids": [],
+          "first_owners": [
+            1
+          ],
+          "boundary_options": [
+            [
+              1,
+              [
+                0,
+                1
+              ],
+              [
+                [
+                  0,
+                  1
+                ]
+              ]
+            ]
+          ],
+          "adjustment_deltas": [
+            {
+              "attempt": [
+                0,
+                0
+              ],
+              "endpoint": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "teams": {
+      "home": {
+        "name": "Alabama A&M",
+        "box_name": "Alabama A&M Bulldogs",
+        "box_score": 73,
+        "espn_team_id": 2010,
+        "espn_home_away": "home",
+        "reconstructed_score": 73,
+        "score_match": true,
+        "reconstructed_possessions": 71,
+        "ncaa_provider_possessions": 72,
+        "ncaa_provider_naive_points": 73,
+        "espn_provider_possessions": 71,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 71.925
+      },
+      "away": {
+        "name": "Grambling",
+        "box_name": "Grambling Tigers",
+        "box_score": 74,
+        "espn_team_id": 2755,
+        "espn_home_away": "away",
+        "reconstructed_score": 74,
+        "score_match": true,
+        "reconstructed_possessions": 71,
+        "ncaa_provider_possessions": 72,
+        "ncaa_provider_naive_points": 74,
+        "espn_provider_possessions": 70,
+        "box_stat_errors": {
+          "to": {
+            "events": 18,
+            "box": 17
+          }
+        },
+        "archived_box_stat_errors": {
+          "to": {
+            "events": 18,
+            "box": 17
+          }
+        },
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 69.675
+      }
+    },
+    "issues": [
+      {
+        "code": "no_consistent_event_order",
+        "event_ids": [
+          201,
+          202,
+          203,
+          204,
+          205,
+          206
+        ],
+        "detail": {
+          "period": 1,
+          "time": 909.0,
+          "incoming_states": [
+            [
+              1,
+              -1
+            ]
+          ],
+          "actions": [
+            {
+              "kind": "oreb",
+              "team": "Alabama A&M",
+              "event_ids": [
+                201
+              ]
+            },
+            {
+              "kind": "fg",
+              "team": "Alabama A&M",
+              "event_ids": [
+                202
+              ]
+            },
+            {
+              "kind": "oreb",
+              "team": "Alabama A&M",
+              "event_ids": [
+                203
+              ]
+            },
+            {
+              "kind": "and_one",
+              "team": "Alabama A&M",
+              "event_ids": [
+                204,
+                205
+              ]
+            },
+            {
+              "kind": "foul",
+              "team": "Grambling",
+              "event_ids": [
+                206
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game_id": "401598977",
+    "eligible": false,
+    "blockers": [
+      "box_stat_mismatch"
+    ],
+    "ledger": {
+      "eligible": true,
+      "method": "independent_attempt_endpoint_ledgers",
+      "period_counts": [
+        [
+          34,
+          33
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "counts": {
+        "Saint Peter's": 72,
+        "Kean": 71
+      },
+      "evidence": [
+        {
+          "period": 1,
+          "counts": [
+            34,
+            33
+          ],
+          "support": [
+            {
+              "attempt_base": [
+                34,
+                33
+              ],
+              "endpoint_base": [
+                33,
+                33
+              ],
+              "attempt_correction": [
+                0,
+                0
+              ],
+              "endpoint_correction": [
+                1,
+                0
+              ],
+              "retained_fg_event_ids": [],
+              "first_owner_candidates": [
+                0
+              ],
+              "last_owner": 0,
+              "local_adjustments": [],
+              "observed_foul_awards": [
+                {
+                  "foul_event_id": 52,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 298.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 98,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 455.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_adjustments": [
+                {
+                  "foul_event_id": 52,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 298.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 98,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 455.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_regions": {
+                "time": 858.0,
+                "state": [
+                  1,
+                  -1
+                ],
+                "accounted_action_ids": [
+                  35,
+                  36,
+                  40,
+                  41,
+                  45,
+                  50,
+                  52,
+                  54,
+                  55,
+                  57,
+                  95,
+                  96,
+                  97,
+                  98,
+                  100,
+                  103,
+                  120,
+                  121,
+                  122,
+                  125,
+                  157,
+                  158,
+                  166,
+                  167,
+                  168,
+                  171
+                ],
+                "clock_repairs": [
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      70,
+                      71
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [380.0, 382.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      106,
+                      109,
+                      114
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [498.0, 499.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      121,
+                      122
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [579.0, 580.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      126,
+                      127,
+                      128,
+                      129
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [601.0, 606.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      139,
+                      141
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [693.0, 698.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      151,
+                      152
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [756.0, 761.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      157,
+                      158,
+                      166,
+                      167
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [808.0, 811.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  }
+                ]
+              }
+            },
+            {
+              "attempt_base": [
+                34,
+                33
+              ],
+              "endpoint_base": [
+                33,
+                33
+              ],
+              "attempt_correction": [
+                1,
+                0
+              ],
+              "endpoint_correction": [
+                1,
+                0
+              ],
+              "retained_fg_event_ids": [],
+              "first_owner_candidates": [
+                0
+              ],
+              "last_owner": 0,
+              "local_adjustments": [
+                {
+                  "miss_action_id": 232,
+                  "resolution_action_id": 233,
+                  "attempt_adjustment": [
+                    -1,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "observed_foul_awards": [
+                {
+                  "foul_event_id": 52,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 298.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 98,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 455.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_adjustments": [
+                {
+                  "foul_event_id": 52,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 298.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 98,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 455.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_regions": {
+                "time": 858.0,
+                "state": [
+                  1,
+                  -1
+                ],
+                "accounted_action_ids": [
+                  35,
+                  36,
+                  40,
+                  41,
+                  45,
+                  50,
+                  52,
+                  54,
+                  55,
+                  57,
+                  95,
+                  96,
+                  97,
+                  98,
+                  100,
+                  103,
+                  120,
+                  121,
+                  122,
+                  125,
+                  157,
+                  158,
+                  166,
+                  167,
+                  168,
+                  171
+                ],
+                "clock_repairs": [
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      70,
+                      71
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [380.0, 382.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      106,
+                      109,
+                      114
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [498.0, 499.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      121,
+                      122
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [579.0, 580.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      126,
+                      127,
+                      128,
+                      129
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [601.0, 606.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      139,
+                      141
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [693.0, 698.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      151,
+                      152
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [756.0, 761.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      157,
+                      158,
+                      166,
+                      167
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [808.0, 811.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "period": 2,
+          "counts": [
+            38,
+            38
+          ],
+          "support": [
+            {
+              "attempt_base": [
+                37,
+                38
+              ],
+              "endpoint_base": [
+                37,
+                38
+              ],
+              "attempt_correction": [
+                1,
+                0
+              ],
+              "endpoint_correction": [
+                1,
+                0
+              ],
+              "retained_fg_event_ids": [],
+              "first_owner_candidates": [
+                1
+              ],
+              "last_owner": 0,
+              "local_adjustments": [],
+              "observed_foul_awards": [
+                {
+                  "foul_event_id": 275,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 118.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 304,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 180.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 383,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 439.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 426,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 593.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 519,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 959.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 543,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 1109.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_adjustments": [
+                {
+                  "foul_event_id": 275,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 118.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 304,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 180.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 383,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 439.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 426,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 593.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 519,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 959.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 543,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 1109.0,
+                  "before_state": [
+                    1,
+                    -1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_regions": {
+                "time": 1155.0,
+                "state": [
+                  1,
+                  -1
+                ],
+                "accounted_action_ids": [
+                  273,
+                  274,
+                  275,
+                  283,
+                  285,
+                  286,
+                  287,
+                  288,
+                  302,
+                  303,
+                  304,
+                  306,
+                  381,
+                  382,
+                  383,
+                  389,
+                  422,
+                  424,
+                  425,
+                  426,
+                  431,
+                  516,
+                  517,
+                  519,
+                  520,
+                  522,
+                  541,
+                  542,
+                  543,
+                  545,
+                  546,
+                  550,
+                  552,
+                  553,
+                  555
+                ],
+                "clock_repairs": [
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      254,
+                      257,
+                      258
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [52.0, 53.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      261,
+                      262,
+                      264,
+                      265,
+                      267,
+                      269,
+                      268
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [76.0, 79.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      309,
+                      311,
+                      312,
+                      320,
+                      313,
+                      315,
+                      321
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [214.0, 218.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      327,
+                      328
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [245.0, 246.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      354,
+                      355,
+                      357,
+                      362
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [356.0, 358.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      366,
+                      367,
+                      369,
+                      368,
+                      373,
+                      374
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [403.0, 405.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      376,
+                      377
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [423.0, 425.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      394,
+                      395,
+                      397,
+                      398,
+                      401
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [512.0, 514.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      408,
+                      410,
+                      411,
+                      409,
+                      415
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [550.0, 554.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      454,
+                      457,
+                      460
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [730.0, 735.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      479,
+                      480,
+                      486,
+                      481,
+                      482
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [836.0, 838.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      495,
+                      496,
+                      498,
+                      502,
+                      501
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [890.0, 891.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      529,
+                      532,
+                      535,
+                      536
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [1044.0, 1048.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      550,
+                      552,
+                      554,
+                      553,
+                      555
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [1153.0, 1155.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "requires_live_rebound_box_match": true,
+      "held_awards_require_local_control_proof": true,
+      "exact_event_order": false,
+      "eligible_for_possession_features": false
+    },
+    "teams": {
+      "home": {
+        "name": "Saint Peter's",
+        "box_name": "Saint Peter's Peacocks",
+        "box_score": 73,
+        "espn_team_id": 2612,
+        "espn_home_away": "home",
+        "reconstructed_score": 73,
+        "score_match": true,
+        "reconstructed_possessions": 72,
+        "ncaa_provider_possessions": 73,
+        "ncaa_provider_naive_points": 73,
+        "espn_provider_possessions": 71,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 71.525
+      },
+      "away": {
+        "name": "Kean",
+        "box_name": "Kean Cougars",
+        "box_score": 70,
+        "espn_team_id": 2871,
+        "espn_home_away": "away",
+        "reconstructed_score": 70,
+        "score_match": true,
+        "reconstructed_possessions": 71,
+        "ncaa_provider_possessions": 74,
+        "ncaa_provider_naive_points": 70,
+        "espn_provider_possessions": 71,
+        "box_stat_errors": {
+          "to": {
+            "events": 20,
+            "box": 18
+          }
+        },
+        "archived_box_stat_errors": {
+          "to": {
+            "events": 20,
+            "box": 18
+          }
+        },
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 71.4
+      }
+    },
+    "issues": []
+  },
+  {
+    "game_id": "401600105",
+    "eligible": false,
+    "blockers": [
+      "box_stat_mismatch"
+    ],
+    "ledger": {
+      "eligible": false,
+      "reason": "unmodeled_ordinary_foul_award_phase",
+      "period": 1,
+      "evidence": [
+        {
+          "foul_event_id": 180,
+          "drawn_event_ids": [
+            181
+          ],
+          "ft_event_ids": [
+            178
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              177
+            ]
+          }
+        }
+      ]
+    },
+    "teams": {
+      "home": {
+        "name": "Texas Southern",
+        "box_name": "Texas Southern Tigers",
+        "box_score": 85,
+        "espn_team_id": 2640,
+        "espn_home_away": "home",
+        "reconstructed_score": 85,
+        "score_match": true,
+        "reconstructed_possessions": 74,
+        "ncaa_provider_possessions": 75,
+        "ncaa_provider_naive_points": 85,
+        "espn_provider_possessions": 74,
+        "box_stat_errors": {
+          "to": {
+            "events": 17,
+            "box": 16
+          }
+        },
+        "archived_box_stat_errors": {
+          "to": {
+            "events": 17,
+            "box": 16
+          }
+        },
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 74.95
+      },
+      "away": {
+        "name": "Alabama A&M",
+        "box_name": "Alabama A&M Bulldogs",
+        "box_score": 69,
+        "espn_team_id": 2010,
+        "espn_home_away": "away",
+        "reconstructed_score": 69,
+        "score_match": true,
+        "reconstructed_possessions": 73,
+        "ncaa_provider_possessions": 75,
+        "ncaa_provider_naive_points": 69,
+        "espn_provider_possessions": 73,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 73.1
+      }
+    },
+    "issues": []
+  },
+  {
+    "game_id": "401594597",
+    "eligible": false,
+    "blockers": [
+      "box_stat_mismatch"
+    ],
+    "ledger": {
+      "eligible": false,
+      "reason": "unresolved_preparation",
+      "issues": [
+        {
+          "code": "ambiguous_penalty_assignment",
+          "event_ids": [
+            261
+          ]
+        }
+      ]
+    },
+    "teams": {
+      "home": {
+        "name": "Denver",
+        "box_name": "Denver Pioneers",
+        "box_score": 89,
+        "espn_team_id": 2172,
+        "espn_home_away": "home",
+        "reconstructed_score": 89,
+        "score_match": true,
+        "reconstructed_possessions": 76,
+        "ncaa_provider_possessions": 76,
+        "ncaa_provider_naive_points": 89,
+        "espn_provider_possessions": 77,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 79.425
+      },
+      "away": {
+        "name": "Adams St.",
+        "box_name": "Adams State Grizzlies",
+        "box_score": 83,
+        "espn_team_id": 2001,
+        "espn_home_away": "away",
+        "reconstructed_score": 83,
+        "score_match": true,
+        "reconstructed_possessions": 75,
+        "ncaa_provider_possessions": 75,
+        "ncaa_provider_naive_points": 83,
+        "espn_provider_possessions": 75,
+        "box_stat_errors": {
+          "fta": {
+            "events": 16,
+            "box": 17
+          }
+        },
+        "archived_box_stat_errors": {
+          "fta": {
+            "events": 16,
+            "box": 17
+          }
+        },
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 78.075
+      }
+    },
+    "issues": []
+  },
+  {
+    "game_id": "401715915",
+    "eligible": false,
+    "blockers": [
+      "held_control_box_mismatch"
+    ],
+    "ledger": {
+      "eligible": true,
+      "method": "independent_attempt_endpoint_ledgers",
+      "period_counts": [
+        [
+          37,
+          37
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "counts": {
+        "UNI": 75,
+        "Dubuque": 75
+      },
+      "evidence": [
+        {
+          "period": 1,
+          "counts": [
+            37,
+            37
+          ],
+          "support": [
+            {
+              "attempt_base": [
+                37,
+                36
+              ],
+              "endpoint_base": [
+                37,
+                36
+              ],
+              "attempt_correction": [
+                0,
+                1
+              ],
+              "endpoint_correction": [
+                0,
+                1
+              ],
+              "retained_fg_event_ids": [],
+              "first_owner_candidates": [
+                0
+              ],
+              "last_owner": 1,
+              "local_adjustments": [],
+              "observed_foul_awards": [
+                {
+                  "foul_event_id": 135,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 625.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_adjustments": [
+                {
+                  "foul_event_id": 22,
+                  "action_kind": "deadball",
+                  "preceding_bucket_time": 120.0,
+                  "before_state": [
+                    1,
+                    1
+                  ],
+                  "after_state": [
+                    1,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    -1
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": [
+                    19
+                  ]
+                },
+                {
+                  "foul_event_id": 135,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 625.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_regions": {
+                "time": 890.0,
+                "state": [
+                  0,
+                  0
+                ],
+                "accounted_action_ids": [
+                  19,
+                  20,
+                  22,
+                  23,
+                  24,
+                  131,
+                  133,
+                  135,
+                  141,
+                  142,
+                  202,
+                  211,
+                  212
+                ],
+                "clock_repairs": [
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      10,
+                      11
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [48.0, 49.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      16,
+                      17
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [105.0, 110.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      38,
+                      39,
+                      40
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [192.0, 197.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      44,
+                      45,
+                      49,
+                      50
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [246.0, 249.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      69,
+                      70
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [362.0, 365.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      86,
+                      87
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [414.0, 417.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      193,
+                      195,
+                      196,
+                      197,
+                      198
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [822.0, 827.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      241,
+                      242,
+                      243,
+                      244,
+                      250,
+                      249,
+                      252
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [1021.0, 1026.0], period 1; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "period": 2,
+          "counts": [
+            38,
+            38
+          ],
+          "support": [
+            {
+              "attempt_base": [
+                37,
+                38
+              ],
+              "endpoint_base": [
+                37,
+                38
+              ],
+              "attempt_correction": [
+                1,
+                0
+              ],
+              "endpoint_correction": [
+                1,
+                0
+              ],
+              "retained_fg_event_ids": [],
+              "first_owner_candidates": [
+                1
+              ],
+              "last_owner": 0,
+              "local_adjustments": [],
+              "observed_foul_awards": [
+                {
+                  "foul_event_id": 280,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 22.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 344,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 357.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 475,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 965.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_adjustments": [
+                {
+                  "foul_event_id": 280,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 22.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 344,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 357.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                },
+                {
+                  "foul_event_id": 475,
+                  "action_kind": "foul",
+                  "preceding_bucket_time": 965.0,
+                  "before_state": [
+                    0,
+                    -1
+                  ],
+                  "after_state": [
+                    0,
+                    -1
+                  ],
+                  "ended": -1,
+                  "attempt_adjustment": [
+                    0,
+                    0
+                  ],
+                  "endpoint_adjustment": [
+                    0,
+                    0
+                  ],
+                  "related_miss_ids": []
+                }
+              ],
+              "local_control_regions": {
+                "time": 986.0,
+                "state": [
+                  0,
+                  0
+                ],
+                "accounted_action_ids": [
+                  278,
+                  279,
+                  280,
+                  285,
+                  286,
+                  340,
+                  342,
+                  344,
+                  347,
+                  348,
+                  370,
+                  371,
+                  380,
+                  382,
+                  472,
+                  473,
+                  474,
+                  475,
+                  476,
+                  477,
+                  481
+                ],
+                "clock_repairs": [
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      319,
+                      320,
+                      327,
+                      328,
+                      329
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [301.0, 303.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      433,
+                      434,
+                      437,
+                      438
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [820.0, 822.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  },
+                  {
+                    "code": "bounded_rebound_control_clock_window",
+                    "event_ids": [
+                      492,
+                      493
+                    ],
+                    "detail": "Rebound and FT/turnover/explicit second-chance clock uncertainty within [1028.0, 1033.0], period 2; different-player rebound requires unique same-team immediately preceding miss within5s and rebound delay<=5s. Retain all events and require invariant counts across all feasible orders. Canonical time is interval end."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "requires_live_rebound_box_match": true,
+      "held_awards_require_local_control_proof": true,
+      "exact_event_order": false,
+      "eligible_for_possession_features": false
+    },
+    "teams": {
+      "home": {
+        "name": "UNI",
+        "box_name": "Northern Iowa Panthers",
+        "box_score": 96,
+        "espn_team_id": 2460,
+        "espn_home_away": "home",
+        "reconstructed_score": 96,
+        "score_match": true,
+        "reconstructed_possessions": 75,
+        "ncaa_provider_possessions": 76,
+        "ncaa_provider_naive_points": 96,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {},
+        "assist_disagreement": false,
+        "box_estimate": 74.4
+      },
+      "away": {
+        "name": "Dubuque",
+        "box_name": "Dubuque Spartans",
+        "box_score": 54,
+        "espn_team_id": 49,
+        "espn_home_away": "away",
+        "reconstructed_score": 54,
+        "score_match": true,
+        "reconstructed_possessions": 75,
+        "ncaa_provider_possessions": 75,
+        "ncaa_provider_naive_points": 54,
+        "espn_provider_possessions": null,
+        "box_stat_errors": {},
+        "archived_box_stat_errors": {},
+        "rebound_stat_errors": {
+          "steals": {
+            "events": 9,
+            "box": 6
+          }
+        },
+        "assist_disagreement": false,
+        "box_estimate": 75.275
+      }
+    },
+    "issues": []
+  }
+]

@@ -20,6 +20,7 @@ class LedgerTests(unittest.TestCase):
                              ('rebound_technical_to_control_uncertain', 'full_graph_control_required'),
                              ('multiple_coach_technical_count_multiset', 'full_graph_control_required'),
                              ('basket_foul_phase_requires_graph', 'full_graph_control_required'),
+                             ('penalty_assignment_requires_full_graph', 'full_graph_control_required'),
                              ('deadball_foul_award_conflict', 'deadball_foul_award_conflict')]:
             with self.subTest(flag=flag):
                 es = normalize(game([event('Layup', result='made', value=2)]), lambda *a,**kw: None)

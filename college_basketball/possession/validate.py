@@ -67,14 +67,20 @@ def match_boxes(raw, boxes):
 
 
 def check_game(tables):
+    from source_type_repairs import corroborate_untyped_fouls
+    raw, type_repairs = corroborate_untyped_fouls(tables["ncaa_pbp"], tables["espn_pbp"])
     from cross_source import cross_source_penalty_clocks
-    raw, cross_repairs = cross_source_penalty_clocks(tables["ncaa_pbp"], tables["espn_pbp"])
+    raw, cross_repairs = cross_source_penalty_clocks(raw, tables["espn_pbp"])
+    cross_repairs = type_repairs + cross_repairs
     from held_awards import cross_source_held_awards
     raw, held_repairs = cross_source_held_awards(raw, tables["espn_pbp"])
     cross_repairs += held_repairs
     from event_alignment import cross_source_scoring_foul_phases
     raw, phase_repairs = cross_source_scoring_foul_phases(raw, tables["espn_pbp"])
     cross_repairs += phase_repairs
+    from native_rebound_intervals import cross_source_rebound_intervals
+    raw, interval_repairs = cross_source_rebound_intervals(raw, tables["espn_pbp"])
+    cross_repairs += interval_repairs
     result = reconstruct(raw, tables["espn_pbp"])
     if raw and not result["boundary_eligible"]:
         from event_alignment import cross_source_event_clocks
@@ -90,7 +96,7 @@ def check_game(tables):
     if cross_repairs:
         result["exact_event_order"] = False
         result["cross_source_corroborated"] = True
-        if any(r["code"] not in ["cross_source_held_ball_award", "cross_source_scoring_foul_phase"] for r in cross_repairs):
+        if any(r["code"] not in ["cross_source_held_ball_award", "cross_source_scoring_foul_phase", "cross_source_missing_foul_type"] for r in cross_repairs):
             result["uncertain_event_clocks"] = True
     from source_normalization import canonicalize
     raw, _ = canonicalize(raw)
@@ -137,13 +143,14 @@ def check_game(tables):
         held_rebound_proof = any(r["code"] == "named_rebound_identifies_simultaneous_held_award" for r in result["repairs"])
         rebound_foul_proof = any(r["code"] in ["same_clock_rebound_before_nonshooting_award", "made_bonus_rebound_before_foul_award", "named_rebound_ordinary_foul_control"] for r in result["repairs"])
         held_control_proof = any(r["code"] == "named_control_held_retention_requires_stat_match" for r in result["repairs"])
-        if result.get("count_certificate", {}).get("eligible") or held_rebound_proof or rebound_foul_proof or held_control_proof:
+        native_rebound_proof = any(r["code"] == "cross_source_rebound_interval" for r in result["repairs"])
+        if result.get("count_certificate", {}).get("eligible") or held_rebound_proof or rebound_foul_proof or held_control_proof or native_rebound_proof:
             for kind, field in [("Offensive Rebound", "offensive_rebounds"), ("Defensive Rebound", "defensive_rebounds")]:
                 observed = sum(x["event_type"] == kind and "deadball" not in (x["event_description"] or "").lower() for x in rows)
                 if observed != box.get(field):
                     rebound_errors[field] = {"events": observed, "box": box.get(field)}
             if rebound_errors:
-                blockers.append("ledger_rebound_box_mismatch" if result.get("count_certificate", {}).get("eligible") else "held_rebound_box_mismatch" if held_rebound_proof else "held_control_box_mismatch" if held_control_proof else "rebound_foul_box_mismatch")
+                blockers.append("native_rebound_box_mismatch" if native_rebound_proof else "ledger_rebound_box_mismatch" if result.get("count_certificate", {}).get("eligible") else "held_rebound_box_mismatch" if held_rebound_proof else "held_control_box_mismatch" if held_control_proof else "rebound_foul_box_mismatch")
         if held_control_proof:
             steals = sum(x["event_type"] == "Steal" for x in rows)
             if steals != box.get("steals"):
@@ -205,6 +212,9 @@ def check_game(tables):
     if (any(r["code"] == "isolated_made_ft_count_evidence" for r in result["repairs"])
             and result.get("ordering_status") not in ["unique", "count_invariant"]):
         blockers.append("isolated_ft_requires_complete_graph")
+    if (any(r["code"] == "cross_source_rebound_interval" for r in result["repairs"])
+            and result.get("ordering_status") not in ["unique", "count_invariant"]):
+        blockers.append("native_rebound_interval_requires_complete_graph")
     pace_issues = [] if result.get("count_certificate", {}).get("eligible") else result["issues"]
     def marker_control_proven(marker):
         detail = marker.get("detail") or {}
