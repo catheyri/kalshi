@@ -1,0 +1,21 @@
+{
+  "summary": {
+    "eligible": 1185,
+    "old_accepted_certified": 939,
+    "ledger_no_agreement": 464,
+    "old_excluded_certified": 246,
+    "ledger_count_ambiguity": 16,
+    "unsupported_ledger_action": 2,
+    "ambiguous_team_rebound_foul_control": 3,
+    "unresolved_nullified_and_one": 1
+  },
+  "mismatches_count": 0,
+  "games_count": 1671,
+  "detailed_archive": {
+    "path": "data/possession/audits/count_ledger_calibration_v2_actions_e8a37b43d645.json",
+    "sha256": "e8a37b43d6454a46790695089d042279fcd03f4623198d9b8578f64c90914e41",
+    "bytes": 14576177,
+    "preserved_complete_original": true
+  },
+  "qualification": "Historical calibration using archived v2 action preparation; not the current engine coverage estimate. Detailed source evidence is preserved in the content-verified local archive. Current prepared-action diagnostic is current_ledger_calibration.json."
+}

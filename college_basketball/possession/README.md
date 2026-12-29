@@ -1,3 +1,11 @@
+# Frozen v3 evaluation checkpoint
+
+Version 3.0.0 reached 1,505/1,671 (90.07%) on previously inspected games, but its untouched 1,000-game validation accepted only **874/1,000 (87.4%)**. This misses the requested 90% target. The failed holdout is preserved in [v3_holdout_results.json](v3_holdout_results.json), with [freeze_v3.json](freeze_v3.json), [selection_v3.json](selection_v3.json), and [methodology_v3.md](methodology_v3.md). Further development requires a new disjoint holdout and a new freeze.
+
+The prior version 2 report below is historical, not the current result.
+
+---
+
 # NCAA event possession reconstruction
 
 Version **2.0.0** reconstructs possessions from NCAA-derived event facts, independently of the golf project and upstream possession labels. The fresh **1,000-game** test accepts **606 games (60.6%)** for game-level pace. See the [validation report](validation_report.md) and [exclusion audit](exclusion_review.json).

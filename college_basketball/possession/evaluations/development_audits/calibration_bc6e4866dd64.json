@@ -1,0 +1,39 @@
+{
+  "engine_hashes": {
+    "engine_files": [
+      "additional_control.py",
+      "control_repairs.py",
+      "count_ledger.py",
+      "cross_source.py",
+      "deadball_awards.py",
+      "event_alignment.py",
+      "held_awards.py",
+      "held_rebound_awards.py",
+      "hybrid_counts.py",
+      "ordering.py",
+      "penalties.py",
+      "penalty_control_repairs.py",
+      "reconstruct.py",
+      "source_normalization.py"
+    ],
+    "engine_sha256": "bc6e4866dd64f94785325d4283a02c2c96a3d3d385e94f394afcc1520775d41d",
+    "validator_files": [
+      "evaluate_v3.py",
+      "validate.py"
+    ],
+    "validator_sha256": "235b2abe8924a34a41ffa2d88a68c004c03348d41a261480ae1c86535e9604e2",
+    "selection_sha256": "52b89524baf107ab6f9281bec3cbba17a762514211b6b641635182e1c17af0d0"
+  },
+  "summary": {
+    "periods": 3450,
+    "ledger_eligible": 3130,
+    "overlap": 3076,
+    "ledger_no_agreement": 266,
+    "additional_periods": 54,
+    "ledger_count_ambiguity": 49,
+    "ambiguous_team_rebound_foul_control": 3,
+    "unsupported_ledger_action": 2
+  },
+  "mismatches": [],
+  "description": "All1671 previously inspected games only; current prepared actions after cross-source penalty-clock/held-award evidence and ordinary/deadball/named-held-rebound/technical-control helpers, graph versus two-ledger counts. Independent event-alignment fallback is not applied. Preparation and source eligibility gates are not assessed."
+}

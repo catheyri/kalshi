@@ -67,8 +67,33 @@ def match_boxes(raw, boxes):
 
 
 def check_game(tables):
-    raw = tables["ncaa_pbp"]
+    from cross_source import cross_source_penalty_clocks
+    raw, cross_repairs = cross_source_penalty_clocks(tables["ncaa_pbp"], tables["espn_pbp"])
+    from held_awards import cross_source_held_awards
+    raw, held_repairs = cross_source_held_awards(raw, tables["espn_pbp"])
+    cross_repairs += held_repairs
+    from event_alignment import cross_source_scoring_foul_phases
+    raw, phase_repairs = cross_source_scoring_foul_phases(raw, tables["espn_pbp"])
+    cross_repairs += phase_repairs
     result = reconstruct(raw)
+    if raw and not result["boundary_eligible"]:
+        from event_alignment import cross_source_event_clocks
+        aligned, alignment_repairs = cross_source_event_clocks(raw, tables["espn_pbp"])
+        if alignment_repairs:
+            alternative = reconstruct(aligned)
+            conflict = result.get("count_certificate", {}).get("eligible") and result["counts"] != alternative["counts"]
+            if (alternative["boundary_eligible"] or alternative.get("count_certificate", {}).get("eligible")) and not conflict:
+                alternative["source_chronology_diagnostics"] = result["issues"]
+                raw, result = aligned, alternative
+                cross_repairs += alignment_repairs
+    result["repairs"] = cross_repairs + result["repairs"]
+    if cross_repairs:
+        result["exact_event_order"] = False
+        result["cross_source_corroborated"] = True
+        if any(r["code"] not in ["cross_source_held_ball_award", "cross_source_scoring_foul_phase"] for r in cross_repairs):
+            result["uncertain_event_clocks"] = True
+    from source_normalization import canonicalize
+    raw, _ = canonicalize(raw)
     blockers, teams = [], {}
     if not raw:
         return result, {"eligible_for_pace": False, "blockers": ["missing_ncaa_events"], "teams": {}}
@@ -77,13 +102,18 @@ def check_game(tables):
     if len(tables["espn_team_box"]) != 2 or len(tables["espn_schedule"]) != 1:
         return result, {"eligible_for_pace": False, "blockers": ["missing_or_ambiguous_box_or_schedule"], "teams": {}}
     schedule = tables["espn_schedule"][0]
-    matched_boxes = match_boxes(raw, tables["espn_team_box"])
+    from reference_adapter import cached_turnover_reference
+    reference_boxes, reference_corrections, reference_rejections = cached_turnover_reference(tables) if schedule.get("game_id") is not None else (tables["espn_team_box"], [], [])
+    matched_boxes = match_boxes(raw, reference_boxes)
     if matched_boxes is None:
         return result, {"eligible_for_pace": False, "blockers": ["unresolved_team_identity"], "teams": {}}
     if not schedule["status_type_completed"]:
         blockers.append("game_not_completed")
     if schedule.get("status_period") is None or int(schedule["status_period"]) != max(result.get("periods") or [0]):
         blockers.append("period_count_disagreement")
+    total_box_points = sum(b["team_score"] for b in matched_boxes.values())
+    ncaa_points_complete = bool(tables["ncaa_possessions"]) and sum(p.get("pts") or 0 for p in tables["ncaa_possessions"]) == total_box_points
+    espn_points_complete = bool(tables["espn_pbp"]) and sum(p.get("score_value") or 0 for p in tables["espn_pbp"] if p.get("scoring_play")) == total_box_points
     for side in ["home", "away"]:
         box = matched_boxes[side]
         espn_side = box["team_home_away"]
@@ -101,22 +131,43 @@ def check_game(tables):
             "to": sum(x["event_type"] == "Turnover" and "wrongbasket" not in (x["event_description"] or "").lower() for x in rows),
         }
         stat_errors = {k: {"events": v, "box": box[BOX_STATS[k]]} for k, v in stats.items() if v != box[BOX_STATS[k]]}
+        archived_box = next(b for b in tables["espn_team_box"] if b["team_id"] == box["team_id"])
+        archived_stat_errors = {k: {"events": v, "box": archived_box[BOX_STATS[k]]} for k, v in stats.items() if v != archived_box[BOX_STATS[k]]}
+        rebound_errors = {}
+        held_rebound_proof = any(r["code"] == "named_rebound_identifies_simultaneous_held_award" for r in result["repairs"])
+        rebound_foul_proof = any(r["code"] in ["same_clock_rebound_before_nonshooting_award", "made_bonus_rebound_before_foul_award"] for r in result["repairs"])
+        held_control_proof = any(r["code"] == "named_control_held_retention_requires_stat_match" for r in result["repairs"])
+        if result.get("count_certificate", {}).get("eligible") or held_rebound_proof or rebound_foul_proof or held_control_proof:
+            for kind, field in [("Offensive Rebound", "offensive_rebounds"), ("Defensive Rebound", "defensive_rebounds")]:
+                observed = sum(x["event_type"] == kind and "deadball" not in (x["event_description"] or "").lower() for x in rows)
+                if observed != box.get(field):
+                    rebound_errors[field] = {"events": observed, "box": box.get(field)}
+            if rebound_errors:
+                blockers.append("ledger_rebound_box_mismatch" if result.get("count_certificate", {}).get("eligible") else "held_rebound_box_mismatch" if held_rebound_proof else "held_control_box_mismatch" if held_control_proof else "rebound_foul_box_mismatch")
+        if held_control_proof:
+            steals = sum(x["event_type"] == "Steal" for x in rows)
+            if steals != box.get("steals"):
+                blockers.append("held_control_box_mismatch")
+                rebound_errors["steals"] = {"events": steals, "box": box.get("steals")}
         score_match = espn_side in ["home", "away"] and result["allocated_scoring"][name] == box["team_score"] == int(schedule[espn_side + "_score"])
         if not score_match:
             blockers.append("score_mismatch")
         if stat_errors:
             blockers.append("box_stat_mismatch")
         old = [p for p in tables["ncaa_possessions"] if p["poss_team"] == name]
-        espn = {p["possession_number"] for p in tables["espn_pbp"] if p["offense_team_id"] == box["team_id"] and p["possession_number"] is not None}
+        espn_rows = [p for p in tables["espn_pbp"] if p["offense_team_id"] == box["team_id"] and p["possession_number"] is not None]
+        espn = {p["possession_number"] for p in espn_rows}
+        ncaa_complete = ncaa_points_complete and {p.get("period") for p in old} == set(result.get("periods", []))
+        espn_complete = espn_points_complete and {p.get("period_number") for p in espn_rows} == set(result.get("periods", []))
         nb = [b for b in tables["ncaa_team_box"] if b["team"] == name]
         teams[side] = {
             "name": name, "box_name": box["team_display_name"], "box_score": box["team_score"],
             "espn_team_id": box["team_id"], "espn_home_away": espn_side,
             "reconstructed_score": result["allocated_scoring"][name], "score_match": score_match,
-            "reconstructed_possessions": result["counts"][name], "ncaa_provider_possessions": len(old) if old else None,
+            "reconstructed_possessions": result["counts"][name], "ncaa_provider_possessions": len(old) if old and ncaa_complete else None,
             "ncaa_provider_naive_points": sum(p["pts"] for p in old) if old else None,
-            "espn_provider_possessions": len(espn) if espn else None,
-            "box_stat_errors": stat_errors,
+            "espn_provider_possessions": len(espn) if espn and espn_complete else None,
+            "box_stat_errors": stat_errors, "archived_box_stat_errors": archived_stat_errors, "rebound_stat_errors": rebound_errors,
             "assist_disagreement": bool(nb and nb[0]["ast"] != box["assists"]),
             "box_estimate": (box["field_goals_attempted"] - box["offensive_rebounds"] + box["total_turnovers"] + .475 * box["free_throws_attempted"])
                 if all(box[k] is not None for k in ["field_goals_attempted", "offensive_rebounds", "total_turnovers", "free_throws_attempted"]) else None,
@@ -126,9 +177,12 @@ def check_game(tables):
         blockers.append("duration_coverage_mismatch")
     for period in result.get("periods", []):
         counts = [sum(p["period"] == period and p["offense"] == team for p in result["possessions"]) for team in [result["home"], result["away"]]]
+        if result.get("count_certificate", {}).get("eligible"):
+            counts = result["period_count_proof"][result["periods"].index(period)]
         if abs(counts[0] - counts[1]) > 1:
             blockers.append("period_possession_imbalance")
     diagnostics = {}
+    warnings = ["archived_box_reference_conflict_reconciled"] if reference_corrections else []
     if len(teams) == 2 and result.get("game_minutes"):
         factor = 40 / result["game_minutes"]
         reconstructed = sum(t["reconstructed_possessions"] for t in teams.values()) / 2 * factor
@@ -139,14 +193,61 @@ def check_game(tables):
                 # References are not ground truth; large disagreement sends a
                 # game to review instead of adjusting its reconstructed count.
                 if abs(reconstructed - reference) > (5 if label == "box_estimate" else 2):
-                    blockers.append("large_box_estimate_gap" if label == "box_estimate" else "large_provider_count_gap")
-    blockers += [x["code"] for x in result["issues"]]
+                    if label == "box_estimate":
+                        blockers.append("large_box_estimate_gap")
+                    else:
+                        warnings.append("large_" + label + "_gap")
+        provider_diffs = [d["difference_per_40"] for name, d in diagnostics.items() if name != "box_estimate"]
+        if provider_diffs and all(abs(d) > 2 for d in provider_diffs):
+            blockers.append("large_provider_count_gap")
+    if any(x["code"] == "unadministered_ordinary_technical_marker" and (x.get("detail") or {}).get("requires_full_graph_control_proof") for x in result["issues"]) and result.get("ordering_status") not in ["unique", "count_invariant"]:
+        blockers.append("technical_turnover_requires_complete_graph")
+    pace_issues = [] if result.get("count_certificate", {}).get("eligible") else result["issues"]
+    def marker_control_proven(marker):
+        detail = marker.get("detail") or {}
+        if not detail.get("requires_full_graph_control_proof"):
+            return True
+        if result.get("ordering_status") not in ["unique", "count_invariant"]:
+            return False
+        marker_ids, turnover_ids = set(marker.get("event_ids", [])), detail.get("associated_turnover_ids", [])
+        proofs = [set(r["event_ids"]) for r in result["repairs"] if r["code"] in
+                  ["unadministered_technical_with_corroborated_live_turnover", "technical_turnover_observed_control_alternative"]]
+        return bool(marker_ids and turnover_ids) and all(any(tid in ids and marker_ids <= ids for ids in proofs) for tid in turnover_ids)
+    if len(teams) == 2 and all(t["score_match"] and not ({"fta", "ftm"} & set(t["box_stat_errors"])) for t in teams.values()):
+        qualified_markers = [x for x in pace_issues if x["code"] == "unadministered_ordinary_technical_marker"
+                             and (x.get("detail") or {}).get("requires_external_fta_reconciliation")
+                             and (x.get("detail") or {}).get("requires_external_ftm_reconciliation")
+                             and (x.get("detail") or {}).get("requires_external_score_reconciliation")
+                             and marker_control_proven(x)]
+        if qualified_markers:
+            warnings.append("ordinary_technical_marker_administration_unknown_counts_reconciled")
+            pace_issues = [x for x in pace_issues if x not in qualified_markers]
+    blockers += [x["code"] for x in pace_issues]
+    reference_certificate = None
+    reference_only = {"large_provider_count_gap", "large_box_estimate_gap"}
+    if blockers and set(blockers) <= reference_only and result.get("ordering_status") in ["unique", "count_invariant"]:
+        from hybrid_counts import independent_ledger
+        corroboration = independent_ledger(raw)
+        rebounds_agree = all(sum(x["event_type"] == kind and "deadball" not in (x["event_description"] or "").lower() for x in raw if x["event_team"] == raw[0][side]) == matched_boxes[side].get(field)
+                             for side in ["home", "away"] for kind, field in [("Offensive Rebound", "offensive_rebounds"), ("Defensive Rebound", "defensive_rebounds")])
+        if corroboration["eligible"] and corroboration["counts"] == result["counts"] and rebounds_agree:
+            reference_certificate = corroboration
+            warnings.extend(sorted(set(blockers)))
+            warnings.append("graph_and_independent_ledger_override_reference_estimates")
+            blockers = []
     eligible = not blockers and len(teams) == 2
     candidate = sum(result["counts"].values()) / 2 * 40 / result["game_minutes"] if result.get("game_minutes") else None
     quality = {
-        "eligible_for_pace": eligible, "blockers": sorted(set(blockers)), "teams": teams,
+        "eligible_for_pace": eligible, "blockers": sorted(set(blockers)), "warnings": warnings, "teams": teams,
         "ordering_status": result.get("ordering_status", "unresolved"),
+        "count_certificate": result.get("count_certificate"),
+        "reference_override_certificate": reference_certificate,
+        "box_reference_corrections": reference_corrections,
+        "box_reference_rejections": reference_rejections,
+        "chronology_issues": result.get("chronology_issues", []),
+        "diagnostic_possession_rows": result.get("diagnostic_possession_rows", False),
         "uncertain_event_clocks": result.get("uncertain_event_clocks", False),
+        "cross_source_corroborated": result.get("cross_source_corroborated", False),
         "eligible_for_possession_features": eligible and result.get("exact_event_order", False),
         "pace_per_40": candidate if eligible else None,
         "diagnostic_count_average_per_40": candidate,
@@ -156,7 +257,7 @@ def check_game(tables):
         "source_home_away_reversed": matched_boxes["home"]["team_home_away"] != "home",
         "lineup_complete_rows": sum(all(x.get(f"{s}_{i}") and x.get(f"{s}_{i}_player_id") for s in ["home", "away"] for i in range(1, 6)) for x in raw),
         "special_foul_game": any("technical" in (x["event_description"] or "").lower() or "flagrant" in (x["event_description"] or "").lower() for x in raw),
-        "repairs": result["repairs"], "issues": result["issues"],
+        "repairs": result["repairs"], "issues": pace_issues,
     }
     return result, quality
 

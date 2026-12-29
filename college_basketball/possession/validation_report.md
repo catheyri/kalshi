@@ -1,3 +1,11 @@
+# Frozen v3 evaluation checkpoint
+
+Version 3.0.0 reached 1,505/1,671 (90.07%) on previously inspected games, but its untouched 1,000-game validation accepted only **874/1,000 (87.4%)**. This misses the requested 90% target. The failed holdout is preserved in [v3_holdout_results.json](v3_holdout_results.json), with [freeze_v3.json](freeze_v3.json), [selection_v3.json](selection_v3.json), and [methodology_v3.md](methodology_v3.md). Further development requires a new disjoint holdout and a new freeze.
+
+The prior version 2 report below is historical, not the current result.
+
+---
+
 # Possession reconstruction v2: exclusion review and fresh validation
 
 Version 2 accepts **606/1,000 fresh games (60.6%)** for game-level pace. On the same 600 previously tested games, acceptance rises from **131/600 (21.8%) to 355/600 (59.2%)**. External score/stat/count-disagreement thresholds were not relaxed.

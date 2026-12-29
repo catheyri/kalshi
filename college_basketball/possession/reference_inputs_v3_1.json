@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "policy": "raw_ncaa_box_stat_disagreement_v2",
+  "created_at_utc": "2026-12-29T19:36:10.670928+00:00",
+  "selection_path": "possession/selection_v3.json",
+  "selection_sha256": "52b89524baf107ab6f9281bec3cbba17a762514211b6b641635182e1c17af0d0",
+  "fetcher_sha256": "c627ff3d364610f0a20a3b3aa40d246a5603bc40d57ab79fe9c506114e95064d",
+  "include_holdout": true,
+  "selection_uses_reconstruction": false,
+  "fetched_before_holdout_outcome_inspection": true,
+  "source_inputs": [
+    {
+      "path": "data/bulk/sources/ncaa_pbp/947485381/ncaa_mbb_pbp_2026.parquet",
+      "sha256": "0e45b3661f13aaf6122872d5e40ba8110d19a528c78f12fd94bc122e7391672a",
+      "dataset": "ncaa_pbp",
+      "season": 2026
+    },
+    {
+      "path": "data/bulk/sources/ncaa_pbp/950835255/ncaa_mbb_pbp_2025.parquet",
+      "sha256": "1313d3ce4df82b67362920dfdbb257b0535051f766beaf3bf68b43abc7db6764",
+      "dataset": "ncaa_pbp",
+      "season": 2025
+    },
+    {
+      "path": "data/bulk/sources/ncaa_pbp/950835384/ncaa_mbb_pbp_2024.parquet",
+      "sha256": "fcb584226999b36aa66cc64d45daedba983085cc57a6e5a10d9c749f2fb73b60",
+      "dataset": "ncaa_pbp",
+      "season": 2024
+    },
+    {
+      "path": "data/bulk/sources/espn_team_box/868650057/team_box_2026.parquet",
+      "sha256": "9cc4a0b24281f81187d59d924280b14cd0b8e0eb7db47f272889b5b8204ed712",
+      "dataset": "espn_team_box",
+      "season": 2026
+    },
+    {
+      "path": "data/bulk/sources/espn_team_box/955059245/team_box_2025.parquet",
+      "sha256": "338bde1740a76b2afa0cdd87c56bfac9c500359fb27fdd5d68f02bf71e926ed6",
+      "dataset": "espn_team_box",
+      "season": 2025
+    },
+    {
+      "path": "data/bulk/sources/espn_team_box/868417462/team_box_2024.parquet",
+      "sha256": "1bcd0510d61d63d64971dc3bc44d582ac7ebc6d45142ebaa99cb62d4b2f7ec01",
+      "dataset": "espn_team_box",
+      "season": 2024
+    }
+  ],
+  "requests": [
+    {
+      "game_id": "401573601",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401573601"
+    },
+    {
+      "game_id": "401574431",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401574431"
+    },
+    {
+      "game_id": "401575407",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401575407"
+    },
+    {
+      "game_id": "401577709",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401577709"
+    },
+    {
+      "game_id": "401578968",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401578968"
+    },
+    {
+      "game_id": "401578977",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401578977"
+    },
+    {
+      "game_id": "401580056",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401580056"
+    },
+    {
+      "game_id": "401582025",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401582025"
+    },
+    {
+      "game_id": "401584337",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401584337"
+    },
+    {
+      "game_id": "401587158",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401587158"
+    },
+    {
+      "game_id": "401587636",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401587636"
+    },
+    {
+      "game_id": "401587747",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401587747"
+    },
+    {
+      "game_id": "401589482",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401589482"
+    },
+    {
+      "game_id": "401589498",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401589498"
+    },
+    {
+      "game_id": "401589725",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401589725"
+    },
+    {
+      "game_id": "401590922",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401590922"
+    },
+    {
+      "game_id": "401591565",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401591565"
+    },
+    {
+      "game_id": "401594013",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401594013"
+    },
+    {
+      "game_id": "401599983",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401599983"
+    },
+    {
+      "game_id": "401600315",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401600315"
+    },
+    {
+      "game_id": "401601223",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401601223"
+    },
+    {
+      "game_id": "401601241",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401601241"
+    },
+    {
+      "game_id": "401604166",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401604166"
+    },
+    {
+      "game_id": "401604793",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401604793"
+    },
+    {
+      "game_id": "401606615",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401606615"
+    },
+    {
+      "game_id": "401606727",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401606727"
+    },
+    {
+      "game_id": "401607612",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401607612"
+    },
+    {
+      "game_id": "401706714",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401706714"
+    },
+    {
+      "game_id": "401714330",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401714330"
+    },
+    {
+      "game_id": "401714429",
+      "status": "verified",
+      "cohort": "holdout",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401714429"
+    },
+    {
+      "game_id": "401725567",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401725567"
+    },
+    {
+      "game_id": "401726035",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401726035"
+    },
+    {
+      "game_id": "401727295",
+      "status": "verified",
+      "cohort": "known",
+      "request_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401727295"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/penalty_review/espn_summaries/401573601.json",
+      "sha256": "c3e782bf16d6558ecc56a727abc2a58bba631e75a605b6b8b323ef2b10103a81",
+      "bytes": 408351
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401573601.meta.json",
+      "sha256": "318090d8e4ea4d7a6ea85a83cecb052b91fda068e1e7e1e4268e7c250dc7a4a7",
+      "bytes": 435
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401574431.json",
+      "sha256": "dfc6660d611fa376cfdbb8fdf2e60ee1948c313ba2f8ef57d2153c7008d9ab24",
+      "bytes": 352871
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401574431.meta.json",
+      "sha256": "f9f92e4fc3df2a7c8f155d345acbaebd81b67702f6b6d82112b68ba3360c57a0",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401575407.json",
+      "sha256": "c6f40646dc746bf3fcc1ae9f928ff4b159a86903a58b06d0a13fd44cf0781c53",
+      "bytes": 372906
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401575407.meta.json",
+      "sha256": "e46f7de721fb572031f1de0977797efce1fbe0084398341aeff91799612697b1",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401577709.json",
+      "sha256": "f4ba28a59147cb4a48bef932eb88fce4360577cc734231a32ec03a65748dc8ec",
+      "bytes": 343145
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401577709.meta.json",
+      "sha256": "d5ee09780e159af95298a5e841b367d2fd79456cbb76c0b3c4e8ea37ee09ad1d",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401578968.json",
+      "sha256": "42b4cbf6bdd50f553acec3acf4d6b3da6557f30b7ea3c51ffc548a8eaf81ffbb",
+      "bytes": 359587
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401578968.meta.json",
+      "sha256": "878476dcc1c3663a7de1cbbe6e2e2eb0a9ebf342ec01fd6c8e3a04aeb8416d35",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401578977.json",
+      "sha256": "774d535e592da5c25a0ed753c3ea9ac25da885606bf717982ce793bd454f4332",
+      "bytes": 353153
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401578977.meta.json",
+      "sha256": "9fc58d0d10580ce819e46ce1bb895af9457cca94e6d0b71ddc00641fb0d40a35",
+      "bytes": 435
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401580056.json",
+      "sha256": "d777256fcc98d2dfb99a6e05f976ee030bbd7b655ff4495bab13ca9f65884079",
+      "bytes": 327914
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401580056.meta.json",
+      "sha256": "8fa79f299885cbed3a7960cf6f3369d3d5f7fda1ce670422431ca61b0e294148",
+      "bytes": 435
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401582025.json",
+      "sha256": "815074fdf1e5b9a78c90288b258551123ddd55a30613792c14a31d5d7cb821db",
+      "bytes": 368454
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401582025.meta.json",
+      "sha256": "919db103668249fed6558c4bbd3692f8ab9e37fa60d90d9cadebad460644780f",
+      "bytes": 407
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401584337.json",
+      "sha256": "f7db64d5e82ba7edb703721ef9b3605da6ba8a39a0c966d2843a9f2e6cc10dfc",
+      "bytes": 175450
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401584337.meta.json",
+      "sha256": "546ca8dc28114aefeafd005b6e3e62e1c2842633ab9a24841e6c6d503aa90494",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401587158.json",
+      "sha256": "b5717a9dbc97ba5042c32f1a3f3b583e2eb2843982c7ab9734b706703381afe5",
+      "bytes": 371980
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401587158.meta.json",
+      "sha256": "b323597ec403b0789db50d31d3ea0f7196c8dbc0efdc95463669f86c0c69e63b",
+      "bytes": 407
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401587636.json",
+      "sha256": "4cb490d602d4b1b76b088d75290313ebeaf6fd3fb9e3690e859cd467d7eddf64",
+      "bytes": 366108
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401587636.meta.json",
+      "sha256": "01a46d4d2589b3f11373c5adc1b9b60b34a08cc33ecd1f3e78afa348d3464671",
+      "bytes": 407
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401587747.json",
+      "sha256": "7a53769a3bed750b167e98fdf55f45f937a99928f3ba82393eb1874c3dbf3758",
+      "bytes": 383604
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401587747.meta.json",
+      "sha256": "864c625f79cda289e0792ec0486b9506d48b537c812f25e36beb7865de599e99",
+      "bytes": 435
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401589482.json",
+      "sha256": "b87f3c607fd7392e2dda18865f5344fc529fbbf859350e0306d23f9dca0733a2",
+      "bytes": 367360
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401589482.meta.json",
+      "sha256": "324f3ea0a658856e1be58dc906574ebc7bad188731085e19b4b2439a4ad43b85",
+      "bytes": 435
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401589498.json",
+      "sha256": "6348a96f37214bf756d25b3f0a47de171401777257013c6165d8755eb3625d2a",
+      "bytes": 456417
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401589498.meta.json",
+      "sha256": "dd128a8089236fcfe49eccfd95fac1019fa116b8a86d44415f24b451f885cb48",
+      "bytes": 435
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401589725.json",
+      "sha256": "27c6f8f33bf224fa964ab8e8849115417161df5fc3d77d181f5e87542c98c61b",
+      "bytes": 360440
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401589725.meta.json",
+      "sha256": "3dc19554beb80ac46abc8c81ecc730660d4e6851dd1723e13c1dff73afbcad1a",
+      "bytes": 407
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401590922.json",
+      "sha256": "044cccb6e855df0acea6916c8b41f02d1e66b361cb08b16882e8ff4ab66177f6",
+      "bytes": 371895
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401590922.meta.json",
+      "sha256": "a47f5c8b3e686bc3d2745edc914017772f90bf2af37affec932f237135a62985",
+      "bytes": 407
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401591565.json",
+      "sha256": "46c45dade1ec3bcb18c7d79a98c0b31e2d38fbd7a5f1c28aa3d5d3f303eeae7c",
+      "bytes": 370854
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401591565.meta.json",
+      "sha256": "4797b11a3b6a0ff53e046999363cf0ed91d3c69bbe2bfab2a09ef6f1293ff67b",
+      "bytes": 435
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401594013.json",
+      "sha256": "9dddc2b5019ded6324f171fb2123fa836416cba24a1d1ad3dd16c5c430fd36b9",
+      "bytes": 372500
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401594013.meta.json",
+      "sha256": "46566eecb90521d086dc4298f8d6d81bb6fc7c0b50467f666c354c72e6569c79",
+      "bytes": 435
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401599983.json",
+      "sha256": "2404905b568de7f5d26463f58aa0ca44a702c340681f6b5b29ebeaef430cbb0b",
+      "bytes": 189882
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401599983.meta.json",
+      "sha256": "070b3862d4a0cea188527e446e98f620390fe0aebf6ebbeb0a7e7004f2290adf",
+      "bytes": 409
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401600315.json",
+      "sha256": "23d55076ac8186b24fbd9d16935658f07c440fd31cf17def30c84e6e79f58895",
+      "bytes": 366343
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401600315.meta.json",
+      "sha256": "80aea22e978698f65ed1610e6432a4446a4a0837fb1556dd06e895f2066f7b9d",
+      "bytes": 407
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401601223.json",
+      "sha256": "2c924116851e0dd8b75e5314ff1bb5fbee6db59fac03b67f063d09e5740b501d",
+      "bytes": 371889
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401601223.meta.json",
+      "sha256": "a9aa568d02759af5aae412ea60edee07570476460ac8d9b198ea9535566fad77",
+      "bytes": 409
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401601241.json",
+      "sha256": "f092b5b019986193a6ab65ca313a8d08b0d7304c5a59b9f7f982e5fd2db77010",
+      "bytes": 358863
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401601241.meta.json",
+      "sha256": "b9671706f2458c43726614fa52c538bfb731652cb8fb22e62f3f83943d731cfa",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401604166.json",
+      "sha256": "b499a0139a27cfd01068c6b008da6c036a24bb486c81b543f91348a00e13e9fb",
+      "bytes": 423432
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401604166.meta.json",
+      "sha256": "b309af6fd51ab63dc6c56f37decd314cf9ca250054200eb591805dcd44335ba9",
+      "bytes": 407
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401604793.json",
+      "sha256": "f5765d7f298f611d2aa4e880d3eb9fa95aa2721d12e439a47ecfe462d07a5746",
+      "bytes": 147322
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401604793.meta.json",
+      "sha256": "a7160c1bc1c0d0c766fa98e22f9f397f92201adc774c9fae7dedc4e0fb09d802",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401606615.json",
+      "sha256": "4382c49867a948eeffc67b4973acc5d7b28ac5c593dc46860878852dc93e9c4e",
+      "bytes": 355895
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401606615.meta.json",
+      "sha256": "80623c32804d1502895cd7ee4e49b1ee65b2506c15166a2952ad1145c683c5b4",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401606727.json",
+      "sha256": "f0dcf16dcc199f7ea1c015b696c8d2cbc7d689567a6745034770243f13c2b078",
+      "bytes": 370605
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401606727.meta.json",
+      "sha256": "83769bd61fb191a95f5bdfd8a14d9e64c0edc07b9ddf70065506f82d928142b9",
+      "bytes": 435
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401607612.json",
+      "sha256": "e23d4fcbb774b40da904fda2b81d277046a18fce045f2bb90ca57759f63b678a",
+      "bytes": 357658
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401607612.meta.json",
+      "sha256": "b75559073863379642a59ad83a06249e8bd103c9fdac4446d4b86e1e9acc6ea2",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401706714.json",
+      "sha256": "90c6c0dccc9fa71209e2d7f41b26d5d034d160d6e2b476dd032d3ed60951fabc",
+      "bytes": 367476
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401706714.meta.json",
+      "sha256": "8bf4bca14e429bda07381b716b2d720988075d125bb2ecbafe51e92edb1d24cb",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401714330.json",
+      "sha256": "cc7427e9d1736019632e7a9a53d55536dafa5e6aced1a26c827a30e0ca24aacb",
+      "bytes": 346906
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401714330.meta.json",
+      "sha256": "c7df3f5828cc996534631b72b8f2cd638cd5e8a5b0a21f8d69d7f92ecbf7321d",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401714429.json",
+      "sha256": "26ea66bc5c3efbf0955ad92bb8bf464db373db2321d5574e35c0e0708acaf81b",
+      "bytes": 381684
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401714429.meta.json",
+      "sha256": "f4e65b792d8a879c091d90d49518949badada24d7f5acd2a1beda7fe0b7f5966",
+      "bytes": 409
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401725567.json",
+      "sha256": "031ec63c4d3891a3429ba21bbe3e81937a9119c0166631d61e335ed2dac990f4",
+      "bytes": 322705
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401725567.meta.json",
+      "sha256": "38d2a83251a6fc77e77555989e4d0dc041ef8f245d6811d7a6864fe7308afe8e",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401726035.json",
+      "sha256": "99ea9649e3cc2614e9d771faba10666a54c8714acdc9f1e78594646f5ab123ae",
+      "bytes": 173796
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401726035.meta.json",
+      "sha256": "dcee0155471e99443663bae224b7ac64e1c461d9be986e4784ea221d3988b48d",
+      "bytes": 316
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401727295.json",
+      "sha256": "f8bccfc3a37b921b1349547f80a7f843f0d7ac4f131e9c717e67a28e8653d865",
+      "bytes": 348471
+    },
+    {
+      "path": "data/penalty_review/espn_summaries/401727295.meta.json",
+      "sha256": "07fca2ab2537c52e8c8d431eb62d005d8f9f4e850db65b72069ac728ab322a12",
+      "bytes": 316
+    }
+  ],
+  "cache_directory": "data/penalty_review/espn_summaries",
+  "note": "All selected games remain in evaluation. Missing/invalid sources never waive reference checks. This is an immutable source-input inventory, not a validation outcome."
+}

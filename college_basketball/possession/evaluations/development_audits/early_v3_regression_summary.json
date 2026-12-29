@@ -1,0 +1,327 @@
+{
+  "version": "3.0.0",
+  "cohort": "regression",
+  "created_at_utc": "2026-12-29T18:00:50.353609+00:00",
+  "engine_files": [
+    "control_repairs.py",
+    "ordering.py",
+    "penalties.py",
+    "reconstruct.py",
+    "source_normalization.py"
+  ],
+  "engine_sha256": "f5b86f1ee99f1acb8f45dd63a9de4cddd1348f43b9bea223de2944d239be6833",
+  "validator_files": [
+    "evaluate_v3.py",
+    "validate.py"
+  ],
+  "validator_sha256": "19b844192907fcf0ab27466d47574bc264c9f37908b2e0ea77917a2306aebcdc",
+  "selection_sha256": "52b89524baf107ab6f9281bec3cbba17a762514211b6b641635182e1c17af0d0",
+  "inventory_path": "data/bulk/inventories/20261229T044500029324Z",
+  "inputs": [
+    {
+      "path": "data/bulk/sources/ncaa_pbp/947485381/ncaa_mbb_pbp_2026.parquet",
+      "sha256": "0e45b3661f13aaf6122872d5e40ba8110d19a528c78f12fd94bc122e7391672a",
+      "dataset": "ncaa_pbp",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_pbp/950835255/ncaa_mbb_pbp_2025.parquet",
+      "sha256": "1313d3ce4df82b67362920dfdbb257b0535051f766beaf3bf68b43abc7db6764",
+      "dataset": "ncaa_pbp",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_pbp/950835384/ncaa_mbb_pbp_2024.parquet",
+      "sha256": "fcb584226999b36aa66cc64d45daedba983085cc57a6e5a10d9c749f2fb73b60",
+      "dataset": "ncaa_pbp",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_possessions/947484271/ncaa_mbb_possessions_2026.parquet",
+      "sha256": "05687557a9c1fb4c719687584fe42f4755b49e4ee58088c617d26a85e2bfe037",
+      "dataset": "ncaa_possessions",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_possessions/950834813/ncaa_mbb_possessions_2025.parquet",
+      "sha256": "4fcb958183e83b2b6da0f5be425603a5975471ad6445c4e1faa84215ee7bd59c",
+      "dataset": "ncaa_possessions",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_possessions/950834344/ncaa_mbb_possessions_2024.parquet",
+      "sha256": "c3ad8c7116c43d10cd4ea451d61423f27a89a1a08381e2e7a56bbcec78be26db",
+      "dataset": "ncaa_possessions",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_team_box/938513231/ncaa_mbb_team_box_2026.parquet",
+      "sha256": "e6862f34f80aca2873cc4c9e91599cedf507626547dc18ec1f8ecc20d7a9a107",
+      "dataset": "ncaa_team_box",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_team_box/950834046/ncaa_mbb_team_box_2025.parquet",
+      "sha256": "4b1c0996466e22ca3e2cfb967cc5d3ac1363e7f25cf1c603d0c26ebc94408ade",
+      "dataset": "ncaa_team_box",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_team_box/950833670/ncaa_mbb_team_box_2024.parquet",
+      "sha256": "257c1d8e45dc0832a415cb4e4537fb7c963690d726c7903a659694f8a0651a62",
+      "dataset": "ncaa_team_box",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_pbp/959609636/play_by_play_2026.parquet",
+      "sha256": "c73e48aa08790148d83127a06ab60560b158b1a09ff92ca8ec30ba8adef712c8",
+      "dataset": "espn_pbp",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_pbp/play_by_play_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_pbp/956222681/play_by_play_2025.parquet",
+      "sha256": "b4f2aa6a82b02fada375d453489f65667d433a65e8b86733427ccbf86766a9b7",
+      "dataset": "espn_pbp",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_pbp/play_by_play_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_pbp/956188223/play_by_play_2024.parquet",
+      "sha256": "488ba5268b0df59a9f14b35c3c5e940ffd0cc6d68f67da30a59d8959604639c6",
+      "dataset": "espn_pbp",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_pbp/play_by_play_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_schedule/540063494/mbb_schedule_2026.parquet",
+      "sha256": "480896940f9502e537513386efa1ece6ed9cac0bcd8bd30f3493aa6254912aec",
+      "dataset": "espn_schedule",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_schedule/476258610/mbb_schedule_2025.parquet",
+      "sha256": "e01bf54b51c8d71b00cd8144e9a022ed170af2c2e57787b1cef672340891c45b",
+      "dataset": "espn_schedule",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_schedule/203075540/mbb_schedule_2024.parquet",
+      "sha256": "27889ecf392a9a6281e7898dc39d51a2f4a4576f689533dda0d67c4d57d52602",
+      "dataset": "espn_schedule",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_team_box/868650057/team_box_2026.parquet",
+      "sha256": "9cc4a0b24281f81187d59d924280b14cd0b8e0eb7db47f272889b5b8204ed712",
+      "dataset": "espn_team_box",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_team_box/955059245/team_box_2025.parquet",
+      "sha256": "338bde1740a76b2afa0cdd87c56bfac9c500359fb27fdd5d68f02bf71e926ed6",
+      "dataset": "espn_team_box",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_team_box/868417462/team_box_2024.parquet",
+      "sha256": "1bcd0510d61d63d64971dc3bc44d582ac7ebc6d45142ebaa99cb62d4b2f7ec01",
+      "dataset": "espn_team_box",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2024.parquet"
+    }
+  ],
+  "summary": {
+    "games": 1600,
+    "eligible": 1121,
+    "coverage": 0.700625,
+    "blocker_game_counts": {
+      "no_consistent_event_order": 403,
+      "unresolved_penalty_assignment": 45,
+      "large_provider_count_gap": 80,
+      "ambiguous_possession_count": 26,
+      "large_box_estimate_gap": 19,
+      "ambiguous_penalty_assignment": 15,
+      "incomplete_ft_trip": 33,
+      "box_stat_mismatch": 13,
+      "ambiguous_numbered_ft_group": 7,
+      "steal_without_unique_turnover": 20,
+      "ambiguous_and_one": 13,
+      "own_basket_boundary_requires_review": 2,
+      "period_possession_imbalance": 1,
+      "ordering_search_limit": 3,
+      "missing_or_ambiguous_box_or_schedule": 2
+    },
+    "special_foul": {
+      "games": 538,
+      "eligible": 315,
+      "coverage": 0.5855018587360595,
+      "blocker_game_counts": {
+        "no_consistent_event_order": 188,
+        "unresolved_penalty_assignment": 45,
+        "large_provider_count_gap": 40,
+        "large_box_estimate_gap": 8,
+        "ambiguous_penalty_assignment": 15,
+        "incomplete_ft_trip": 15,
+        "ambiguous_numbered_ft_group": 4,
+        "steal_without_unique_turnover": 9,
+        "ambiguous_and_one": 5,
+        "box_stat_mismatch": 3,
+        "ambiguous_possession_count": 9,
+        "missing_or_ambiguous_box_or_schedule": 1
+      }
+    },
+    "no_special_foul": {
+      "games": 1062,
+      "eligible": 806,
+      "coverage": 0.7589453860640302,
+      "blocker_game_counts": {
+        "no_consistent_event_order": 215,
+        "ambiguous_possession_count": 17,
+        "box_stat_mismatch": 10,
+        "incomplete_ft_trip": 18,
+        "steal_without_unique_turnover": 11,
+        "ambiguous_and_one": 8,
+        "large_box_estimate_gap": 11,
+        "large_provider_count_gap": 40,
+        "own_basket_boundary_requires_review": 2,
+        "period_possession_imbalance": 1,
+        "ambiguous_numbered_ft_group": 3,
+        "ordering_search_limit": 3,
+        "missing_or_ambiguous_box_or_schedule": 1
+      }
+    },
+    "by_season": {
+      "2024": {
+        "games": 533,
+        "eligible": 374,
+        "coverage": 0.701688555347092,
+        "blocker_game_counts": {
+          "no_consistent_event_order": 138,
+          "unresolved_penalty_assignment": 14,
+          "large_provider_count_gap": 33,
+          "ambiguous_possession_count": 8,
+          "large_box_estimate_gap": 11,
+          "ambiguous_penalty_assignment": 2,
+          "incomplete_ft_trip": 8,
+          "box_stat_mismatch": 9,
+          "ambiguous_and_one": 3,
+          "steal_without_unique_turnover": 9,
+          "ambiguous_numbered_ft_group": 2
+        }
+      },
+      "2025": {
+        "games": 533,
+        "eligible": 374,
+        "coverage": 0.701688555347092,
+        "blocker_game_counts": {
+          "ambiguous_numbered_ft_group": 3,
+          "ambiguous_penalty_assignment": 7,
+          "incomplete_ft_trip": 12,
+          "no_consistent_event_order": 132,
+          "large_provider_count_gap": 28,
+          "steal_without_unique_turnover": 7,
+          "ambiguous_possession_count": 8,
+          "ambiguous_and_one": 5,
+          "large_box_estimate_gap": 5,
+          "unresolved_penalty_assignment": 12,
+          "period_possession_imbalance": 1,
+          "box_stat_mismatch": 4,
+          "ordering_search_limit": 1,
+          "missing_or_ambiguous_box_or_schedule": 2
+        }
+      },
+      "2026": {
+        "games": 534,
+        "eligible": 373,
+        "coverage": 0.6985018726591761,
+        "blocker_game_counts": {
+          "no_consistent_event_order": 133,
+          "ambiguous_numbered_ft_group": 2,
+          "incomplete_ft_trip": 13,
+          "large_provider_count_gap": 19,
+          "ambiguous_possession_count": 10,
+          "ambiguous_penalty_assignment": 6,
+          "unresolved_penalty_assignment": 19,
+          "own_basket_boundary_requires_review": 2,
+          "ambiguous_and_one": 5,
+          "steal_without_unique_turnover": 4,
+          "large_box_estimate_gap": 3,
+          "ordering_search_limit": 2
+        }
+      }
+    },
+    "overtime": {
+      "games": 90,
+      "eligible": 59,
+      "coverage": 0.6555555555555556,
+      "blocker_game_counts": {
+        "no_consistent_event_order": 25,
+        "ambiguous_possession_count": 3,
+        "ambiguous_penalty_assignment": 2,
+        "own_basket_boundary_requires_review": 1,
+        "ambiguous_and_one": 2,
+        "large_provider_count_gap": 6,
+        "unresolved_penalty_assignment": 2,
+        "box_stat_mismatch": 1,
+        "incomplete_ft_trip": 1,
+        "steal_without_unique_turnover": 1,
+        "large_box_estimate_gap": 1
+      }
+    },
+    "scoring_matches_box": 1598,
+    "core_box_stats_match": 1585,
+    "event_score_conserved": 1600,
+    "reference_assessed": 1598,
+    "accepted_ordering_status": {
+      "count_invariant": 1121
+    },
+    "accepted_clock_uncertainty": 156,
+    "eligible_for_possession_features": 0,
+    "repair_game_counts": {
+      "same_clock_constraint_order": 1265,
+      "and_one_grouped": 1539,
+      "ft_attempt_number_order": 1228,
+      "bounded_rebound_control_clock_window": 163,
+      "retained_penalty_assigned": 178,
+      "ft_clock_drift_grouped": 549,
+      "held_ball_turnover_correspondence": 556,
+      "explicit_second_chance_continuation": 201,
+      "technical_penalty_assigned": 309,
+      "and_one_foul_clock_between_shots": 12,
+      "technical_statistical_turnover": 149,
+      "ft_award_ended_by_lane_violation": 22,
+      "technical_ft_statistical_rebound": 8,
+      "and_one_nullified_ft": 4,
+      "offsetting_penalties_with_other_fts": 85,
+      "repeated_numbered_ft_trips": 29,
+      "penalty_assignment_control_invariant": 22,
+      "own_basket_scoring_credit": 2,
+      "opening_jump_clock_drift": 2,
+      "indirect_coach_technical_charge": 2,
+      "explicit_description_shot_value": 1
+    },
+    "warning_game_counts": {
+      "large_espn_provider_possessions_gap": 145,
+      "large_ncaa_provider_possessions_gap": 158
+    },
+    "special_minus_regular_coverage_pp": -17.344352732797063
+  },
+  "status": "Exploratory historical run; superseded by final known-cohort and untouched holdout validation.",
+  "detailed_artifact": "data/possession/development_audits/early_v3_regression_results.json",
+  "detailed_sha256": "5a759fb8cb16fabc627f48f6adcda69907a8b280dcce00739c22ef1dd5b76ffd"
+}

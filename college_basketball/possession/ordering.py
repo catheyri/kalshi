@@ -16,7 +16,10 @@ def prepare(events, issue, repair):
         if e["kind"] == "ft":
             groups[(e["period"], e["time"], e["team"], e["player"], e["attempts"])].append(e)
     trips = []
-    for key, shots in groups.items():
+    from penalties import split_ft_groups, classify_trips, merge_numbered_partials, repair_numbered_penalty_groups
+    repaired_groups = repair_numbered_penalty_groups(list(groups.values()), events, repair)
+    split_groups = [part for shots in repaired_groups for part in split_ft_groups(shots, events, issue, repair)]
+    for shots in split_groups:
         numbers = [x["attempt"] for x in shots]
         if None in numbers or len(set(numbers)) != len(numbers):
             issue("ambiguous_numbered_ft_group", [x["id"] for x in shots])
@@ -48,6 +51,7 @@ def prepare(events, issue, repair):
                 if last["attempt"] == last["attempts"]:
                     break
     trips = [t for i, t in enumerate(trips) if i not in consumed]
+    trips = merge_numbered_partials(trips, events, repair)
     for trip in trips:
         numbers = [x["attempt"] for x in trip["events"]]
         expected = list(range(1, (trip["attempts"] or 0) + 1))
@@ -87,85 +91,7 @@ def prepare(events, issue, repair):
         elif len(candidates) > 1:
             issue("ambiguous_and_one", [trip["id"]])
 
-    specials = [e for e in events if e["special"] and e["type"] == "Commits Foul"]
-    matched_penalties = defaultdict(int)
-    retained_penalties = set()
-    for trip in trips:
-        if trip["kind"] == "and_one":
-            continue
-        nearby = [e for e in events if e["period"] == trip["period"] and e["type"] == "Commits Foul"
-                  and e["team"] != trip["team"] and abs(e["time"] - trip["time"]) <= 2]
-        technical = [e for e in nearby if e["special"] == "technical" and not any(word in e["text"].lower() for word in ["contact", "flagrant"])
-                     and (e["award"] or (1 if "classb" in e["text"].lower() else 2)) == trip["attempts"]]
-        personal = [e for e in nearby if not e["special"] and (e["award"] == trip["attempts"] or "oneandone" in e["text"].lower() or ("shooting" in e["text"].lower() and e["award"] is None))]
-        drawn = {e["player"] for e in events if e["period"] == trip["period"] and e["team"] == trip["team"]
-                 and e["type"] == "Draw Foul" and abs(e["time"] - trip["time"]) <= 2}
-        if technical and (not personal or (len(drawn) == 1 and trip["player"] not in drawn)):
-            if len(technical) != 1:
-                issue("ambiguous_technical_assignment", [trip["id"]])
-            else:
-                trip["kind"] = "technical_ft"
-                trip["penalty_id"] = technical[0]["id"]
-                matched_penalties[technical[0]["id"]] += len(trip["events"])
-                repair("technical_ft_point_of_interruption", trip["events"] + technical,
-                       "Unique ordinary technical penalty; scorer gets points, live control and live-miss state are preserved.")
-        elif technical and personal:
-            other_trip = any(t is not trip and t["team"] == trip["team"] and t["period"] == trip["period"]
-                             and t["time"] == trip["time"] and t["player"] != trip["player"] for t in trips)
-            if trip["player"] not in drawn or not other_trip:
-                issue("mixed_foul_ft_assignment", [trip["id"]] + [e["id"] for e in technical + personal])
-        retained = [e for e in nearby if (e["special"] == "flagrant" or "contactdeadball" in e["text"].lower())
-                    and e["award"] == trip["attempts"]]
-        if retained:
-            # Multiple penalties/shooters need an explicit association; do not
-            # use the next scoring team or the box total to choose one.
-            if len(retained) == 1 and not personal and not technical:
-                trip["kind"] = "retained_ft"
-                retained_penalties.add(retained[0]["id"])
-                matched_penalties[retained[0]["id"]] += len(trip["events"])
-                repair("flagrant_ft_retained_control", trip["events"] + retained,
-                       "Unique flagrant penalty and numbered FT trip; offended team receives the throw-in, including after a missed final FT.")
-            else:
-                issue("flagrant_control_requires_review", [trip["id"]])
-    for foul in specials:
-        if foul["id"] in retained_penalties and matched_penalties[foul["id"]] == foul["award"]:
-            continue
-        if "contactdeadball" in foul["text"].lower() and not matched_penalties[foul["id"]]:
-            paired = [e for e in specials if e["period"] == foul["period"] and e["time"] == foul["time"]
-                      and e["team"] != foul["team"] and "contactdeadball" in e["text"].lower()
-                      and e["award"] == foul["award"] and not matched_penalties[e["id"]]]
-            if len(paired) == 1 and not any(t["period"] == foul["period"] and t["time"] == foul["time"] for t in trips):
-                repair("offsetting_contact_technical_penalties", [foul, paired[0]],
-                       "Opposing equal contact-deadball technical penalties at one stoppage, no FT trips; cancel penalties and preserve point of interruption.")
-                continue
-        if foul["special"] != "technical" or any(x in foul["text"].lower() for x in ["contact", "flagrant"]):
-            issue("flagrant_control_requires_review", [foul["id"]])
-            continue
-        award = foul["award"] or (1 if "classb" in foul["text"].lower() else 2)
-        paired = [x for x in specials if x["period"] == foul["period"] and x["time"] == foul["time"]
-                  and x["team"] != foul["team"] and x["special"] == "technical"
-                  and (x["award"] or (1 if "classb" in x["text"].lower() else 2)) == award]
-        if matched_penalties[foul["id"]] == award:
-            continue
-        if matched_penalties[foul["id"]] == 0 and len(paired) == 1 and matched_penalties[paired[0]["id"]] == 0:
-            repair("offsetting_technical_penalties", [foul, paired[0]], "Equal opposing technical penalties, no associated FT trips; control unchanged.")
-        else:
-            issue("unresolved_technical_penalty", [foul["id"]], detail={"award": award, "matched_attempts": matched_penalties[foul["id"]]})
-
-    # NCAA statistics Section 4 A.R. 11–13: ordinary technical penalties can
-    # incur statistical turnovers without changing live control. Require a
-    # unique same-clock offensive TO, matching player/team and matched penalty.
-    statistical_turnovers = set()
-    for foul in specials:
-        if foul["special"] != "technical" or not matched_penalties[foul["id"]]:
-            continue
-        candidates = [e for e in events if e["kind"] == "to" and e["period"] == foul["period"]
-                      and e["time"] == foul["time"] and e["team"] == foul["team"]
-                      and "offensive" in e["text"].lower() and (e["player"] == foul["player"] or e["player"] == "team")]
-        if len(candidates) == 1:
-            statistical_turnovers.add(candidates[0]["id"])
-            repair("technical_statistical_turnover", candidates + [foul],
-                   "NCAA statistical turnover for ordinary technical penalty; retain the box statistic without inventing a live control transfer.")
+    statistical_turnovers = classify_trips(events, trips, issue, repair)
 
     # An offensive lane violation can nullify the only and-one FT, so the
     # source correctly contains no FTA. Associate only with unique nearby FGM,
@@ -174,7 +100,7 @@ def prepare(events, issue, repair):
     for lane in [e for e in events if e["kind"] == "to" and "laneviolation" in e["text"].lower()]:
         fouls = [e for e in events if e["period"] == lane["period"] and e["type"] == "Commits Foul"
                  and e["team"] != lane["team"] and e["award"] == 1 and not e["special"]
-                 and "shooting" in e["text"].lower() and abs(e["time"] - lane["time"]) <= 2]
+                 and abs(e["time"] - lane["time"]) <= 2]
         candidates = [e for e in field_goals if e["period"] == lane["period"] and e["team"] == lane["team"]
                       and e["result"] == "made" and 0 <= lane["time"] - e["time"] <= 5
                       and e["id"] not in merged_fg]
@@ -189,6 +115,27 @@ def prepare(events, issue, repair):
                 repair("and_one_nullified_ft", [fg, lane] + fouls,
                        "Explicit one-shot shooting foul and offensive lane violation nullify the FT; made basket and violation end one possession, no FTA invented.")
 
+    # Steals corroborate turnovers; a unique player-to-event pairing is not
+    # needed for counts, but every steal needs a distinct opposite-team TO.
+    steals = [e for e in events if e["kind"] == "steal"]
+    turnovers = [e for e in events if e["kind"] == "to"]
+    steal_candidates = {e["id"]: [t for t in turnovers if t["team"] != e["team"] and t["period"] == e["period"] and abs(t["time"] - e["time"]) <= 2] for e in steals}
+    assigned = {}
+    def assign_steal(sid, seen):
+        for t in steal_candidates[sid]:
+            tid = t["id"]
+            if tid in seen:
+                continue
+            seen.add(tid)
+            if tid not in assigned or assign_steal(assigned[tid], seen):
+                assigned[tid] = sid
+                return True
+        return False
+    matched_steals = set()
+    for e in steals:
+        if assign_steal(e["id"], set()):
+            matched_steals.add(e["id"])
+
     actions = list(lane_actions)
     for e in events:
         if e["kind"] == "ft" or e["id"] in merged_fg or e["id"] in merged_lane:
@@ -198,8 +145,10 @@ def prepare(events, issue, repair):
             continue
         if e["kind"] == "steal":
             candidates = [x for x in events if x["kind"] == "to" and x["team"] != e["team"] and x["period"] == e["period"] and abs(x["time"] - e["time"]) <= 2]
-            if len(candidates) != 1:
+            if e["id"] not in matched_steals:
                 issue("steal_without_unique_turnover", [e["id"]])
+            elif len(candidates) > 1:
+                repair("steal_turnover_count_invariant_pairing", [e] + candidates, "A distinct opposite-team turnover can be matched to every steal; player-level association is ambiguous but each recorded turnover still contributes its own control action.")
             elif candidates[0]["id"] > e["id"]:
                 repair("steal_turnover_pair_order", [e, candidates[0]], "Unique opposite-team turnover within two seconds; steal is corroboration, not a second transfer.")
             continue
@@ -214,11 +163,28 @@ def prepare(events, issue, repair):
             paired = len(tos) == 1 and (any(word in tos[0]["text"].lower() for word in ["heldball", "jumpball"]) or
                      (tos[0]["team"] != e["team"] and any(x["kind"] == "steal" and x["team"] == e["team"]
                       and x["period"] == e["period"] and x["time"] == e["time"] for x in events)))
-            if paired:
+            if paired and e.get("held_awarded_team") != tos[0]["team"]:
                 repair("held_ball_turnover_correspondence", [e] + tos,
                        "Held-ball transfer is already represented by unique same-clock turnover and matching steal or explicit held-ball turnover.")
                 continue
         actions.append({**e, "events": [e]})
+    # A retained-ball penalty explicitly awards the beneficiary control even
+    # when the feed contains no separate statistical turnover. Keep the foul
+    # as its own action before its proven FT administration, with no invented
+    # source statistic. Raw clocks remain on the original event.
+    retained_awards = {}
+    for trip in trips:
+        if trip["kind"] != "retained_ft" or not trip.get("penalty_id"):
+            continue
+        foul = next(e for e in events if e["id"] == trip["penalty_id"])
+        retained_awards.setdefault(foul["id"], {**foul, "kind": "foul", "time": trip["time"],
+            "events": [foul], "observed_foul_award": True, "retained_ball_award": True,
+            "foul_award_beneficiary": trip["team"],
+            "foul_award_evidence": [foul["id"]] + [e["id"] for e in trip["events"]],
+            "uncertain_control_start": True})
+        trip.setdefault("must_follow_ids", []).append(foul["id"])
+    actions = [a for a in actions if a["id"] not in retained_awards]
+    actions.extend(retained_awards.values())
     actions.extend(trips)
     return sorted(actions, key=lambda a: (a["period"], a["time"], min(x["id"] for x in a["events"])))
 
@@ -262,7 +228,7 @@ def ft_stoppage_windows(actions, repair, tolerance=5):
     return result if changed else None
 
 
-def transitions(state, action, teams, length):
+def transitions(state, action, teams, length, *, bucket_initial_owner=None, prior_endings=0):
     owner, miss = state
     kind, team = action["kind"], action["team"]
     who = teams.index(team) if team in teams else -1
@@ -272,18 +238,36 @@ def transitions(state, action, teams, length):
     after = lambda t: 1 - t if action["time"] < length else -2 - (1 - t)
     entitled = -owner - 2 if owner <= -2 else owner
     # Outcome: (new owner, new miss), terminal offense or -1, initial owner or -1.
-    if kind in ["technical_ft", "statistical_to"]:
+    if kind == "statistical_to":
+        out = [(state, -1, -1)]
+        if action.get("technical_to_control_uncertain") and owner == who and who >= 0 and miss < 0:
+            out.append(((after(owner), -1), owner, -1))
+        return out
+    if kind in ["technical_ft", "deadball_ft"]:
         return [(state, -1, -1)]
     if kind == "retained_ft":
-        # Defensive flagrant retains current offense. Offensive flagrant must
-        # already have its recorded turnover; otherwise fail closed.
-        return [((who, -1), -1, who if owner < 0 else -1)] if who >= 0 and entitled in [-1, who] else []
+        # The explicit retained-ball award is a separate predecessor action.
+        # FT scoring itself does not end the beneficiary's possession.
+        return [(state, -1, -1)] if who >= 0 and entitled == who and miss < 0 else []
     if kind == "jump_win":
         return [((who, -1), -1, who if owner == -1 else -1)] if owner in [-1, who] else []
     if kind == "foul":
-        out = [(state, -1, -1)]
+        if action.get("retained_ball_award"):
+            beneficiary = teams.index(action["foul_award_beneficiary"])
+            if owner >= 0:
+                return [((owner, -1), -1, -1)] if owner == beneficiary else [((after(owner), -1), owner, -1)]
+            if owner <= -2 or action["time"] == length:
+                return [((-2 - beneficiary, -1), -1, -1)]
+            return [((beneficiary, -1), -1, beneficiary)]
+        out = [] if owner >= 0 and who == owner and action.get("observed_foul_award") else [(state, -1, -1)]
         if owner >= 0 and who == 1 - owner and miss == owner:
             out.append(((owner, -1), -1, -1))
+        if owner >= 0 and who == owner and miss < 0 and action.get("observed_foul_award"):
+            # Ordinary awards can establish a missing pre-stoppage transfer,
+            # not an extra transfer invented within a same-clock permutation.
+            supported = action.get("retained_ball_award") or action.get("observed_rebound_control") or bucket_initial_owner is None or (bucket_initial_owner == who and prior_endings == 0)
+            if supported:
+                out.append(((after(owner), -1), owner, -1))
         if owner >= 0 and who == owner and miss == owner:
             # Team control ended on the shot. A subsequent loose-ball foul can
             # award the opponent the ball/bonus without a statistical turnover
@@ -294,6 +278,13 @@ def transitions(state, action, teams, length):
     if kind == "deadball":
         out = [(state, -1, -1)]
         text = action["text"].lower()
+        if action.get("definite_deadball_award"):
+            if owner >= 0 and miss == owner:
+                if "offensive" in text and who == owner:
+                    return [((owner, -1), -1, -1)]
+                if "defensive" in text and who == 1 - owner:
+                    return [((after(owner), -1), owner, -1)]
+            return []
         if owner >= 0 and miss == owner:
             if "offensive" in text and who == owner:
                 out.append(((owner, -1), -1, -1))
@@ -301,6 +292,16 @@ def transitions(state, action, teams, length):
                 out.append(((after(owner), -1), owner, -1))
         return out
     if kind == "held":
+        if action.get("held_retention_proven"):
+            beneficiary = action.get("held_retention_team")
+            if action.get("held_awarded_team") not in [None, beneficiary]:
+                return []
+            return [((owner, -1), -1, -1)] if owner >= 0 and teams[owner] == beneficiary else []
+        if action.get("held_awarded_team") in teams:
+            beneficiary = teams.index(action["held_awarded_team"])
+            if owner < 0:
+                return [((-2 - beneficiary, -1), -1, -1)] if action["time"] == length else [((beneficiary, -1), -1, beneficiary)]
+            return [((owner, -1), -1, -1)] if owner == beneficiary else [((after(owner), -1), owner, -1)]
         if owner < 0:
             return [(state, -1, -1)]
         return [((owner, -1), -1, -1), ((after(owner), -1), owner, -1)]
@@ -308,10 +309,13 @@ def transitions(state, action, teams, length):
         if who < 0 or entitled not in [-1, who]:
             return []
         initial = who if owner < 0 else -1
-        if kind in ["fg", "and_one", "and_one_violation"] and miss >= 0:
+        if kind in ["fg", "and_one", "and_one_violation"] and miss >= 0 and not (action.get("allow_pending_miss") and who == owner == miss):
             return []
         if kind in ["to", "and_one_violation"] or action["result"] == "made":
-            return [((after(who), -1), who, initial)]
+            out = [((after(who), -1), who, initial)]
+            if kind == "fg" and action.get("retention_candidate"):
+                out.append(((who, -1), -1, initial))
+            return out
         return [((who, who), -1, initial)]
     if kind == "oreb":
         return [((owner, -1), -1, -1)] if who == owner == miss and owner >= 0 else []
@@ -336,7 +340,10 @@ def solve_bucket(initial, actions, teams, length, limit=60000):
             for i, action in enumerate(actions):
                 if mask & (1 << i):
                     continue
-                for state, ended, started in transitions((owner, miss), action, teams, length):
+                if any(not (mask & (1 << j)) for j, prior in enumerate(actions)
+                       if prior["id"] in action.get("must_follow_ids", [])):
+                    continue
+                for state, ended, started in transitions((owner, miss), action, teams, length, bucket_initial_owner=initial[0], prior_endings=ha + aa):
                     key = (mask | (1 << i), *state, ha + (ended == 0), aa + (ended == 1))
                     step = {"action": action, "before": (owner, miss), "after": state, "ended": ended, "started": started}
                     if key in nxt:
@@ -398,6 +405,13 @@ def solve(actions, teams, periods, issue, repair):
         solution.append({"period": period, "path": path, "final_owner": key[0]})
         order_ambiguous |= ambiguous or len(states) > 1
         per_period_counts.append(next(iter(counts)))
+        for step in path:
+            if step["action"].get("observed_foul_award") and step["ended"] >= 0 and step["before"][1] < 0:
+                repair("retained_penalty_control_award" if step["action"].get("retained_ball_award") else "observed_foul_award_without_turnover_row", step["action"]["events"], "Explicit foul award establishes opponent control at or before the award; no statistical turnover or exact change-of-control time is invented. Evidence IDs: " + str(step["action"].get("foul_award_evidence")))
+            if step["action"].get("retention_candidate") and step["ended"] < 0:
+                repair("off_ball_foul_basket_retention", step["action"]["events"], "Distinct offensive teammate fouled during made basket; full control search uniquely selects retained offense. Evidence IDs: " + str(step["action"].get("retention_evidence_ids")))
+            if step["action"].get("allow_pending_miss") and step["before"][0] == step["before"][1] and step["before"][0] >= 0:
+                repair("explicit_second_chance_continuation", step["action"]["events"], "Source explicitly marks second-chance offense; same team continues its pending miss without inventing a rebound statistic.")
         for time, bucket in sorted(buckets.items()):
             selected = [s["action"] for s in path if s["action"]["time"] == time]
             ids = lambda seq: [e["id"] for a in seq for e in a["events"]]

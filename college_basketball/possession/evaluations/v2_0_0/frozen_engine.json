@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "frozen_at_utc": "2026-12-29T17:42:23.277126+00:00",
+  "engine_sha256": "9cfa46379aac12c0fa9c862014173516be5796f534c991d0c8231efed89991bf",
+  "engine_files": [
+    "reconstruct.py",
+    "ordering.py"
+  ],
+  "engine_hash_method": "SHA256 of each ordered filename + NUL + file bytes",
+  "validator_sha256": "6c9ef9bb08741bad499b7205c30b4fac494259c5ef9217c61f6f8518e7562c01",
+  "selection_sha256": "abee45434eeb1aed48f8e7450fad4cae9854771f6ff9c8a661db9862b1375537",
+  "holdout_games": 1000,
+  "prior_evaluation": "evaluations/v1_1_0/",
+  "prior_code_commit": "9171b28",
+  "test_results": {
+    "possession": 40,
+    "research": 8,
+    "downloader": 7
+  },
+  "gate_thresholds_unchanged": true,
+  "statement": "Frozen after development, 600-game regression and 55 tests. Fresh 1000-game selection was recorded before engine development; its outcomes have not been inspected. No changes to engine, validator, selection or gate thresholds will be made in response to this holdout."
+}

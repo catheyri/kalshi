@@ -1,0 +1,3629 @@
+{
+  "method": "Fifteen games sampled with seed20270103 from count-certified accepted known cases. Review concerns source evidence at failed chronology windows and ledger boundaries; not independently timed video ground truth.",
+  "source_report_engine_sha256": "2a770184780a565c25e91f0ed9b577f44b9844df691b0c44cfaac9b3dbffd76e",
+  "cases": [
+    {
+      "game_id": "401599442",
+      "teams": [
+        "St. John's (NY)",
+        "Xavier"
+      ],
+      "special": false,
+      "counts": {
+        "St. John's (NY)": 75,
+        "Xavier": 75
+      },
+      "proofs": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            36,
+            36
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                26
+              ],
+              "detail": {
+                "period": 1,
+                "time": 198.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "dreb",
+                    "team": "Xavier",
+                    "event_ids": [
+                      26
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 1,
+              "counts": [
+                36,
+                36
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    36,
+                    35
+                  ],
+                  "endpoint_base": [
+                    36,
+                    35
+                  ],
+                  "attempt_correction": [
+                    0,
+                    1
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    1
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    36,
+                    35
+                  ],
+                  "endpoint_base": [
+                    36,
+                    35
+                  ],
+                  "attempt_correction": [
+                    0,
+                    1
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    1
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              14,
+              1,
+              "18:19",
+              "St. John's (NY)",
+              "Glenn Taylor Jr., 3pt jumpshot fromturnover;fastbreak;  made - Daniss Jenkins, assist"
+            ],
+            [
+              15,
+              1,
+              "17:52",
+              "Xavier",
+              "Abou Ousmane, 2pt jumpshot pointsinthepaint;  missed"
+            ],
+            [
+              16,
+              1,
+              "17:49",
+              "St. John's (NY)",
+              "Chris Ledlum, rebound defensive"
+            ],
+            [
+              17,
+              1,
+              "17:34",
+              "St. John's (NY)",
+              "Joel Soriano, 2pt jumpshot   missed"
+            ],
+            [
+              18,
+              1,
+              "17:31",
+              "Xavier",
+              "Desmond Claude, rebound defensive"
+            ],
+            [
+              19,
+              1,
+              "17:24",
+              "Xavier",
+              "Desmond Claude, 2pt jumpshot pointsinthepaint;blocked;  missed"
+            ],
+            [
+              20,
+              1,
+              "17:24",
+              "St. John's (NY)",
+              "Chris Ledlum, block"
+            ],
+            [
+              21,
+              1,
+              "17:20",
+              "Xavier",
+              "Desmond Claude, rebound offensive"
+            ],
+            [
+              22,
+              1,
+              "17:19",
+              "Xavier",
+              "Lazar Djokovic, 3pt jumpshot 2ndchance;  made - Dayvion McKnight, assist"
+            ],
+            [
+              23,
+              1,
+              "16:51",
+              "St. John's (NY)",
+              "Chris Ledlum, 3pt jumpshot   missed"
+            ],
+            [
+              24,
+              1,
+              "16:45",
+              "St. John's (NY)",
+              "Nahiem Alleyne, 3pt jumpshot 2ndchance;  missed"
+            ],
+            [
+              25,
+              1,
+              "16:43",
+              "St. John's (NY)",
+              "Team, rebound offensive team;"
+            ],
+            [
+              26,
+              1,
+              "16:42",
+              "Xavier",
+              "Dayvion McKnight, rebound defensive"
+            ],
+            [
+              27,
+              1,
+              "16:29",
+              "Xavier",
+              "Dayvion McKnight, 3pt jumpshot   missed"
+            ],
+            [
+              28,
+              1,
+              "16:25",
+              "Xavier",
+              "Abou Ousmane, rebound offensive"
+            ],
+            [
+              29,
+              1,
+              "16:24",
+              "Xavier",
+              "Desmond Claude, 3pt jumpshot 2ndchance;  missed"
+            ],
+            [
+              30,
+              1,
+              "16:22",
+              "Xavier",
+              "Lazar Djokovic, rebound offensive"
+            ],
+            [
+              31,
+              1,
+              "16:22",
+              "St. John's (NY)",
+              "Joel Soriano, foulon"
+            ],
+            [
+              32,
+              1,
+              "16:22",
+              "Xavier",
+              "Lazar Djokovic, foul offensive"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Delayed offensive rebound follows the second of two missed shots; both endpoint and attempt totals preserve one trip. Exact timestamps remain unresolved.",
+      "current_check": {
+        "eligible_for_pace": true,
+        "ordering_status": "count_certified",
+        "counts": {
+          "St. John's (NY)": 75,
+          "Xavier": 75
+        },
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401601900",
+      "teams": [
+        "Southern Ill.",
+        "Indiana St."
+      ],
+      "special": false,
+      "counts": {
+        "Southern Ill.": 71,
+        "Indiana St.": 71
+      },
+      "proofs": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            35,
+            35
+          ],
+          "chronology_issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "event_ids": [],
+              "detail": {
+                "period": 1,
+                "possible_counts": [
+                  [
+                    35,
+                    35
+                  ],
+                  [
+                    36,
+                    35
+                  ]
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 1,
+              "counts": [
+                35,
+                35
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    36,
+                    35
+                  ],
+                  "endpoint_base": [
+                    35,
+                    34
+                  ],
+                  "attempt_correction": [
+                    0,
+                    1
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    1
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 41,
+                      "resolution_action_id": 42,
+                      "attempt_adjustment": [
+                        0,
+                        -1
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 46,
+                      "resolution_action_id": 47,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": []
+        }
+      ],
+      "review_note": "Source shotclock turnovers each follow a counted miss; coalesce each miss/violation once. Final held ball retains Southern Illinois before madebasket; no independent extra terminal.",
+      "current_check": {
+        "eligible_for_pace": true,
+        "ordering_status": "count_certified",
+        "counts": {
+          "Southern Ill.": 71,
+          "Indiana St.": 71
+        },
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401826899",
+      "teams": [
+        "Louisiana Tech",
+        "Indiana St."
+      ],
+      "special": false,
+      "counts": {
+        "Louisiana Tech": 66,
+        "Indiana St.": 66
+      },
+      "proofs": [
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            32,
+            33
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                377,
+                378,
+                379,
+                380
+              ],
+              "detail": {
+                "period": 2,
+                "time": 1115.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Louisiana Tech",
+                    "event_ids": [
+                      377
+                    ]
+                  },
+                  {
+                    "kind": "fg",
+                    "team": "Louisiana Tech",
+                    "event_ids": [
+                      378
+                    ]
+                  },
+                  {
+                    "kind": "to",
+                    "team": "Louisiana Tech",
+                    "event_ids": [
+                      379
+                    ]
+                  },
+                  {
+                    "kind": "foul",
+                    "team": "Indiana St.",
+                    "event_ids": [
+                      380
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 2,
+              "counts": [
+                32,
+                33
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    33,
+                    32
+                  ],
+                  "endpoint_base": [
+                    32,
+                    32
+                  ],
+                  "attempt_correction": [
+                    0,
+                    1
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    1
+                  ],
+                  "retained_fg_event_ids": [
+                    221,
+                    363
+                  ],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 319,
+                      "resolution_action_id": 320,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attempt_base": [
+                    33,
+                    32
+                  ],
+                  "endpoint_base": [
+                    32,
+                    32
+                  ],
+                  "attempt_correction": [
+                    0,
+                    1
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    1
+                  ],
+                  "retained_fg_event_ids": [
+                    221,
+                    363
+                  ],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 319,
+                      "resolution_action_id": 320,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              365,
+              2,
+              "03:52",
+              "Louisiana Tech",
+              "DJ Dudley, 2pt jumpshot pointsinthepaint;  missed"
+            ],
+            [
+              366,
+              2,
+              "03:48",
+              "Indiana St.",
+              "Sterling Young, rebound defensive"
+            ],
+            [
+              367,
+              2,
+              "03:40",
+              "Indiana St.",
+              "Ian Scott, 2pt layup pointsinthepaint;  made - Xavier Hall, assist"
+            ],
+            [
+              369,
+              2,
+              "03:06",
+              "Louisiana Tech",
+              "Kaden Cooper, 3pt jumpshot   missed"
+            ],
+            [
+              370,
+              2,
+              "03:02",
+              "Indiana St.",
+              "Xavier Hall, rebound defensive"
+            ],
+            [
+              371,
+              2,
+              "02:51",
+              "Indiana St.",
+              "Xavier Hall, 2pt layup pointsinthepaint;  made"
+            ],
+            [
+              372,
+              2,
+              "02:29",
+              "Louisiana Tech",
+              "DJ Dudley, 2pt jumpshot pointsinthepaint;  made"
+            ],
+            [
+              373,
+              2,
+              "02:15",
+              "Indiana St.",
+              "Ian Scott, 2pt dunk pointsinthepaint;  made - Xavier Hall, assist"
+            ],
+            [
+              374,
+              2,
+              "02:00",
+              "Louisiana Tech",
+              "Sir Issac Herron, 2pt layup pointsinthepaint;  made"
+            ],
+            [
+              375,
+              2,
+              "01:44",
+              "Indiana St.",
+              "Xavier Hall, 3pt jumpshot   made"
+            ],
+            [
+              376,
+              2,
+              "01:30",
+              "Louisiana Tech",
+              "Sir Issac Herron, 2pt jumpshot   missed"
+            ],
+            [
+              377,
+              2,
+              "01:26",
+              "Louisiana Tech",
+              "Kaden Cooper, rebound offensive"
+            ],
+            [
+              378,
+              2,
+              "01:25",
+              "Louisiana Tech",
+              "Scooter Williams Jr., 2pt layup 2ndchance;pointsinthepaint;  made - DJ Dudley, assist"
+            ],
+            [
+              379,
+              2,
+              "01:25",
+              "Louisiana Tech",
+              "Kaden Cooper, turnover laneviolation"
+            ],
+            [
+              380,
+              2,
+              "01:25",
+              "Indiana St.",
+              "Camp Wagner, foul personal 1freethrow;"
+            ],
+            [
+              382,
+              2,
+              "01:25",
+              "Louisiana Tech",
+              "Scooter Williams Jr., foulon"
+            ],
+            [
+              383,
+              2,
+              "01:03",
+              "Indiana St.",
+              "Ian Scott, 2pt layup pointsinthepaint;fromturnover;  made - Xavier Hall, assist"
+            ],
+            [
+              384,
+              2,
+              "00:42",
+              "Louisiana Tech",
+              "Kaden Cooper, turnover badpass"
+            ],
+            [
+              385,
+              2,
+              "00:42",
+              "Indiana St.",
+              "Markus Harding, steal"
+            ],
+            [
+              386,
+              2,
+              "00:36",
+              "Indiana St.",
+              "Camp Wagner, 3pt jumpshot fromturnover;  missed"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Found ungrouped FGM plus laneviolation at explicit one-shot foul lacking shooting keyword; preparer fixed, ledger guard rejects unresolved instances.",
+      "current_check": {
+        "eligible_for_pace": false,
+        "ordering_status": "unresolved",
+        "counts": {
+          "Louisiana Tech": 69,
+          "Indiana St.": 69
+        },
+        "blockers": [
+          "ambiguous_possession_count",
+          "large_provider_count_gap"
+        ]
+      }
+    },
+    {
+      "game_id": "401812147",
+      "teams": [
+        "Bryant",
+        "Maine"
+      ],
+      "special": false,
+      "counts": {
+        "Bryant": 67,
+        "Maine": 67
+      },
+      "proofs": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            31,
+            31
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                161,
+                162,
+                166,
+                168,
+                167
+              ],
+              "detail": {
+                "period": 1,
+                "time": 1055.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Bryant",
+                    "event_ids": [
+                      161
+                    ]
+                  },
+                  {
+                    "kind": "foul",
+                    "team": "Bryant",
+                    "event_ids": [
+                      162
+                    ]
+                  },
+                  {
+                    "kind": "dreb",
+                    "team": "Bryant",
+                    "event_ids": [
+                      166
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "Maine",
+                    "event_ids": [
+                      168,
+                      167
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 1,
+              "counts": [
+                31,
+                31
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    31,
+                    31
+                  ],
+                  "endpoint_base": [
+                    31,
+                    31
+                  ],
+                  "attempt_correction": [
+                    0,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    0
+                  ],
+                  "retained_fg_event_ids": [
+                    142
+                  ],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    31,
+                    31
+                  ],
+                  "endpoint_base": [
+                    31,
+                    31
+                  ],
+                  "attempt_correction": [
+                    0,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    0
+                  ],
+                  "retained_fg_event_ids": [
+                    142
+                  ],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              149,
+              1,
+              "03:56",
+              "Bryant",
+              "Timofei Rudovskii, 3pt jumpshot   made - Ashley Sims, II, assist"
+            ],
+            [
+              150,
+              1,
+              "03:29",
+              "Maine",
+              "Caleb Crawford, 2pt pullupjumpshot   missed"
+            ],
+            [
+              151,
+              1,
+              "03:25",
+              "Bryant",
+              "Ashley Sims, II, rebound defensive"
+            ],
+            [
+              152,
+              1,
+              "03:21",
+              "Maine",
+              "Caleb Crawford, foul personal"
+            ],
+            [
+              153,
+              1,
+              "03:21",
+              "Bryant",
+              "Khalil Williams, foulon"
+            ],
+            [
+              156,
+              1,
+              "03:07",
+              "Bryant",
+              "Keegan Harvey, turnover badpass"
+            ],
+            [
+              159,
+              1,
+              "02:48",
+              "Maine",
+              "Logan Carey, 2pt layup fromturnover;pointsinthepaint;  made"
+            ],
+            [
+              160,
+              1,
+              "02:28",
+              "Bryant",
+              "Khalil Williams, 3pt jumpshot   missed"
+            ],
+            [
+              161,
+              1,
+              "02:25",
+              "Bryant",
+              "Team, rebound offensive team;"
+            ],
+            [
+              162,
+              1,
+              "02:25",
+              "Bryant",
+              "Ashley Sims, II, foul personal oneandone;"
+            ],
+            [
+              163,
+              1,
+              "02:25",
+              "Maine",
+              "Caleb Crawford, foulon"
+            ],
+            [
+              166,
+              1,
+              "02:25",
+              "Bryant",
+              "Ashley Sims, II, rebound defensive"
+            ],
+            [
+              167,
+              1,
+              "02:25",
+              "Maine",
+              "Caleb Crawford, freethrow 2of2   missed"
+            ],
+            [
+              168,
+              1,
+              "02:25",
+              "Maine",
+              "Caleb Crawford, freethrow 1of2   made"
+            ],
+            [
+              169,
+              1,
+              "02:07",
+              "Bryant",
+              "Khalil Williams, turnover badpass"
+            ],
+            [
+              170,
+              1,
+              "02:07",
+              "Maine",
+              "Caleb Crawford, steal"
+            ],
+            [
+              171,
+              1,
+              "02:01",
+              "Maine",
+              "Caleb Crawford, 3pt jumpshot fromturnover;  missed"
+            ],
+            [
+              172,
+              1,
+              "01:58",
+              "Bryant",
+              "Jakai Robinson, rebound defensive"
+            ],
+            [
+              173,
+              1,
+              "01:51",
+              "Bryant",
+              "Timofei Rudovskii, foulon"
+            ],
+            [
+              174,
+              1,
+              "01:51",
+              "Maine",
+              "Ace Flagg, foul personal shooting;3freethrow;"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Found teamOREB plus own bonusfoul plus opposingFT without TO. This cannot be assumed livecontrol; guarded pending corroboration.",
+      "current_check": {
+        "eligible_for_pace": false,
+        "ordering_status": "unresolved",
+        "counts": {
+          "Bryant": 68,
+          "Maine": 68
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      }
+    },
+    {
+      "game_id": "401597167",
+      "teams": [
+        "Georgia",
+        "South Carolina"
+      ],
+      "special": false,
+      "counts": {
+        "Georgia": 62,
+        "South Carolina": 62
+      },
+      "proofs": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            31,
+            32
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                93
+              ],
+              "detail": {
+                "period": 1,
+                "time": 562.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Georgia",
+                    "event_ids": [
+                      93
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 1,
+              "counts": [
+                31,
+                32
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    31,
+                    31
+                  ],
+                  "endpoint_base": [
+                    31,
+                    31
+                  ],
+                  "attempt_correction": [
+                    0,
+                    1
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    1
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              93,
+              1,
+              "10:38",
+              "Georgia",
+              "Team, rebound offensive team;"
+            ],
+            [
+              94,
+              1,
+              "10:15",
+              "South Carolina",
+              "Collin Murray-Boyles, turnover lostball"
+            ],
+            [
+              95,
+              1,
+              "10:15",
+              "Georgia",
+              "Silas Demary Jr., steal"
+            ],
+            [
+              96,
+              1,
+              "10:11",
+              "Georgia",
+              "RJ Melendez, foulon"
+            ],
+            [
+              97,
+              1,
+              "10:11",
+              "South Carolina",
+              "Meechie Johnson, foul personal shooting;2freethrow;"
+            ],
+            [
+              98,
+              1,
+              "10:11",
+              "Georgia",
+              "RJ Melendez, freethrow 1of2 fromturnover;  made"
+            ],
+            [
+              99,
+              1,
+              "10:11",
+              "Georgia",
+              "RJ Melendez, freethrow 2of2 fromturnover;  made"
+            ]
+          ]
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            31,
+            30
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                262
+              ],
+              "detail": {
+                "period": 2,
+                "time": 327.0,
+                "incoming_states": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "South Carolina",
+                    "event_ids": [
+                      262
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 2,
+              "counts": [
+                31,
+                30
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    30,
+                    30
+                  ],
+                  "endpoint_base": [
+                    29,
+                    30
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 385,
+                      "resolution_action_id": 387,
+                      "attempt_adjustment": [
+                        0,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        1,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attempt_base": [
+                    30,
+                    30
+                  ],
+                  "endpoint_base": [
+                    29,
+                    30
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 385,
+                      "resolution_action_id": 387,
+                      "attempt_adjustment": [
+                        0,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        1,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attempt_base": [
+                    30,
+                    30
+                  ],
+                  "endpoint_base": [
+                    29,
+                    30
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 385,
+                      "resolution_action_id": 387,
+                      "attempt_adjustment": [
+                        0,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              250,
+              2,
+              "15:19",
+              "South Carolina",
+              "Josh Gray, rebound defensive"
+            ],
+            [
+              257,
+              2,
+              "15:19",
+              "South Carolina",
+              "Zachary Davis, 2pt drivinglayup pointsinthepaint;  made - Meechie Johnson, assist"
+            ],
+            [
+              258,
+              2,
+              "15:14",
+              "Georgia",
+              "Jabri Abdur-Rahim, 3pt jumpshot 2ndchance;  missed"
+            ],
+            [
+              259,
+              2,
+              "15:14",
+              "South Carolina",
+              "Zachary Davis, rebound defensive"
+            ],
+            [
+              260,
+              2,
+              "14:55",
+              "South Carolina",
+              "Meechie Johnson, 2pt layup pointsinthepaint;blocked;  missed"
+            ],
+            [
+              261,
+              2,
+              "14:55",
+              "Georgia",
+              "Russel Tchewa, block"
+            ],
+            [
+              262,
+              2,
+              "14:33",
+              "South Carolina",
+              "Josh Gray, 2pt layup pointsinthepaint;  missed"
+            ],
+            [
+              263,
+              2,
+              "14:25",
+              "Georgia",
+              "Justin Hill, 3pt jumpshot 2ndchance;  missed"
+            ],
+            [
+              264,
+              2,
+              "14:25",
+              "South Carolina",
+              "Ta'lon Cooper, rebound defensive"
+            ],
+            [
+              265,
+              2,
+              "14:19",
+              "South Carolina",
+              "Josh Gray, rebound offensive"
+            ],
+            [
+              266,
+              2,
+              "14:19",
+              "Georgia",
+              "Russel Tchewa, rebound defensive"
+            ],
+            [
+              267,
+              2,
+              "14:05",
+              "South Carolina",
+              "Josh Gray, rebound offensive"
+            ],
+            [
+              268,
+              2,
+              "14:05",
+              "South Carolina",
+              "Myles Stute, 3pt jumpshot blocked;  missed"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Source rebounds are delayed across several shots; complete raw rebound totals still match boxes. Counts are conditional on endpoint records; chronology is not validated.",
+      "current_check": {
+        "eligible_for_pace": true,
+        "ordering_status": "count_certified",
+        "counts": {
+          "Georgia": 62,
+          "South Carolina": 62
+        },
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401724524",
+      "teams": [
+        "Valparaiso",
+        "Central Mich."
+      ],
+      "special": true,
+      "counts": {
+        "Valparaiso": 79,
+        "Central Mich.": 79
+      },
+      "proofs": [
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            41,
+            41
+          ],
+          "chronology_issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "event_ids": [],
+              "detail": {
+                "period": 2,
+                "possible_counts": [
+                  [
+                    41,
+                    41
+                  ],
+                  [
+                    41,
+                    42
+                  ]
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 2,
+              "counts": [
+                41,
+                41
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    40,
+                    41
+                  ],
+                  "endpoint_base": [
+                    40,
+                    41
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": []
+        }
+      ],
+      "review_note": "Final held ball has explicit opposing defensive rebound. One terminal, not heldball plus rebound.",
+      "current_check": {
+        "eligible_for_pace": true,
+        "ordering_status": "count_certified",
+        "counts": {
+          "Valparaiso": 79,
+          "Central Mich.": 79
+        },
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401598910",
+      "teams": [
+        "Alcorn",
+        "Florida A&M"
+      ],
+      "special": false,
+      "counts": {
+        "Alcorn": 66,
+        "Florida A&M": 66
+      },
+      "proofs": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            33,
+            34
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                11
+              ],
+              "detail": {
+                "period": 1,
+                "time": 90.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Alcorn",
+                    "event_ids": [
+                      11
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 1,
+              "counts": [
+                33,
+                34
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    34,
+                    34
+                  ],
+                  "endpoint_base": [
+                    32,
+                    34
+                  ],
+                  "attempt_correction": [
+                    0,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 55,
+                      "resolution_action_id": 56,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 217,
+                      "resolution_action_id": 218,
+                      "attempt_adjustment": [
+                        0,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        1,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attempt_base": [
+                    34,
+                    34
+                  ],
+                  "endpoint_base": [
+                    32,
+                    34
+                  ],
+                  "attempt_correction": [
+                    0,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 55,
+                      "resolution_action_id": 56,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 217,
+                      "resolution_action_id": 218,
+                      "attempt_adjustment": [
+                        0,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              1,
+              1,
+              "19:58",
+              "Florida A&M",
+              "Shannon Grant, jumpball won"
+            ],
+            [
+              2,
+              1,
+              "19:58",
+              "Alcorn",
+              "Mike Pajeaud, jumpball lost"
+            ],
+            [
+              3,
+              1,
+              "19:55",
+              "Florida A&M",
+              "Jalen Speer, turnover other"
+            ],
+            [
+              4,
+              1,
+              "19:33",
+              "Alcorn",
+              "Byron Joshua, 2pt pullupjumpshot fromturnover;  made - Jalen Hawkins, assist"
+            ],
+            [
+              5,
+              1,
+              "19:07",
+              "Florida A&M",
+              "Jordan Chatman, 2pt layup pointsinthepaint;  missed"
+            ],
+            [
+              6,
+              1,
+              "19:01",
+              "Alcorn",
+              "Jeremiah Kendall, rebound defensive"
+            ],
+            [
+              7,
+              1,
+              "18:57",
+              "Alcorn",
+              "Jeremiah Kendall, turnover lostball"
+            ],
+            [
+              8,
+              1,
+              "18:57",
+              "Florida A&M",
+              "Keith Lamar, steal"
+            ],
+            [
+              9,
+              1,
+              "18:48",
+              "Florida A&M",
+              "Jordan Chatman, foul personal"
+            ],
+            [
+              10,
+              1,
+              "18:48",
+              "Alcorn",
+              "Byron Joshua, foulon"
+            ],
+            [
+              11,
+              1,
+              "18:30",
+              "Alcorn",
+              "Jeremiah Kendall, 2pt jumpshot   made"
+            ],
+            [
+              12,
+              1,
+              "18:01",
+              "Florida A&M",
+              "K'Jei Parker, 3pt pullupjumpshot   missed"
+            ],
+            [
+              13,
+              1,
+              "17:56",
+              "Alcorn",
+              "Jalen Hawkins, rebound defensive"
+            ],
+            [
+              14,
+              1,
+              "17:53",
+              "Alcorn",
+              "Jeremiah Kendall, 2pt dunk pointsinthepaint;fastbreak;  made - Jalen Hawkins, assist"
+            ],
+            [
+              15,
+              1,
+              "17:30",
+              "Florida A&M",
+              "Jordan Chatman, 2pt layup pointsinthepaint;blocked;  missed"
+            ],
+            [
+              16,
+              1,
+              "17:30",
+              "Alcorn",
+              "Jeremiah Kendall, block"
+            ],
+            [
+              17,
+              1,
+              "17:20",
+              "Florida A&M",
+              "Shannon Grant, rebound offensive"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Steal then same-team ordinaryfoul then opponent offense requires observedfoulaward handling; ledger must count this explicit award or withhold.",
+      "current_check": {
+        "eligible_for_pace": false,
+        "ordering_status": "unresolved",
+        "counts": {
+          "Alcorn": 69,
+          "Florida A&M": 69
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      }
+    },
+    {
+      "game_id": "401581646",
+      "teams": [
+        "Georgia St.",
+        "Ga. Southern"
+      ],
+      "special": false,
+      "counts": {
+        "Georgia St.": 73,
+        "Ga. Southern": 72
+      },
+      "proofs": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            38,
+            37
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                81
+              ],
+              "detail": {
+                "period": 1,
+                "time": 501.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Georgia St.",
+                    "event_ids": [
+                      81
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 1,
+              "counts": [
+                38,
+                37
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    37,
+                    37
+                  ],
+                  "endpoint_base": [
+                    37,
+                    37
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    37,
+                    37
+                  ],
+                  "endpoint_base": [
+                    37,
+                    37
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              71,
+              1,
+              "12:29",
+              "Ga. Southern",
+              "Cam Bryant, 3pt jumpshot   missed"
+            ],
+            [
+              72,
+              1,
+              "12:25",
+              "Georgia St.",
+              "Lucas Taylor, rebound defensive"
+            ],
+            [
+              73,
+              1,
+              "12:17",
+              "Georgia St.",
+              "Lucas Taylor, 2pt pullupjumpshot   made - Dwon Odom, assist"
+            ],
+            [
+              74,
+              1,
+              "12:02",
+              "Ga. Southern",
+              "Malik Tidwell, 3pt stepbackjumpshot   missed"
+            ],
+            [
+              75,
+              1,
+              "11:57",
+              "Georgia St.",
+              "Jamaine Mann, rebound defensive"
+            ],
+            [
+              76,
+              1,
+              "11:52",
+              "Georgia St.",
+              "Lucas Taylor, 2pt layup pointsinthepaint;blocked;  missed"
+            ],
+            [
+              77,
+              1,
+              "11:52",
+              "Ga. Southern",
+              "Cam Bryant, block"
+            ],
+            [
+              80,
+              1,
+              "11:42",
+              "Georgia St.",
+              "Dwon Odom, 2pt drivinglayup 2ndchance;pointsinthepaint;  made"
+            ],
+            [
+              81,
+              1,
+              "11:39",
+              "Georgia St.",
+              "Team, rebound offensive team;"
+            ],
+            [
+              82,
+              1,
+              "11:16",
+              "Ga. Southern",
+              "Nate Brafford, 2pt hookshot pointsinthepaint;  made"
+            ],
+            [
+              83,
+              1,
+              "11:01",
+              "Georgia St.",
+              "Lucas Taylor, 3pt jumpshot   missed"
+            ],
+            [
+              84,
+              1,
+              "10:56",
+              "Ga. Southern",
+              "Team, rebound defensive team;"
+            ],
+            [
+              87,
+              1,
+              "10:41",
+              "Ga. Southern",
+              "Derrick Harris Jr., 3pt jumpshot   missed"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Offensive rebound is timestamped after the made secondchance basket; it belongs to prior missed shot. One trip, retained raw event counts.",
+      "current_check": {
+        "eligible_for_pace": true,
+        "ordering_status": "count_certified",
+        "counts": {
+          "Georgia St.": 73,
+          "Ga. Southern": 72
+        },
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401812291",
+      "teams": [
+        "Fordham",
+        "FDU"
+      ],
+      "special": true,
+      "counts": {
+        "Fordham": 65,
+        "FDU": 66
+      },
+      "proofs": [
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            35,
+            35
+          ],
+          "chronology_issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "event_ids": [],
+              "detail": {
+                "period": 2,
+                "possible_counts": [
+                  [
+                    35,
+                    35
+                  ],
+                  [
+                    35,
+                    36
+                  ]
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 2,
+              "counts": [
+                35,
+                35
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    34,
+                    35
+                  ],
+                  "endpoint_base": [
+                    34,
+                    35
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    34,
+                    35
+                  ],
+                  "endpoint_base": [
+                    34,
+                    35
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    34,
+                    35
+                  ],
+                  "endpoint_base": [
+                    34,
+                    35
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    34,
+                    35
+                  ],
+                  "endpoint_base": [
+                    34,
+                    35
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    34,
+                    35
+                  ],
+                  "endpoint_base": [
+                    34,
+                    35
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": []
+        }
+      ],
+      "review_note": "Final held ball is already represented by source turnover and opposing steal. A second heldball terminal would doublecount.",
+      "current_check": {
+        "eligible_for_pace": true,
+        "ordering_status": "count_certified",
+        "counts": {
+          "Fordham": 65,
+          "FDU": 66
+        },
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401706644",
+      "teams": [
+        "Saint Mary's (CA)",
+        "Pacific"
+      ],
+      "special": false,
+      "counts": {
+        "Saint Mary's (CA)": 61,
+        "Pacific": 62
+      },
+      "proofs": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            32,
+            33
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                183
+              ],
+              "detail": {
+                "period": 1,
+                "time": 1007.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Pacific",
+                    "event_ids": [
+                      183
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 1,
+              "counts": [
+                32,
+                33
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    32,
+                    32
+                  ],
+                  "endpoint_base": [
+                    32,
+                    32
+                  ],
+                  "attempt_correction": [
+                    0,
+                    1
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    1
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              171,
+              1,
+              "04:13",
+              "Saint Mary's (CA)",
+              "Paulius Murauskas, 2pt dunk pointsinthepaint;  missed"
+            ],
+            [
+              172,
+              1,
+              "04:12",
+              "Saint Mary's (CA)",
+              "Team, rebound offensive team;"
+            ],
+            [
+              177,
+              1,
+              "04:06",
+              "Saint Mary's (CA)",
+              "Jordan Ross, 2pt floatingjumpshot 2ndchance;pointsinthepaint;  missed"
+            ],
+            [
+              178,
+              1,
+              "04:03",
+              "Saint Mary's (CA)",
+              "Andrew McKeever, rebound offensive"
+            ],
+            [
+              179,
+              1,
+              "04:03",
+              "Saint Mary's (CA)",
+              "Andrew McKeever, rebound offensive"
+            ],
+            [
+              180,
+              1,
+              "04:03",
+              "Saint Mary's (CA)",
+              "Andrew McKeever, 2pt layup 2ndchance;pointsinthepaint;blocked;  missed"
+            ],
+            [
+              181,
+              1,
+              "04:03",
+              "Pacific",
+              "Jazz Gardner, block"
+            ],
+            [
+              182,
+              1,
+              "03:45",
+              "Saint Mary's (CA)",
+              "Jordan Ross, 3pt jumpshot 2ndchance;  missed"
+            ],
+            [
+              183,
+              1,
+              "03:13",
+              "Pacific",
+              "Lamar Washington, 2pt layup pointsinthepaint;  missed"
+            ],
+            [
+              184,
+              1,
+              "03:09",
+              "Pacific",
+              "Lamar Washington, rebound offensive"
+            ],
+            [
+              185,
+              1,
+              "03:08",
+              "Pacific",
+              "Lamar Washington, 2pt layup 2ndchance;pointsinthepaint;  missed"
+            ],
+            [
+              186,
+              1,
+              "03:05",
+              "Saint Mary's (CA)",
+              "Andrew McKeever, rebound defensive"
+            ],
+            [
+              187,
+              1,
+              "03:01",
+              "Pacific",
+              "Team, rebound defensive team;"
+            ],
+            [
+              188,
+              1,
+              "02:50",
+              "Saint Mary's (CA)",
+              "Andrew McKeever, 2pt layup pointsinthepaint;  made - Paulius Murauskas, assist"
+            ],
+            [
+              189,
+              1,
+              "02:50",
+              "Saint Mary's (CA)",
+              "Andrew McKeever, foulon"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Two sameclock OREBs correspond to two different misses; later opponent DREB is delayed across a subsequent sequence. Counts are conditional on complete event statistics, not validated timing.",
+      "current_check": {
+        "eligible_for_pace": true,
+        "ordering_status": "count_certified",
+        "counts": {
+          "Saint Mary's (CA)": 61,
+          "Pacific": 62
+        },
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401581732",
+      "teams": [
+        "N.C. A&T",
+        "Texas Southern"
+      ],
+      "special": false,
+      "counts": {
+        "N.C. A&T": 69,
+        "Texas Southern": 69
+      },
+      "proofs": [
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            37,
+            37
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                424
+              ],
+              "detail": {
+                "period": 2,
+                "time": 1182.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "N.C. A&T",
+                    "event_ids": [
+                      424
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 2,
+              "counts": [
+                37,
+                37
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    37,
+                    36
+                  ],
+                  "endpoint_base": [
+                    37,
+                    36
+                  ],
+                  "attempt_correction": [
+                    0,
+                    1
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    1
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              412,
+              2,
+              "01:55",
+              "N.C. A&T",
+              "Camian  Shell, 2pt drivinglayup pointsinthepaint;  made"
+            ],
+            [
+              413,
+              2,
+              "01:40",
+              "Texas Southern",
+              "PJ Henry, 3pt jumpshot   missed"
+            ],
+            [
+              414,
+              2,
+              "01:35",
+              "N.C. A&T",
+              "Jalal McKie, rebound defensive"
+            ],
+            [
+              417,
+              2,
+              "01:09",
+              "N.C. A&T",
+              "Camian  Shell, 3pt stepbackjumpshot   missed"
+            ],
+            [
+              418,
+              2,
+              "01:05",
+              "Texas Southern",
+              "Kolby Granger, rebound defensive"
+            ],
+            [
+              419,
+              2,
+              "00:54",
+              "Texas Southern",
+              "Zytarious Mortle, 3pt jumpshot   missed"
+            ],
+            [
+              420,
+              2,
+              "00:49",
+              "N.C. A&T",
+              "Camian  Shell, rebound defensive"
+            ],
+            [
+              421,
+              2,
+              "00:23",
+              "N.C. A&T",
+              "Landon  Glasper, 2pt drivinglayup pointsinthepaint;  missed"
+            ],
+            [
+              422,
+              2,
+              "00:23",
+              "N.C. A&T",
+              "Nikolaos Chitikoudis, 2pt dunk 2ndchance;pointsinthepaint;  made"
+            ],
+            [
+              424,
+              2,
+              "00:18",
+              "N.C. A&T",
+              "Nikolaos Chitikoudis, rebound offensive"
+            ],
+            [
+              425,
+              2,
+              "00:17",
+              "Texas Southern",
+              "Team, rebound offensivedeadball"
+            ],
+            [
+              426,
+              2,
+              "00:17",
+              "Texas Southern",
+              "Zytarious Mortle, foulon"
+            ],
+            [
+              427,
+              2,
+              "00:17",
+              "N.C. A&T",
+              "Camian  Shell, foul personal shooting;2freethrow;"
+            ],
+            [
+              428,
+              2,
+              "00:17",
+              "Texas Southern",
+              "Zytarious Mortle, freethrow 1of2   missed"
+            ],
+            [
+              430,
+              2,
+              "00:17",
+              "Texas Southern",
+              "Zytarious Mortle, freethrow 2of2   made"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Offensive rebound occurs five seconds after a made putback; single original trip is preserved.",
+      "current_check": {
+        "eligible_for_pace": false,
+        "ordering_status": "unresolved",
+        "counts": {
+          "N.C. A&T": 71,
+          "Texas Southern": 71
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      }
+    },
+    {
+      "game_id": "401601275",
+      "teams": [
+        "Radford",
+        "Longwood"
+      ],
+      "special": true,
+      "counts": {
+        "Radford": 71,
+        "Longwood": 70
+      },
+      "proofs": [
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            38,
+            38
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                352
+              ],
+              "detail": {
+                "period": 2,
+                "time": 617.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Longwood",
+                    "event_ids": [
+                      352
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 2,
+              "counts": [
+                38,
+                38
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    37,
+                    39
+                  ],
+                  "endpoint_base": [
+                    37,
+                    38
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 367,
+                      "resolution_action_id": 362,
+                      "attempt_adjustment": [
+                        0,
+                        -1
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attempt_base": [
+                    37,
+                    39
+                  ],
+                  "endpoint_base": [
+                    37,
+                    38
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 367,
+                      "resolution_action_id": 362,
+                      "attempt_adjustment": [
+                        0,
+                        -1
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              340,
+              2,
+              "09:52",
+              "Longwood",
+              "Team, rebound offensive team;"
+            ],
+            [
+              341,
+              2,
+              "09:52",
+              "Radford",
+              "Bryan Antoine, foul technical classa;2freethrow;"
+            ],
+            [
+              342,
+              2,
+              "09:52",
+              "Longwood",
+              "Michael Christmas, freethrow 1of2 fromturnover;  missed"
+            ],
+            [
+              343,
+              2,
+              "09:52",
+              "Longwood",
+              "Team, rebound offensivedeadball"
+            ],
+            [
+              344,
+              2,
+              "09:52",
+              "Radford",
+              "Bryan Antoine, turnover offensive"
+            ],
+            [
+              345,
+              2,
+              "09:52",
+              "Longwood",
+              "Michael Christmas, freethrow 2of2 fromturnover;  missed"
+            ],
+            [
+              352,
+              2,
+              "09:43",
+              "Longwood",
+              "Walyn Napper, 3pt jumpshot 2ndchance;fromturnover;  missed"
+            ],
+            [
+              353,
+              2,
+              "09:41",
+              "Longwood",
+              "Saxby Sunderland, foul personal"
+            ],
+            [
+              354,
+              2,
+              "09:41",
+              "Radford",
+              "Trenton Walters, foulon"
+            ],
+            [
+              355,
+              2,
+              "09:41",
+              "Radford",
+              "Trenton Walters, rebound defensive"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Found cyclic use of a foul as resolution of the FT miss it awarded; prohibited. Technical interruption/control ambiguity must remain separately resolved.",
+      "current_check": {
+        "eligible_for_pace": false,
+        "ordering_status": "unresolved",
+        "counts": {
+          "Radford": 73,
+          "Longwood": 72
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      }
+    },
+    {
+      "game_id": "401808630",
+      "teams": [
+        "Ga. Southern",
+        "Arkansas St."
+      ],
+      "special": true,
+      "counts": {
+        "Ga. Southern": 74,
+        "Arkansas St.": 75
+      },
+      "proofs": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            33,
+            34
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                92
+              ],
+              "detail": {
+                "period": 1,
+                "time": 468.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Arkansas St.",
+                    "event_ids": [
+                      92
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 1,
+              "counts": [
+                33,
+                34
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    33,
+                    33
+                  ],
+                  "endpoint_base": [
+                    33,
+                    33
+                  ],
+                  "attempt_correction": [
+                    0,
+                    1
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    1
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 1,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              80,
+              1,
+              "12:39",
+              "Ga. Southern",
+              "Dwayne Williams Jr., steal"
+            ],
+            [
+              81,
+              1,
+              "12:34",
+              "Ga. Southern",
+              "Nakavieon White, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made - Dwayne Williams Jr., assist"
+            ],
+            [
+              82,
+              1,
+              "12:15",
+              "Arkansas St.",
+              "Chudi Dioramma, 2pt layup pointsinthepaint;blocked;  missed"
+            ],
+            [
+              83,
+              1,
+              "12:15",
+              "Arkansas St.",
+              "Christian Harmon, 3pt jumpshot 2ndchance;  missed"
+            ],
+            [
+              84,
+              1,
+              "12:15",
+              "Ga. Southern",
+              "Andres Burney, block"
+            ],
+            [
+              85,
+              1,
+              "12:14",
+              "Arkansas St.",
+              "Chudi Dioramma, foul personal"
+            ],
+            [
+              86,
+              1,
+              "12:14",
+              "Ga. Southern",
+              "Andres Burney, foulon"
+            ],
+            [
+              91,
+              1,
+              "12:13",
+              "Ga. Southern",
+              "Andres Burney, rebound defensive"
+            ],
+            [
+              92,
+              1,
+              "12:12",
+              "Arkansas St.",
+              "Team, rebound offensive team;"
+            ],
+            [
+              93,
+              1,
+              "11:59",
+              "Ga. Southern",
+              "Nakavieon White, 2pt drivinglayup pointsinthepaint;  made"
+            ],
+            [
+              94,
+              1,
+              "11:47",
+              "Arkansas St.",
+              "Chudi Dioramma, 2pt drivinglayup pointsinthepaint;blocked;  missed"
+            ],
+            [
+              95,
+              1,
+              "11:47",
+              "Ga. Southern",
+              "Andres Burney, block"
+            ],
+            [
+              96,
+              1,
+              "11:47",
+              "Ga. Southern",
+              "Team, rebound defensive team;"
+            ]
+          ]
+        }
+      ],
+      "review_note": "Two missed shots and OREB/DREB carry inconsistent clocks; one offensive continuation and one terminal rebound remain countable.",
+      "current_check": {
+        "eligible_for_pace": false,
+        "ordering_status": "unresolved",
+        "counts": {
+          "Ga. Southern": 76,
+          "Arkansas St.": 77
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      }
+    },
+    {
+      "game_id": "401822950",
+      "teams": [
+        "Georgetown",
+        "Butler"
+      ],
+      "special": true,
+      "counts": {
+        "Georgetown": 67,
+        "Butler": 67
+      },
+      "proofs": [
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            33,
+            32
+          ],
+          "chronology_issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "event_ids": [],
+              "detail": {
+                "period": 2,
+                "possible_counts": [
+                  [
+                    33,
+                    32
+                  ],
+                  [
+                    33,
+                    33
+                  ]
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 2,
+              "counts": [
+                33,
+                32
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    32,
+                    32
+                  ],
+                  "endpoint_base": [
+                    32,
+                    32
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    32,
+                    32
+                  ],
+                  "endpoint_base": [
+                    32,
+                    32
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    32,
+                    32
+                  ],
+                  "endpoint_base": [
+                    32,
+                    32
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    32,
+                    32
+                  ],
+                  "endpoint_base": [
+                    32,
+                    32
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                },
+                {
+                  "attempt_base": [
+                    32,
+                    32
+                  ],
+                  "endpoint_base": [
+                    32,
+                    32
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": []
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": []
+        }
+      ],
+      "review_note": "Final held ball has no source turnover and offense keeps its two ordinary FTs; no extra transfer added.",
+      "current_check": {
+        "eligible_for_pace": false,
+        "ordering_status": "unresolved",
+        "counts": {
+          "Georgetown": 67,
+          "Butler": 67
+        },
+        "blockers": [
+          "ambiguous_possession_count"
+        ]
+      }
+    },
+    {
+      "game_id": "401811098",
+      "teams": [
+        "Illinois",
+        "Alabama"
+      ],
+      "special": false,
+      "counts": {
+        "Illinois": 77,
+        "Alabama": 76
+      },
+      "proofs": [
+        {
+          "period": 1,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            37,
+            36
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                22
+              ],
+              "detail": {
+                "period": 1,
+                "time": 131.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "dreb",
+                    "team": "Alabama",
+                    "event_ids": [
+                      22
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 1,
+              "counts": [
+                37,
+                36
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    38,
+                    37
+                  ],
+                  "endpoint_base": [
+                    34,
+                    36
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 26,
+                      "resolution_action_id": 27,
+                      "attempt_adjustment": [
+                        0,
+                        -1
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 53,
+                      "resolution_action_id": 54,
+                      "attempt_adjustment": [
+                        0,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        1,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 129,
+                      "resolution_action_id": 130,
+                      "attempt_adjustment": [
+                        0,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        1,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 195,
+                      "resolution_action_id": 197,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 230,
+                      "resolution_action_id": 229,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attempt_base": [
+                    38,
+                    37
+                  ],
+                  "endpoint_base": [
+                    34,
+                    36
+                  ],
+                  "attempt_correction": [
+                    1,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    1,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    0
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 26,
+                      "resolution_action_id": 27,
+                      "attempt_adjustment": [
+                        0,
+                        -1
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 53,
+                      "resolution_action_id": 54,
+                      "attempt_adjustment": [
+                        0,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        1,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 129,
+                      "resolution_action_id": 130,
+                      "attempt_adjustment": [
+                        0,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        1,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 195,
+                      "resolution_action_id": 197,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 230,
+                      "resolution_action_id": 229,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": [
+            [
+              10,
+              1,
+              "18:54",
+              "Illinois",
+              "David Mirkovic, 2pt layup fromturnover;pointsinthepaint;  made"
+            ],
+            [
+              11,
+              1,
+              "18:44",
+              "Alabama",
+              "Aden Holloway, 2pt stepbackjumpshot pointsinthepaint;  missed"
+            ],
+            [
+              12,
+              1,
+              "18:41",
+              "Alabama",
+              "Team, rebound offensive team;"
+            ],
+            [
+              15,
+              1,
+              "18:32",
+              "Alabama",
+              "Amari Allen, 3pt jumpshot 2ndchance;  made - Latrell Wrightsell Jr., assist"
+            ],
+            [
+              16,
+              1,
+              "18:20",
+              "Illinois",
+              "David Mirkovic, 3pt jumpshot   made"
+            ],
+            [
+              17,
+              1,
+              "18:07",
+              "Alabama",
+              "Labaron Philon, 2pt floatingjumpshot pointsinthepaint;  missed"
+            ],
+            [
+              18,
+              1,
+              "18:04",
+              "Illinois",
+              "Kylan Boswell, rebound defensive"
+            ],
+            [
+              19,
+              1,
+              "17:58",
+              "Illinois",
+              "Zvonimir Ivisic, 3pt jumpshot   missed"
+            ],
+            [
+              20,
+              1,
+              "17:53",
+              "Illinois",
+              "Zvonimir Ivisic, 3pt jumpshot 2ndchance;  missed"
+            ],
+            [
+              21,
+              1,
+              "17:52",
+              "Illinois",
+              "Team, rebound offensive team;"
+            ],
+            [
+              22,
+              1,
+              "17:49",
+              "Alabama",
+              "Aiden Sherrell, rebound defensive"
+            ],
+            [
+              23,
+              1,
+              "17:45",
+              "Alabama",
+              "Latrell Wrightsell Jr., 3pt jumpshot   missed"
+            ],
+            [
+              24,
+              1,
+              "17:42",
+              "Alabama",
+              "Amari Allen, rebound offensive"
+            ],
+            [
+              25,
+              1,
+              "17:42",
+              "Alabama",
+              "Team, jumpball heldball"
+            ],
+            [
+              26,
+              1,
+              "17:40",
+              "Alabama",
+              "Latrell Wrightsell Jr., 3pt jumpshot 2ndchance;  missed"
+            ],
+            [
+              27,
+              1,
+              "17:38",
+              "Alabama",
+              "Team, rebound offensivedeadball"
+            ],
+            [
+              28,
+              1,
+              "17:38",
+              "Illinois",
+              "Andrej Stojakovic, foul personal"
+            ]
+          ]
+        },
+        {
+          "period": 2,
+          "method": "attempt_endpoint_ledgers",
+          "counts": [
+            40,
+            40
+          ],
+          "chronology_issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "event_ids": [],
+              "detail": {
+                "period": 2,
+                "possible_counts": [
+                  [
+                    40,
+                    40
+                  ],
+                  [
+                    41,
+                    41
+                  ]
+                ]
+              }
+            }
+          ],
+          "ledger_evidence": [
+            {
+              "period": 2,
+              "counts": [
+                40,
+                40
+              ],
+              "support": [
+                {
+                  "attempt_base": [
+                    42,
+                    41
+                  ],
+                  "endpoint_base": [
+                    40,
+                    40
+                  ],
+                  "attempt_correction": [
+                    0,
+                    0
+                  ],
+                  "endpoint_correction": [
+                    0,
+                    0
+                  ],
+                  "retained_fg_event_ids": [],
+                  "first_owner_candidates": [
+                    1
+                  ],
+                  "last_owner": 0,
+                  "local_adjustments": [
+                    {
+                      "miss_action_id": 304,
+                      "resolution_action_id": 305,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 328,
+                      "resolution_action_id": 329,
+                      "attempt_adjustment": [
+                        -1,
+                        0
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    },
+                    {
+                      "miss_action_id": 368,
+                      "resolution_action_id": 370,
+                      "attempt_adjustment": [
+                        0,
+                        -1
+                      ],
+                      "endpoint_adjustment": [
+                        0,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "local_ncaa_evidence": []
+        }
+      ],
+      "review_note": "Explicit deadball awards and shotclock/looseball foul contexts explain attempt/endpoint differences. Final ordinaryFT trips with rapid fouls require causal end-bucket treatment.",
+      "current_check": {
+        "eligible_for_pace": false,
+        "ordering_status": "unresolved",
+        "counts": {
+          "Illinois": 78,
+          "Alabama": 77
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      }
+    }
+  ],
+  "review_scope": "Reviewed the failed source chronology windows, endpoint/attempt accounting and final control, including causal counterexamples fixed/quarantined. This is not an independent video count of all possessions.",
+  "reviewed_engine_hashes": {
+    "engine_files": [
+      "control_repairs.py",
+      "count_ledger.py",
+      "cross_source.py",
+      "event_alignment.py",
+      "hybrid_counts.py",
+      "ordering.py",
+      "penalties.py",
+      "reconstruct.py",
+      "source_normalization.py"
+    ],
+    "engine_sha256": "67bf7e020f7601d52fe48988bbfad8c3a92c71d265136cddb64f9151e93056ba",
+    "validator_files": [
+      "evaluate_v3.py",
+      "validate.py"
+    ],
+    "validator_sha256": "27334cff91bf3e35aca004057389f8bc6ae966f0abe1568aab368351e6f7b1ce",
+    "selection_sha256": "52b89524baf107ab6f9281bec3cbba17a762514211b6b641635182e1c17af0d0"
+  }
+}

@@ -10,7 +10,7 @@ records only when V2 fails, never an approved fallback pace estimate.
 from collections import Counter, defaultdict
 import re
 
-VERSION = "2.0.0"
+VERSION = "3.0.0"
 FIELD_GOALS = {"Three Point Jumper", "Two Point Jumper", "Layup", "Dunk", "Hook", "Tip In"}
 ADMIN = {"Enters Game", "Leaves Game", "Draw Foul", "Commits Foul", "Blocked Shot",
          "Timeout", "Media Timeout", "Second Timeout", "Team Timeout", "media Timeout",
@@ -36,7 +36,8 @@ def normalize(rows, issue):
     previous = None
     for row in sorted(rows, key=lambda r: r.get("game_play_number") or 0):
         number, period = row.get("game_play_number"), row.get("period")
-        clock = clock_seconds(row.get("clock"))
+        raw_clock = clock_seconds(row.get("clock"))
+        clock = clock_seconds(row.get("_canonical_clock", row.get("clock")))
         if number is None or number in seen:
             issue("invalid_or_duplicate_event_id", [number])
         seen.add(number)
@@ -44,9 +45,10 @@ def normalize(rows, issue):
             issue("invalid_clock_or_period", [number])
             continue
         time = period_length(period) - clock
-        if previous and (period < previous[0] or (period == previous[0] and time < previous[1])):
+        raw_time = period_length(period) - raw_clock if raw_clock is not None else time
+        if previous and (period < previous[0] or (period == previous[0] and raw_time < previous[1])):
             issue("source_clock_regression", [number])
-        previous = period, time
+        previous = period, raw_time
         kind = row.get("event_type") or ""
         text = row.get("event_description") or ""
         lower = text.lower()
@@ -100,6 +102,9 @@ def normalize(rows, issue):
         points = value if result == "made" and value in [1, 2, 3] else 0
         events.append({"id": number, "period": period, "time": time, "clock": row.get("clock"),
                        "type": kind, "kind": action, "text": text, "team": team, "actor_team": actor,
+                       "raw_time": raw_time, "canonical_clock": row.get("_canonical_clock"),
+                       "held_awarded_team": row.get("_held_awarded_team"),
+                       "must_follow_ids": list(row.get("_must_follow_ids") or []),
                        "player": player, "result": result, "value": value, "points": points,
                        "attempt": attempt, "attempts": attempts, "special": special,
                        "award": int(award[1]) if award else None})
@@ -447,7 +452,9 @@ def reconstruct(rows):
     from ordering import prepare, solve, materialize, ft_stoppage_windows
     if not rows:
         return reconstruct_legacy(rows)
-    issues, repairs = [], []
+    from source_normalization import canonicalize
+    rows, source_repairs = canonicalize(rows)
+    issues, repairs = [], list(source_repairs)
     def issue(code, event_ids=None, detail=None):
         if code != "special_foul_requires_review":
             issues.append({"code": code, "event_ids": event_ids or [], "detail": detail})
@@ -466,6 +473,23 @@ def reconstruct(rows):
         if e["kind"] == "own_basket":
             repair("own_basket_scoring_credit", [e], "Explicit own-basket scoring credited to the opposite team; boundary remains under review.")
     actions = prepare(events, issue, repair)
+    from control_repairs import repair_actions, control_windows
+    actions, resolved = repair_actions(actions, events, issue, repair)
+    from additional_control import ordinary_award_evidence
+    actions = ordinary_award_evidence(actions, events, issue, repair)
+    from rebound_foul_awards import constrain_rebound_foul_awards
+    actions = constrain_rebound_foul_awards(actions, events, issue, repair)
+    from penalty_control_repairs import constrain_technical_turnover_alternatives
+    actions = constrain_technical_turnover_alternatives(actions, events, issue, repair)
+    from deadball_awards import constrain_deadball_awards
+    actions = constrain_deadball_awards(actions, events, issue, repair)
+    from held_rebound_awards import infer_held_rebound_awards
+    actions = infer_held_rebound_awards(actions, events, issue, repair)
+    from held_control_evidence import infer_held_control_retention
+    actions = infer_held_control_retention(actions, events, issue, repair)
+    from additional_control import refresh_ordinary_foul_awards
+    actions = refresh_ordinary_foul_awards(actions, events, issue, repair)
+    issues = [x for x in issues if not (x["event_ids"] and set(x["event_ids"]) <= resolved.get(x["code"], set()))]
     ordering_issues, ordering_repairs = [], []
     def ordering_issue(code, event_ids=None, detail=None):
         ordering_issues.append({"code": code, "event_ids": event_ids or [], "detail": detail})
@@ -473,10 +497,10 @@ def reconstruct(rows):
         ordering_repairs.append({"code": code, "event_ids": [e["id"] for e in events], "detail": detail})
     solution = solve(actions, teams, periods, ordering_issue, ordering_repair)
     strict_diagnostics = list(ordering_issues)
-    uncertain_clocks = False
+    uncertain_clocks = any(a.get("rebound_foul_uncertain_clocks") for a in actions)
     if solution is None and {x["code"] for x in ordering_issues} == {"no_consistent_event_order"}:
         window_repairs = []
-        widened = ft_stoppage_windows(actions, lambda code, es, detail: window_repairs.append(
+        widened = control_windows(actions, lambda code, es, detail: window_repairs.append(
             {"code": code, "event_ids": [e["id"] for e in es], "detail": detail}))
         if widened is not None:
             ordering_issues, ordering_repairs = [], []
@@ -484,15 +508,65 @@ def reconstruct(rows):
             if solution is not None:
                 uncertain_clocks = True
                 repairs.extend(window_repairs)
+    if any(x["code"] == "ambiguous_and_one" for x in issues):
+        from control_repairs import and_one_variants
+        variants = and_one_variants(actions, events)
+        if variants is None:
+            issue("and_one_association_search_limit")
+        elif variants:
+            feasible, unresolved_variant = [], False
+            for variant in variants:
+                vi, vr = [], []
+                def vif(code, event_ids=None, detail=None):
+                    vi.append({"code": code, "event_ids": event_ids or [], "detail": detail})
+                def vrf(code, es, detail):
+                    vr.append({"code": code, "event_ids": [e["id"] for e in es], "detail": detail})
+                vs = solve(variant["actions"], teams, periods, vif, vrf)
+                vw = False
+                if vs is None and {x["code"] for x in vi} == {"no_consistent_event_order"}:
+                    widened = control_windows(variant["actions"], vrf)
+                    if widened is not None:
+                        vi = []
+                        vs = solve(widened, teams, periods, vif, vrf)
+                        vw = vs is not None
+                if vs is not None:
+                    feasible.append((vs, vr, vw, variant))
+                elif any(x["code"] != "no_consistent_event_order" for x in vi):
+                    unresolved_variant = True
+            vectors = {tuple(tuple(p) for p in v[0]["period_counts"]) for v in feasible}
+            if feasible and len(vectors) == 1 and not unresolved_variant:
+                solution, ordering_repairs, uncertain_clocks, chosen = feasible[0]
+                solution["order_ambiguous"] = True
+                ordering_issues = []
+                repairs.extend(chosen["repairs"])
+                issues = [x for x in issues if not (x["event_ids"] and set(x["event_ids"]) <= chosen["resolved"].get(x["code"], set()))]
+    preparation_issues = list(issues)
     issues.extend(ordering_issues)
     repairs.extend(ordering_repairs)
     if solution is None:
         result = reconstruct_legacy(rows)
         result["legacy_issues"] = result["issues"]
+        if not preparation_issues:
+            from hybrid_counts import certify_periods
+            certificate = certify_periods(actions, events, teams, periods)
+            result["count_certificate"] = certificate
+            if certificate["eligible"] and result["scoring"] == result["allocated_scoring"]:
+                result.update(counts=certificate["counts"], period_count_proof=certificate["period_counts"],
+                              issues=issues, repairs=repairs, boundary_eligible=False, ordering_status="count_certified",
+                              chronology_issues=issues, exact_event_order=False, diagnostic_possession_rows=True,
+                              issue_counts=dict(Counter(x["code"] for x in issues)))
+                return result
         result.update(issues=issues, repairs=repairs, boundary_eligible=False,
                       ordering_status="unresolved", exact_event_order=False,
                       issue_counts=dict(Counter(x["code"] for x in issues)))
         return result
+    own_basket_steps = [step for period in solution["periods"] for step in period["path"] if step["action"]["kind"] == "own_basket"]
+    if own_basket_steps and all(step["before"][0] >= 0 and step["ended"] == step["before"][0] for step in own_basket_steps):
+        issues = [x for x in issues if x["code"] != "own_basket_boundary_requires_review"]
+        for step in own_basket_steps:
+            repair("own_basket_observed_control", step["action"]["events"], "Defensive own-basket points go to opponent of actor; independently established current offense is also the credited team, so this is a normal terminal basket. Offensive own-baskets remain unresolved.")
+    if any(a.get("uncertain_control_start") or a.get("held_rebound_award_requires_box_match") or a.get("held_control_requires_stat_match") for a in actions) or any(r["code"] in ["observed_foul_award_without_turnover_row", "explicit_second_chance_continuation", "retained_penalty_control_award"] for r in repairs):
+        solution["order_ambiguous"] = True  # Count evidence does not locate an omitted boundary exactly.
     possessions, assignments, supplemental = materialize(solution, events, teams)
     scoring = {t: sum(e["points"] for e in events if e["team"] == t) for t in teams}
     allocated = {t: sum(p["points"][t] for p in possessions) + sum(e["points"] for e in supplemental if e["team"] == t) for t in teams}
