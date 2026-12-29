@@ -1,0 +1,11 @@
+{
+  "status": "incomplete_superseded_by_causal_constraint_counterexample",
+  "reason": "Stopped at parent request after source review found an overbroad from-turnover causal dependency. No final calibration claim.",
+  "log_path": "college_basketball/data/possession/development_audits/v3_1_known5_ledger_calibration_incomplete.log",
+  "log_sha256": "0415943ebae9b6019866585abe6bf26d542fac7204e8c2d9ae6ce088eb8d4f53",
+  "last_progress_lines": [
+    "800 {'periods': 1649, 'ledger_eligible': 1453, 'overlap': 1438, 'full_graph_control_required': 66, 'ledger_no_agreement': 115, 'ledger_count_ambiguity': 12, 'ledger_only_diagnostic_periods': 15, 'potential_chronology_only_certificates': 14, 'deadball_foul_award_conflict': 2, 'graph_ambiguous_diagnostics_not_eligible': 1, 'unadministered_technical_requires_full_graph': 1} 0",
+    "900 {'periods': 1857, 'ledger_eligible': 1629, 'overlap': 1609, 'full_graph_control_required': 71, 'ledger_no_agreement': 139, 'ledger_count_ambiguity': 13, 'ledger_only_diagnostic_periods': 20, 'potential_chronology_only_certificates': 19, 'deadball_foul_award_conflict': 3, 'graph_ambiguous_diagnostics_not_eligible': 1, 'unadministered_technical_requires_full_graph': 2} 0",
+    "1000 {'periods': 2064, 'ledger_eligible': 1801, 'overlap': 1780, 'full_graph_control_required': 82, 'ledger_no_agreement': 157, 'ledger_count_ambiguity': 15, 'ledger_only_diagnostic_periods': 21, 'potential_chronology_only_certificates': 19, 'deadball_foul_award_conflict': 6, 'graph_ambiguous_diagnostics_not_eligible': 2, 'unadministered_technical_requires_full_graph': 3} 0"
+  ]
+}

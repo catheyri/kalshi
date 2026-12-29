@@ -1,0 +1,2175 @@
+{
+  "summary": {
+    "candidates": 129,
+    "affected": 42,
+    "gains": [],
+    "losses": [],
+    "accepted_count_changes": [
+      "401811115"
+    ],
+    "ledger_to_complete_graph": [
+      "401817483"
+    ]
+  },
+  "results": [
+    {
+      "game_id": "401812069",
+      "proofs": [
+        {
+          "event_ids": [
+            348,
+            351,
+            350
+          ],
+          "period": 2,
+          "original_rebound_clock": "04:59",
+          "canonical_rebound_clock": "05:02",
+          "references": [
+            {
+              "id": 401812069119057762,
+              "sequence_number": 119057762,
+              "clock": "5:04"
+            },
+            {
+              "id": 401812069119057768,
+              "sequence_number": 119057768,
+              "clock": "4:59"
+            },
+            {
+              "id": 401812069119057778,
+              "sequence_number": 119057778,
+              "clock": "5:02"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Campbell": 63,
+          "Col. of Charleston": 62
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Campbell": 63,
+          "Col. of Charleston": 62
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401808235",
+      "proofs": [
+        {
+          "event_ids": [
+            120,
+            122,
+            121
+          ],
+          "period": 1,
+          "original_rebound_clock": "09:02",
+          "canonical_rebound_clock": "09:05",
+          "references": [
+            {
+              "id": 401808235119000762,
+              "sequence_number": 119000762,
+              "clock": "9:07"
+            },
+            {
+              "id": 401808235119000775,
+              "sequence_number": 119000775,
+              "clock": "9:02"
+            },
+            {
+              "id": 401808235119000776,
+              "sequence_number": 119000776,
+              "clock": "9:05"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Ole Miss": 71,
+          "Mississippi St.": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Ole Miss": 71,
+          "Mississippi St.": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401714379",
+      "proofs": [
+        {
+          "event_ids": [
+            13,
+            15,
+            14
+          ],
+          "period": 1,
+          "original_rebound_clock": "18:18",
+          "canonical_rebound_clock": "18:20",
+          "references": [
+            {
+              "id": 401714379112042649,
+              "sequence_number": 112042649,
+              "clock": "18:22"
+            },
+            {
+              "id": 401714379112042650,
+              "sequence_number": 112042650,
+              "clock": "18:18"
+            },
+            {
+              "id": 401714379112042651,
+              "sequence_number": 112042651,
+              "clock": "18:20"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Hawaii": 66,
+          "UC Irvine": 65
+        },
+        "status": "count_invariant",
+        "blockers": [
+          "unresolved_penalty_assignment"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Hawaii": 66,
+          "UC Irvine": 65
+        },
+        "status": "count_invariant",
+        "blockers": [
+          "unresolved_penalty_assignment"
+        ]
+      }
+    },
+    {
+      "game_id": "401824040",
+      "proofs": [
+        {
+          "event_ids": [
+            37,
+            39,
+            38
+          ],
+          "period": 1,
+          "original_rebound_clock": "14:45",
+          "canonical_rebound_clock": "14:46",
+          "references": [
+            {
+              "id": 401824040114340200,
+              "sequence_number": 114340200,
+              "clock": "14:48"
+            },
+            {
+              "id": 401824040114340201,
+              "sequence_number": 114340201,
+              "clock": "14:45"
+            },
+            {
+              "id": 401824040114340202,
+              "sequence_number": 114340202,
+              "clock": "14:46"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "LMU (CA)": 69,
+          "Troy": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "LMU (CA)": 69,
+          "Troy": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401820783",
+      "proofs": [
+        {
+          "event_ids": [
+            259,
+            266,
+            260
+          ],
+          "period": 2,
+          "original_rebound_clock": "15:58",
+          "canonical_rebound_clock": "16:01",
+          "references": [
+            {
+              "id": 401820783119887269,
+              "sequence_number": 119887269,
+              "clock": "16:05"
+            },
+            {
+              "id": 401820783119887280,
+              "sequence_number": 119887280,
+              "clock": "15:58"
+            },
+            {
+              "id": 401820783119887281,
+              "sequence_number": 119887281,
+              "clock": "16:01"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Pittsburgh": 66,
+          "Florida St.": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Pittsburgh": 66,
+          "Florida St.": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401744164",
+      "proofs": [
+        {
+          "event_ids": [
+            323,
+            332,
+            324
+          ],
+          "period": 2,
+          "original_rebound_clock": "13:02",
+          "canonical_rebound_clock": "13:03",
+          "references": [
+            {
+              "id": 401744164113317762,
+              "sequence_number": 113317762,
+              "clock": "13:07"
+            },
+            {
+              "id": 401744164113317765,
+              "sequence_number": 113317765,
+              "clock": "13:02"
+            },
+            {
+              "id": 401744164113317786,
+              "sequence_number": 113317786,
+              "clock": "13:03"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Kentucky": 73,
+          "Oklahoma": 73
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Kentucky": 73,
+          "Oklahoma": 73
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401804859",
+      "proofs": [
+        {
+          "event_ids": [
+            375,
+            388,
+            376
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:06",
+          "canonical_rebound_clock": "00:07",
+          "references": [
+            {
+              "id": 401804859116678038,
+              "sequence_number": 116678038,
+              "clock": "0:10"
+            },
+            {
+              "id": 401804859116678039,
+              "sequence_number": 116678039,
+              "clock": "0:06"
+            },
+            {
+              "id": 401804859116678041,
+              "sequence_number": 116678041,
+              "clock": "0:07"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Delaware": 60,
+          "Jacksonville St.": 60
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Delaware": 60,
+          "Jacksonville St.": 60
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401828492",
+      "proofs": [
+        {
+          "event_ids": [
+            294,
+            296,
+            295
+          ],
+          "period": 2,
+          "original_rebound_clock": "16:53",
+          "canonical_rebound_clock": "16:57",
+          "references": [
+            {
+              "id": 401828492113912992,
+              "sequence_number": 113912992,
+              "clock": "17:00"
+            },
+            {
+              "id": 401828492113913042,
+              "sequence_number": 113913042,
+              "clock": "16:53"
+            },
+            {
+              "id": 401828492113913044,
+              "sequence_number": 113913044,
+              "clock": "16:57"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Ole Miss": 74,
+          "ULM": 74
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Ole Miss": 74,
+          "ULM": 74
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401813363",
+      "proofs": [
+        {
+          "event_ids": [
+            355,
+            358,
+            356
+          ],
+          "period": 2,
+          "original_rebound_clock": "02:03",
+          "canonical_rebound_clock": "02:05",
+          "references": [
+            {
+              "id": 401813363117767678,
+              "sequence_number": 117767678,
+              "clock": "2:05"
+            },
+            {
+              "id": 401813363117767769,
+              "sequence_number": 117767769,
+              "clock": "2:03"
+            },
+            {
+              "id": 401813363117767772,
+              "sequence_number": 117767772,
+              "clock": "2:05"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Sacred Heart": 69,
+          "Canisius": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Sacred Heart": 69,
+          "Canisius": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401820656",
+      "proofs": [
+        {
+          "event_ids": [
+            458,
+            461,
+            459
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:24",
+          "canonical_rebound_clock": "00:26",
+          "references": [
+            {
+              "id": 401820656116950730,
+              "sequence_number": 116950730,
+              "clock": "0:29"
+            },
+            {
+              "id": 401820656116950731,
+              "sequence_number": 116950731,
+              "clock": "0:24"
+            },
+            {
+              "id": 401820656116950732,
+              "sequence_number": 116950732,
+              "clock": "0:26"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Wake Forest": 68,
+          "Miami (FL)": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Wake Forest": 68,
+          "Miami (FL)": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401845848",
+      "proofs": [
+        {
+          "event_ids": [
+            240,
+            245,
+            241
+          ],
+          "period": 2,
+          "original_rebound_clock": "16:56",
+          "canonical_rebound_clock": "16:57",
+          "references": [
+            {
+              "id": 401845848118648642,
+              "sequence_number": 118648642,
+              "clock": "17:01"
+            },
+            {
+              "id": 401845848118648643,
+              "sequence_number": 118648643,
+              "clock": "16:56"
+            },
+            {
+              "id": 401845848118648645,
+              "sequence_number": 118648645,
+              "clock": "16:57"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Troy": 64,
+          "Akron": 63
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Troy": 64,
+          "Akron": 63
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401824357",
+      "proofs": [
+        {
+          "event_ids": [
+            13,
+            15,
+            14
+          ],
+          "period": 1,
+          "original_rebound_clock": "17:47",
+          "canonical_rebound_clock": "17:49",
+          "references": [
+            {
+              "id": 401824357113867687,
+              "sequence_number": 113867687,
+              "clock": "17:50"
+            },
+            {
+              "id": 401824357113867698,
+              "sequence_number": 113867698,
+              "clock": "17:47"
+            },
+            {
+              "id": 401824357113867710,
+              "sequence_number": 113867710,
+              "clock": "17:49"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Northwestern": 61,
+          "Boston U.": 60
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Northwestern": 61,
+          "Boston U.": 60
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401824123",
+      "proofs": [
+        {
+          "event_ids": [
+            314,
+            316,
+            315
+          ],
+          "period": 2,
+          "original_rebound_clock": "17:26",
+          "canonical_rebound_clock": "17:30",
+          "references": [
+            {
+              "id": 401824123116056016,
+              "sequence_number": 116056016,
+              "clock": "17:31"
+            },
+            {
+              "id": 401824123116056021,
+              "sequence_number": 116056021,
+              "clock": "17:26"
+            },
+            {
+              "id": 401824123116056022,
+              "sequence_number": 116056022,
+              "clock": "17:30"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "North Texas": 69,
+          "Santa Clara": 69
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "North Texas": 69,
+          "Santa Clara": 69
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ]
+      }
+    },
+    {
+      "game_id": "401745974",
+      "proofs": [
+        {
+          "event_ids": [
+            488,
+            490,
+            489
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:59",
+          "canonical_rebound_clock": "01:00",
+          "references": [
+            {
+              "id": 401745974113395294,
+              "sequence_number": 113395294,
+              "clock": "1:02"
+            },
+            {
+              "id": 401745974113395295,
+              "sequence_number": 113395295,
+              "clock": "0:59"
+            },
+            {
+              "id": 401745974113395296,
+              "sequence_number": 113395296,
+              "clock": "1:00"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Gonzaga": 70,
+          "Georgia": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Gonzaga": 70,
+          "Georgia": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401851365",
+      "proofs": [
+        {
+          "event_ids": [
+            350,
+            357,
+            351
+          ],
+          "period": 2,
+          "original_rebound_clock": "03:54",
+          "canonical_rebound_clock": "03:55",
+          "references": [
+            {
+              "id": 401851365120164921,
+              "sequence_number": 120164921,
+              "clock": "3:58"
+            },
+            {
+              "id": 401851365120164922,
+              "sequence_number": 120164922,
+              "clock": "3:54"
+            },
+            {
+              "id": 401851365120164923,
+              "sequence_number": 120164923,
+              "clock": "3:55"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Iowa": 66,
+          "Maryland": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Iowa": 66,
+          "Maryland": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401819914",
+      "proofs": [
+        {
+          "event_ids": [
+            166,
+            168,
+            167
+          ],
+          "period": 1,
+          "original_rebound_clock": "04:24",
+          "canonical_rebound_clock": "04:26",
+          "references": [
+            {
+              "id": 401819914116488916,
+              "sequence_number": 116488916,
+              "clock": "4:28"
+            },
+            {
+              "id": 401819914116488917,
+              "sequence_number": 116488917,
+              "clock": "4:24"
+            },
+            {
+              "id": 401819914116488918,
+              "sequence_number": 116488918,
+              "clock": "4:26"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Washington": 68,
+          "Utah": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Washington": 68,
+          "Utah": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401719160",
+      "proofs": [
+        {
+          "event_ids": [
+            340,
+            346,
+            342
+          ],
+          "period": 2,
+          "original_rebound_clock": "06:21",
+          "canonical_rebound_clock": "06:26",
+          "references": [
+            {
+              "id": 401719160112578141,
+              "sequence_number": 112578141,
+              "clock": "6:27"
+            },
+            {
+              "id": 401719160112578143,
+              "sequence_number": 112578143,
+              "clock": "6:21"
+            },
+            {
+              "id": 401719160112578144,
+              "sequence_number": 112578144,
+              "clock": "6:26"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "UConn": 64,
+          "Georgetown": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "UConn": 64,
+          "Georgetown": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401818560",
+      "proofs": [
+        {
+          "event_ids": [
+            439,
+            441,
+            440
+          ],
+          "period": 2,
+          "original_rebound_clock": "02:00",
+          "canonical_rebound_clock": "02:02",
+          "references": [
+            {
+              "id": 401818560117854203,
+              "sequence_number": 117854203,
+              "clock": "2:05"
+            },
+            {
+              "id": 401818560117854205,
+              "sequence_number": 117854205,
+              "clock": "2:00"
+            },
+            {
+              "id": 401818560117854207,
+              "sequence_number": 117854207,
+              "clock": "2:02"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Princeton": 64,
+          "Brown": 63
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Princeton": 64,
+          "Brown": 63
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401724869",
+      "proofs": [
+        {
+          "event_ids": [
+            31,
+            33,
+            32
+          ],
+          "period": 1,
+          "original_rebound_clock": "14:43",
+          "canonical_rebound_clock": "14:46",
+          "references": [
+            {
+              "id": 401724869111552729,
+              "sequence_number": 111552729,
+              "clock": "14:48"
+            },
+            {
+              "id": 401724869111552731,
+              "sequence_number": 111552731,
+              "clock": "14:43"
+            },
+            {
+              "id": 401724869111552880,
+              "sequence_number": 111552880,
+              "clock": "14:46"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Boston College": 82,
+          "Notre Dame": 83
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Boston College": 82,
+          "Notre Dame": 83
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      }
+    },
+    {
+      "game_id": "401812002",
+      "proofs": [
+        {
+          "event_ids": [
+            337,
+            344,
+            338
+          ],
+          "period": 2,
+          "original_rebound_clock": "09:41",
+          "canonical_rebound_clock": "09:45",
+          "references": [
+            {
+              "id": 401812002116967678,
+              "sequence_number": 116967678,
+              "clock": "9:46"
+            },
+            {
+              "id": 401812002116967679,
+              "sequence_number": 116967679,
+              "clock": "9:41"
+            },
+            {
+              "id": 401812002116967680,
+              "sequence_number": 116967680,
+              "clock": "9:45"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Towson": 67,
+          "Hofstra": 67
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Towson": 67,
+          "Hofstra": 67
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401806495",
+      "proofs": [
+        {
+          "event_ids": [
+            61,
+            70,
+            62
+          ],
+          "period": 1,
+          "original_rebound_clock": "12:56",
+          "canonical_rebound_clock": "12:59",
+          "references": [
+            {
+              "id": 401806495119209603,
+              "sequence_number": 119209603,
+              "clock": "13:02"
+            },
+            {
+              "id": 401806495119209608,
+              "sequence_number": 119209608,
+              "clock": "12:56"
+            },
+            {
+              "id": 401806495119209612,
+              "sequence_number": 119209612,
+              "clock": "12:59"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Tennessee Tech": 66,
+          "SIUE": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Tennessee Tech": 66,
+          "SIUE": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401817593",
+      "proofs": [
+        {
+          "event_ids": [
+            491,
+            506,
+            492
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:16",
+          "canonical_rebound_clock": "00:18",
+          "references": [
+            {
+              "id": 401817593116042212,
+              "sequence_number": 116042212,
+              "clock": "0:20"
+            },
+            {
+              "id": 401817593116042213,
+              "sequence_number": 116042213,
+              "clock": "0:16"
+            },
+            {
+              "id": 401817593116042214,
+              "sequence_number": 116042214,
+              "clock": "0:18"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Northern Ky.": 74,
+          "Oakland": 74
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Northern Ky.": 74,
+          "Oakland": 74
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401829189",
+      "proofs": [
+        {
+          "event_ids": [
+            368,
+            373,
+            369
+          ],
+          "period": 2,
+          "original_rebound_clock": "05:29",
+          "canonical_rebound_clock": "05:30",
+          "references": [
+            {
+              "id": 401829189117056562,
+              "sequence_number": 117056562,
+              "clock": "5:32"
+            },
+            {
+              "id": 401829189117056564,
+              "sequence_number": 117056564,
+              "clock": "5:29"
+            },
+            {
+              "id": 401829189117056565,
+              "sequence_number": 117056565,
+              "clock": "5:30"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "LMU (CA)": 80,
+          "San Francisco": 81
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "LMU (CA)": 80,
+          "San Francisco": 81
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401706300",
+      "proofs": [
+        {
+          "event_ids": [
+            324,
+            326,
+            325
+          ],
+          "period": 2,
+          "original_rebound_clock": "07:39",
+          "canonical_rebound_clock": "07:40",
+          "references": [
+            {
+              "id": 401706300113111392,
+              "sequence_number": 113111392,
+              "clock": "7:43"
+            },
+            {
+              "id": 401706300113111394,
+              "sequence_number": 113111394,
+              "clock": "7:39"
+            },
+            {
+              "id": 401706300113111396,
+              "sequence_number": 113111396,
+              "clock": "7:40"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Rider": 61,
+          "Niagara": 61
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Rider": 61,
+          "Niagara": 61
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401822325",
+      "proofs": [
+        {
+          "event_ids": [
+            267,
+            274,
+            268
+          ],
+          "period": 2,
+          "original_rebound_clock": "15:35",
+          "canonical_rebound_clock": "15:36",
+          "references": [
+            {
+              "id": 401822325115434114,
+              "sequence_number": 115434114,
+              "clock": "15:39"
+            },
+            {
+              "id": 401822325115434161,
+              "sequence_number": 115434161,
+              "clock": "15:35"
+            },
+            {
+              "id": 401822325115434190,
+              "sequence_number": 115434190,
+              "clock": "15:36"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Evansville": 67,
+          "Ball St.": 67
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Evansville": 67,
+          "Ball St.": 67
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401858187",
+      "proofs": [
+        {
+          "event_ids": [
+            38,
+            43,
+            39
+          ],
+          "period": 1,
+          "original_rebound_clock": "14:49",
+          "canonical_rebound_clock": "14:50",
+          "references": [
+            {
+              "id": 401858187120196686,
+              "sequence_number": 120196686,
+              "clock": "14:50"
+            },
+            {
+              "id": 401858187120196687,
+              "sequence_number": 120196687,
+              "clock": "14:49"
+            },
+            {
+              "id": 401858187120196688,
+              "sequence_number": 120196688,
+              "clock": "14:50"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Toledo": 67,
+          "Bowling Green": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Toledo": 67,
+          "Bowling Green": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401721756",
+      "proofs": [
+        {
+          "event_ids": [
+            471,
+            474,
+            473
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:51",
+          "canonical_rebound_clock": "00:53",
+          "references": [
+            {
+              "id": 401721756112828977,
+              "sequence_number": 112828977,
+              "clock": "0:55"
+            },
+            {
+              "id": 401721756112828979,
+              "sequence_number": 112828979,
+              "clock": "0:51"
+            },
+            {
+              "id": 401721756112828980,
+              "sequence_number": 112828980,
+              "clock": "0:53"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Columbia": 75,
+          "Penn": 74
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Columbia": 75,
+          "Penn": 74
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401811115",
+      "proofs": [
+        {
+          "event_ids": [
+            226,
+            228,
+            227
+          ],
+          "period": 1,
+          "original_rebound_clock": "00:00",
+          "canonical_rebound_clock": "00:01",
+          "references": [
+            {
+              "id": 401811115116374395,
+              "sequence_number": 116374395,
+              "clock": "0:02"
+            },
+            {
+              "id": 401811115116374432,
+              "sequence_number": 116374432,
+              "clock": "0:00"
+            },
+            {
+              "id": 401811115116374434,
+              "sequence_number": 116374434,
+              "clock": "0:01"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "South Dakota": 67,
+          "Mt. Marty": 67
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "South Dakota": 67,
+          "Mt. Marty": 68
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401856432",
+      "proofs": [
+        {
+          "event_ids": [
+            170,
+            173,
+            171
+          ],
+          "period": 1,
+          "original_rebound_clock": "01:57",
+          "canonical_rebound_clock": "01:59",
+          "references": [
+            {
+              "id": 401856432120136480,
+              "sequence_number": 120136480,
+              "clock": "2:01"
+            },
+            {
+              "id": 401856432120136482,
+              "sequence_number": 120136482,
+              "clock": "1:57"
+            },
+            {
+              "id": 401856432120136483,
+              "sequence_number": 120136483,
+              "clock": "1:59"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Hofstra": 60,
+          "Towson": 60
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Hofstra": 60,
+          "Towson": 60
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401809115",
+      "proofs": [
+        {
+          "event_ids": [
+            322,
+            324,
+            323
+          ],
+          "period": 2,
+          "original_rebound_clock": "08:53",
+          "canonical_rebound_clock": "08:55",
+          "references": [
+            {
+              "id": 401809115118674318,
+              "sequence_number": 118674318,
+              "clock": "8:56"
+            },
+            {
+              "id": 401809115118674324,
+              "sequence_number": 118674324,
+              "clock": "8:53"
+            },
+            {
+              "id": 401809115118674325,
+              "sequence_number": 118674325,
+              "clock": "8:55"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "UC Santa Barbara": 69,
+          "UC Irvine": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "UC Santa Barbara": 69,
+          "UC Irvine": 69
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401812324",
+      "proofs": [
+        {
+          "event_ids": [
+            408,
+            415,
+            409
+          ],
+          "period": 2,
+          "original_rebound_clock": "01:09",
+          "canonical_rebound_clock": "01:11",
+          "references": [
+            {
+              "id": 401812324118191012,
+              "sequence_number": 118191012,
+              "clock": "1:14"
+            },
+            {
+              "id": 401812324118191088,
+              "sequence_number": 118191088,
+              "clock": "1:09"
+            },
+            {
+              "id": 401812324118191089,
+              "sequence_number": 118191089,
+              "clock": "1:11"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Wagner": 69,
+          "FDU": 71
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Wagner": 69,
+          "FDU": 71
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401813407",
+      "proofs": [
+        {
+          "event_ids": [
+            509,
+            515,
+            510
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:01",
+          "canonical_rebound_clock": "00:02",
+          "references": [
+            {
+              "id": 401813407116473187,
+              "sequence_number": 116473187,
+              "clock": "0:03"
+            },
+            {
+              "id": 401813407116473189,
+              "sequence_number": 116473189,
+              "clock": "0:01"
+            },
+            {
+              "id": 401813407116473302,
+              "sequence_number": 116473302,
+              "clock": "0:02"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Mount St. Mary's": 76,
+          "Iona": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Mount St. Mary's": 76,
+          "Iona": 75
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401827707",
+      "proofs": [
+        {
+          "event_ids": [
+            274,
+            278,
+            275
+          ],
+          "period": 2,
+          "original_rebound_clock": "15:39",
+          "canonical_rebound_clock": "15:40",
+          "references": [
+            {
+              "id": 401827707119708165,
+              "sequence_number": 119708165,
+              "clock": "15:45"
+            },
+            {
+              "id": 401827707119708223,
+              "sequence_number": 119708223,
+              "clock": "15:39"
+            },
+            {
+              "id": 401827707119708225,
+              "sequence_number": 119708225,
+              "clock": "15:40"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 70,
+          "Kansas": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 70,
+          "Kansas": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401817221",
+      "proofs": [
+        {
+          "event_ids": [
+            125,
+            136,
+            126
+          ],
+          "period": 1,
+          "original_rebound_clock": "08:10",
+          "canonical_rebound_clock": "08:13",
+          "references": [
+            {
+              "id": 401817221114296041,
+              "sequence_number": 114296041,
+              "clock": "8:14"
+            },
+            {
+              "id": 401817221114296043,
+              "sequence_number": 114296043,
+              "clock": "8:10"
+            },
+            {
+              "id": 401817221114296045,
+              "sequence_number": 114296045,
+              "clock": "8:13"
+            }
+          ]
+        },
+        {
+          "event_ids": [
+            237,
+            246,
+            238
+          ],
+          "period": 1,
+          "original_rebound_clock": "00:38",
+          "canonical_rebound_clock": "00:40",
+          "references": [
+            {
+              "id": 401817221114297314,
+              "sequence_number": 114297314,
+              "clock": "0:41"
+            },
+            {
+              "id": 401817221114297315,
+              "sequence_number": 114297315,
+              "clock": "0:38"
+            },
+            {
+              "id": 401817221114297316,
+              "sequence_number": 114297316,
+              "clock": "0:40"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Kansas St.": 76,
+          "California": 76
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Kansas St.": 76,
+          "California": 76
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401806452",
+      "proofs": [
+        {
+          "event_ids": [
+            274,
+            276,
+            275
+          ],
+          "period": 2,
+          "original_rebound_clock": "14:12",
+          "canonical_rebound_clock": "14:14",
+          "references": [
+            {
+              "id": 401806452117789492,
+              "sequence_number": 117789492,
+              "clock": "14:15"
+            },
+            {
+              "id": 401806452117789499,
+              "sequence_number": 117789499,
+              "clock": "14:12"
+            },
+            {
+              "id": 401806452117789560,
+              "sequence_number": 117789560,
+              "clock": "14:14"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "SIUE": 65,
+          "Tennessee St.": 64
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "SIUE": 65,
+          "Tennessee St.": 64
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401806425",
+      "proofs": [
+        {
+          "event_ids": [
+            474,
+            486,
+            475
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:02",
+          "canonical_rebound_clock": "00:04",
+          "references": [
+            {
+              "id": 401806425116906171,
+              "sequence_number": 116906171,
+              "clock": "0:05"
+            },
+            {
+              "id": 401806425116906172,
+              "sequence_number": 116906172,
+              "clock": "0:02"
+            },
+            {
+              "id": 401806425116906173,
+              "sequence_number": 116906173,
+              "clock": "0:04"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "SIUE": 70,
+          "Lindenwood": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "SIUE": 70,
+          "Lindenwood": 70
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401743964",
+      "proofs": [
+        {
+          "event_ids": [
+            393,
+            398,
+            394
+          ],
+          "period": 2,
+          "original_rebound_clock": "01:21",
+          "canonical_rebound_clock": "01:23",
+          "references": [
+            {
+              "id": 401743964113029564,
+              "sequence_number": 113029564,
+              "clock": "1:25"
+            },
+            {
+              "id": 401743964113029565,
+              "sequence_number": 113029565,
+              "clock": "1:21"
+            },
+            {
+              "id": 401743964113029586,
+              "sequence_number": 113029586,
+              "clock": "1:23"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Milwaukee": 66,
+          "Oakland": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Milwaukee": 66,
+          "Oakland": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401811993",
+      "proofs": [
+        {
+          "event_ids": [
+            377,
+            379,
+            378
+          ],
+          "period": 2,
+          "original_rebound_clock": "01:56",
+          "canonical_rebound_clock": "01:59",
+          "references": [
+            {
+              "id": 401811993116567817,
+              "sequence_number": 116567817,
+              "clock": "2:02"
+            },
+            {
+              "id": 401811993116567847,
+              "sequence_number": 116567847,
+              "clock": "1:56"
+            },
+            {
+              "id": 401811993116567864,
+              "sequence_number": 116567864,
+              "clock": "1:59"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Monmouth": 66,
+          "Campbell": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Monmouth": 66,
+          "Campbell": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401827597",
+      "proofs": [
+        {
+          "event_ids": [
+            234,
+            239,
+            235
+          ],
+          "period": 2,
+          "original_rebound_clock": "18:16",
+          "canonical_rebound_clock": "18:21",
+          "references": [
+            {
+              "id": 401827597116732523,
+              "sequence_number": 116732523,
+              "clock": "18:22"
+            },
+            {
+              "id": 401827597116732595,
+              "sequence_number": 116732595,
+              "clock": "18:16"
+            },
+            {
+              "id": 401827597116732596,
+              "sequence_number": 116732596,
+              "clock": "18:21"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "TCU": 65,
+          "Baylor": 64
+        },
+        "status": "count_invariant",
+        "blockers": [
+          "deadball_foul_award_conflict"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "TCU": 65,
+          "Baylor": 64
+        },
+        "status": "count_invariant",
+        "blockers": [
+          "deadball_foul_award_conflict"
+        ]
+      }
+    },
+    {
+      "game_id": "401824124",
+      "proofs": [
+        {
+          "event_ids": [
+            118,
+            120,
+            119
+          ],
+          "period": 1,
+          "original_rebound_clock": "11:17",
+          "canonical_rebound_clock": "11:21",
+          "references": [
+            {
+              "id": 401824124116206326,
+              "sequence_number": 116206326,
+              "clock": "11:23"
+            },
+            {
+              "id": 401824124116206352,
+              "sequence_number": 116206352,
+              "clock": "11:17"
+            },
+            {
+              "id": 401824124116206353,
+              "sequence_number": 116206353,
+              "clock": "11:21"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Santa Clara": 67,
+          "Loyola Chicago": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Santa Clara": 67,
+          "Loyola Chicago": 65
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401812017",
+      "proofs": [
+        {
+          "event_ids": [
+            325,
+            333,
+            326
+          ],
+          "period": 2,
+          "original_rebound_clock": "14:16",
+          "canonical_rebound_clock": "14:17",
+          "references": [
+            {
+              "id": 401812017117403815,
+              "sequence_number": 117403815,
+              "clock": "14:18"
+            },
+            {
+              "id": 401812017117403817,
+              "sequence_number": 117403817,
+              "clock": "14:16"
+            },
+            {
+              "id": 401812017117403818,
+              "sequence_number": 117403818,
+              "clock": "14:17"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Towson": 68,
+          "Col. of Charleston": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Towson": 68,
+          "Col. of Charleston": 66
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    },
+    {
+      "game_id": "401817483",
+      "proofs": [
+        {
+          "event_ids": [
+            228,
+            236,
+            230
+          ],
+          "period": 2,
+          "original_rebound_clock": "15:16",
+          "canonical_rebound_clock": "15:20",
+          "references": [
+            {
+              "id": 401817483115842072,
+              "sequence_number": 115842072,
+              "clock": "15:24"
+            },
+            {
+              "id": 401817483115842109,
+              "sequence_number": 115842109,
+              "clock": "15:16"
+            },
+            {
+              "id": 401817483115842110,
+              "sequence_number": 115842110,
+              "clock": "15:20"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 58,
+          "Hofstra": 60
+        },
+        "status": "count_certified",
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 58,
+          "Hofstra": 60
+        },
+        "status": "count_invariant",
+        "blockers": []
+      }
+    }
+  ],
+  "created_at_utc": "2026-12-29T21:40:24.928919+00:00",
+  "scope": "Read-only paired development evaluation; no new holdout inspected. Existing source events and all statistical validation gates remain intact.",
+  "production_status": "Not implemented; prototype has no coverage gains and one end-of-first-half count change requiring boundary review.",
+  "end_period_boundary_review": {
+    "game_id": "401811115",
+    "source_event_ids": [
+      226,
+      227,
+      228
+    ],
+    "finding": "Only the rebound moves00:00\u219200:01; the made basket retains its raw00:01 timestamp. Current broad window moves the basket to00:00. Resulting opponent extra possession follows the engine positive-clock entitlement convention, not an observed inbound. The NCAA clock does not automatically stop for a made basket in the first half, so raw data alone does not establish a completed next-team control phase before halftime.",
+    "source_url": "https://ncaaorg.s3.amazonaws.com/championships/sports/basketball/rules/men/2025-26PRMBB_TableCrewReferenceSheet.pdf",
+    "source_page": 1
+  }
+}

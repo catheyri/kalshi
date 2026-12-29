@@ -26,6 +26,26 @@ def split_ft_groups(shots, events, issue, repair):
     n = ordered[0]['attempts']
     if None in numbers or not n or len(set(numbers)) == len(numbers):
         return [shots]
+    if n==2 and len(ordered)==4 and numbers==[1,1,2,2] and len({e['result'] for e in ordered[2:]})==1:
+        fouls=[e for e in events if e['type']=='Commits Foul' and e['period']==ordered[0]['period']
+               and e['time']==ordered[0]['time'] and e['team']!=ordered[0]['team']
+               and (e['special'] or e.get('award')==2)]
+        if len(fouls)>=2 and any(e['special'] for e in fouls):
+            pairings=[[[ordered[0]['id'],ordered[2]['id']],[ordered[1]['id'],ordered[3]['id']]],
+                      [[ordered[0]['id'],ordered[3]['id']],[ordered[1]['id'],ordered[2]['id']]]]
+            # Both possible partitions contain two complete trips at the same
+            # team/clock, with identical terminal outcomes and overlapping
+            # source intervals. Their control signatures are identical; no
+            # particular first/final-shot or penalty pairing is asserted.
+            parts=[[ordered[0],ordered[2]],[ordered[1],ordered[3]]]
+            for part in parts:
+                part[0]['compound_ft_control_multiset']=True
+                part[0]['compound_ft_pairing_options']=pairings
+                part[0]['compound_ft_event_ids']=[e['id'] for e in ordered]
+                part[0]['ft_pairing_identity_uncertain']=True
+            repair('compound_numbered_ft_control_multiset',ordered+fouls,
+                   'Interleaved 1,1,2,2 attempts admit exactly two complete partitions. Both share team, clock, overlapping source intervals and identical final-shot outcomes, so the FT control multiset is invariant. Preserve all four attempts and both pairing options; exact pairing and penalty attribution remain unasserted. Require complete graph count agreement.')
+            return parts
     chunks = [ordered[i:i+n] for i in range(0, len(ordered), n)]
     complete_prefix = all(sorted(e['attempt'] for e in chunk) == list(range(1,n+1)) for chunk in chunks[:-1])
     final_numbers = sorted(e['attempt'] for e in chunks[-1])
@@ -65,6 +85,26 @@ def repair_numbered_penalty_groups(groups, events, repair):
                and abs(e['time']-time)<=2 and (e['special'] or e.get('award') or 'oneandone' in e['text'].lower())]
         ordinary=[f for f in fouls if not f['special']]
         retained_fouls=[f for f in fouls if retained(f)]
+        technical=[f for f in fouls if f['special'] and not retained(f)]
+        if (n in [2,3] and len(raw)==2*n and len(bucket)>=2 and len(fouls)==2
+            and len(ordinary)==len(technical)==1):
+            first,second=raw[:n],raw[n:]
+            sequence=list(range(1,n+1))
+            drawn=_drawn(ordinary[0],events)
+            live=any(e['period']==period and raw[0]['id']<e['id']<raw[-1]['id']
+                     and e['kind'] in ['fg','oreb','dreb','to','held','jump_win','own_basket'] for e in events)
+            if (all([e['attempt'] for e in part]==sequence for part in [first,second])
+                and not live and drawn and {e['player'] for e in first}=={drawn}
+                and drawn in {e['player'] for e in second} and len({e['player'] for e in second})>1
+                and max(ordinary[0]['id'],technical[0]['id'])<raw[0]['id']
+                and (ordinary[0].get('award') or (2 if 'oneandone' in ordinary[0]['text'].lower() else None))==n
+                and award(technical[0])==n):
+                first[0]['numbered_cycle_award_id']=technical[0]['id']
+                second[0]['numbered_cycle_award_id']=ordinary[0]['id']
+                result.extend([first,second])
+                repair('replacement_shooter_after_technical_penalty',raw+fouls,
+                       'Two complete consecutive numbered cycles share the uniquely identified ordinary foul-drawn player. Both awards were recorded before either trip; Rule 8-6-3 administers the technical before the resumed ordinary cycle, whose first attempt has a different recorded shooter. Preserve all shooter credits and FT events; replacement cause is unknown.')
+                continue
         if n not in [2,3] or len(raw)!=2*n or len(bucket)<2 or len(fouls)!=2 or len(ordinary)!=1 or len(retained_fouls)!=1:
             result.extend(bucket)
             continue
@@ -191,6 +231,8 @@ def _matches(foul, trip, events, *, allow_replacement=False):
     front_end_miss = not foul['special'] and 'oneandone' in foul['text'].lower() and trip['attempts']==1 and trip['result']=='missed' and len(trip['events'])==1
     if expected is None or (expected != trip['attempts'] and not front_end_miss):
         return False
+    if trip.get('numbered_cycle_award_id') is not None:
+        return trip['numbered_cycle_award_id']==foul['id']
     if not foul['special'] or 'foul personal' in foul['text'].lower():
         shooter = _drawn(foul, events)
         if shooter is not None and trip['player'] != shooter:
@@ -235,6 +277,86 @@ def _class_a_award_override(specials, personals, trips, events):
     if _drawn(ordinary,events)!=one['player'] or not _matches(ordinary,one,events):
         return {}
     return {foul['id']: {'award':2,'ordinary_foul':ordinary,'ordinary_trip':one,'technical_trip':two}}
+
+
+def _bonus_marked_technical_override(specials,personals,trips,events):
+    """Associate actual FT groups despite an internally contradictory T label.
+
+    An administrative Class B marker annotated one-and-one is not a coherent
+    rule description. When a distinct ordinary bonus shooter identifies one
+    complete trip, the only remaining complete trip belongs to the technical
+    administration for control accounting. Preserve the unknown technical class
+    and every source field; do not claim that Class B normally awards two FTs.
+    """
+    if len(specials)!=1 or len(personals)!=1 or len(trips)!=2:
+        return {}
+    foul,ordinary=specials[0],personals[0]
+    if (retained(foul) or foul.get('award') is not None or 'classb' not in foul['text'].lower()
+        or 'oneandone' not in foul['text'].lower() or ordinary['team']!=foul['team']
+        or 'oneandone' not in ordinary['text'].lower()
+        or (ordinary['period'],ordinary['time'])!=(foul['period'],foul['time'])):
+        return {}
+    identified=[t for t in trips if _drawn(ordinary,events)==t['player'] and _matches(ordinary,t,events)]
+    if len(identified)!=1:
+        return {}
+    ordinary_trip=identified[0]
+    technical_trip=next(t for t in trips if t is not ordinary_trip)
+    if (technical_trip['team']!=ordinary_trip['team'] or technical_trip['team']==foul['team']
+        or technical_trip['player']==ordinary_trip['player']
+        or any(t['attempts']!=2 or sorted(e['attempt'] or 0 for e in t['events'])!=[1,2] for t in trips)
+        or any((e['period'],e['time'])!=(foul['period'],foul['time']) for t in trips for e in t['events'])):
+        return {}
+    return {foul['id']:{'award':2,'ordinary_foul':ordinary,'ordinary_trip':ordinary_trip,
+                       'technical_trip':technical_trip,'class_uncertain':True}}
+
+
+def _multiple_coach_actual_ft_multiset(specials,personals,trips,events):
+    """Identify four neutral actual attempts without inventing their pairing.
+
+    Two explicit coach Class A charges contradict their one-shot award labels.
+    A distinct, uniquely named ordinary two-shot award leaves exactly four
+    same-shooter attempts in complete original groups 1,1 and 1-of-2/2-of-2.
+    Every possible allocation of those attempts to the coach charges has the
+    same neutral control effect. The original FT groups/labels remain intact.
+    """
+    if len(specials)!=2 or len(personals)!=1:
+        return None
+    first=specials[0];key=(first['period'],first['time'],first['team'])
+    if any((f['period'],f['time'],f['team'])!=key or f['player']!='team'
+           or 'coachtechnical classa' not in f['text'].lower() or retained(f)
+           or f.get('award')!=1 for f in specials):
+        return None
+    ordinary=personals[0]
+    if ((ordinary['period'],ordinary['time'],ordinary['team'])!=key
+            or ordinary.get('award')!=2):
+        return None
+    here=[e for e in events if e['period']==key[0] and abs(e['time']-key[1])<=2]
+    if {e['id'] for e in here if e['type']=='Commits Foul'}!={f['id'] for f in specials+[ordinary]}:
+        return None
+    if any(e['kind'] in ['fg','oreb','dreb','to','held','jump_win','own_basket'] for e in here):
+        return None
+    if any(t['kind']!='ft_trip' or t['time']!=key[1] or t['team']==key[2] for t in trips):
+        return None
+    player=_drawn(ordinary,events)
+    normal=[t for t in trips if t['player']==player and t['attempts']==2
+            and sorted(e['attempt'] or 0 for e in t['events'])==[1,2]]
+    if len(normal)!=1:
+        return None
+    normal=normal[0];technical=[t for t in trips if t is not normal]
+    shots=[e for t in technical for e in t['events']]
+    if (len(shots)!=4 or len({e['player'] for e in shots})!=1
+            or any(e['player']==player for e in shots)
+            or sorted((t['attempts'],len(t['events'])) for t in technical)!=[(1,1),(1,1),(2,2)]):
+        return None
+    for trip in trips:
+        if (sorted(e['attempt'] or 0 for e in trip['events'])!=list(range(1,trip['attempts']+1))
+                or any((e['period'],e['time'],e['team'],e['player'],e['attempts'])!=
+                       (key[0],key[1],normal['team'],trip['player'],trip['attempts'])
+                       for e in trip['events'])):
+            return None
+    if {e['id'] for e in here if e['kind']=='ft'}!={e['id'] for t in trips for e in t['events']}:
+        return None
+    return normal,technical,ordinary
 
 
 def _steal_corroborates(turnover, steal, events):
@@ -319,6 +441,48 @@ def _unadministered_turnover_context(foul,events,specials):
             'turnovers':nearby,'evidence':corroboration}
 
 
+def _explicit_putback_resolves(miss,recovery,events):
+    """A recorded OREB and made putback resolve this particular earlier miss.
+
+    Limit this proof to one player and an uninterrupted source sequence. This
+    does not discard any rebound: the live OREB remains, while a later Team
+    rebound can independently be associated with the technical FT miss.
+    """
+    if miss['kind']!='fg' or miss['result']!='missed':
+        return False
+    terminal=[x for x in events if x['kind']=='fg' and x['result']=='made'
+              and x['period']==miss['period'] and x['team']==miss['team']
+              and x['player']==miss['player'] and x['time']==recovery['time']
+              and miss['id']<x['id']<recovery['id'] and '2ndchance' in x['text'].lower()]
+    if len(terminal)!=1:
+        return False
+    made=terminal[0]
+    preceding=[x for x in events if x['kind']=='oreb' and x['period']==miss['period']
+               and x['team']==miss['team'] and x['player']==miss['player']
+               and x['time']==made['time'] and miss['id']<x['id']<made['id']]
+    if len(preceding)!=1:
+        return False
+    live=[x for x in events if x['period']==miss['period'] and miss['id']<x['id']<made['id']
+          and x['kind'] in ['fg','ft','oreb','dreb','to','held','jump_win','own_basket']]
+    return len(live)==1 and live[0]['id']==preceding[0]['id']
+
+
+def _compound_technical_credit(turnover,specials,events):
+    """Identify a technical TO record within a complete pending FT stoppage."""
+    if ('turnover offensive' not in turnover['text'].lower()
+        or 'offensivegoaltending' in turnover['text'].lower()):
+        return False
+    matched=[f for f in specials if f['special']=='technical' and f['period']==turnover['period']
+             and f['time']==turnover['time'] and f['team']==turnover['team']
+             and f['player']==turnover['player']]
+    if len(matched)!=1:
+        return False
+    return not any(e['period']==turnover['period'] and abs(e['time']-turnover['time'])<=2
+                   and ((e['kind']=='steal' and e['team']!=turnover['team'])
+                        or (e['type']=='Commits Foul' and not e['special'] and e['team']==turnover['team']
+                            and e['player']==turnover['player'] and 'offensive' in e['text'].lower())) for e in events)
+
+
 def classify_trips(events, trips, issue, repair):
     """Mutate trip kinds/metadata and return non-live statistical turnover IDs."""
     specials = [e for e in events if e['special'] and e['type'] == 'Commits Foul']
@@ -375,7 +539,30 @@ def classify_trips(events, trips, issue, repair):
         if len(special) > 8 or len(group_trips) > 8:
             issue('penalty_assignment_search_limit', [f['id'] for f in special])
             continue
+        coach_multiset=_multiple_coach_actual_ft_multiset(special,personals,group_trips,events)
+        if coach_multiset:
+            normal,technical,ordinary=coach_multiset
+            source_awards={f['id']:f['award'] for f in special}
+            for trip in technical:
+                trip['kind']='technical_ft'
+                trip['penalty_ids']=sorted(source_awards)
+                trip['penalty_source_awards']=dict(source_awards)
+                trip['penalty_effective_awards']={f['id']:2 for f in special}
+                trip['multiple_coach_technical_count_multiset']=True
+                trip['penalty_assignment_identity_uncertain']=True
+                trip['penalty_award_metadata_uncertain']=True
+            normal['penalty_id']=ordinary['id']
+            for foul in special+[ordinary]:
+                matched_fouls[foul['id']]=foul
+            drawn=[e for e in events if e['type']=='Draw Foul' and e['period']==ordinary['period']
+                   and e['time']==ordinary['time'] and e['team']==normal['team']
+                   and e['player']==normal['player'] and abs(e['id']-ordinary['id'])<=3]
+            repair('multiple_coach_actual_ft_count_multiset',special+[ordinary]+drawn+
+                   [e for t in group_trips for e in t['events']],
+                   'Two same-clock Team coach Class A charges each have a contradictory one-FT label. A separately named ordinary two-FT award and four actual distinct-shooter technical attempts account for every FT. Preserve the original complete groups1of1,1of1,1of2/2of2, all attempt results and the original foul labels. All four technical attempts are control-neutral; no particular attempt-to-coach-charge pairing is asserted. The effective two-FT Class A multiplicity is association metadata only. Require a complete invariant graph; no count-ledger fallback.')
+            continue
         award_overrides=_class_a_award_override(special,personals,group_trips,events)
+        award_overrides.update(_bonus_marked_technical_override(special,personals,group_trips,events))
         solutions = []
         for pairs in _cancellation_options(special,events):
             canceled = {f['id'] for pair in pairs for f in pair}
@@ -460,7 +647,10 @@ def classify_trips(events, trips, issue, repair):
                 return 'ft_trip'
             low=min(f['time'],penalty['time'],*(e['time'] for e in shots))
             high=max(e['time'] for e in shots)+5
-            if any(e['period']==f['period'] and low<=e['time']<=high and e['kind']=='to' for e in events):
+            intervening_tos=[e for e in events if e['period']==f['period'] and low<=e['time']<=high and e['kind']=='to']
+            if intervening_tos and not (t.get('compound_ft_control_multiset')
+                and other.get('compound_ft_control_multiset')
+                and all(_compound_technical_credit(e,special,events) for e in intervening_tos)):
                 return 'ft_trip'
             if any(first<e['id']<last and e['period']==f['period'] and e['kind'] in ['fg','oreb','dreb','held','jump_win','own_basket'] for e in events):
                 return 'ft_trip'
@@ -478,6 +668,11 @@ def classify_trips(events, trips, issue, repair):
                 # separate, as do all retained-ball award identities.
                 if not retained(f) and 'foul technical classa' in f['text'].lower():
                     return ('individual_class_a',f['period'],f['time'],f['team'],f['player'],award(f))
+                if not retained(f) and f['player']=='team' and 'coachtechnical classa' in f['text'].lower():
+                    # The same argument applies to otherwise identical coach
+                    # charges represented by Team: every assignment preserves
+                    # the same paid/canceled multiplicities and Team TO facts.
+                    return ('coach_class_a',f['period'],f['time'],f['team'],award(f))
                 return ('source_id',f['id'])
             canceled = sorted(role_key(f) for pair in pairs for f in pair)
             # Foul identity among equal technical awards is immaterial; its
@@ -488,13 +683,18 @@ def classify_trips(events, trips, issue, repair):
             issue('ambiguous_penalty_assignment', [f['id'] for f in special], detail={'feasible_assignments':len(solutions)})
             continue
         assignment,pairs = solutions[0]
-        if len(assignment)==2 and len({t['player'] for t,_ in assignment})==1 and {t['kind'] for t,_ in assignment}=={'ft_trip'} and {bool(f['special']) for _,f in assignment}=={True,False}:
+        if (len(assignment)==2 and len({t['player'] for t,_ in assignment})==1
+            and {t['kind'] for t,_ in assignment}=={'ft_trip'} and {bool(f['special']) for _,f in assignment}=={True,False}
+            and not any(t.get('compound_ft_control_multiset') for t,_ in assignment)
+            and any(f['special'] and not retained(f) for _,f in assignment)):
             repair('penalty_administration_order',[e for t,_ in assignment for e in t['events']]+[f for _,f in assignment],
                    'NCAA Rule 8-6-3 resumes ordinary personal free throws after ordinary technical administration; source-numbered cycles and foul occurrence position disambiguate same-shooter trips.')
         if len(solutions)>1:
             repair('penalty_assignment_control_invariant', [e for t,_ in assignment for e in t['events']],
                    'All complete foul-to-trip matchings yield the same team/time/control/final-result multiset; exact shooter trip chronology is not asserted.')
         for t,f in assignment:
+            if t.get('compound_ft_control_multiset'):
+                t['penalty_assignment_identity_uncertain']=True
             t['kind'] = effective_kind(t,f,assignment)
             if not f['special'] and _drawn(f,events) not in [None,t['player']]:
                 t['penalty_shooter_identity_uncertain']=True
@@ -508,8 +708,13 @@ def classify_trips(events, trips, issue, repair):
                 override=award_overrides[f['id']]
                 t['penalty_source_award']=f.get('award')
                 t['penalty_effective_award']=override['award']
-                repair('class_a_award_count_metadata_reconciled',t['events']+[f,override['ordinary_foul']]+override['ordinary_trip']['events'],
-                       'Source Class A technical says one FT, but a complete numbered two-shot trip and separate ordinary one-shot award with uniquely identified distinct foul-drawn shooter account for every actual FT. Rule 10-3 supports an effective two-shot technical award for association only; original text, award field, attempts and points remain unchanged.')
+                if override.get('class_uncertain'):
+                    t['penalty_class_uncertain']=True
+                    repair('technical_bonus_label_count_reconciled',t['events']+[f,override['ordinary_foul']]+override['ordinary_trip']['events'],
+                           'The source administrative technical is inconsistently labeled Class B and one-and-one. A uniquely identified ordinary bonus shooter and two distinct complete numbered trips account for every actual FT; the remaining actual trip is control-neutral technical administration. Exact technical class remains unknown. No source text, award, shooter, attempt or point is changed.')
+                else:
+                    repair('class_a_award_count_metadata_reconciled',t['events']+[f,override['ordinary_foul']]+override['ordinary_trip']['events'],
+                           'Source Class A technical says one FT, but a complete numbered two-shot trip and separate ordinary one-shot award with uniquely identified distinct foul-drawn shooter account for every actual FT. Rule 10-3 supports an effective two-shot technical award for association only; original text, award field, attempts and points remain unchanged.')
             matched_fouls[f['id']] = f
             if f['special']:
                 if retained(f) and _drawn(f,events) not in [None,t['player']]:
@@ -527,13 +732,33 @@ def classify_trips(events, trips, issue, repair):
                        'Equal opposing penalties differ by at most two clock seconds, with only administration or their own uncorroborated technical statistical turnovers between them in source order; preserve both raw clocks.')
             repair('offsetting_penalties_with_other_fts', list(pair),
                    'Equal opposing penalties in one evidenced stopped-clock interval cancel while separately matched ordinary foul shots remain live.')
+    coach_groups=defaultdict(list)
+    for f in active:
+        if (f['id'] in matched_fouls and not retained(f) and f['player']=='team'
+            and 'coachtechnical classa' in f['text'].lower()):
+            coach_groups[(f['period'],f['time'],f['team'])].append(f)
+    for (period,time,team),fouls in coach_groups.items():
+        turnovers=[e for e in events if e['kind']=='to' and e['period']==period and e['time']==time
+                   and e['team']==team and e['player']=='team'
+                   and 'turnover offensive team' in e['text'].lower()]
+        other_fouls=[e for e in events if e['type']=='Commits Foul' and e['period']==period
+                     and abs(e['time']-time)<=2 and e['team']==team and e not in fouls]
+        steals=[e for e in events if e['kind']=='steal' and e['period']==period and abs(e['time']-time)<=2]
+        if len(fouls)>=2 and len(turnovers)==len(fouls) and not other_fouls and not steals:
+            statistical.update(e['id'] for e in turnovers)
+            repair('coach_technical_turnover_control_multiset',fouls+turnovers,
+                   'Exact-clock equally numerous administered coach Class A awards and Team offensive turnover credits, with no competing foul or steal, prove statistical turnover credits. Preserve all source records; the particular foul-to-turnover pairing is unasserted because all pairings have the same control effect.')
     for f in active:
         ordinary = not retained(f)
         canceled = f['id'] in canceled_fouls
-        if not canceled and (not ordinary or f['id'] not in matched_fouls):
+        compound_retained=f['special']=='technical' and any(
+            t.get('compound_ft_control_multiset') and t.get('penalty_id')==f['id']
+            and t['kind']=='retained_ft' for t in trips)
+        if not canceled and ((not ordinary and not compound_retained) or f['id'] not in matched_fouls):
             continue
         candidates = [e for e in events if e['kind']=='to' and e['team']==f['team'] and e['period']==f['period']
                       and abs(e['time']-f['time'])<=2 and 'offensive' in e['text'].lower()
+                      and 'offensivegoaltending' not in e['text'].lower()
                       and (e['player']==f['player'] or e['player']=='team')]
         exact=[e for e in candidates if e['player']==f['player']]
         if f['player']!='team' and exact:
@@ -550,14 +775,31 @@ def classify_trips(events, trips, issue, repair):
                                  and abs(e['time']-turnover['time'])<=2 and 'offensive' in e['text'].lower() for e in events)
             if opposing_steal or offensive_foul:
                 continue  # Positive evidence of a live turnover takes precedence.
+            if compound_retained and not canceled:
+                turnover['technical_to_control_uncertain']=True
+                turnover['retained_technical_to_control_uncertain']=True
+                repair('compound_retained_technical_turnover_alternative',[turnover,f],
+                       'A uniquely matched technical turnover accompanies the retained award in a fully recorded compound FT stoppage. The retained foul independently awards control; preserve both statistical-credit and actual-live-turnover interpretations and require a complete invariant graph. No turnover or extra possession is invented.')
             statistical.add(candidates[0]['id'])
             individual_class_a=(ordinary and 'foul technical classa' in f['text'].lower()
                                 and turnover['player']==f['player'] and f['player']!='team'
                                 and 0<f['time']<(1200 if f['period']<=2 else 300))
+            rebound_class_b=(ordinary and 'foul admintechnical classb' in f['text'].lower()
+                             and turnover['player']==f['player'] and f['player']!='team'
+                             and 0<f['time']<(1200 if f['period']<=2 else 300)
+                             and any(e['kind']=='oreb' and e['period']==turnover['period']
+                                     and e['time']==turnover['time'] and e['team']==turnover['team']
+                                     and e['player']==turnover['player'] and e['id']<turnover['id']
+                                     for e in events))
             if individual_class_a:
                 turnover['technical_to_control_candidate']=True
                 repair('individual_technical_turnover_control_candidate',[turnover,f],
                        'A uniquely matched individual ordinary Class A technical has a same-player offensive turnover but no corroborating steal or ordinary offensive foul. A separate post-preparation check must prove prior fouler ownership and subsequent opponent offense before retaining a live-control alternative. Team, coach, bench, administrative, retained-ball, pregame and horn penalties are excluded.')
+            elif rebound_class_b:
+                turnover['technical_to_control_candidate']=True
+                turnover['technical_rebound_to_control_candidate']=True
+                repair('individual_class_b_rebound_turnover_candidate',[turnover,f],
+                       'A uniquely matched individual Class B technical/offensive-turnover pair follows the same player\'s recorded offensive rebound at the same clock. A separate control proof must establish the prior miss and that unique recovery, preserve both TO interpretations, and require a complete invariant graph. Team, coach, bench and opening/horn penalties remain excluded.')
             separate_steals=[e for e in events if e['kind']=='steal' and e['period']==f['period']
                              and e['team']!=f['team'] and abs(e['time']-turnover['time'])<=2
                              and not _steal_corroborates(turnover,e,events)]
@@ -569,8 +811,9 @@ def classify_trips(events, trips, issue, repair):
                               and any(word in e['text'].lower() for word in ['badpass','lostball'])]
                 repair('technical_turnover_distinct_live_steal_pair',[turnover,f]+separate_steals+separate_tos,
                        'Nearby opposing steal has its own unique adjacent exact-clock bad-pass/lost-ball turnover by another player. That positive live pair is preserved and does not veto the separately matched technical statistical turnover.')
-            repair('technical_statistical_turnover',candidates+[f],
-                   'Matched ordinary or offsetting technical permits a statistical-turnover interpretation; the raw box turnover is preserved. An explicitly flagged individual Class A turnover additionally retains the live-control interpretation.')
+            if ordinary or canceled:
+                repair('technical_statistical_turnover',candidates+[f],
+                       'Matched ordinary or offsetting technical permits a statistical-turnover interpretation; the raw box turnover is preserved. An explicitly flagged individual Class A turnover additionally retains the live-control interpretation.')
     # A Team rebound after a technical miss is statistical unless a live miss
     # in the right direction can explain it. Nearby misses by the wrong team
     # are not evidence of live control for this rebound. A final ordinary miss
@@ -593,7 +836,8 @@ def classify_trips(events, trips, issue, repair):
                 return team==e['team'] if e['kind']=='oreb' else team!=e['team']
             live_miss=any(x['kind']=='fg' and x['result']=='missed' and x['period']==e['period']
                           and direction(x['team']) and abs(x['time']-e['time'])<=5
-                          and (x['time']<=e['time'] or x['id']<e['id']) for x in events)
+                          and (x['time']<=e['time'] or x['id']<e['id'])
+                          and not _explicit_putback_resolves(x,e,events) for x in events)
             technical_ids={shot['id'] for trip in trips if trip['kind'] in ['technical_ft','retained_ft','deadball_ft'] for shot in trip['events']}
             prior=[x for x in events if x['period']==e['period'] and x['time']<e['time']
                    and x['kind'] in ['fg','ft','oreb','dreb','to'] and x['id'] not in technical_ids]
@@ -602,7 +846,8 @@ def classify_trips(events, trips, issue, repair):
                 covered_trip=any(x['kind'] in ['ft_trip','and_one'] and abs(x['time']-e['time'])<=2
                                  and latest['id'] in [shot['id'] for shot in x['events']] for x in trips)
                 live_miss |= (latest['kind'] in ['fg','ft'] and latest['result']=='missed'
-                              and direction(latest['team']) and not covered_trip)
+                              and direction(latest['team']) and not covered_trip
+                              and not _explicit_putback_resolves(latest,e,events))
             ordinary=[x for x in trips if x is not t and x['kind'] in ['ft_trip','and_one']
                       and x['period']==e['period'] and x['result']=='missed' and direction(x['team'])
                       and abs(x['time']-e['time'])<=2]

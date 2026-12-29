@@ -15,6 +15,35 @@ def prepared(rows):
 
 
 class DeadballAwardTests(unittest.TestCase):
+    def test_conflicting_deadball_credit_and_foul_award_cannot_certify_counts(self):
+        rows = game([event('Layup', clock='11:13', result='missed', value=2),
+            event('Commits Foul', 'B', clock='11:11', text='Defender, foul personal'),
+            event('Draw Foul', clock='11:11'),
+            event('Deadball Rebound', 'B', clock='11:11', text='Team, rebound defensivedeadball'),
+            event('Layup', clock='11:05', result='made', value=2)])
+        r = reconstruct(rows)
+        self.assertFalse(r['boundary_eligible'])
+        self.assertFalse(r.get('count_certificate', {}).get('eligible'))
+        self.assertIn('deadball_foul_award_conflict', r['issue_counts'])
+        from hybrid_counts import independent_ledger
+        self.assertFalse(independent_ledger(rows)['eligible'])
+
+    def test_foul_recipient_consistent_with_deadball_credit_is_not_conflict(self):
+        aa, issues, _ = prepared([event('Layup', clock='11:13', result='missed', value=2),
+            event('Commits Foul', 'B', clock='11:11', text='Defender, foul personal'),
+            event('Draw Foul', clock='11:11'),
+            event('Deadball Rebound', clock='11:11', text='Team, rebound offensivedeadball')])
+        self.assertNotIn('deadball_foul_award_conflict', issues)
+        self.assertTrue(next(a for a in aa if a['kind'] == 'deadball').get('definite_deadball_award'))
+
+    def test_recorded_turnover_separates_deadball_and_foul_phases(self):
+        aa, issues, _ = prepared([event('Layup', clock='11:13', result='missed', value=2),
+            event('Deadball Rebound', 'B', clock='11:11', text='Team, rebound defensivedeadball'),
+            event('Commits Foul', 'B', clock='11:11', text='Defender, foul offensive'),
+            event('Turnover', 'B', clock='11:11', text='Defender, turnover offensive'),
+            event('Draw Foul', clock='11:11')])
+        self.assertNotIn('deadball_foul_award_conflict', issues)
+
     def test_own_fts_cannot_explain_defensive_credit_on_opponents_miss(self):
         aa, _, _ = prepared([event('Free Throw', result='missed', value=1, text='Player, freethrow 1of2 missed'),
             event('Free Throw', result='made', value=1, text='Player, freethrow 2of2 made'),

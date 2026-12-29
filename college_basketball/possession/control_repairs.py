@@ -10,6 +10,31 @@ from itertools import combinations
 LIVE = {"fg", "ft_trip", "and_one", "to", "oreb", "dreb", "held", "jump_win", "own_basket", "retained_ft"}
 
 
+def _explicit_stopped_awards(shots, events, attempts):
+    """Identify one ordinary award through an uninterrupted source stoppage.
+
+    Substitutions/deadball entries may have advanced displayed clocks. Exact
+    attempt numbers, one shooter, a matched Draw Foul, and no intervening live
+    action or second foul establish association without a larger clock guess.
+    """
+    if len({(e['period'],e['team'],e['player']) for e in shots})!=1:return []
+    first=min(shots,key=lambda e:e['id']);last=max(shots,key=lambda e:e['id'])
+    ids={e['id'] for e in shots};candidates=[]
+    for foul in events:
+        if (foul['period']!=first['period'] or foul['type']!='Commits Foul' or foul.get('special')
+                or foul['team']==first['team'] or foul.get('award')!=attempts or foul['id']>=first['id']
+                or foul['time']>min(e['time'] for e in shots)):
+            continue
+        phase=[e for e in events if e['period']==foul['period'] and foul['id']<e['id']<=last['id']]
+        if any(e['type']=='Commits Foul' or e.get('special') or
+               (e['kind'] in ['fg','ft','oreb','dreb','to','held','jump_win','own_basket'] and e['id'] not in ids) for e in phase):continue
+        drawn=[e for e in events if e['type']=='Draw Foul' and e['period']==foul['period']
+               and (e['team'],e['player'])==(first['team'],first['player'])
+               and abs(e['id']-foul['id'])<=4 and abs(e['time']-foul['time'])<=2]
+        if len(drawn)==1:candidates.append(foul)
+    return candidates
+
+
 def repair_actions(actions, events, issue, repair):
     """Return repaired actions and narrowly resolved (code, event-id) pairs.
 
@@ -56,13 +81,15 @@ def repair_actions(actions, events, issue, repair):
                       and e["type"] == "Commits Foul" and not e["special"] and low - 30 <= e["time"] <= high + 2
                       and (e["award"] == first["attempts"] or (first["attempts"] == 2 and "oneandone" in e["text"].lower()))]
             same_player = len({e["player"] for e in shots}) == 1
+            stopped_awards=_explicit_stopped_awards(shots,events,first['attempts']) if same_player and not other_live else []
+            if len(stopped_awards)==1 and (not awards or high-low>15):awards=stopped_awards
             if other_live or special or ((not same_player or high - low > 15) and len(awards) != 1):
                 continue
-            proposals.append((member_ids, shots, low, awards))
+            proposals.append((member_ids, shots, low, awards, [e['id'] for e in stopped_awards] if len(stopped_awards)==1 else []))
     # Conflicting possible fragment groupings are left unresolved.
     consumed = set()
     replacements = []
-    for member_ids, shots, low, awards in proposals:
+    for member_ids, shots, low, awards, stopped_ids in proposals:
         if any(member_ids & other[0] and member_ids != other[0] for other in proposals):
             continue
         if member_ids & consumed:
@@ -71,9 +98,13 @@ def repair_actions(actions, events, issue, repair):
         shots = sorted(shots, key=lambda e: e["attempt"])
         replacement = {**shots[0], "kind": "ft_trip", "events": shots,
                        "result": shots[-1]["result"], "time": low}
+        if stopped_ids:replacement['stoppage_award_ids']=stopped_ids
         replacements.append(replacement)
         repair("complementary_ft_numbers_across_clocks", shots + awards,
                "Unique complete attempt-number sequence, same team/period, no intervening live action except a direction-consistent rebound within5s after the explicitly final missed FT, and no special penalty. Drift beyond15s or shooter change needs one explicit ordinary award; retain original clocks/players and anchor to earliest FT.")
+        if stopped_ids and any(low-e['time']>30 for e in awards):
+            repair('explicit_ordinary_stoppage_with_clock_drift',shots+awards,
+                   'Exact complementary attempt numbers, one shooter, explicit ordinary award and matching Draw Foul identify one source stoppage; only administrative/deadball rows intervene from the foul through its final FT. Displayed clock drift is retained as source uncertainty; no live event is crossed or removed.')
         resolve("incomplete_ft_trip", [e["id"] for e in shots])
     result = [a for a in result if a["id"] not in consumed] + replacements
 
@@ -126,6 +157,9 @@ def repair_actions(actions, events, issue, repair):
         if len(candidates) == 1:
             fg, fouls = candidates[0]
             used.add(fg["id"])
+            for key in list(trip):
+                if key.startswith("endpoint_"):
+                    trip.pop(key)
             trip["kind"] = "and_one"
             trip["events"] = fg["events"] + trip["events"]
             trip["time"] = max(trip["time"], fg["time"])
@@ -169,9 +203,24 @@ def repair_actions(actions, events, issue, repair):
                     and a.get('attempts') in [1,2,3]
                     and sorted(e['attempt'] for e in a['events'] if e['attempt'] is not None)==list(range(1,a['attempts']+1))
                     and len(a['events'])==a['attempts'])
+        exact_awards=[e for e in fouls if e.get('award')==last.get('attempts')
+                      and e['time']==trip['time']==lane['time']]
+        exact_drawn=[e for e in drawn if e['time']==trip['time'] and
+                     any(abs(e['id']-f['id'])<=4 for f in exact_awards)]
+        explicit_final_violation=(partial and len(exact_awards)==len(exact_drawn)==1
+                                  and [e.get('attempt') for e in trip['events']]==list(range(1,last['attempts']))
+                                  and all(e.get('attempts')==last['attempts'] for e in trip['events']))
+        def separate_completed_ordinary(a):
+            if not explicit_final_violation or a['kind']!='ft_trip' or a['time']>=trip['time']:return False
+            n=a.get('attempts') or 0
+            if n<1 or [e.get('attempt') for e in a['events']]!=list(range(1,n+1)):return False
+            if max(e['id'] for e in a['events'])>=min(e['id'] for e in trip['events']):return False
+            return any(x['period']==trip['period'] and x['kind'] in LIVE
+                       and a['time']<x['time']<trip['time'] for x in result)
         competing = [a for a in result if a is not trip and a["kind"] in ["ft_trip", "and_one", "technical_ft", "retained_ft"]
                      and (a["period"], a["team"]) == (trip["period"], trip["team"])
-                     and abs(a["time"] - lane["time"]) <= 5 and not separate_complete_technical(a)]
+                     and abs(a["time"] - lane["time"]) <= 5 and not separate_complete_technical(a)
+                     and not separate_completed_ordinary(a)]
         if competing:
             continue
         used.add(lane["id"])
@@ -179,6 +228,10 @@ def repair_actions(actions, events, issue, repair):
         trip["events"] += lane["events"]
         trip["time"] = high
         trip["ft_violation"] = True
+        if explicit_final_violation:
+            trip['must_follow_ids']=sorted(set(trip.get('must_follow_ids',[])+[exact_awards[0]['id']]))
+            repair('explicit_final_ft_lane_violation_after_separate_award',trip['events']+exact_awards+exact_drawn,
+                   'Actual numbered attempts form the complete prefix of one explicit same-clock ordinary award, with a matching drawn shooter and offensive lane violation instead of its final attempt. A previous complete FT award separated by recorded live play does not compete for this violation. Preserve actual FTA/points and the TO; add no nullified FTA.')
         repair("ft_award_ended_by_lane_violation", trip["events"] + fouls,
                "Unique offensive lane violation terminates the same FT award; nullified final attempt has no FTA. Existing FTs and turnover are retained, with one possession ending.")
         resolve("incomplete_ft_trip", [e["id"] for e in trip["events"]])
@@ -233,6 +286,59 @@ def repair_actions(actions, events, issue, repair):
     return sorted(result, key=lambda a: (a["period"], a["time"], a["id"])), resolved
 
 
+def named_rebound_foul_stoppage_windows(actions, repair, max_delay=15):
+    """Align a delayed named rebound using a fully observed foul stoppage.
+
+    The 15s cap applies only to an exact-clock drawn-player/rebounder identity
+    and one compatible preceding miss. It does not expand generic rebound
+    proximity. Optional FTs must be a complete numbered same-clock award for
+    that player ending made. No live action or second foul may intervene.
+    All members remain, without imposed ordering or a chosen possession count.
+    """
+    from endpoint_time import preserve_endpoint_times, record_horn_window
+    result=preserve_endpoint_times(actions, repair);changed=False
+    phase_kinds=LIVE|{'foul','technical_ft','deadball_ft','and_one_violation','statistical_to'}
+    for foul in result:
+        if foul['kind']!='foul' or foul.get('special'):continue
+        drawn=foul.get('exact_clock_drawn_events',[])
+        if len(drawn)!=1:continue
+        draw=drawn[0];player=(draw.get('player') or '').strip().casefold()
+        if player in ['', 'team', 'coach'] or draw['team']==foul['team']:continue
+        rebounds=[a for a in result if a['kind']=='dreb' and
+                  (a['period'],a['team'],a['player'])==(foul['period'],draw['team'],draw['player'])
+                  and a['id']>foul['id'] and 0<a['time']-foul['time']<=max_delay]
+        if len(rebounds)!=1:continue
+        rebound=rebounds[0]
+        prior=[a for a in result if a['period']==foul['period'] and a['kind'] in LIVE
+               and a['id']<foul['id'] and 0<=foul['time']-a['time']<=5]
+        latest=max((a['time'] for a in prior),default=None)
+        prior=[a for a in prior if a['time']==latest]
+        misses=[a for a in prior if a['kind']=='fg' and a['result']=='missed' and a['team']==foul['team']]
+        if len(misses)!=1:continue
+        miss=misses[0]
+        if len(prior)>2 or any(a is not miss and
+                (a['kind']!='oreb' or a['team']!=miss['team'] or a['id']>miss['id']) for a in prior):continue
+        lo,hi=foul['time'],rebound['time']
+        members=[a for a in result if a['period']==foul['period'] and lo<=a['time']<=hi]
+        others=[a for a in members if a not in prior+[rebound,foul] and a['kind'] in phase_kinds]
+        if others:
+            if len(others)!=1:continue
+            trip=others[0]
+            if (trip['kind']!='ft_trip' or (trip['team'],trip['player'],trip['time'])!=
+                    (rebound['team'],rebound['player'],foul['time']) or trip['result']!='made'
+                    or foul['id'] not in trip.get('must_follow_ids',[])):continue
+            attempts=trip.get('attempts') or 0
+            if attempts<1 or sorted(e.get('attempt') or 0 for e in trip['events'])!=list(range(1,attempts+1)):continue
+            if any(e.get('attempts')!=attempts or not foul['id']<e['id']<rebound['id'] for e in trip['events']):continue
+        evidence=[e for a in prior+members for e in a['events']]+drawn
+        record_horn_window(members, hi, repair)
+        for action in members:action['time']=hi
+        changed=True
+        repair('named_rebound_foul_stoppage_window',evidence,
+               'Unique preceding opposing FG miss and exact-clock Draw Foul naming the sole delayed defensive rebounder identify one foul stoppage. Delay is capped15s and the miss precedes the foul by at most5s; optional actual FTs are a complete same-player numbered ordinary award ending made. No competing live event or foul intervenes. Preserve raw clocks and every action, including a possible earlier same-clock OREB; enumerate all local orders without forcing a boundary or count.')
+    return result,changed
+
+
 def control_windows(actions, repair, tolerance=5):
     """Bounded FT/turnover/rebound timestamp windows for failed strict paths.
 
@@ -241,6 +347,13 @@ def control_windows(actions, repair, tolerance=5):
     inserting another transfer. Only the existing complete solver may approve
     the resulting count, and exact timings remain uncertain.
     """
+    from endpoint_time import preserve_endpoint_times, record_horn_window
+    actions = preserve_endpoint_times(actions, repair)
+    from rebound_clock_windows import repair_delayed_rebound_windows
+    actions, named_window = named_rebound_foul_stoppage_windows(actions, repair)
+    actions, positive_window = repair_delayed_rebound_windows(actions, repair, tolerance)
+    actions = preserve_endpoint_times(actions, repair)
+    positive_window = positive_window or named_window
     intervals = []
     causal_edges = []
     teams = sorted({a['team'] for a in actions if a.get('team')})
@@ -405,7 +518,7 @@ def control_windows(actions, repair, tolerance=5):
         else:
             merged.append([p, lo, hi])
     result = deepcopy(actions)
-    changed = False
+    changed = positive_window
     for p, lo, hi in merged:
         if hi - lo > 2 * tolerance:
             continue
@@ -422,6 +535,7 @@ def control_windows(actions, repair, tolerance=5):
         if applied:
             repair('named_rebound_before_made_ft_award',applied,
                    'Unique opposing FG miss and the named defensive rebounder matching the drawn player and complete made-FT shooter establish miss→DREB→foul→FT. A made final FT cannot generate that rebound. Preserve original clocks while imposing these causal predecessors within the bounded5s window.')
+        record_horn_window(members, hi, repair)
         for a in members:
             a["time"] = hi
         changed = True
@@ -481,6 +595,9 @@ def and_one_variants(actions, events, limit=16):
         repairs = []
         for trip_id, fg_id in chosen.items():
             trip, fg = by_id[trip_id], by_id[fg_id]
+            for key in list(trip):
+                if key.startswith("endpoint_"):
+                    trip.pop(key)
             trip["kind"] = "and_one"
             trip["events"] = fg["events"] + trip["events"]
             trip["time"] = max(fg["time"], trip["time"])
@@ -488,6 +605,9 @@ def and_one_variants(actions, events, limit=16):
             repairs.append({"code": "and_one_association_count_invariant", "event_ids": [e["id"] for e in trip["events"]],
                             "detail": "Multiple plausible same-shooter baskets: this is one candidate association; accept only after all feasible associations prove identical per-period counts."})
         copied = [a for a in copied if a["id"] not in used]
+        from endpoint_time import preserve_endpoint_times
+        copied = preserve_endpoint_times(copied, lambda code, es, detail: repairs.append({
+            "code": code, "event_ids": [e["id"] for e in es], "detail": detail}))
         variants.append({"actions": sorted(copied, key=lambda a: (a["period"], a["time"], a["id"])),
                          "resolved": {"ambiguous_and_one": set(chosen)}, "repairs": repairs, "choices": chosen})
     return variants

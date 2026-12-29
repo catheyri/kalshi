@@ -1,3 +1,5 @@
+> Historical version 2.0.0 report. The matching implementation is preserved at Git commit `4a970b4`; linked unversioned source files may now contain newer code.
+
 # Possession reconstruction v2: exclusion review and fresh validation
 
 Version 2 accepts **606/1,000 fresh games (60.6%)** for game-level pace. On the same 600 previously tested games, acceptance rises from **131/600 (21.8%) to 355/600 (59.2%)**. External score/stat/count-disagreement thresholds were not relaxed.
@@ -6,7 +8,7 @@ The earlier **300 games were a validation sample**, not our inventory. We alread
 
 ## What the excluded games revealed
 
-[exclusion_review.json](exclusion_review.json) compares all 600 previously tested games and preserves source excerpts for 15 targeted cases. It distinguishes confirmed source conflicts from unresolved reconstruction questions. The cases were chosen to investigate recurring failure types, not to estimate manual ground-truth accuracy.
+[exclusion_review.json](../../exclusion_review.json) compares all 600 previously tested games and preserves source excerpts for 15 targeted cases. It distinguishes confirmed source conflicts from unresolved reconstruction questions. The cases were chosen to investigate recurring failure types, not to estimate manual ground-truth accuracy.
 
 | Disposition of prior 600 games | Games |
 |---|---:|
@@ -53,10 +55,10 @@ The [NCAA statistics manual](https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/Sta
 - Fresh selection: **1,000 games**, seed **20270101**, 333/333/334 from seasons ending 2024/2025/2026.
 - Selection was recorded before engine development and excludes the 60 development games, all 600 prior test games and known diagnostics.
 - Sampling uses completed ESPN schedule IDs, without filtering on PBP/box availability or replacing failed games. Post-exclusion candidate populations were 6,020 / 6,068 / 6,076.
-- Before inspecting test outcomes, the engine bundle, validator and selection were frozen in [frozen_engine.json](frozen_engine.json). Source-file SHA-256 hashes are recorded and checked on every run.
+- Before inspecting test outcomes, the engine bundle, validator and selection were frozen in [frozen_engine.json](../../frozen_engine.json). Source-file SHA-256 hashes are recorded and checked on every run.
 - No changes to engine, validator, selection or eligibility thresholds were made after the fresh results. Regression, development and diagnostics are reported separately.
 
-The frozen engine bundle is `9cfa46379aac12c0fa9c862014173516be5796f534c991d0c8231efed89991bf`. Historical v1.1 results are preserved under [evaluations/v1_1_0](evaluations/v1_1_0/validation_report.md).
+The frozen engine bundle is `9cfa46379aac12c0fa9c862014173516be5796f534c991d0c8231efed89991bf`. Historical v1.1 results are preserved under [evaluations/v1_1_0](../../evaluations/v1_1_0/validation_report.md).
 
 ## Fresh results
 
@@ -107,6 +109,6 @@ Special-foul acceptance is **41.9%**, compared with **70.3%** for other games. B
 | Prior tests, now regression | 355 / 600 | Paired before/after comparison |
 | Known diagnostic cases | 7 / 11 | Original problems plus Auburn–Kentucky |
 
-[holdout_results.json](holdout_results.json), [regression_results.json](regression_results.json), [development_results.json](development_results.json), [diagnostic_results.json](diagnostic_results.json) and [exclusion_review.json](exclusion_review.json) contain per-game findings, input provenance and evidence references.
+[holdout_results.json](../../holdout_results.json), [regression_results.json](../../regression_results.json), [development_results.json](../../development_results.json), [diagnostic_results.json](../../diagnostic_results.json) and [exclusion_review.json](../../exclusion_review.json) contain per-game findings, input provenance and evidence references.
 
 The ignored local directory `college_basketball/data/possession/holdout/9cfa46379aac/` contains all 1,000 game reconstructions plus Parquet exports: **139,693** representative/diagnostic possession rows, **83,206** from approved games. `games.parquet` exposes nullable pace plus count-order/timing flags; `possessions.parquet` carries separate pace and possession-feature eligibility. Raw data remains unchanged. No golf files were modified.

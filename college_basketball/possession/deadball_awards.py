@@ -38,6 +38,33 @@ def constrain_deadball_awards(actions, events, issue, repair):
         if len(misses) != 1:
             continue
         miss = misses[0]
+        # A lone ordinary foul awards the opponent the ball. If the only
+        # dead-ball rebound at that stoppage credits the fouler instead, the
+        # two records disagree about entitlement. Neither a global ledger nor
+        # aggregate box totals can choose which source record is correct.
+        # Do not apply this to two observable phases separated by a live
+        # rebound/turnover, or to mixed FT/penalty administration.
+        stoppage = [e for e in events if e['period'] == award['period']
+                    and miss['time'] <= e['time'] <= award['time']]
+        fouls = [e for e in stoppage if e['type'] == 'Commits Foul']
+        drawn = [e for e in stoppage if e['type'] == 'Draw Foul'
+                 and e['time'] == award['time'] and e['team'] != award['team']]
+        nearby_fts = [e for e in events if e['period'] == award['period']
+                      and abs(e['time'] - award['time']) <= 15
+                      and (e['kind'] == 'ft' or e.get('special'))]
+        competing = [a for a in nearby if miss['time'] <= a['time'] <= award['time']
+                     and a is not miss and a is not award and a['kind'] in live | {'deadball'}]
+        if (len(fouls) == len(drawn) == 1 and not nearby_fts and not competing
+                and fouls[0]['team'] == award['team']
+                and fouls[0]['time'] == award['time'] and not fouls[0].get('special')
+                and fouls[0].get('award') is None
+                and not any(word in fouls[0]['text'].lower() for word in
+                            ['shooting', 'double', 'simultaneous', 'challenge', 'oneandone'])):
+            award['deadball_foul_award_conflict'] = True
+            issue('deadball_foul_award_conflict', [miss['id'], award['id'], fouls[0]['id'], drawn[0]['id']],
+                  detail={'deadball_credited_team': award['team'], 'foul_beneficiary': drawn[0]['team'],
+                          'requires_independent_source_resolution': True})
+            continue
         recent_fts = [a for a in nearby if a['kind'] in ['ft_trip', 'and_one', 'technical_ft', 'deadball_ft', 'retained_ft']
                       and abs(a['time'] - award['time']) <= 15]
         unresolved_fts = []

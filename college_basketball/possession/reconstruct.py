@@ -10,7 +10,7 @@ records only when V2 fails, never an approved fallback pace estimate.
 from collections import Counter, defaultdict
 import re
 
-VERSION = "3.0.0"
+VERSION = "3.1.0"
 FIELD_GOALS = {"Three Point Jumper", "Two Point Jumper", "Layup", "Dunk", "Hook", "Tip In"}
 ADMIN = {"Enters Game", "Leaves Game", "Draw Foul", "Commits Foul", "Blocked Shot",
          "Timeout", "Media Timeout", "Second Timeout", "Team Timeout", "media Timeout",
@@ -447,7 +447,7 @@ def reconstruct_legacy(rows):
             "issue_counts": dict(Counter(x["code"] for x in issues))}
 
 
-def reconstruct(rows):
+def reconstruct(rows, reference_events=None):
     """V2: require a feasible complete event path and unique period counts."""
     from ordering import prepare, solve, materialize, ft_stoppage_windows
     if not rows:
@@ -477,6 +477,8 @@ def reconstruct(rows):
     actions, resolved = repair_actions(actions, events, issue, repair)
     from additional_control import ordinary_award_evidence
     actions = ordinary_award_evidence(actions, events, issue, repair)
+    from basket_foul_phases import model_basket_foul_phases
+    actions = model_basket_foul_phases(actions, events, repair)
     from rebound_foul_awards import constrain_rebound_foul_awards
     actions = constrain_rebound_foul_awards(actions, events, issue, repair)
     from penalty_control_repairs import constrain_technical_turnover_alternatives
@@ -489,6 +491,14 @@ def reconstruct(rows):
     actions = infer_held_control_retention(actions, events, issue, repair)
     from additional_control import refresh_ordinary_foul_awards
     actions = refresh_ordinary_foul_awards(actions, events, issue, repair)
+    from isolated_ft import mark_isolated_made_ft_counts
+    actions = mark_isolated_made_ft_counts(actions, events, repair)
+    from ordinary_ft_phase_order import constrain_ordinary_ft_phases
+    actions = constrain_ordinary_ft_phases(actions, rows, reference_events, repair)
+    from source_control_dependencies import constrain_from_turnover_shots
+    actions = constrain_from_turnover_shots(actions, events, repair)
+    from endpoint_time import preserve_endpoint_times
+    actions = preserve_endpoint_times(actions, repair)
     issues = [x for x in issues if not (x["event_ids"] and set(x["event_ids"]) <= resolved.get(x["code"], set()))]
     ordering_issues, ordering_repairs = [], []
     def ordering_issue(code, event_ids=None, detail=None):
@@ -497,7 +507,9 @@ def reconstruct(rows):
         ordering_repairs.append({"code": code, "event_ids": [e["id"] for e in events], "detail": detail})
     solution = solve(actions, teams, periods, ordering_issue, ordering_repair)
     strict_diagnostics = list(ordering_issues)
-    uncertain_clocks = any(a.get("rebound_foul_uncertain_clocks") for a in actions)
+    uncertain_clocks = any(a.get("rebound_foul_uncertain_clocks") or a.get("held_rebound_clock_window")
+                           or len(a.get("endpoint_time_options", [])) > 1
+                           or a.get("endpoint_time", a["time"]) != a["time"] for a in actions)
     if solution is None and {x["code"] for x in ordering_issues} == {"no_consistent_event_order"}:
         window_repairs = []
         widened = control_windows(actions, lambda code, es, detail: window_repairs.append(
@@ -536,6 +548,9 @@ def reconstruct(rows):
             vectors = {tuple(tuple(p) for p in v[0]["period_counts"]) for v in feasible}
             if feasible and len(vectors) == 1 and not unresolved_variant:
                 solution, ordering_repairs, uncertain_clocks, chosen = feasible[0]
+                uncertain_clocks = uncertain_clocks or any(
+                    len(a.get("endpoint_time_options", [])) > 1 or a.get("endpoint_time", a["time"]) != a["time"]
+                    for a in chosen["actions"])
                 solution["order_ambiguous"] = True
                 ordering_issues = []
                 repairs.extend(chosen["repairs"])
@@ -554,6 +569,10 @@ def reconstruct(rows):
                 result.update(counts=certificate["counts"], period_count_proof=certificate["period_counts"],
                               issues=issues, repairs=repairs, boundary_eligible=False, ordering_status="count_certified",
                               chronology_issues=issues, exact_event_order=False, diagnostic_possession_rows=True,
+                              uncertain_event_clocks=uncertain_clocks or any(
+                                  any(r["code"] in {"non_rebound_endpoint_clock_preserved", "endpoint_clock_uncertainty_at_horn",
+                                                    "bounded_rebound_control_clock_window", "ft_stoppage_clock_window"}
+                                      for r in proof.get("repairs", [])) for proof in certificate.get("proofs", [])),
                               issue_counts=dict(Counter(x["code"] for x in issues)))
                 return result
         result.update(issues=issues, repairs=repairs, boundary_eligible=False,

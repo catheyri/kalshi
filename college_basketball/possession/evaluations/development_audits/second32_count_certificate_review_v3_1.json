@@ -1,0 +1,5101 @@
+{
+  "scope": "Second32 sorted accepted known3 count-certificate games. Reviewed every first graph-failure source window, period ending, and same-clock made-FG/ordinary-foul screen. Inspected complete ambiguous graph paths for401806471 and raw ESPN corroboration for401806471/401817483/401721744. No new holdout inspected or production engine edits.",
+  "created_at_utc": "2026-12-29T21:23:23.657480+00:00",
+  "known3_engine_sha256": "4027c5bbf7479173a51be1ff577586e997977ae7f2635c0c77fbb9b14393a7ee",
+  "limits": "No located alternative is not video-ground-truth validation. Many scalar certificates have unresolved chronology, explicitly identified below. Export QA is a separate integrity check and does not establish possession-count truth. Both raw feeds can share upstream data, so their agreement is corroboration, not proof of independent collection.",
+  "certificate_uniqueness_failures": [
+    "401721744",
+    "401806471"
+  ],
+  "unresolved_award_metadata": [
+    "401817483"
+  ],
+  "games": [
+    {
+      "game_id": "401721678",
+      "home": "Northeastern",
+      "away": "Harvard",
+      "frozen_counts": {
+        "Northeastern": 72,
+        "Harvard": 71
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Harvard second-chance putback303 precedes its late OREB309, with an intervening opposing FT trip. The recorded rebound can supply the preceding Harvard miss302; no additional count alternative established. Same-clock made-basket/foul clusters are explicit and-ones.",
+      "evidence_event_ids": [
+        302,
+        303,
+        304,
+        306,
+        307,
+        308,
+        309
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 302,
+          "period": 2,
+          "clock": "14:57",
+          "event_team": "Harvard",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Chandler Pigge, 2pt layup fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 303,
+          "period": 2,
+          "clock": "14:56",
+          "event_team": "Harvard",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Thomas Batties II, 2pt tipinlayup 2ndchance;fromturnover;pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 304,
+          "period": 2,
+          "clock": "14:55",
+          "event_team": "Harvard",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Evan Nelson, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 306,
+          "period": 2,
+          "clock": "14:55",
+          "event_team": "Northeastern",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Alexander Nwagha, freethrow 1of2 fastbreak;  made"
+        },
+        {
+          "game_play_number": 307,
+          "period": 2,
+          "clock": "14:55",
+          "event_team": "Northeastern",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Alexander Nwagha, freethrow 2of2 fastbreak;  missed"
+        },
+        {
+          "game_play_number": 308,
+          "period": 2,
+          "clock": "14:54",
+          "event_team": "Harvard",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Thomas Batties II, rebound defensive"
+        },
+        {
+          "game_play_number": 309,
+          "period": 2,
+          "clock": "14:52",
+          "event_team": "Harvard",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Thomas Batties II, rebound offensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            39,
+            38
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                304,
+                306,
+                307,
+                308,
+                309
+              ],
+              "detail": {
+                "period": 2,
+                "time": 308.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "foul",
+                    "team": "Harvard",
+                    "event_ids": [
+                      304
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "Northeastern",
+                    "event_ids": [
+                      306,
+                      307
+                    ]
+                  },
+                  {
+                    "kind": "dreb",
+                    "team": "Harvard",
+                    "event_ids": [
+                      308
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Harvard",
+                    "event_ids": [
+                      309
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401721678.json",
+        "sha256": "53f95f6337e205abc20088dc3ad1aa42469d312428cdf54292964c854a948333"
+      }
+    },
+    {
+      "game_id": "401721744",
+      "home": "Brown",
+      "away": "Penn",
+      "frozen_counts": {
+        "Brown": 66,
+        "Penn": 65
+      },
+      "finding": "counterexample_to_certificate_uniqueness",
+      "review_note": "Brown\u2013Penn: made basket57 and ordinary loose-ball foul58 naming the same scorer59 admit a retained-basket hypothesis that the frozen ledger omitted. Parent independent trace gives P1 count vectors33/32 and34/33 under the complete hypotheses, whereas the frozen certificate selects33/33. Retain exclusion until source evidence resolves the ordinary-foul phase.",
+      "evidence_event_ids": [
+        57,
+        58,
+        59,
+        60,
+        241,
+        242,
+        243,
+        244,
+        245
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 57,
+          "period": 1,
+          "clock": "13:42",
+          "event_team": "Penn",
+          "event_type": "Three Point Jumper",
+          "event_result": "made",
+          "event_description": "Ethan Roberts, 3pt jumpshot   made - AJ Levine, assist"
+        },
+        {
+          "game_play_number": 58,
+          "period": 1,
+          "clock": "13:42",
+          "event_team": "Brown",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "N'famara Dabo, foul personal looseball;"
+        },
+        {
+          "game_play_number": 59,
+          "period": 1,
+          "clock": "13:42",
+          "event_team": "Penn",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Ethan Roberts, foulon"
+        },
+        {
+          "game_play_number": 60,
+          "period": 1,
+          "clock": "13:34",
+          "event_team": "Penn",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Ethan Roberts, 2pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 241,
+          "period": 1,
+          "clock": "00:01",
+          "event_team": "Penn",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Nick Spinoso, rebound defensive"
+        },
+        {
+          "game_play_number": 242,
+          "period": 1,
+          "clock": "00:00",
+          "event_team": "Brown",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Malcolm Wrisby-Jefferson, 3pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 243,
+          "period": 1,
+          "clock": "00:00",
+          "event_team": "Penn",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Sam Brown, rebound defensive"
+        },
+        {
+          "game_play_number": 244,
+          "period": 1,
+          "clock": "00:00",
+          "event_team": "Penn",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Nick Spinoso, turnover badpass"
+        },
+        {
+          "game_play_number": 245,
+          "period": 1,
+          "clock": "00:00",
+          "event_team": "Brown",
+          "event_type": "Steal",
+          "event_result": null,
+          "event_description": "Malcolm Wrisby-Jefferson, steal"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            33,
+            33
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                60
+              ],
+              "detail": {
+                "period": 1,
+                "time": 386.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Penn",
+                    "event_ids": [
+                      60
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401721744.json",
+        "sha256": "0f50a1ec9f879e3a76773bfb221f74c3e9938a1f8fae7e8ce0cbd8786f2d8ce3"
+      }
+    },
+    {
+      "game_id": "401722043",
+      "home": "Bethune-Cookman",
+      "away": "Ark.-Pine Bluff",
+      "frozen_counts": {
+        "Bethune-Cookman": 75,
+        "Ark.-Pine Bluff": 74
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Arkansas Pine Bluff miss425 and made basket426 precede OREB430 by20 seconds without intervening live events. The OREB can belong to425 before426. No source-supported alternative total established; chronology remains unverified.",
+      "evidence_event_ids": [
+        425,
+        426,
+        430,
+        431
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 425,
+          "period": 2,
+          "clock": "01:55",
+          "event_team": "Ark.-Pine Bluff",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Christian Moore, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 426,
+          "period": 2,
+          "clock": "01:50",
+          "event_team": "Ark.-Pine Bluff",
+          "event_type": "Two Point Jumper",
+          "event_result": "made",
+          "event_description": "Klemen Vuga, 2pt jumpshot   made"
+        },
+        {
+          "game_play_number": 430,
+          "period": 2,
+          "clock": "01:30",
+          "event_team": "Ark.-Pine Bluff",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Klemen Vuga, rebound offensive"
+        },
+        {
+          "game_play_number": 431,
+          "period": 2,
+          "clock": "01:25",
+          "event_team": "Bethune-Cookman",
+          "event_type": "Dunk",
+          "event_result": "made",
+          "event_description": "Daniel Rouzan, 2pt dunk pointsinthepaint;  made - Jesus Carralero Martin, assist"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            36,
+            35
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                426
+              ],
+              "detail": {
+                "period": 2,
+                "time": 1090.0,
+                "incoming_states": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Ark.-Pine Bluff",
+                    "event_ids": [
+                      426
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401722043.json",
+        "sha256": "10353e1d62381617ab9c04807da584911165f595b5237d5b0b599f47f5455cd2"
+      }
+    },
+    {
+      "game_id": "401722125",
+      "home": "Prairie View",
+      "away": "Southern U.",
+      "frozen_counts": {
+        "Prairie View": 77,
+        "Southern U.": 77
+      },
+      "finding": "unresolved_control_chronology",
+      "review_note": "Offensive turnover350/offensive foul352 and opposing FT353/354 occur while the strict graph has the wrong incoming owner. Later ordinary FT miss562 with same-team OREB564 and made basket565 can form an ordinary putback sequence. No additional alternative count demonstrated; the scalar proof remains conditional on endpoint classification.",
+      "evidence_event_ids": [
+        350,
+        351,
+        352,
+        353,
+        354,
+        357,
+        560,
+        561,
+        562,
+        563,
+        564,
+        565
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 350,
+          "period": 2,
+          "clock": "19:10",
+          "event_team": "Southern U.",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Jordan Johnson, turnover offensive"
+        },
+        {
+          "game_play_number": 351,
+          "period": 2,
+          "clock": "19:10",
+          "event_team": "Prairie View",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Orlando Horton, Jr., foulon"
+        },
+        {
+          "game_play_number": 352,
+          "period": 2,
+          "clock": "19:10",
+          "event_team": "Southern U.",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Jordan Johnson, foul offensive"
+        },
+        {
+          "game_play_number": 353,
+          "period": 2,
+          "clock": "19:10",
+          "event_team": "Prairie View",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Orlando Horton, Jr., freethrow 1of2 fromturnover;  made"
+        },
+        {
+          "game_play_number": 354,
+          "period": 2,
+          "clock": "19:10",
+          "event_team": "Prairie View",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Orlando Horton, Jr., freethrow 2of2 fromturnover;  made"
+        },
+        {
+          "game_play_number": 357,
+          "period": 2,
+          "clock": "19:01",
+          "event_team": "Southern U.",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Michael Jacobs, 2pt layup pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 560,
+          "period": 2,
+          "clock": "03:27",
+          "event_team": "Prairie View",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Tanahj Pettway, foul personal 2freethrow;"
+        },
+        {
+          "game_play_number": 561,
+          "period": 2,
+          "clock": "03:27",
+          "event_team": "Southern U.",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "DaMariee Jones, foulon"
+        },
+        {
+          "game_play_number": 562,
+          "period": 2,
+          "clock": "03:27",
+          "event_team": "Southern U.",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "DaMariee Jones, freethrow 2of2   missed"
+        },
+        {
+          "game_play_number": 563,
+          "period": 2,
+          "clock": "03:27",
+          "event_team": "Southern U.",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "DaMariee Jones, freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 564,
+          "period": 2,
+          "clock": "03:27",
+          "event_team": "Southern U.",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "AJ Barnes, rebound offensive"
+        },
+        {
+          "game_play_number": 565,
+          "period": 2,
+          "clock": "03:27",
+          "event_team": "Southern U.",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "AJ Barnes, 2pt layup 2ndchance;pointsinthepaint;  made"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            38,
+            38
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                357
+              ],
+              "detail": {
+                "period": 2,
+                "time": 59.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Southern U.",
+                    "event_ids": [
+                      357
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401722125.json",
+        "sha256": "c542f3111769cf4c0f09ca649fa5f048c7a569fbcdb306d7a5cd12f9827b6603"
+      }
+    },
+    {
+      "game_id": "401722203",
+      "home": "Fla. Atlantic",
+      "away": "Coastal Ga.",
+      "frozen_counts": {
+        "Fla. Atlantic": 80,
+        "Coastal Ga.": 79
+      },
+      "finding": "opposing_misses_delayed_rebounds",
+      "review_note": "Opposing misses299/300 and delayed DREBs301/302 can be ordered Coastal miss300\u2192FAU DREB301\u2192FAU miss299\u2192Coastal DREB302 from Coastal control, preserving one endpoint for each team. No additional count alternative established.",
+      "evidence_event_ids": [
+        293,
+        294,
+        295,
+        296,
+        299,
+        300,
+        301,
+        302,
+        303
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 293,
+          "period": 2,
+          "clock": "15:29",
+          "event_team": "Fla. Atlantic",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Kaleb Glenn, turnover badpass"
+        },
+        {
+          "game_play_number": 294,
+          "period": 2,
+          "clock": "15:29",
+          "event_team": "Coastal Ga.",
+          "event_type": "Steal",
+          "event_result": null,
+          "event_description": "Salle Wilson, steal"
+        },
+        {
+          "game_play_number": 295,
+          "period": 2,
+          "clock": "15:15",
+          "event_team": "Coastal Ga.",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Jeremiah Camara, foulon"
+        },
+        {
+          "game_play_number": 296,
+          "period": 2,
+          "clock": "15:15",
+          "event_team": "Fla. Atlantic",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Tre Carroll, foul personal"
+        },
+        {
+          "game_play_number": 299,
+          "period": 2,
+          "clock": "14:52",
+          "event_team": "Fla. Atlantic",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Kaleb Glenn, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 300,
+          "period": 2,
+          "clock": "14:50",
+          "event_team": "Coastal Ga.",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Salle Wilson, 3pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 301,
+          "period": 2,
+          "clock": "14:50",
+          "event_team": "Fla. Atlantic",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "KyKy Tandy, rebound defensive"
+        },
+        {
+          "game_play_number": 302,
+          "period": 2,
+          "clock": "14:49",
+          "event_team": "Coastal Ga.",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Jeremiah Camara, rebound defensive"
+        },
+        {
+          "game_play_number": 303,
+          "period": 2,
+          "clock": "14:44",
+          "event_team": "Coastal Ga.",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Kaden McArthur, 2pt layup pointsinthepaint;  made"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            42,
+            41
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                299
+              ],
+              "detail": {
+                "period": 2,
+                "time": 308.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Fla. Atlantic",
+                    "event_ids": [
+                      299
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401722203.json",
+        "sha256": "1d43b77797c1d5c5eaefa962e2c74269ba87fcbb96678605c20e6a36654b8335"
+      }
+    },
+    {
+      "game_id": "401722410",
+      "home": "UC Davis",
+      "away": "Norfolk St.",
+      "frozen_counts": {
+        "UC Davis": 70,
+        "Norfolk St.": 70
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Norfolk putback352 precedes its OREB354 across opposing TO353. The later OREB355/source miss356 and missed bonus359 require same-clock ordering. The available miss/rebound multiset supplies the documented continuation without an added endpoint; no count alternative established.",
+      "evidence_event_ids": [
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        358,
+        359,
+        360
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 351,
+          "period": 2,
+          "clock": "10:14",
+          "event_team": "Norfolk St.",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Christian Ings, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 352,
+          "period": 2,
+          "clock": "10:10",
+          "event_team": "Norfolk St.",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Christian Ings, 2pt tipinlayup 2ndchance;pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 353,
+          "period": 2,
+          "clock": "10:09",
+          "event_team": "UC Davis",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Ty Johnson, turnover dribbling"
+        },
+        {
+          "game_play_number": 354,
+          "period": 2,
+          "clock": "10:08",
+          "event_team": "Norfolk St.",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Christian Ings, rebound offensive"
+        },
+        {
+          "game_play_number": 355,
+          "period": 2,
+          "clock": "09:47",
+          "event_team": "Norfolk St.",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Kuluel Mading, rebound offensive"
+        },
+        {
+          "game_play_number": 356,
+          "period": 2,
+          "clock": "09:47",
+          "event_team": "Norfolk St.",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Jaylani Darden, 2pt layup fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 358,
+          "period": 2,
+          "clock": "09:47",
+          "event_team": "UC Davis",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Sione Lose, foul personal oneandone;"
+        },
+        {
+          "game_play_number": 359,
+          "period": 2,
+          "clock": "09:46",
+          "event_team": "Norfolk St.",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Kuluel Mading, freethrow 1of1 2ndchance;fromturnover;  missed"
+        },
+        {
+          "game_play_number": 360,
+          "period": 2,
+          "clock": "09:45",
+          "event_team": "UC Davis",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Ty Johnson, rebound defensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            35,
+            35
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                353,
+                354
+              ],
+              "detail": {
+                "period": 2,
+                "time": 592.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "to",
+                    "team": "UC Davis",
+                    "event_ids": [
+                      353
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Norfolk St.",
+                    "event_ids": [
+                      354
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401722410.json",
+        "sha256": "16f3b57b0ceec7c89b84c5595e00195d26e0c9f95f49ffa8f09f2e037c88f781"
+      }
+    },
+    {
+      "game_id": "401724804",
+      "home": "Florida St.",
+      "away": "Pittsburgh",
+      "frozen_counts": {
+        "Florida St.": 77,
+        "Pittsburgh": 79
+      },
+      "finding": "unresolved_control_chronology",
+      "review_note": "P1 final FT miss151 is followed by an opponent turnover154 without an immediately recorded defensive rebound. P2 two missed attempts269/271 and two late OREBs272/273 form a count-invariant continuation to putback274. No additional alternative total demonstrated; P1 event chronology still needs source corroboration.",
+      "evidence_event_ids": [
+        150,
+        151,
+        154,
+        155,
+        156,
+        269,
+        271,
+        272,
+        273,
+        274
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 150,
+          "period": 1,
+          "clock": "07:01",
+          "event_team": "Florida St.",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Malique Ewin, freethrow 2of2 2ndchance;fromturnover;  missed"
+        },
+        {
+          "game_play_number": 151,
+          "period": 1,
+          "clock": "07:01",
+          "event_team": "Florida St.",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Malique Ewin, freethrow 1of2 2ndchance;fromturnover;  made"
+        },
+        {
+          "game_play_number": 154,
+          "period": 1,
+          "clock": "06:57",
+          "event_team": "Pittsburgh",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Cameron Corhen, turnover badpass"
+        },
+        {
+          "game_play_number": 155,
+          "period": 1,
+          "clock": "06:57",
+          "event_team": "Florida St.",
+          "event_type": "Steal",
+          "event_result": null,
+          "event_description": "Daquan Davis, steal"
+        },
+        {
+          "game_play_number": 156,
+          "period": 1,
+          "clock": "06:54",
+          "event_team": "Florida St.",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Daquan Davis, 2pt layup pointsinthepaint;fastbreak;fromturnover;  made"
+        },
+        {
+          "game_play_number": 269,
+          "period": 2,
+          "clock": "16:48",
+          "event_team": "Florida St.",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Malique Ewin, freethrow 1of1   missed"
+        },
+        {
+          "game_play_number": 271,
+          "period": 2,
+          "clock": "16:43",
+          "event_team": "Florida St.",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Malique Ewin, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 272,
+          "period": 2,
+          "clock": "16:42",
+          "event_team": "Florida St.",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Malique Ewin, rebound offensive"
+        },
+        {
+          "game_play_number": 273,
+          "period": 2,
+          "clock": "16:41",
+          "event_team": "Florida St.",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Malique Ewin, rebound offensive"
+        },
+        {
+          "game_play_number": 274,
+          "period": 2,
+          "clock": "16:40",
+          "event_team": "Florida St.",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Malique Ewin, 2pt tipinlayup 2ndchance;pointsinthepaint;  made"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            40,
+            41
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                154
+              ],
+              "detail": {
+                "period": 1,
+                "time": 783.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "to",
+                    "team": "Pittsburgh",
+                    "event_ids": [
+                      154
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "period": 2,
+          "counts": [
+            37,
+            38
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                273
+              ],
+              "detail": {
+                "period": 2,
+                "time": 199.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Florida St.",
+                    "event_ids": [
+                      273
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401724804.json",
+        "sha256": "511b5bea892029ed83bd8de7906473b2799fa991876fb4c85e3444c421f93d07"
+      }
+    },
+    {
+      "game_id": "401725375",
+      "home": "Southern Miss.",
+      "away": "Abilene Christian",
+      "frozen_counts": {
+        "Southern Miss.": 67,
+        "Abilene Christian": 67
+      },
+      "finding": "delayed_rebound_and_horn_phases",
+      "review_note": "First failure is a delayed Southern Miss OREB412 after its second-chance FT trip409/411 and opposing DREB410. At the horn, opposing FT566/568, miss567 and deadball569 share a clock before miss572/OREB573. Several local orders are possible; no distinct total demonstrated in this source review.",
+      "evidence_event_ids": [
+        409,
+        410,
+        411,
+        412,
+        562,
+        563,
+        566,
+        567,
+        568,
+        569,
+        572,
+        573
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 409,
+          "period": 2,
+          "clock": "09:06",
+          "event_team": "Southern Miss.",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "DeAntoni Gordon, freethrow 2of2 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 410,
+          "period": 2,
+          "clock": "09:06",
+          "event_team": "Abilene Christian",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Joseph Venzant, rebound defensive"
+        },
+        {
+          "game_play_number": 411,
+          "period": 2,
+          "clock": "09:06",
+          "event_team": "Southern Miss.",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "DeAntoni Gordon, freethrow 1of2 2ndchance;  made"
+        },
+        {
+          "game_play_number": 412,
+          "period": 2,
+          "clock": "09:00",
+          "event_team": "Southern Miss.",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "DeAntoni Gordon, rebound offensive"
+        },
+        {
+          "game_play_number": 562,
+          "period": 2,
+          "clock": "00:06",
+          "event_team": "Southern Miss.",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Cobie Montgomery, foul personal 2freethrow;"
+        },
+        {
+          "game_play_number": 563,
+          "period": 2,
+          "clock": "00:06",
+          "event_team": "Abilene Christian",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Hunter Jack Madden, foulon"
+        },
+        {
+          "game_play_number": 566,
+          "period": 2,
+          "clock": "00:06",
+          "event_team": "Abilene Christian",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Hunter Jack Madden, freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 567,
+          "period": 2,
+          "clock": "00:06",
+          "event_team": "Southern Miss.",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Jett Montgomery, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 568,
+          "period": 2,
+          "clock": "00:06",
+          "event_team": "Abilene Christian",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Hunter Jack Madden, freethrow 2of2   made"
+        },
+        {
+          "game_play_number": 569,
+          "period": 2,
+          "clock": "00:06",
+          "event_team": "Abilene Christian",
+          "event_type": "Deadball Rebound",
+          "event_result": null,
+          "event_description": "Team, rebound defensivedeadball"
+        },
+        {
+          "game_play_number": 572,
+          "period": 2,
+          "clock": "00:03",
+          "event_team": "Southern Miss.",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Neftali Alvarez, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 573,
+          "period": 2,
+          "clock": "00:00",
+          "event_team": "Southern Miss.",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Christian Watson, rebound offensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            33,
+            32
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                412
+              ],
+              "detail": {
+                "period": 2,
+                "time": 660.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Southern Miss.",
+                    "event_ids": [
+                      412
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401725375.json",
+        "sha256": "85700b29beaa9a10b5176cf302145936a5ab9f9ec19f56ad21ccd62f0958d32e"
+      }
+    },
+    {
+      "game_id": "401725695",
+      "home": "Colorado",
+      "away": "Arizona St.",
+      "frozen_counts": {
+        "Colorado": 68,
+        "Arizona St.": 68
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Two Colorado misses413/414 and two OREBs415/416 precede complete Colorado and opposing FT phases. Their quantity and continuation evidence are consistent with two offensive rebounds; no additional count alternative established.",
+      "evidence_event_ids": [
+        413,
+        414,
+        415,
+        416,
+        419,
+        420,
+        425,
+        428
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 413,
+          "period": 2,
+          "clock": "01:01",
+          "event_team": "Colorado",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Julian Hammond III, 3pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 414,
+          "period": 2,
+          "clock": "00:56",
+          "event_team": "Colorado",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Trevor Baskin, 2pt tipinlayup 2ndchance;fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 415,
+          "period": 2,
+          "clock": "00:55",
+          "event_team": "Colorado",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Trevor Baskin, rebound offensive"
+        },
+        {
+          "game_play_number": 416,
+          "period": 2,
+          "clock": "00:55",
+          "event_team": "Colorado",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Andrej Jakimovski, rebound offensive"
+        },
+        {
+          "game_play_number": 419,
+          "period": 2,
+          "clock": "00:55",
+          "event_team": "Colorado",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Andrej Jakimovski, freethrow 1of2 2ndchance;fromturnover;  made"
+        },
+        {
+          "game_play_number": 420,
+          "period": 2,
+          "clock": "00:55",
+          "event_team": "Colorado",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Andrej Jakimovski, freethrow 2of2 2ndchance;fromturnover;  made"
+        },
+        {
+          "game_play_number": 425,
+          "period": 2,
+          "clock": "00:51",
+          "event_team": "Arizona St.",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Basheer Jihad, freethrow 1of2 fastbreak;  made"
+        },
+        {
+          "game_play_number": 428,
+          "period": 2,
+          "clock": "00:51",
+          "event_team": "Arizona St.",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Basheer Jihad, freethrow 2of2 fastbreak;  made"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            36,
+            35
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                415,
+                416,
+                418,
+                419,
+                420,
+                424,
+                425,
+                428
+              ],
+              "detail": {
+                "period": 2,
+                "time": 1149.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Colorado",
+                    "event_ids": [
+                      415
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Colorado",
+                    "event_ids": [
+                      416
+                    ]
+                  },
+                  {
+                    "kind": "foul",
+                    "team": "Arizona St.",
+                    "event_ids": [
+                      418
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "Colorado",
+                    "event_ids": [
+                      419,
+                      420
+                    ]
+                  },
+                  {
+                    "kind": "foul",
+                    "team": "Colorado",
+                    "event_ids": [
+                      424
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "Arizona St.",
+                    "event_ids": [
+                      425,
+                      428
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401725695.json",
+        "sha256": "68039c87b7fb25b51ebcda47e87ec942caf39bf89d1cce6991d5042b2e537f5b"
+      }
+    },
+    {
+      "game_id": "401726018",
+      "home": "Saint Peter's",
+      "away": "Delaware",
+      "frozen_counts": {
+        "Saint Peter's": 62,
+        "Delaware": 61
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Two St Peter misses304/305 precede two OREBs306/307 and made basket308. There are no same-clock ordinary-foul/made-basket clusters. No count alternative established.",
+      "evidence_event_ids": [
+        304,
+        305,
+        306,
+        307,
+        308
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 304,
+          "period": 2,
+          "clock": "08:31",
+          "event_team": "Saint Peter's",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Armoni Zeigler, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 305,
+          "period": 2,
+          "clock": "08:30",
+          "event_team": "Saint Peter's",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Armoni Zeigler, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 306,
+          "period": 2,
+          "clock": "08:29",
+          "event_team": "Saint Peter's",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Armoni Zeigler, rebound offensive"
+        },
+        {
+          "game_play_number": 307,
+          "period": 2,
+          "clock": "08:28",
+          "event_team": "Saint Peter's",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Armoni Zeigler, rebound offensive"
+        },
+        {
+          "game_play_number": 308,
+          "period": 2,
+          "clock": "08:28",
+          "event_team": "Saint Peter's",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Armoni Zeigler, 2pt layup 2ndchance;pointsinthepaint;  made"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            34,
+            34
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                307,
+                308
+              ],
+              "detail": {
+                "period": 2,
+                "time": 692.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Saint Peter's",
+                    "event_ids": [
+                      307
+                    ]
+                  },
+                  {
+                    "kind": "fg",
+                    "team": "Saint Peter's",
+                    "event_ids": [
+                      308
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401726018.json",
+        "sha256": "b0e182efc86b7c5b8f362e0925f7547e6cdd16a77dc651164dfe4c814a1a9354"
+      }
+    },
+    {
+      "game_id": "401726408",
+      "home": "Tulsa",
+      "away": "Little Rock",
+      "frozen_counts": {
+        "Tulsa": 64,
+        "Little Rock": 64
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Little Rock miss12 and explicit second-chance miss13 precede Tulsa DREB14 and Little Rock OREB15. OREB15 can precede13 and DREB14 then ends the same possession. Eight-second late entry prevents the bounded graph repair; no additional count alternative established.",
+      "evidence_event_ids": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 12,
+          "period": 1,
+          "clock": "18:18",
+          "event_team": "Little Rock",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Ante Beljan, 2pt layup fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 13,
+          "period": 1,
+          "clock": "18:15",
+          "event_team": "Little Rock",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Tuongthach Gatkek, 2pt layup 2ndchance;fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 14,
+          "period": 1,
+          "clock": "18:14",
+          "event_team": "Tulsa",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Tyshawn Archie, rebound defensive"
+        },
+        {
+          "game_play_number": 15,
+          "period": 1,
+          "clock": "18:07",
+          "event_team": "Little Rock",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Tuongthach Gatkek, rebound offensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            31,
+            31
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                15
+              ],
+              "detail": {
+                "period": 1,
+                "time": 113.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Little Rock",
+                    "event_ids": [
+                      15
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401726408.json",
+        "sha256": "9c99a5b8645f6e79aba2e6a169b0e4334bce4bf28ccd5d8a1278d7b699fc27ec"
+      }
+    },
+    {
+      "game_id": "401726430",
+      "home": "Sam Houston",
+      "away": "Dallas",
+      "frozen_counts": {
+        "Sam Houston": 81,
+        "Dallas": 81
+      },
+      "finding": "opposing_misses_delayed_rebounds",
+      "review_note": "Opposing misses67/68 and opposing DREBs69/70 need cross-clock reordering before Sam Houston turnover71. The two DREBs remain two endpoints under that interpretation. No ordinary-foul/made-basket cluster or additional total established.",
+      "evidence_event_ids": [
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 67,
+          "period": 1,
+          "clock": "14:13",
+          "event_team": "Sam Houston",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Marcus Boykin, 2pt jumpshot pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 68,
+          "period": 1,
+          "clock": "14:12",
+          "event_team": "Dallas",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Chandler Holmes, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 69,
+          "period": 1,
+          "clock": "14:07",
+          "event_team": "Sam Houston",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Jaxson Ford, rebound defensive"
+        },
+        {
+          "game_play_number": 70,
+          "period": 1,
+          "clock": "14:06",
+          "event_team": "Dallas",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Johnny Olmsted, rebound defensive"
+        },
+        {
+          "game_play_number": 71,
+          "period": 1,
+          "clock": "14:05",
+          "event_team": "Sam Houston",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Team, turnover other team;"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            40,
+            40
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                68
+              ],
+              "detail": {
+                "period": 1,
+                "time": 348.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Dallas",
+                    "event_ids": [
+                      68
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401726430.json",
+        "sha256": "7c5c608135446d1d3b6e5a86387bbaadd091e043d662c0e4e4140cbad28e8c6d"
+      }
+    },
+    {
+      "game_id": "401727079",
+      "home": "Arkansas",
+      "away": "Troy",
+      "frozen_counts": {
+        "Arkansas": 69,
+        "Troy": 68
+      },
+      "finding": "unresolved_control_chronology",
+      "review_note": "Arkansas OREB115 is followed by Troy TO116 while Arkansas owns the strict path; a later same-clock Arkansas miss118/Troy DREB119/Arkansas make120 also needs reordering. All rows remain represented, but no full source chronology or alternative count was established.",
+      "evidence_event_ids": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 112,
+          "period": 1,
+          "clock": "10:00",
+          "event_team": "Arkansas",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Karter Knox, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 113,
+          "period": 1,
+          "clock": "09:53",
+          "event_team": "Arkansas",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Johnell Davis, rebound offensive"
+        },
+        {
+          "game_play_number": 114,
+          "period": 1,
+          "clock": "09:53",
+          "event_team": "Arkansas",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Johnell Davis, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 115,
+          "period": 1,
+          "clock": "09:49",
+          "event_team": "Arkansas",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Trevon Brazile, rebound offensive"
+        },
+        {
+          "game_play_number": 116,
+          "period": 1,
+          "clock": "09:35",
+          "event_team": "Troy",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Cooper Campbell, turnover lostball"
+        },
+        {
+          "game_play_number": 117,
+          "period": 1,
+          "clock": "09:35",
+          "event_team": "Arkansas",
+          "event_type": "Steal",
+          "event_result": null,
+          "event_description": "D.J. Wagner, steal"
+        },
+        {
+          "game_play_number": 118,
+          "period": 1,
+          "clock": "09:25",
+          "event_team": "Arkansas",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Adou Thiero, 2pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 119,
+          "period": 1,
+          "clock": "09:25",
+          "event_team": "Troy",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Jerrell Bellamy, rebound defensive"
+        },
+        {
+          "game_play_number": 120,
+          "period": 1,
+          "clock": "09:25",
+          "event_team": "Arkansas",
+          "event_type": "Dunk",
+          "event_result": "made",
+          "event_description": "Trevon Brazile, 2pt dunk pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 121,
+          "period": 1,
+          "clock": "09:10",
+          "event_team": "Troy",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Victor Valdes, turnover badpass"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            33,
+            32
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                116
+              ],
+              "detail": {
+                "period": 1,
+                "time": 625.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "to",
+                    "team": "Troy",
+                    "event_ids": [
+                      116
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401727079.json",
+        "sha256": "af26b75ab03771ff29b0129443ce0c735f887b9a61cffab31bbe02ed8790c5af"
+      }
+    },
+    {
+      "game_id": "401730557",
+      "home": "Notre Dame",
+      "away": "Creighton",
+      "frozen_counts": {
+        "Notre Dame": 70,
+        "Creighton": 70
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Notre Dame misses40/41 and OREBs43/46 straddle turnover44/steal45. Both offensive rebounds can be placed before the turnover without changing their continuation role. No additional count alternative established.",
+      "evidence_event_ids": [
+        40,
+        41,
+        43,
+        44,
+        45,
+        46
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 40,
+          "period": 1,
+          "clock": "14:38",
+          "event_team": "Notre Dame",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Matt Allocco, 3pt pullupjumpshot   missed"
+        },
+        {
+          "game_play_number": 41,
+          "period": 1,
+          "clock": "14:36",
+          "event_team": "Notre Dame",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Tae Davis, 2pt layup 2ndchance;pointsinthepaint;blocked;  missed"
+        },
+        {
+          "game_play_number": 43,
+          "period": 1,
+          "clock": "14:34",
+          "event_team": "Notre Dame",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Tae Davis, rebound offensive"
+        },
+        {
+          "game_play_number": 44,
+          "period": 1,
+          "clock": "14:33",
+          "event_team": "Notre Dame",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Tae Davis, turnover badpass"
+        },
+        {
+          "game_play_number": 45,
+          "period": 1,
+          "clock": "14:33",
+          "event_team": "Creighton",
+          "event_type": "Steal",
+          "event_result": null,
+          "event_description": "Pop Isaacs, steal"
+        },
+        {
+          "game_play_number": 46,
+          "period": 1,
+          "clock": "14:30",
+          "event_team": "Notre Dame",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Tae Davis, rebound offensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            33,
+            33
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                43,
+                44,
+                46
+              ],
+              "detail": {
+                "period": 1,
+                "time": 330.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Notre Dame",
+                    "event_ids": [
+                      43
+                    ]
+                  },
+                  {
+                    "kind": "to",
+                    "team": "Notre Dame",
+                    "event_ids": [
+                      44
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Notre Dame",
+                    "event_ids": [
+                      46
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401730557.json",
+        "sha256": "459eae5c64e0153ad3709dbb19b1ce10dab91e1b998429e3d121317b8b74104d"
+      }
+    },
+    {
+      "game_id": "401731990",
+      "home": "Grambling",
+      "away": "Biblical Stud. (TX)",
+      "frozen_counts": {
+        "Grambling": 76,
+        "Biblical Stud. (TX)": 77
+      },
+      "finding": "unresolved_special_control_chronology",
+      "review_note": "P1 has Grambling made63, Team administrative technical64, opposing make65 and actual technical FT66 at one clock, followed by another opposing make67. This is a clock/control inconsistency around a neutral administrative award; no additional count vector was established. It is not a verified full event path.",
+      "evidence_event_ids": [
+        58,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 58,
+          "period": 1,
+          "clock": "14:11",
+          "event_team": "Grambling",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Antwan Burnett, rebound defensive"
+        },
+        {
+          "game_play_number": 63,
+          "period": 1,
+          "clock": "14:04",
+          "event_team": "Grambling",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Emeka Nnaji, 2pt layup pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 64,
+          "period": 1,
+          "clock": "14:04",
+          "event_team": "Grambling",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Team, foul adminTechnical administrative;1freethrow;"
+        },
+        {
+          "game_play_number": 65,
+          "period": 1,
+          "clock": "14:04",
+          "event_team": "Biblical Stud. (TX)",
+          "event_type": "Two Point Jumper",
+          "event_result": "made",
+          "event_description": "Marquice Scott, 2pt jumpshot pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 66,
+          "period": 1,
+          "clock": "14:04",
+          "event_team": "Biblical Stud. (TX)",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Jahreese Jordan, freethrow 1of1 fastbreak;  made"
+        },
+        {
+          "game_play_number": 67,
+          "period": 1,
+          "clock": "13:41",
+          "event_team": "Biblical Stud. (TX)",
+          "event_type": "Two Point Jumper",
+          "event_result": "made",
+          "event_description": "Nickson Bess, 2pt jumpshot   made - Javarius Washington, assist"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            39,
+            39
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                67
+              ],
+              "detail": {
+                "period": 1,
+                "time": 379.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Biblical Stud. (TX)",
+                    "event_ids": [
+                      67
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401731990.json",
+        "sha256": "755bf895388e795802c4bac8f7d57933b1d19044c255d955653549ad138ddf49"
+      }
+    },
+    {
+      "game_id": "401732290",
+      "home": "Lamar University",
+      "away": "TAMU-San Antonio",
+      "frozen_counts": {
+        "Lamar University": 72,
+        "TAMU-San Antonio": 72
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Lamar made basket163 precedes named DREB164 by13 seconds after opposing miss162. DREB164 can resolve162 before163. No additional count alternative established; same-clock made-basket/foul clusters reviewed were explicit and-ones.",
+      "evidence_event_ids": [
+        162,
+        163,
+        164
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 162,
+          "period": 1,
+          "clock": "08:06",
+          "event_team": "TAMU-San Antonio",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Journee Phillips, 2pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 163,
+          "period": 1,
+          "clock": "07:59",
+          "event_team": "Lamar University",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Ja'Sean Jackson, 2pt layup pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 164,
+          "period": 1,
+          "clock": "07:46",
+          "event_team": "Lamar University",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Terrance Dixon Jr., rebound defensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            37,
+            37
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                163
+              ],
+              "detail": {
+                "period": 1,
+                "time": 721.0,
+                "incoming_states": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Lamar University",
+                    "event_ids": [
+                      163
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401732290.json",
+        "sha256": "cb3f243535754822b6b712ee66dcff42fbc498ea23d8c8874231d70977b85737"
+      }
+    },
+    {
+      "game_id": "401806376",
+      "home": "Alabama",
+      "away": "Clemson",
+      "frozen_counts": {
+        "Alabama": 71,
+        "Clemson": 70
+      },
+      "finding": "delayed_rebound_and_horn_phases",
+      "review_note": "Three Clemson misses and three actual rebounds resolve as two OREBs and one defensive endpoint. Two complete opposing ordinary FT awards share the late clock; the final missed FG567 is resolved by DREB569. No additional count alternative established.",
+      "evidence_event_ids": [
+        514,
+        516,
+        517,
+        521,
+        522,
+        523,
+        550,
+        555,
+        567,
+        569
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 514,
+          "period": 2,
+          "clock": "01:38",
+          "event_team": "Clemson",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Zac Foster, 2pt layup pointsinthepaint;blocked;  missed"
+        },
+        {
+          "game_play_number": 516,
+          "period": 2,
+          "clock": "01:36",
+          "event_team": "Clemson",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Team, rebound offensive team;"
+        },
+        {
+          "game_play_number": 517,
+          "period": 2,
+          "clock": "01:36",
+          "event_team": "Clemson",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Zac Foster, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 521,
+          "period": 2,
+          "clock": "01:33",
+          "event_team": "Clemson",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Efrem Johnson, 3pt jumpshot 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 522,
+          "period": 2,
+          "clock": "01:30",
+          "event_team": "Clemson",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Zac Foster, rebound offensive"
+        },
+        {
+          "game_play_number": 523,
+          "period": 2,
+          "clock": "01:29",
+          "event_team": "Alabama",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Aiden Sherrell, rebound defensive"
+        },
+        {
+          "game_play_number": 550,
+          "period": 2,
+          "clock": "00:13",
+          "event_team": "Alabama",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Taylor Bol Bowen, foul personal 2freethrow;"
+        },
+        {
+          "game_play_number": 555,
+          "period": 2,
+          "clock": "00:13",
+          "event_team": "Clemson",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Efrem Johnson, foul personal 2freethrow;"
+        },
+        {
+          "game_play_number": 567,
+          "period": 2,
+          "clock": "00:08",
+          "event_team": "Clemson",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Zac Foster, 2pt layup pointsinthepaint;blocked;  missed"
+        },
+        {
+          "game_play_number": 569,
+          "period": 2,
+          "clock": "00:04",
+          "event_team": "Alabama",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Aiden Sherrell, rebound defensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            38,
+            37
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                523
+              ],
+              "detail": {
+                "period": 2,
+                "time": 1111.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "dreb",
+                    "team": "Alabama",
+                    "event_ids": [
+                      523
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401806376.json",
+        "sha256": "97bdc9548680a3e2f301461e65f55343af1793ab5d01888e919bd3735dcd993c"
+      }
+    },
+    {
+      "game_id": "401806471",
+      "home": "Little Rock",
+      "away": "Lindenwood",
+      "frozen_counts": {
+        "Little Rock": 69,
+        "Lindenwood": 68
+      },
+      "finding": "complete_graph_ambiguity_overridden",
+      "review_note": "Frozen P2 graph explicitly supports33/34 and34/34, but the ledger selects34/34. Both retained full paths have identical event endings; the count difference is the final Little Rock possession after the merged1193\u20131200 window moves horn FG433/OREB432 before both complete FT trips. Source clocks and ESPN raw FT/FG records support preserving FT419/421 at00:04\u2192FT428/431 at00:03\u2192FG433 at00:00, but that positive constraint was absent from the frozen proof. The new generic override guard must exclude this certificate until the graph itself resolves.",
+      "evidence_event_ids": [
+        415,
+        416,
+        418,
+        419,
+        421,
+        427,
+        428,
+        431,
+        432,
+        433
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 415,
+          "period": 2,
+          "clock": "00:08",
+          "event_team": "Little Rock",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Braxton Bayless, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 416,
+          "period": 2,
+          "clock": "00:07",
+          "event_team": "Little Rock",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Braxton Bayless, rebound offensive"
+        },
+        {
+          "game_play_number": 418,
+          "period": 2,
+          "clock": "00:04",
+          "event_team": "Lindenwood",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Jadis Jones, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 419,
+          "period": 2,
+          "clock": "00:04",
+          "event_team": "Little Rock",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Braxton Bayless, freethrow 1of2 2ndchance;  made"
+        },
+        {
+          "game_play_number": 421,
+          "period": 2,
+          "clock": "00:04",
+          "event_team": "Little Rock",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Braxton Bayless, freethrow 2of2 2ndchance;  made"
+        },
+        {
+          "game_play_number": 427,
+          "period": 2,
+          "clock": "00:03",
+          "event_team": "Little Rock",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Tracy Steele Jr., foul personal 2freethrow;"
+        },
+        {
+          "game_play_number": 428,
+          "period": 2,
+          "clock": "00:03",
+          "event_team": "Lindenwood",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Anias Futrell, freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 431,
+          "period": 2,
+          "clock": "00:03",
+          "event_team": "Lindenwood",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Anias Futrell, freethrow 2of2   made"
+        },
+        {
+          "game_play_number": 432,
+          "period": 2,
+          "clock": "00:00",
+          "event_team": "Little Rock",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Johnathan Lawson, rebound offensive"
+        },
+        {
+          "game_play_number": 433,
+          "period": 2,
+          "clock": "00:00",
+          "event_team": "Little Rock",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Braxton Bayless, 3pt jumpshot   missed"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            34,
+            34
+          ],
+          "chronology_issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "event_ids": [],
+              "detail": {
+                "period": 2,
+                "possible_counts": [
+                  [
+                    33,
+                    34
+                  ],
+                  [
+                    34,
+                    34
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401806471.json",
+        "sha256": "67fde81fffb0df3f12e5f0a03c855ae516ed404e4f348fa9c3c917631d9b2715"
+      }
+    },
+    {
+      "game_id": "401808881",
+      "home": "Lamar University",
+      "away": "McNeese",
+      "frozen_counts": {
+        "Lamar University": 57,
+        "McNeese": 59
+      },
+      "finding": "complete_graph_only_hybrid_certificate",
+      "review_note": "This count-certified wrapper actually uses complete_event_graph for both periods, not attempt/endpoint ledgers. Late Lamar make475 and its own foul478 award McNeese the actual missed FT476, then Lamar DREB479; the foul is by the scoring team, so it is not the Brown\u2013Penn offended-team-retained-basket pattern. No additional count alternative established.",
+      "evidence_event_ids": [
+        475,
+        476,
+        477,
+        478,
+        479
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 475,
+          "period": 2,
+          "clock": "00:03",
+          "event_team": "Lamar University",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Rob Lee, Jr., 2pt layup pointsinthepaint;fastbreak;  made"
+        },
+        {
+          "game_play_number": 476,
+          "period": 2,
+          "clock": "00:03",
+          "event_team": "McNeese",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Jacolb Fredson-Cole, freethrow 1of1 fastbreak;  missed"
+        },
+        {
+          "game_play_number": 477,
+          "period": 2,
+          "clock": "00:03",
+          "event_team": "McNeese",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Jacolb Fredson-Cole, foulon"
+        },
+        {
+          "game_play_number": 478,
+          "period": 2,
+          "clock": "00:03",
+          "event_team": "Lamar University",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "King-Njhsanni Wilhite, foul personal oneandone;"
+        },
+        {
+          "game_play_number": 479,
+          "period": 2,
+          "clock": "00:00",
+          "event_team": "Lamar University",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Andrew Holifield, rebound defensive"
+        }
+      ],
+      "certificate_periods": [],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401808881.json",
+        "sha256": "388a1aa8bc262a310012697d1f66884d8e6b0ae33b018468b43792dd14faa33d"
+      }
+    },
+    {
+      "game_id": "401812363",
+      "home": "FIU",
+      "away": "LIU",
+      "frozen_counts": {
+        "FIU": 76,
+        "LIU": 78
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "FIU miss241 and putback243 precede late OREB244 by12 seconds. At the horn LIU OREB261/source miss262 share a clock and can be ordered miss\u2192OREB. No additional count alternative established.",
+      "evidence_event_ids": [
+        241,
+        243,
+        244,
+        245,
+        261,
+        262
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 241,
+          "period": 1,
+          "clock": "01:28",
+          "event_team": "FIU",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Ashton Williamson, 2pt drivinglayup fromturnover;pointsinthepaint;blocked;  missed"
+        },
+        {
+          "game_play_number": 243,
+          "period": 1,
+          "clock": "01:26",
+          "event_team": "FIU",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Eric Dibami, 2pt tipinlayup 2ndchance;fromturnover;pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 244,
+          "period": 1,
+          "clock": "01:14",
+          "event_team": "FIU",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Eric Dibami, rebound offensive"
+        },
+        {
+          "game_play_number": 245,
+          "period": 1,
+          "clock": "00:59",
+          "event_team": "LIU",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Caleb Johnson, 2pt layup pointsinthepaint;  made - Malachi Davis, assist"
+        },
+        {
+          "game_play_number": 261,
+          "period": 1,
+          "clock": "00:04",
+          "event_team": "LIU",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Team, rebound offensive team;"
+        },
+        {
+          "game_play_number": 262,
+          "period": 1,
+          "clock": "00:04",
+          "event_team": "LIU",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Jomo Goings, 2pt turnaroundjumpshot pointsinthepaint;blocked;  missed"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            39,
+            40
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                244
+              ],
+              "detail": {
+                "period": 1,
+                "time": 1126.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "FIU",
+                    "event_ids": [
+                      244
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401812363.json",
+        "sha256": "07204c78bf06a3c677d48cdbb4714008527b99384242083850b8b45a619d09bd"
+      }
+    },
+    {
+      "game_id": "401813386",
+      "home": "Iona",
+      "away": "Niagara",
+      "frozen_counts": {
+        "Iona": 60,
+        "Niagara": 60
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Three Iona misses29/30/33 are accompanied by three OREBs31/32/44; the last OREB follows a complete made FT pair42/43 and cannot resolve its made final shot. A preceding-miss association preserves totals. No additional count alternative established.",
+      "evidence_event_ids": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        42,
+        43,
+        44
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 29,
+          "period": 1,
+          "clock": "15:17",
+          "event_team": "Iona",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Toby Harris, 3pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 30,
+          "period": 1,
+          "clock": "15:15",
+          "event_team": "Iona",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Kosy Akametu, 2pt tipinlayup 2ndchance;fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 31,
+          "period": 1,
+          "clock": "15:14",
+          "event_team": "Iona",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Kosy Akametu, rebound offensive"
+        },
+        {
+          "game_play_number": 32,
+          "period": 1,
+          "clock": "15:14",
+          "event_team": "Iona",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Kosy Akametu, rebound offensive"
+        },
+        {
+          "game_play_number": 33,
+          "period": 1,
+          "clock": "15:14",
+          "event_team": "Iona",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Kosy Akametu, 2pt tipinlayup 2ndchance;fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 42,
+          "period": 1,
+          "clock": "15:14",
+          "event_team": "Iona",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Kosy Akametu, freethrow 1of2 2ndchance;fromturnover;  made"
+        },
+        {
+          "game_play_number": 43,
+          "period": 1,
+          "clock": "15:14",
+          "event_team": "Iona",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Kosy Akametu, freethrow 2of2 2ndchance;fromturnover;  made"
+        },
+        {
+          "game_play_number": 44,
+          "period": 1,
+          "clock": "15:13",
+          "event_team": "Iona",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Kosy Akametu, rebound offensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            29,
+            29
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                31,
+                32,
+                33,
+                35,
+                42,
+                43,
+                44
+              ],
+              "detail": {
+                "period": 1,
+                "time": 287.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Iona",
+                    "event_ids": [
+                      31
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Iona",
+                    "event_ids": [
+                      32
+                    ]
+                  },
+                  {
+                    "kind": "fg",
+                    "team": "Iona",
+                    "event_ids": [
+                      33
+                    ]
+                  },
+                  {
+                    "kind": "foul",
+                    "team": "Niagara",
+                    "event_ids": [
+                      35
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "Iona",
+                    "event_ids": [
+                      42,
+                      43
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Iona",
+                    "event_ids": [
+                      44
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401813386.json",
+        "sha256": "e1a650f9f5c75b46f34ff288bd6f3809079961e7581f28db094acf1c9dbe5ac1"
+      }
+    },
+    {
+      "game_id": "401813762",
+      "home": "California",
+      "away": "UCLA",
+      "frozen_counts": {
+        "California": 70,
+        "UCLA": 70
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Two California misses405/407 and two OREBs408/414 straddle a complete made FT pair412/413. At the end, UCLA miss510\u2192OREB509\u2192explicit second-chance make511 is a legal same-clock permutation. No additional count alternative established.",
+      "evidence_event_ids": [
+        405,
+        407,
+        408,
+        412,
+        413,
+        414,
+        509,
+        510,
+        511
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 405,
+          "period": 2,
+          "clock": "09:01",
+          "event_team": "California",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Semetri (TT) Carr, 2pt layup pointsinthepaint;blocked;  missed"
+        },
+        {
+          "game_play_number": 407,
+          "period": 2,
+          "clock": "08:58",
+          "event_team": "California",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Chris Bell, 3pt jumpshot 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 408,
+          "period": 2,
+          "clock": "08:57",
+          "event_team": "California",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Lee Dort, rebound offensive"
+        },
+        {
+          "game_play_number": 412,
+          "period": 2,
+          "clock": "08:56",
+          "event_team": "California",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Lee Dort, freethrow 1of2 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 413,
+          "period": 2,
+          "clock": "08:56",
+          "event_team": "California",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Lee Dort, freethrow 2of2 2ndchance;  made"
+        },
+        {
+          "game_play_number": 414,
+          "period": 2,
+          "clock": "08:55",
+          "event_team": "California",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Chris Bell, rebound offensive"
+        },
+        {
+          "game_play_number": 509,
+          "period": 2,
+          "clock": "00:29",
+          "event_team": "UCLA",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Xavier Booker, rebound offensive"
+        },
+        {
+          "game_play_number": 510,
+          "period": 2,
+          "clock": "00:29",
+          "event_team": "UCLA",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Xavier Booker, 2pt tipinlayup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 511,
+          "period": 2,
+          "clock": "00:29",
+          "event_team": "UCLA",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Xavier Booker, 2pt tipinlayup pointsinthepaint;2ndchance;  made"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            34,
+            34
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                408,
+                410,
+                411,
+                412,
+                413,
+                414
+              ],
+              "detail": {
+                "period": 2,
+                "time": 665.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "California",
+                    "event_ids": [
+                      408
+                    ]
+                  },
+                  {
+                    "kind": "deadball",
+                    "team": "California",
+                    "event_ids": [
+                      410
+                    ]
+                  },
+                  {
+                    "kind": "foul",
+                    "team": "UCLA",
+                    "event_ids": [
+                      411
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "California",
+                    "event_ids": [
+                      412,
+                      413
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "California",
+                    "event_ids": [
+                      414
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401813762.json",
+        "sha256": "b9e4e6628ae333fc00056d0dd47ddfd3f8b46852c47eb59fe85214370c86e7f1"
+      }
+    },
+    {
+      "game_id": "401817483",
+      "home": "Syracuse",
+      "away": "Hofstra",
+      "frozen_counts": {
+        "Syracuse": 58,
+        "Hofstra": 60
+      },
+      "finding": "unresolved_ordinary_award_metadata",
+      "review_note": "Syracuse shooting2FT foul233 names Hofstra Victory Onuetu234, followed by his made putback235 at the same clock, but there are no actual FTs at this stoppage. ESPN raw places the foul and media timeout before the Hofstra miss/OREB/putback phase, while NCAA specifies a two-shot award. This is contradictory award metadata; no exact alternative count demonstrated, and the review does not certify this phase as clean. It should be considered by the unresolved made-basket/foul metadata guard.",
+      "evidence_event_ids": [
+        228,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 228,
+          "period": 2,
+          "clock": "15:24",
+          "event_team": "Syracuse",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "JJ Starling, 2pt layup pointsinthepaint;blocked;  missed"
+        },
+        {
+          "game_play_number": 230,
+          "period": 2,
+          "clock": "15:20",
+          "event_team": "Syracuse",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "William Kyle III, 2pt tipinlayup 2ndchance;pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 231,
+          "period": 2,
+          "clock": "15:17",
+          "event_team": "Hofstra",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Victory Onuetu, rebound offensive"
+        },
+        {
+          "game_play_number": 232,
+          "period": 2,
+          "clock": "15:17",
+          "event_team": "Hofstra",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Preston Edmead, 2pt jumpshot pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 233,
+          "period": 2,
+          "clock": "15:17",
+          "event_team": "Syracuse",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "William Kyle III, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 234,
+          "period": 2,
+          "clock": "15:17",
+          "event_team": "Hofstra",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Victory Onuetu, foulon"
+        },
+        {
+          "game_play_number": 235,
+          "period": 2,
+          "clock": "15:17",
+          "event_team": "Hofstra",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Victory Onuetu, 2pt tipinlayup 2ndchance;pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 236,
+          "period": 2,
+          "clock": "15:16",
+          "event_team": "Syracuse",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "William Kyle III, rebound offensive"
+        },
+        {
+          "game_play_number": 237,
+          "period": 2,
+          "clock": "15:16",
+          "event_team": "Syracuse",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "William Kyle III, turnover other"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            28,
+            29
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                231,
+                232,
+                233,
+                235,
+                236,
+                237
+              ],
+              "detail": {
+                "period": 2,
+                "time": 284.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Hofstra",
+                    "event_ids": [
+                      231
+                    ]
+                  },
+                  {
+                    "kind": "fg",
+                    "team": "Hofstra",
+                    "event_ids": [
+                      232
+                    ]
+                  },
+                  {
+                    "kind": "foul",
+                    "team": "Syracuse",
+                    "event_ids": [
+                      233
+                    ]
+                  },
+                  {
+                    "kind": "fg",
+                    "team": "Hofstra",
+                    "event_ids": [
+                      235
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Syracuse",
+                    "event_ids": [
+                      236
+                    ]
+                  },
+                  {
+                    "kind": "to",
+                    "team": "Syracuse",
+                    "event_ids": [
+                      237
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401817483.json",
+        "sha256": "6be7bbc56790657a6c4c911d078a77142ee4a3a61e5b055f4302ac39f5309dac"
+      },
+      "positive_reconstruction_probe": {
+        "source_constraint": "Move only named Syracuse OREB236 from15:16 to the same15:20 bucket as same-player explicit second-chance putback230, and require236 before230. Unique prior Syracuse miss228; no intervening Syracuse missed shot. ESPN raw sequence independently places this OREB before that putback despite retaining its late displayed clock.",
+        "result": {
+          "eligible": true,
+          "counts": {
+            "Syracuse": 58,
+            "Hofstra": 60
+          },
+          "ordering_status": "count_invariant",
+          "count_certificate": null
+        },
+        "scope": "Read-only in-memory annotations; production unchanged. This supplies a complete graph with the frozen counts, without changing the contradictory foul-award metadata."
+      }
+    },
+    {
+      "game_id": "401818406",
+      "home": "Denver",
+      "away": "Omaha",
+      "frozen_counts": {
+        "Denver": 71,
+        "Omaha": 71
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Two Omaha misses334/335 and OREBs336/342 straddle a made-final FT pair340/341. The terminal missed FT462 has Denver DREB463 at the horn. No additional count alternative established.",
+      "evidence_event_ids": [
+        334,
+        335,
+        336,
+        340,
+        341,
+        342,
+        462,
+        463
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 334,
+          "period": 2,
+          "clock": "07:27",
+          "event_team": "Omaha",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Ja'Sean Glover, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 335,
+          "period": 2,
+          "clock": "07:25",
+          "event_team": "Omaha",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Brock Scholl, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 336,
+          "period": 2,
+          "clock": "07:24",
+          "event_team": "Omaha",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Paul Djobet, rebound offensive"
+        },
+        {
+          "game_play_number": 340,
+          "period": 2,
+          "clock": "07:24",
+          "event_team": "Omaha",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Paul Djobet, freethrow 1of2 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 341,
+          "period": 2,
+          "clock": "07:24",
+          "event_team": "Omaha",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Paul Djobet, freethrow 2of2 2ndchance;  made"
+        },
+        {
+          "game_play_number": 342,
+          "period": 2,
+          "clock": "07:23",
+          "event_team": "Omaha",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Brock Scholl, rebound offensive"
+        },
+        {
+          "game_play_number": 462,
+          "period": 2,
+          "clock": "00:03",
+          "event_team": "Omaha",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Paul Djobet, freethrow 2of2 fastbreak;  missed"
+        },
+        {
+          "game_play_number": 463,
+          "period": 2,
+          "clock": "00:00",
+          "event_team": "Denver",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Zane Nelson, rebound defensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            37,
+            38
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                336,
+                337,
+                338,
+                340,
+                341,
+                342
+              ],
+              "detail": {
+                "period": 2,
+                "time": 757.0,
+                "incoming_states": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Omaha",
+                    "event_ids": [
+                      336
+                    ]
+                  },
+                  {
+                    "kind": "foul",
+                    "team": "Denver",
+                    "event_ids": [
+                      337
+                    ]
+                  },
+                  {
+                    "kind": "deadball",
+                    "team": "Omaha",
+                    "event_ids": [
+                      338
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "Omaha",
+                    "event_ids": [
+                      340,
+                      341
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Omaha",
+                    "event_ids": [
+                      342
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401818406.json",
+        "sha256": "f21898d3eef421e4f725e102f3b8254b5dc1f73df4f9c3e38c9ef9f660bf63dd"
+      }
+    },
+    {
+      "game_id": "401820597",
+      "home": "Akron",
+      "away": "Penn St.-Shenango",
+      "frozen_counts": {
+        "Akron": 83,
+        "Penn St.-Shenango": 84
+      },
+      "finding": "unresolved_control_chronology",
+      "review_note": "Mid-period opposing control is inconsistent around Akron DREB333 and Penn State make334. At the end Akron makes490 at00:25 and497 at00:06 with only Penn State substitutions between; no Penn State endpoint is locally recorded. This is not clean chronology, even though scalar identities match. Without a positively identified alternative phase, no different total was established.",
+      "evidence_event_ids": [
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        346,
+        487,
+        488,
+        489,
+        490,
+        497
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 329,
+          "period": 2,
+          "clock": "12:52",
+          "event_team": "Penn St.-Shenango",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Cameron Brown, 2pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 330,
+          "period": 2,
+          "clock": "12:50",
+          "event_team": "Akron",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Zach Halligan, rebound defensive"
+        },
+        {
+          "game_play_number": 331,
+          "period": 2,
+          "clock": "12:49",
+          "event_team": "Akron",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Zach Halligan, turnover lostball"
+        },
+        {
+          "game_play_number": 332,
+          "period": 2,
+          "clock": "12:44",
+          "event_team": "Penn St.-Shenango",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Zach Walker, 2pt layup fromturnover;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 333,
+          "period": 2,
+          "clock": "12:41",
+          "event_team": "Akron",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Zach Halligan, rebound defensive"
+        },
+        {
+          "game_play_number": 334,
+          "period": 2,
+          "clock": "12:40",
+          "event_team": "Penn St.-Shenango",
+          "event_type": "Three Point Jumper",
+          "event_result": "made",
+          "event_description": "D'Montez Owens, 3pt jumpshot   made - Devin Alston, assist"
+        },
+        {
+          "game_play_number": 335,
+          "period": 2,
+          "clock": "12:34",
+          "event_team": "Penn St.-Shenango",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Devin Alston, 3pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 336,
+          "period": 2,
+          "clock": "12:34",
+          "event_team": "Akron",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Shammah Scott, rebound defensive"
+        },
+        {
+          "game_play_number": 337,
+          "period": 2,
+          "clock": "12:34",
+          "event_team": "Akron",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Sharron Young, turnover travel"
+        },
+        {
+          "game_play_number": 346,
+          "period": 2,
+          "clock": "12:34",
+          "event_team": "Akron",
+          "event_type": "Three Point Jumper",
+          "event_result": "made",
+          "event_description": "Bowen Hardman, 3pt jumpshot   made - Shammah Scott, assist"
+        },
+        {
+          "game_play_number": 487,
+          "period": 2,
+          "clock": "00:45",
+          "event_team": "Penn St.-Shenango",
+          "event_type": "Three Point Jumper",
+          "event_result": "made",
+          "event_description": "Cameron Brown, 3pt jumpshot   made"
+        },
+        {
+          "game_play_number": 488,
+          "period": 2,
+          "clock": "00:27",
+          "event_team": "Akron",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Zach Halligan, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 489,
+          "period": 2,
+          "clock": "00:25",
+          "event_team": "Akron",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Rich Brisco, rebound offensive"
+        },
+        {
+          "game_play_number": 490,
+          "period": 2,
+          "clock": "00:25",
+          "event_team": "Akron",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Rich Brisco, 2pt layup 2ndchance;pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 497,
+          "period": 2,
+          "clock": "00:06",
+          "event_team": "Akron",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Halil Barre, 2pt layup pointsinthepaint;  made - Zach Halligan, assist"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            43,
+            44
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                334
+              ],
+              "detail": {
+                "period": 2,
+                "time": 440.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Penn St.-Shenango",
+                    "event_ids": [
+                      334
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401820597.json",
+        "sha256": "5e8e9aac53e629d56e5d8de204e97cf0b1de1e89af9a1360c65d7a3dfa763fa9"
+      }
+    },
+    {
+      "game_id": "401823533",
+      "home": "California Baptist",
+      "away": "UC Riverside",
+      "frozen_counts": {
+        "California Baptist": 76,
+        "UC Riverside": 76
+      },
+      "finding": "dense_same_clock_search_limit",
+      "review_note": "The first failure is a13-action bucket with multiple misses/rebounds and one turnover, exceeding the graph search limit. No ambiguous foul/made-basket pair is present; other made-basket/foul clusters are explicit and-ones. The period end has final missed FT243\u2192DREB248\u2192made249. No count alternative established; this is scalar rather than full chronology validation.",
+      "evidence_event_ids": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        237,
+        238,
+        239,
+        240,
+        241,
+        243,
+        248,
+        249
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 80,
+          "period": 1,
+          "clock": "13:25",
+          "event_team": "UC Riverside",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Osiris Grady, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 81,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "UC Riverside",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Osiris Grady, rebound offensive"
+        },
+        {
+          "game_play_number": 82,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "California Baptist",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Bradey Henige, rebound offensive"
+        },
+        {
+          "game_play_number": 83,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "California Baptist",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Jonathan Griman, rebound offensive"
+        },
+        {
+          "game_play_number": 84,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "UC Riverside",
+          "event_type": "Dunk",
+          "event_result": "made",
+          "event_description": "Osiris Grady, 2pt tipindunk 2ndchance;pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 85,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "UC Riverside",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Dylan Godfrey, 3pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 86,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "California Baptist",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Bradey Henige, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 87,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "California Baptist",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Jonathan Griman, 3pt jumpshot 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 88,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "UC Riverside",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Osiris Grady, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 89,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "California Baptist",
+          "event_type": "Dunk",
+          "event_result": "missed",
+          "event_description": "Jonathan Griman, 2pt alleyoop pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 90,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "California Baptist",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Bradey Henige, rebound defensive"
+        },
+        {
+          "game_play_number": 91,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "California Baptist",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Bradey Henige, rebound defensive"
+        },
+        {
+          "game_play_number": 92,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "UC Riverside",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Marqui Worthy, rebound defensive"
+        },
+        {
+          "game_play_number": 93,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "California Baptist",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Bradey Henige, turnover lostball"
+        },
+        {
+          "game_play_number": 94,
+          "period": 1,
+          "clock": "13:10",
+          "event_team": "UC Riverside",
+          "event_type": "Steal",
+          "event_result": null,
+          "event_description": "De'Undrae Perteete, steal"
+        },
+        {
+          "game_play_number": 237,
+          "period": 1,
+          "clock": "00:16",
+          "event_team": "UC Riverside",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Andrew Henderson, 2pt stepbackjumpshot   missed"
+        },
+        {
+          "game_play_number": 238,
+          "period": 1,
+          "clock": "00:14",
+          "event_team": "UC Riverside",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Marqui Worthy, rebound offensive"
+        },
+        {
+          "game_play_number": 239,
+          "period": 1,
+          "clock": "00:14",
+          "event_team": "California Baptist",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Devon Malcolm, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 240,
+          "period": 1,
+          "clock": "00:14",
+          "event_team": "UC Riverside",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Marqui Worthy, foulon"
+        },
+        {
+          "game_play_number": 241,
+          "period": 1,
+          "clock": "00:14",
+          "event_team": "UC Riverside",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Marqui Worthy, freethrow 1of2 2ndchance;fastbreak;  missed"
+        },
+        {
+          "game_play_number": 243,
+          "period": 1,
+          "clock": "00:14",
+          "event_team": "UC Riverside",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Marqui Worthy, freethrow 2of2 2ndchance;fastbreak;  missed"
+        },
+        {
+          "game_play_number": 248,
+          "period": 1,
+          "clock": "00:12",
+          "event_team": "California Baptist",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Jayden Jackson, rebound defensive"
+        },
+        {
+          "game_play_number": 249,
+          "period": 1,
+          "clock": "00:01",
+          "event_team": "California Baptist",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Dominique Daniels Jr., 2pt drivinglayup pointsinthepaint;  made"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            41,
+            41
+          ],
+          "chronology_issues": [
+            {
+              "code": "ordering_search_limit",
+              "event_ids": [
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88,
+                89,
+                90,
+                91,
+                92,
+                93
+              ],
+              "detail": {
+                "period": 1,
+                "time": 410.0,
+                "actions": 13
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401823533.json",
+        "sha256": "9fd39ee20f013c72dedfa3e095763a0aab854b12ba9c3945bc2dd258596e2e05"
+      }
+    },
+    {
+      "game_id": "401824937",
+      "home": "North Texas",
+      "away": "Central Ark.",
+      "frozen_counts": {
+        "North Texas": 70,
+        "Central Ark.": 69
+      },
+      "finding": "delayed_rebound_turnover",
+      "review_note": "North Texas turnover283 precedes the same named player\u2019s defensive rebound286 by1 second after Central Arkansas miss282. Rebound286\u2192TO283\u2192opposingTO287 is compatible with the actual events. No additional count alternative established.",
+      "evidence_event_ids": [
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        286,
+        287,
+        288
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 278,
+          "period": 2,
+          "clock": "18:45",
+          "event_team": "North Texas",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "David Terrell Jr., foulon"
+        },
+        {
+          "game_play_number": 279,
+          "period": 2,
+          "clock": "18:45",
+          "event_team": "North Texas",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "David Terrell Jr., freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 280,
+          "period": 2,
+          "clock": "18:45",
+          "event_team": "North Texas",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "David Terrell Jr., freethrow 2of2   missed"
+        },
+        {
+          "game_play_number": 281,
+          "period": 2,
+          "clock": "18:40",
+          "event_team": "Central Ark.",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Camren Hunter, rebound defensive"
+        },
+        {
+          "game_play_number": 282,
+          "period": 2,
+          "clock": "18:39",
+          "event_team": "Central Ark.",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Camren Hunter, 2pt drivinglayup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 283,
+          "period": 2,
+          "clock": "18:37",
+          "event_team": "North Texas",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Reece Robinson, turnover lostball"
+        },
+        {
+          "game_play_number": 286,
+          "period": 2,
+          "clock": "18:36",
+          "event_team": "North Texas",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Reece Robinson, rebound defensive"
+        },
+        {
+          "game_play_number": 287,
+          "period": 2,
+          "clock": "18:35",
+          "event_team": "Central Ark.",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Camren Hunter, turnover badpass"
+        },
+        {
+          "game_play_number": 288,
+          "period": 2,
+          "clock": "18:35",
+          "event_team": "North Texas",
+          "event_type": "Steal",
+          "event_result": null,
+          "event_description": "Reece Robinson, steal"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            38,
+            37
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                283
+              ],
+              "detail": {
+                "period": 2,
+                "time": 83.0,
+                "incoming_states": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "to",
+                    "team": "North Texas",
+                    "event_ids": [
+                      283
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401824937.json",
+        "sha256": "d7425ab710e4ae05b8bf2ef91803d81a569a33e94f8f8b5b558f039be9a44651"
+      }
+    },
+    {
+      "game_id": "401826056",
+      "home": "UMBC",
+      "away": "Army West Point",
+      "frozen_counts": {
+        "UMBC": 66,
+        "Army West Point": 66
+      },
+      "finding": "delayed_rebound_turnover",
+      "review_note": "UMBC OREB244 is posted27 seconds after miss241 and13 seconds after its own TO242. Associating244 before242 preserves both turnovers and the rebound count; source chronology remains unresolved. Final missed FG465 has an actual opposing Team DREB466 at00:00. No additional count alternative established.",
+      "evidence_event_ids": [
+        241,
+        242,
+        243,
+        244,
+        245,
+        465,
+        466
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 241,
+          "period": 2,
+          "clock": "16:31",
+          "event_team": "UMBC",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "DJ Armstrong, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 242,
+          "period": 2,
+          "clock": "16:17",
+          "event_team": "UMBC",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Josh Odunowo, turnover badpass"
+        },
+        {
+          "game_play_number": 243,
+          "period": 2,
+          "clock": "16:17",
+          "event_team": "Army West Point",
+          "event_type": "Steal",
+          "event_result": null,
+          "event_description": "Jackson Furman, steal"
+        },
+        {
+          "game_play_number": 244,
+          "period": 2,
+          "clock": "16:04",
+          "event_team": "UMBC",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Josh Odunowo, rebound offensive"
+        },
+        {
+          "game_play_number": 245,
+          "period": 2,
+          "clock": "16:04",
+          "event_team": "Army West Point",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Ryan Curry, turnover lostball"
+        },
+        {
+          "game_play_number": 465,
+          "period": 2,
+          "clock": "00:01",
+          "event_team": "UMBC",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Ace Valentine, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 466,
+          "period": 2,
+          "clock": "00:00",
+          "event_team": "Army West Point",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Team, rebound defensive team;"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            34,
+            33
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                244,
+                245
+              ],
+              "detail": {
+                "period": 2,
+                "time": 236.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "UMBC",
+                    "event_ids": [
+                      244
+                    ]
+                  },
+                  {
+                    "kind": "to",
+                    "team": "Army West Point",
+                    "event_ids": [
+                      245
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401826056.json",
+        "sha256": "de736ab4f8173953bc03714ffb5354130e93a05fce67a5eb09ef53cd99cefa8c"
+      }
+    },
+    {
+      "game_id": "401828211",
+      "home": "Rice",
+      "away": "North Texas",
+      "frozen_counts": {
+        "Rice": 82,
+        "North Texas": 81
+      },
+      "finding": "delayed_rebound_turnover",
+      "review_note": "Rice OREB373 is posted after its own TO369/opposing steal370 and foul371. Later opposing miss374, Rice offensive TO375 and Rice DREB378 need ordering. Overtime made492 is explicitly paired with missed and-one496/ordinary shooting foul498, followed by opposing DREB495 and an additional observed ordinary award494. No new alternative total established.",
+      "evidence_event_ids": [
+        367,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        503,
+        506
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 367,
+          "period": 2,
+          "clock": "07:08",
+          "event_team": "Rice",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Stephen Giwa, 2pt jumpshot pointsinthepaint;blocked;  missed"
+        },
+        {
+          "game_play_number": 369,
+          "period": 2,
+          "clock": "07:06",
+          "event_team": "Rice",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Stephen Giwa, turnover lostball"
+        },
+        {
+          "game_play_number": 370,
+          "period": 2,
+          "clock": "07:06",
+          "event_team": "North Texas",
+          "event_type": "Steal",
+          "event_result": null,
+          "event_description": "Cole Franklin, steal"
+        },
+        {
+          "game_play_number": 371,
+          "period": 2,
+          "clock": "07:04",
+          "event_team": "Rice",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Jalen Smith, foul personal"
+        },
+        {
+          "game_play_number": 372,
+          "period": 2,
+          "clock": "07:04",
+          "event_team": "North Texas",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Cole Franklin, foulon"
+        },
+        {
+          "game_play_number": 373,
+          "period": 2,
+          "clock": "06:57",
+          "event_team": "Rice",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Stephen Giwa, rebound offensive"
+        },
+        {
+          "game_play_number": 374,
+          "period": 2,
+          "clock": "06:42",
+          "event_team": "North Texas",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "EJ Horton, 2pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 375,
+          "period": 2,
+          "clock": "06:41",
+          "event_team": "Rice",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Jalen Smith, turnover offensive"
+        },
+        {
+          "game_play_number": 376,
+          "period": 2,
+          "clock": "06:41",
+          "event_team": "North Texas",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "EJ Horton, foulon"
+        },
+        {
+          "game_play_number": 377,
+          "period": 2,
+          "clock": "06:41",
+          "event_team": "Rice",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Jalen Smith, foul offensive"
+        },
+        {
+          "game_play_number": 378,
+          "period": 2,
+          "clock": "06:41",
+          "event_team": "Rice",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Jalen Smith, rebound defensive"
+        },
+        {
+          "game_play_number": 491,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "Rice",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Jimmy Oladokun Jr., rebound offensive"
+        },
+        {
+          "game_play_number": 492,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "Rice",
+          "event_type": "Two Point Jumper",
+          "event_result": "made",
+          "event_description": "Jimmy Oladokun Jr., 2pt jumpshot 2ndchance;pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 493,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "North Texas",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Cole Franklin, foulon"
+        },
+        {
+          "game_play_number": 494,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "Rice",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Eternity Eguagie, foul personal 2freethrow;"
+        },
+        {
+          "game_play_number": 495,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "North Texas",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Cole Franklin, rebound defensive"
+        },
+        {
+          "game_play_number": 496,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "Rice",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Jimmy Oladokun Jr., freethrow 1of1 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 497,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "Rice",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Jimmy Oladokun Jr., foulon"
+        },
+        {
+          "game_play_number": 498,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "North Texas",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "EJ Horton, foul personal shooting;1freethrow;"
+        },
+        {
+          "game_play_number": 503,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "North Texas",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Cole Franklin, freethrow 1of2 fastbreak;  made"
+        },
+        {
+          "game_play_number": 506,
+          "period": 3,
+          "clock": "02:36",
+          "event_team": "North Texas",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Cole Franklin, freethrow 2of2 fastbreak;  made"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            32,
+            33
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                373
+              ],
+              "detail": {
+                "period": 2,
+                "time": 783.0,
+                "incoming_states": [
+                  [
+                    1,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "oreb",
+                    "team": "Rice",
+                    "event_ids": [
+                      373
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401828211.json",
+        "sha256": "55adb2b1596401f7859a8a55a097abafda6ff23baca4d4c295342347992d0ea7"
+      }
+    },
+    {
+      "game_id": "401828371",
+      "home": "George Washington",
+      "away": "Davidson",
+      "frozen_counts": {
+        "George Washington": 66,
+        "Davidson": 65
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Davidson fastbreak make522 precedes its DREB523 after George Washington miss520. DREB523 can resolve520 before the make. End missed FT525\u2192GW Team DREB530 and missedFG533\u2192Davidson DREB535 preserve actual endpoint roles. No additional count alternative established.",
+      "evidence_event_ids": [
+        518,
+        519,
+        520,
+        522,
+        523,
+        524,
+        525,
+        527,
+        529,
+        530,
+        533,
+        535
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 518,
+          "period": 2,
+          "clock": "00:31",
+          "event_team": "George Washington",
+          "event_type": "Two Point Jumper",
+          "event_result": "missed",
+          "event_description": "Tre Dinkins, 2pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 519,
+          "period": 2,
+          "clock": "00:27",
+          "event_team": "George Washington",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Garrett Johnson, rebound offensive"
+        },
+        {
+          "game_play_number": 520,
+          "period": 2,
+          "clock": "00:27",
+          "event_team": "George Washington",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Garrett Johnson, 2pt layup 2ndchance;pointsinthepaint;blocked;  missed"
+        },
+        {
+          "game_play_number": 522,
+          "period": 2,
+          "clock": "00:22",
+          "event_team": "Davidson",
+          "event_type": "Dunk",
+          "event_result": "made",
+          "event_description": "Devin Brown, 2pt dunk pointsinthepaint;fastbreak;  made - Parker Friedrichsen, assist"
+        },
+        {
+          "game_play_number": 523,
+          "period": 2,
+          "clock": "00:19",
+          "event_team": "Davidson",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Josh Scovens, rebound defensive"
+        },
+        {
+          "game_play_number": 524,
+          "period": 2,
+          "clock": "00:10",
+          "event_team": "George Washington",
+          "event_type": "Three Point Jumper",
+          "event_result": "made",
+          "event_description": "Garrett Johnson, 3pt jumpshot   made - Christian Jones, assist"
+        },
+        {
+          "game_play_number": 525,
+          "period": 2,
+          "clock": "00:08",
+          "event_team": "Davidson",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Parker Friedrichsen, freethrow 2of2 fastbreak;  missed"
+        },
+        {
+          "game_play_number": 527,
+          "period": 2,
+          "clock": "00:08",
+          "event_team": "Davidson",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Parker Friedrichsen, freethrow 1of2 fastbreak;  missed"
+        },
+        {
+          "game_play_number": 529,
+          "period": 2,
+          "clock": "00:08",
+          "event_team": "George Washington",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Trey Autry, foul personal 2freethrow;"
+        },
+        {
+          "game_play_number": 530,
+          "period": 2,
+          "clock": "00:07",
+          "event_team": "George Washington",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Team, rebound defensive team;"
+        },
+        {
+          "game_play_number": 533,
+          "period": 2,
+          "clock": "00:04",
+          "event_team": "George Washington",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Tre Dinkins, 3pt jumpshot blocked;  missed"
+        },
+        {
+          "game_play_number": 535,
+          "period": 2,
+          "clock": "00:00",
+          "event_team": "Davidson",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Roberts Blums, rebound defensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            34,
+            34
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                522
+              ],
+              "detail": {
+                "period": 2,
+                "time": 1178.0,
+                "incoming_states": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Davidson",
+                    "event_ids": [
+                      522
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401828371.json",
+        "sha256": "2a722fe6f384bdb774385ff973affcf3297135c3fe974ec4569b1be8983f3cdd"
+      }
+    },
+    {
+      "game_id": "401828716",
+      "home": "Morgan St.",
+      "away": "Howard",
+      "frozen_counts": {
+        "Morgan St.": 72,
+        "Howard": 72
+      },
+      "finding": "unresolved_control_chronology",
+      "review_note": "Howard consecutive makes126/127 conflict with strict ownership; at the next clock opposing miss128, opposing DREB129 and Howard two-shot missed FT130/131 are interleaved. The horn has opposing turnovers246/249 plus a from-turnover missed shot248 and Team OREB247. No additional count vector established, but full chronology remains unverified.",
+      "evidence_event_ids": [
+        120,
+        121,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        246,
+        247,
+        248,
+        249
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 120,
+          "period": 1,
+          "clock": "10:20",
+          "event_team": "Howard",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Bryce Harris, rebound defensive"
+        },
+        {
+          "game_play_number": 121,
+          "period": 1,
+          "clock": "10:20",
+          "event_team": "Morgan St.",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Rob Lawson, freethrow 2of2   missed"
+        },
+        {
+          "game_play_number": 124,
+          "period": 1,
+          "clock": "10:08",
+          "event_team": "Howard",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Alex Cotton, foulon"
+        },
+        {
+          "game_play_number": 125,
+          "period": 1,
+          "clock": "10:08",
+          "event_team": "Morgan St.",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Alfred Worrell Jr., foul personal"
+        },
+        {
+          "game_play_number": 126,
+          "period": 1,
+          "clock": "10:06",
+          "event_team": "Howard",
+          "event_type": "Layup",
+          "event_result": "made",
+          "event_description": "Cedric Taylor III, 2pt layup pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 127,
+          "period": 1,
+          "clock": "09:34",
+          "event_team": "Howard",
+          "event_type": "Three Point Jumper",
+          "event_result": "made",
+          "event_description": "Alex Cotton, 3pt jumpshot   made"
+        },
+        {
+          "game_play_number": 128,
+          "period": 1,
+          "clock": "09:33",
+          "event_team": "Morgan St.",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Walter Peggs Jr., 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 129,
+          "period": 1,
+          "clock": "09:33",
+          "event_team": "Morgan St.",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Alfred Worrell Jr., rebound defensive"
+        },
+        {
+          "game_play_number": 130,
+          "period": 1,
+          "clock": "09:33",
+          "event_team": "Howard",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Cedric Taylor III, freethrow 1of2 fastbreak;  missed"
+        },
+        {
+          "game_play_number": 131,
+          "period": 1,
+          "clock": "09:33",
+          "event_team": "Howard",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Cedric Taylor III, freethrow 2of2 fastbreak;  missed"
+        },
+        {
+          "game_play_number": 132,
+          "period": 1,
+          "clock": "09:33",
+          "event_team": "Howard",
+          "event_type": "Deadball Rebound",
+          "event_result": null,
+          "event_description": "Team, rebound offensivedeadball"
+        },
+        {
+          "game_play_number": 133,
+          "period": 1,
+          "clock": "09:33",
+          "event_team": "Morgan St.",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Elijah Davis, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 246,
+          "period": 1,
+          "clock": "00:02",
+          "event_team": "Howard",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Cedric Taylor III, turnover other"
+        },
+        {
+          "game_play_number": 247,
+          "period": 1,
+          "clock": "00:01",
+          "event_team": "Howard",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Team, rebound offensive team;"
+        },
+        {
+          "game_play_number": 248,
+          "period": 1,
+          "clock": "00:01",
+          "event_team": "Howard",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "Alex Cotton, 3pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 249,
+          "period": 1,
+          "clock": "00:01",
+          "event_team": "Morgan St.",
+          "event_type": "Turnover",
+          "event_result": null,
+          "event_description": "Rob Lawson, turnover outofbounds"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 1,
+          "counts": [
+            34,
+            34
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                127
+              ],
+              "detail": {
+                "period": 1,
+                "time": 626.0,
+                "incoming_states": [
+                  [
+                    0,
+                    -1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "fg",
+                    "team": "Howard",
+                    "event_ids": [
+                      127
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401828716.json",
+        "sha256": "6ccc7d1904ed0e6a04350ebfcb6c08f79e905a1c30697d8ee1ab27d98bfc4b7c"
+      }
+    },
+    {
+      "game_id": "401858190",
+      "home": "Toledo",
+      "away": "Massachusetts",
+      "frozen_counts": {
+        "Toledo": 70,
+        "Massachusetts": 71
+      },
+      "finding": "delayed_rebound_sequence",
+      "review_note": "Massachusetts two FG misses314/315 and a terminal FT miss318 have exactly three rebounds320/321/322: two offensive and one Toledo defensive. Two OREBs can be assigned before the actual FT trip, with DREB322 ending it. No additional count alternative established.",
+      "evidence_event_ids": [
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322
+      ],
+      "source_rows": [
+        {
+          "game_play_number": 314,
+          "period": 2,
+          "clock": "10:12",
+          "event_team": "Massachusetts",
+          "event_type": "Three Point Jumper",
+          "event_result": "missed",
+          "event_description": "K'Jei Parker, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 315,
+          "period": 2,
+          "clock": "10:11",
+          "event_team": "Massachusetts",
+          "event_type": "Layup",
+          "event_result": "missed",
+          "event_description": "Dwayne Wimbley, Jr., 2pt layup 2ndchance;pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 316,
+          "period": 2,
+          "clock": "10:10",
+          "event_team": "Toledo",
+          "event_type": "Commits Foul",
+          "event_result": null,
+          "event_description": "Sean Craig, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 317,
+          "period": 2,
+          "clock": "10:10",
+          "event_team": "Massachusetts",
+          "event_type": "Draw Foul",
+          "event_result": null,
+          "event_description": "Dimitri Clerc, foulon"
+        },
+        {
+          "game_play_number": 318,
+          "period": 2,
+          "clock": "10:10",
+          "event_team": "Massachusetts",
+          "event_type": "Free Throw",
+          "event_result": "missed",
+          "event_description": "Dimitri Clerc, freethrow 2of2 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 319,
+          "period": 2,
+          "clock": "10:10",
+          "event_team": "Massachusetts",
+          "event_type": "Free Throw",
+          "event_result": "made",
+          "event_description": "Dimitri Clerc, freethrow 1of2 2ndchance;  made"
+        },
+        {
+          "game_play_number": 320,
+          "period": 2,
+          "clock": "10:09",
+          "event_team": "Massachusetts",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Dimitri Clerc, rebound offensive"
+        },
+        {
+          "game_play_number": 321,
+          "period": 2,
+          "clock": "10:09",
+          "event_team": "Massachusetts",
+          "event_type": "Offensive Rebound",
+          "event_result": null,
+          "event_description": "Dwayne Wimbley, Jr., rebound offensive"
+        },
+        {
+          "game_play_number": 322,
+          "period": 2,
+          "clock": "10:07",
+          "event_team": "Toledo",
+          "event_type": "Defensive Rebound",
+          "event_result": null,
+          "event_description": "Austin Parks, rebound defensive"
+        }
+      ],
+      "certificate_periods": [
+        {
+          "period": 2,
+          "counts": [
+            33,
+            33
+          ],
+          "chronology_issues": [
+            {
+              "code": "no_consistent_event_order",
+              "event_ids": [
+                316,
+                319,
+                318,
+                320,
+                321,
+                322
+              ],
+              "detail": {
+                "period": 2,
+                "time": 593.0,
+                "incoming_states": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "actions": [
+                  {
+                    "kind": "foul",
+                    "team": "Toledo",
+                    "event_ids": [
+                      316
+                    ]
+                  },
+                  {
+                    "kind": "ft_trip",
+                    "team": "Massachusetts",
+                    "event_ids": [
+                      319,
+                      318
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Massachusetts",
+                    "event_ids": [
+                      320
+                    ]
+                  },
+                  {
+                    "kind": "oreb",
+                    "team": "Massachusetts",
+                    "event_ids": [
+                      321
+                    ]
+                  },
+                  {
+                    "kind": "dreb",
+                    "team": "Toledo",
+                    "event_ids": [
+                      322
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "artifact": {
+        "path": "college_basketball/data/possession/v3_1/known/4027c5bbf747/401858190.json",
+        "sha256": "fac6cda52261f278d442841b8335ca6989e3617e0da90e7c79cad37bc1075c1a"
+      }
+    }
+  ],
+  "positive_constraint_prototypes": [
+    {
+      "game_id": "401600131",
+      "edges": [
+        [
+          242,
+          240
+        ]
+      ],
+      "evidence": "Actual shot240 says fromturnover, unique same-clock opponent TO242, matching steal244 by shot240 shooter.",
+      "prototype_counts": {
+        "Oklahoma St.": 69,
+        "Abilene Christian": 69
+      }
+    },
+    {
+      "game_id": "401599510",
+      "edges": [
+        [
+          475,
+          477
+        ],
+        [
+          477,
+          486
+        ]
+      ],
+      "evidence": "Actual FT477 says fromturnover afterTO475; complete ordinary FT phase at00:03 precedes shot486 at00:02. Requires a generic positive phase guard, not a count-selected edge.",
+      "prototype_counts": {
+        "Villanova": 71,
+        "Marquette": 71
+      }
+    },
+    {
+      "game_id": "401715388",
+      "edges": [
+        [
+          461,
+          468
+        ]
+      ],
+      "evidence": "Actual Omaha shot461 at00:03 precedes complete opposing hornFT phase468 at00:00. Requires preserving identified non-rebound live phases through a rebound-clock window.",
+      "prototype_counts": {
+        "Minnesota": 66,
+        "Omaha": 65
+      }
+    },
+    {
+      "game_id": "401806471",
+      "edges": [
+        [
+          419,
+          427
+        ],
+        [
+          428,
+          433
+        ]
+      ],
+      "evidence": "Complete FT phases at00:04 and00:03 precede hornshot00:00 in both raw feeds; first phase is also followed by substitution-in of next fouler. Current merged rebound window erases that phase distinction.",
+      "prototype_counts": {
+        "Little Rock": 69,
+        "Lindenwood": 68
+      }
+    }
+  ]
+}

@@ -104,9 +104,14 @@ def main():
     parser.add_argument('--catalog',type=Path,default=ROOT/'data/bulk/basketball.duckdb')
     parser.add_argument('--cache-dir',type=Path,default=ROOT/'data/penalty_review/espn_summaries')
     parser.add_argument('--manifest',type=Path,default=HERE/'reference_inputs_v3.json')
+    parser.add_argument('--freeze',type=Path,default=HERE/'freeze_v3.json',
+                        help='Freeze record for this evaluation; old frozen cache remains protected independently.')
     parser.add_argument('--include-holdout',action='store_true')
     args=parser.parse_args()
-    if (HERE/'freeze_v3.json').exists():raise ValueError('Cannot change reference inputs after engine freeze')
+    if args.freeze.exists():raise ValueError('Cannot change reference inputs after engine freeze')
+    if ((HERE/'freeze_v3.json').exists() and
+        args.cache_dir.resolve()==(ROOT/'data/penalty_review/espn_summaries').resolve()):
+        raise ValueError('Cannot modify the frozen v3 reference cache')
     if args.manifest.exists():raise ValueError('Reference input manifest is immutable; refuse overwrite')
     selection=json.loads(args.selection.read_text())
     known={str(g['game_id']) for key in ['development','regression'] for g in selection[key]}

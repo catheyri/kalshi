@@ -2,6 +2,43 @@
 from copy import deepcopy
 
 
+def _later_and_one_phase(other, action, actions, events):
+    """Identify a separate later one-shot shooting-foul phase."""
+    if (other['time']<=action['time'] or other['team']!=action['team'] or other.get('special')
+            or other.get('award')!=1 or 'shooting' not in other['text'].lower()
+            or any(w in other['text'].lower() for w in ['double','simultaneous'])):return None
+    trips=[a for a in actions if a['kind']=='and_one' and a['period']==other['period']
+           and a['time']==other['time'] and a['team']!=other['team']]
+    if len(trips)!=1:return None
+    trip=trips[0];fg=[e for e in trip['events'] if e['kind']=='fg'];ft=[e for e in trip['events'] if e['kind']=='ft']
+    if len(fg)!=1 or len(ft)!=1 or fg[0]['player']!=ft[0]['player'] or fg[0]['time']!=other['time']:return None
+    drawn=[e for e in events if e['type']=='Draw Foul' and (e['period'],e['team'],e['time'],e['player'])==
+           (other['period'],trip['team'],other['time'],ft[0]['player']) and abs(e['id']-other['id'])<=4]
+    if len(drawn)!=1:return None
+    return {'draw_ids':[drawn[0]['id']], 'events':[other]+fg+ft+drawn}
+
+
+def _completed_award_before_later_turnover(foul, turnover, actions, events):
+    """A fully observed made FT award separates a later live-ball turnover."""
+    if (turnover['time']<=foul['time'] or turnover['id']<=foul['id']
+            or any(w in turnover['text'].lower() for w in ['offensive','foul','technical'])):return None
+    trips=[a for a in actions if a['kind']=='ft_trip' and
+           (a['period'],a['time'])==(foul['period'],foul['time']) and a['team']!=foul['team']]
+    if len(trips)!=1:return None
+    trip=trips[0];shots=trip['events'];award=foul.get('award')
+    if (not award or len(shots)!=award or any(e['kind']!='ft' or e['time']!=foul['time'] for e in shots)
+            or len({e['player'] for e in shots})!=1
+            or sorted(e.get('attempt') or 0 for e in shots)!=list(range(1,award+1))
+            or any(e.get('attempts')!=award for e in shots)
+            or next(e for e in shots if e['attempt']==award)['result']!='made'
+            or not all(foul['id']<e['id']<turnover['id'] for e in shots)):return None
+    drawn=[e for e in events if e['type']=='Draw Foul' and
+           (e['period'],e['time'],e['team'],e['player'])==(foul['period'],foul['time'],trip['team'],shots[0]['player'])
+           and abs(e['id']-foul['id'])<=4]
+    if len(drawn)!=1:return None
+    return {'events':foul['events']+shots+drawn+turnover.get('events',[turnover])}
+
+
 def refresh_ordinary_foul_awards(actions, events, issue, repair):
     """Propagate new held/control evidence without regrouping existing actions."""
     result=deepcopy(actions)
@@ -41,6 +78,13 @@ def ordinary_award_evidence(actions, events, issue, repair):
         neighbors = [e for e in events if e['period'] == action['period']]
         other_fouls = [e for e in neighbors if e['id'] != action['id'] and e['type'] == 'Commits Foul'
                        and abs(e['time'] - action['time']) <= 2 and 'challenge' not in e['text'].lower()]
+        separated={e['id']:proof for e in other_fouls if (proof:=_later_and_one_phase(e,action,result,events)) is not None}
+        if separated:
+            excluded_draws={eid for proof in separated.values() for eid in proof['draw_ids']}
+            neighbors=[e for e in neighbors if e['id'] not in excluded_draws]
+            other_fouls=[e for e in other_fouls if e['id'] not in separated]
+            repair('distinct_ordinary_foul_before_proven_and_one',action['events']+[e for proof in separated.values() for e in proof['events']],
+                   'A later displayed clock contains a proved made basket, same-player single FT, explicit one-shot shooting foul and matching drawn player. Its foul/drawn rows belong to that later phase rather than competing with the earlier ordinary foul; retain every action and separately prove incoming ownership.')
         if other_fouls:
             continue
         associated_to = []
@@ -50,6 +94,11 @@ def ordinary_award_evidence(actions, events, issue, repair):
             lo, hi = sorted([e['time'], action['time']])
             between = [x for x in neighbors if x['id'] != e['id'] and x['kind'] in live and lo < x['time'] < hi]
             if not between:
+                later_phase=_completed_award_before_later_turnover(action,e,result,events)
+                if later_phase:
+                    repair('completed_ordinary_award_precedes_later_turnover',later_phase['events'],
+                           'Unique explicit ordinary award, drawn shooter and complete numbered same-clock FT trip ending made establish a completed award before a later non-foul turnover. Preserve the later turnover as its own recorded live event, rather than treating it as a statistical credit for this earlier foul.')
+                    continue
                 associated_to.append(e)
         if associated_to:
             continue
@@ -148,7 +197,20 @@ def ordinary_award_evidence(actions, events, issue, repair):
             between=[a for a in result if a is not fg and a is not trip and a['period']==trip['period']
                      and a['kind'] in ['fg','to','oreb','dreb','held','jump_win','ft_trip','and_one','technical_ft','retained_ft']
                      and lo<a['time']<hi]
-            if len(fouls)==1 and len(other_fouls)==1 and not between:
+            separate_specials=False
+            if len(fouls)==1 and len(other_fouls)>1 and lo==hi and trip.get('penalty_id')==fouls[0]['id']:
+                ordinary=[e for e in other_fouls if not e.get('special')]
+                drawn=[e for e in events if e['type']=='Draw Foul' and (e['period'],e['team'],e['player'],e['time'])==
+                       (fg['period'],fg['team'],fg['player'],fg['time']) and abs(e['id']-fouls[0]['id'])<=4]
+                special_ids={e['id'] for e in other_fouls if e.get('special')}
+                complete=set()
+                for other in result:
+                    if other['kind'] not in ['technical_ft','retained_ft'] or other.get('penalty_id') not in special_ids:continue
+                    if (other['period'],other['time'])!=(trip['period'],trip['time']):continue
+                    if [e['attempt'] for e in other['events']]==list(range(1,(other.get('attempts') or 0)+1)):
+                        complete.add(other['penalty_id'])
+                separate_specials=(len(ordinary)==1 and len(drawn)==1 and complete==special_ids)
+            if len(fouls)==1 and (len(other_fouls)==1 or separate_specials) and not between:
                 candidates.append((fg,fouls[0]))
         if len(candidates)==1:
             fg,foul=candidates[0]
@@ -191,10 +253,26 @@ def ordinary_award_evidence(actions, events, issue, repair):
             fg['retention_reason']='Same-clock retained-ball penalty permits basket during interrupted possession; ordinary ending remains an alternative until count proof.'
     _link_foul_awards(result,events,repair)
     _held_second_chance_continuation(result,events,repair)
+    for foul in result:
+        if foul['kind']!='foul' or foul.get('special'):continue
+        drawn=[e for e in events if e['type']=='Draw Foul' and
+               (e['period'],e['time'])==(foul['period'],foul['time']) and e['team']!=foul['team']
+               and abs(e['id']-foul['id'])<=4]
+        if len(drawn)==1:foul['exact_clock_drawn_events']=drawn
     return sorted(result,key=lambda a:(a['period'],a['time'],a['id']))
 
 
 def _prior_bucket_ownership(actions,foul,teams):
+    """Prefer a local proof, then try every complete earlier control path."""
+    local = _local_prior_bucket_ownership(actions, foul, teams)
+    if local.get('owners') == [0]:
+        return local
+    from prefix_control_evidence import causal_prefix_ownership
+    prefix = causal_prefix_ownership(actions, foul, teams)
+    return prefix if prefix.get('states') == [[0, -1]] else local
+
+
+def _local_prior_bucket_ownership(actions,foul,teams):
     """Prove incoming ownership independently of optional held-ball outcomes."""
     from ordering import solve_bucket
     live={'fg','ft_trip','and_one','and_one_violation','to','oreb','dreb','held','jump_win','retained_ft'}
@@ -230,6 +308,8 @@ def _held_second_chance_continuation(actions,events,repair):
             latest=max((a['time'] for a in prior),default=None);previous=[a for a in prior if a['time']==latest]
             if len(previous)==1 and previous[0]['kind']=='fg' and previous[0]['result']=='missed' and previous[0]['team']==shot['team']:
                 held['held_retention_proven']=True;held['held_retention_team']=shot['team']
+                support=previous[0]['events']+rebound['events']+held['events']+shot['events']
+                held['held_retention_evidence']=[{'event_id':e['id'],'period':e['period'],'time':e['time']} for e in support]
                 held['must_follow_ids']=sorted(set(held.get('must_follow_ids',[])+[rebound['id']]))
                 shot['must_follow_ids']=sorted(set(shot.get('must_follow_ids',[])+[held['id']]))
                 repair('held_retained_by_explicit_second_chance_shot',previous[0]['events']+rebound['events']+held['events']+shot['events'],
@@ -246,6 +326,8 @@ def _held_second_chance_continuation(actions,events,repair):
                   and a['time']==held['time'] and a['id']<held['id']]
         if len(rebounds)!=1:continue
         held['held_retention_proven']=True;held['held_retention_team']=trip['team']
+        support=rebounds[0]['events']+held['events']+trip['events']
+        held['held_retention_evidence']=[{'event_id':e['id'],'period':e['period'],'time':e['time']} for e in support]
         held['must_follow_ids']=sorted(set(held.get('must_follow_ids',[])+[rebounds[0]['id']]))
         repair('held_retained_by_explicit_second_chance_ft',rebounds[0]['events']+held['events']+trip['events'],
                'Offensive rebound precedes held ball; next live award within5s is explicitly second-chance FTs for same team. Source continuation excludes an intervening transfer; preserve held event and raw clocks.')
@@ -282,7 +364,7 @@ def _link_foul_awards(actions,events,repair):
                 compatible=(foul.get('award')==trip.get('award_attempts',trip.get('attempts')) or unnumbered_award or
                             (foul.get('award') is None and 'oneandone' in text
                              and (trip.get('attempts')==2 or bonus_front_miss)))
-            if not compatible or not low-15<=foul['time']<=high+15:continue
+            if not compatible or (not low-15<=foul['time']<=high+15 and foul['id'] not in trip.get('stoppage_award_ids',[])):continue
             administered=[a for a in actions if a is not trip and a['kind']=='ft_trip'
                           and (a['period'],a['team'],a['time'])==(foul['period'],trip['team'],foul['time'])
                           and foul['time']<low and a.get('attempts')==foul.get('award')
@@ -319,7 +401,10 @@ def _link_foul_awards(actions,events,repair):
                     if miss_action is not None:
                         miss_action['must_follow_ids']=sorted(set(miss_action.get('must_follow_ids',[])+[oreb['id']]))
                         misses=[miss]
-            if len(misses)==1 and misses[0]['kind']=='fg' and misses[0]['result']=='missed' and misses[0]['team']!=trip['team']:
+            before_award=(len(misses)==1 and (misses[0]['time']<foul['time'] or
+                          (misses[0]['time']==foul['time'] and misses[0]['id']<foul['id']
+                           and misses[0]['id']<min(e['id'] for e in trip['events']))))
+            if before_award and misses[0]['kind']=='fg' and misses[0]['result']=='missed' and misses[0]['team']!=trip['team']:
                 rebound['must_follow_ids']=sorted(set(rebound.get('must_follow_ids',[])+[misses[0]['id']]))
                 foul['must_follow_ids']=sorted(set(foul.get('must_follow_ids',[])+[rebound['id']]))
                 repair('named_defensive_rebounder_fouled_before_fts',misses+rebound['events']+[drawn[0]]+foul['events']+trip['events'],

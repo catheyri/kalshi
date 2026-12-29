@@ -27,6 +27,37 @@ def fixture():
 
 
 class GateTests(unittest.TestCase):
+    def test_isolated_ft_requires_full_graph_exact_issue_identity_and_all_core(self):
+        tables = fixture()
+        result = reconstruct(tables['ncaa_pbp'])
+        result['ordering_status'] = 'count_invariant'
+        result['issues'] = [{'code': 'incomplete_ft_trip', 'event_ids': [10], 'detail': None}]
+        proof = {'code': 'isolated_made_ft_count_evidence', 'event_ids': [10, 11], 'detail': {
+            'candidate_ft_ids': [10], 'requires_full_graph': True,
+            'requires_external_all_core': True, 'numbering_status': 'unresolved'}}
+        with patch('validate.reconstruct', return_value=result):
+            self.assertFalse(check_game(tables)[1]['eligible_for_pace'])
+            result['repairs'].append(proof)
+            q = check_game(tables)[1]
+            self.assertTrue(q['eligible_for_pace'])
+            self.assertIn('isolated_ft_numbering_unresolved_terminal_count_qualified', q['warnings'])
+            self.assertEqual(result['issues'][0]['code'], 'incomplete_ft_trip')
+            for field in ['free_throws_attempted', 'free_throws_made', 'field_goals_attempted', 'total_turnovers']:
+                bad = deepcopy(tables)
+                bad['espn_team_box'][0][field] += 1
+                self.assertFalse(check_game(bad)[1]['eligible_for_pace'], field)
+            result['issues'][0]['event_ids'] = [12]
+            self.assertFalse(check_game(tables)[1]['eligible_for_pace'])
+            result['issues'][0]['event_ids'] = [10]
+            result['ordering_status'] = 'unresolved'
+            self.assertFalse(check_game(tables)[1]['eligible_for_pace'])
+            result['ordering_status'] = 'count_certified'
+            result['count_certificate'] = {'eligible': True}
+            result['period_count_proof'] = [(1, 1), (1, 0)]
+            q = check_game(tables)[1]
+            self.assertFalse(q['eligible_for_pace'])
+            self.assertIn('isolated_ft_requires_complete_graph', q['blockers'])
+
     def test_unadministered_technical_to_needs_named_full_graph_proof(self):
         tables = fixture()
         result = reconstruct(tables['ncaa_pbp'])
@@ -64,7 +95,7 @@ class GateTests(unittest.TestCase):
                 self.assertIn('held_control_box_mismatch', q['blockers'])
 
     def test_rebound_foul_award_requires_external_rebound_reconciliation(self):
-        for code in ['same_clock_rebound_before_nonshooting_award', 'made_bonus_rebound_before_foul_award']:
+        for code in ['same_clock_rebound_before_nonshooting_award', 'made_bonus_rebound_before_foul_award', 'named_rebound_ordinary_foul_control']:
             tables = fixture()
             for box in tables['espn_team_box']:
                 box['defensive_rebounds'] = 0

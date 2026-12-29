@@ -30,6 +30,56 @@ def evaluate(rows):
 
 
 class ControlRepairTests(unittest.TestCase):
+    def test_final_lane_violation_is_separate_from_completed_earlier_award(self):
+        prefix=[event('Commits Foul','B',clock='19:05',text='Other, foul personal 2freethrow;'),
+                event('Draw Foul',clock='19:05',text='Previous, foulon'),
+                event('Free Throw',clock='19:05',result='made',value=1,text='Previous, freethrow 1of2 made'),
+                event('Free Throw',clock='19:05',result='made',value=1,text='Previous, freethrow 2of2 made')]
+        middle=[event('Layup','B',clock='19:03',result='missed',value=2),
+                event('Defensive Rebound',clock='19:02',text='Player, rebound defensive')]
+        current=[event('Commits Foul','B',text='Other, foul personal shooting;3freethrow;'),
+                 event('Draw Foul',text='Player, foulon'),
+                 event('Free Throw',result='missed',value=1,text='Player, freethrow 1of3 missed'),
+                 event('Free Throw',result='made',value=1,text='Player, freethrow 2of3 made'),
+                 event('Turnover',text='Player, turnover laneviolation')]
+        solution,issues,repairs,actions,_=evaluate(game(prefix+middle+current))
+        self.assertIsNotNone(solution);self.assertNotIn('incomplete_ft_trip',[i['code'] for i in issues])
+        terminal=next(a for a in actions if a.get('ft_violation'))
+        self.assertEqual([e['kind'] for e in terminal['events']],['ft','ft','to'])
+        self.assertEqual([e['attempt'] for e in terminal['events'][:2]],[1,2])
+        self.assertEqual(sum(e['points'] for e in terminal['events']),1)
+        self.assertEqual(sum(e['kind']=='ft' for a in actions for e in a['events']),4)
+        self.assertIn('explicit_final_ft_lane_violation_after_separate_award',[r['code'] for r in repairs])
+        for gap,drawn,first in [(False,'Player',True),(True,'Different',True),(True,'Player',False)]:
+            changed=deepcopy(current);changed[1]['event_description']=f'{drawn}, foulon'
+            if not first:changed.pop(2)
+            _,issues,_,actions,_=evaluate(game(prefix+(middle if gap else [])+changed))
+            self.assertFalse(any(a.get('ft_violation') for a in actions))
+            self.assertIn('incomplete_ft_trip',[i['code'] for i in issues])
+
+    def test_complementary_fts_use_uninterrupted_explicit_award_not_clock_cutoff(self):
+        rows=game([event('Commits Foul','B',clock='19:00',text='Other, foul personal shooting;2freethrow;'),
+                   event('Draw Foul',clock='19:00',text='Player, foulon'),
+                   event('Free Throw',clock='18:25',result='missed',value=1,text='Player, freethrow 1of2 missed'),
+                   event('Leaves Game','B',clock='18:20',text='Other, substitution out'),
+                   event('Free Throw',clock='18:02',result='made',value=1,text='Player, freethrow 2of2 made')])
+        solution,issues,repairs,actions,_=evaluate(rows)
+        self.assertIsNotNone(solution);self.assertFalse(issues)
+        trips=[a for a in actions if a['kind']=='ft_trip']
+        self.assertEqual(len(trips),1);self.assertEqual([e['attempt'] for e in trips[0]['events']],[1,2])
+        self.assertEqual(trips[0]['stoppage_award_ids'],[1])
+        self.assertIn('explicit_ordinary_stoppage_with_clock_drift',[r['code'] for r in repairs])
+
+    def test_live_play_after_old_award_blocks_long_fragment_pair(self):
+        _,issues,_,actions,_=evaluate(game([
+            event('Commits Foul','B',clock='19:00',text='Other, foul personal shooting;2freethrow;'),
+            event('Draw Foul',clock='19:00',text='Player, foulon'),
+            event('Layup','B',clock='18:40',result='made',value=2),
+            event('Free Throw',clock='18:25',result='missed',value=1,text='Player, freethrow 1of2 missed'),
+            event('Free Throw',clock='18:02',result='made',value=1,text='Player, freethrow 2of2 made')]))
+        self.assertEqual(len([a for a in actions if a['kind']=='ft_trip']),2)
+        self.assertIn('incomplete_ft_trip',[i['code'] for i in issues])
+
     def test_late_named_ft_shooter_rebound_window_includes_awarding_foul(self):
         rows=game([event('Layup','B',clock='19:00',result='missed',value=2),
                    event('Commits Foul','B',clock='19:00',text='Other, foul personal 2freethrow;'),

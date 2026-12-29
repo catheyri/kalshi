@@ -1,0 +1,117 @@
+{
+  "created_at_utc": "2026-12-29T21:03:40.188138+00:00",
+  "engine_sha256": "4027c5bbf7479173a51be1ff577586e997977ae7f2635c0c77fbb9b14393a7ee",
+  "scope": "Paired known-game candidates for adjacent opposing misses/two late DREBs, plus all known raw cross-source event-clock repairs. No new holdout outcomes inspected.",
+  "games": 6,
+  "previously_eligible": 5,
+  "gains": [
+    "401819890"
+  ],
+  "losses": [],
+  "accepted_count_changes": [],
+  "tests_passed": 409,
+  "results": [
+    {
+      "game_id": "401725695",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "Colorado": 68,
+        "Arizona St.": 68
+      },
+      "after_counts": {
+        "Colorado": 68,
+        "Arizona St.": 68
+      },
+      "applied": [],
+      "blockers": []
+    },
+    {
+      "game_id": "401817194",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "St. Bonaventure": 66,
+        "Bradley": 65
+      },
+      "after_counts": {
+        "St. Bonaventure": 66,
+        "Bradley": 65
+      },
+      "applied": [],
+      "blockers": []
+    },
+    {
+      "game_id": "401819890",
+      "before": false,
+      "after": true,
+      "before_counts": {
+        "Kansas St.": 77,
+        "Tulsa": 77
+      },
+      "after_counts": {
+        "Kansas St.": 74,
+        "Tulsa": 74
+      },
+      "applied": [
+        [
+          341,
+          342,
+          343
+        ]
+      ],
+      "blockers": []
+    },
+    {
+      "game_id": "401824131",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "UC Davis": 73,
+        "Seattle U": 73
+      },
+      "after_counts": {
+        "UC Davis": 73,
+        "Seattle U": 73
+      },
+      "applied": [
+        [
+          271,
+          272,
+          273
+        ]
+      ],
+      "blockers": []
+    },
+    {
+      "game_id": "401826056",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "UMBC": 66,
+        "Army West Point": 66
+      },
+      "after_counts": {
+        "UMBC": 66,
+        "Army West Point": 66
+      },
+      "applied": [],
+      "blockers": []
+    },
+    {
+      "game_id": "401858190",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "Toledo": 70,
+        "Massachusetts": 71
+      },
+      "after_counts": {
+        "Toledo": 70,
+        "Massachusetts": 71
+      },
+      "applied": [],
+      "blockers": []
+    }
+  ]
+}

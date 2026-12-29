@@ -1,0 +1,182 @@
+{
+  "engine_sha256": "75c3abc28d2007aa8f833b4f0c57ae283db84a9b136395737cc4c37da1f4c65b",
+  "frozen_coverage": 0.874,
+  "scope": "All25 accepted count-certificate failure neighborhoods, plus final-boundary checks for all4 graph-count-ambiguity cases. New v3.1 holdout remains uninspected. Frozen v3 result is preserved despite subsequent source-conflict discovery.",
+  "cases": [
+    {
+      "game_id": "401597186",
+      "season": 2024,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401597186.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401601259",
+      "season": 2024,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401601259.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401600131",
+      "season": 2024,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401600131.json",
+      "status": "boundary_accounting_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401602093",
+      "season": 2024,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401602093.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401599510",
+      "season": 2024,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401599510.json",
+      "status": "boundary_accounting_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401638613",
+      "season": 2024,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401638613.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401574579",
+      "season": 2024,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401574579.json",
+      "status": "critical_source_conflict",
+      "note": "Contradictory JMU defensive deadball at same ordinary foul explicitly drawn by Kent State; ledger treats it as an ending although next offense is Kent. Raised to root; v3.1 hard source-conflict guard quarantines."
+    },
+    {
+      "game_id": "401589713",
+      "season": 2024,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401589713.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401715388",
+      "season": 2025,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401715388.json",
+      "status": "boundary_accounting_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401706718",
+      "season": 2025,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401706718.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401725375",
+      "season": 2025,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401725375.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401722125",
+      "season": 2025,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401722125.json",
+      "status": "unverified_source_control",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401720859",
+      "season": 2025,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401720859.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401726018",
+      "season": 2025,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401726018.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401726430",
+      "season": 2025,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401726430.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401714214",
+      "season": 2025,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401714214.json",
+      "status": "unverified_source_control",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401812363",
+      "season": 2026,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401812363.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401828371",
+      "season": 2026,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401828371.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401813386",
+      "season": 2026,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401813386.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401826056",
+      "season": 2026,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401826056.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401820597",
+      "season": 2026,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401820597.json",
+      "status": "unverified_source_control",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401806376",
+      "season": 2026,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401806376.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401858190",
+      "season": 2026,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401858190.json",
+      "status": "count_neighborhood_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401829500",
+      "season": 2026,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401829500.json",
+      "status": "unverified_source_control",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    },
+    {
+      "game_id": "401806471",
+      "season": 2026,
+      "artifact": "data/possession/v3/holdout/75c3abc28d20/401806471.json",
+      "status": "boundary_accounting_checked",
+      "note": "Limited failed-order neighborhood/count adjustment review; not whole-game independent ground truth."
+    }
+  ]
+}

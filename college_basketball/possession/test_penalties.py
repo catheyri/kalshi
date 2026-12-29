@@ -30,6 +30,297 @@ def ft(team='A',player='Shooter',made=True):
 
 
 class PenaltyTests(unittest.TestCase):
+    def multiple_coach_rows(self):
+        return [event('Free Throw','A',result='missed',value=1,text='Selected, freethrow 1of1 missed'),
+                event('Deadball Rebound','A',text='Team, rebound offensivedeadball'),
+                event('Commits Foul','B',text='Team, foul coachTechnical classa;1freethrow;'),
+                event('Commits Foul','B',text='Team, foul coachTechnical classa;1freethrow;'),
+                event('Commits Foul','B',text='Defender, foul personal shooting;2freethrow;'),
+                event('Draw Foul','A',text='Shooter, foulon'),
+                event('Free Throw','A',result='made',value=1,text='Selected, freethrow 1of1 made'),
+                event('Free Throw','A',result='made',value=1,text='Selected, freethrow 1of2 made'),
+                event('Free Throw','A',result='missed',value=1,text='Shooter, freethrow 1of2 missed'),
+                event('Deadball Rebound','A',text='Team, rebound offensivedeadball'),
+                event('Free Throw','A',result='made',value=1,text='Selected, freethrow 2of2 made'),
+                event('Free Throw','A',result='made',value=1,text='Shooter, freethrow 2of2 made')]
+
+    def test_multiple_coach_actual_attempt_multiset_preserves_all_source_labels(self):
+        raw=self.multiple_coach_rows()
+        trips,_,issues,repairs,events=classify(raw)
+        self.assertFalse(issues)
+        technical=[t for t in trips if t['kind']=='technical_ft']
+        self.assertEqual(len(technical),3)
+        self.assertEqual(sorted(e['id'] for t in technical for e in t['events']),[1,7,8,11])
+        self.assertEqual([(e['attempt'],e['attempts']) for e in events if e['id'] in [1,7,8,11]],[(1,1),(1,1),(1,2),(2,2)])
+        self.assertEqual([e['award'] for e in events if e['id'] in [3,4]],[1,1])
+        self.assertTrue(all(t['multiple_coach_technical_count_multiset'] for t in technical))
+        self.assertTrue(all(t['penalty_ids']==[3,4] and 'penalty_id' not in t for t in technical))
+        self.assertTrue(all(t['penalty_assignment_identity_uncertain'] and t['penalty_award_metadata_uncertain'] for t in technical))
+        ordinary=next(t for t in trips if t['kind']=='ft_trip')
+        self.assertEqual([e['id'] for e in ordinary['events']],[9,12])
+        self.assertEqual(ordinary['penalty_id'],5)
+        self.assertIn('multiple_coach_actual_ft_count_multiset',repairs)
+        r=reconstruct(game(raw+[event('Layup','B',clock='18:50',result='made',value=2)]))
+        self.assertTrue(r['boundary_eligible'],r['issues'])
+        self.assertEqual(r['scoring'],r['allocated_scoring'])
+
+    def test_multiple_coach_multiset_rejects_missing_or_competing_attempt_evidence(self):
+        variants=[]
+        raw=self.multiple_coach_rows();raw.pop(6);variants.append(raw)
+        raw=self.multiple_coach_rows();raw[10]['event_description']='Selected, freethrow 1of2 made';variants.append(raw)
+        raw=self.multiple_coach_rows();raw[5]['event_description']='Selected, foulon';variants.append(raw)
+        raw=self.multiple_coach_rows();raw[5]['event_description']='Other, foulon';variants.append(raw)
+        raw=self.multiple_coach_rows();raw[6]['clock']='18:59';variants.append(raw)
+        raw=self.multiple_coach_rows();raw[6]['event_description']='Replacement, freethrow 1of1 made';variants.append(raw)
+        for raw in variants:
+            _,_,_,repairs,_=classify(raw)
+            self.assertNotIn('multiple_coach_actual_ft_count_multiset',repairs)
+
+    def test_multiple_coach_multiset_rejects_other_penalty_classes_and_live_phases(self):
+        variants=[]
+        raw=self.multiple_coach_rows();raw[2]['event_description']='Team, foul adminTechnical classb;1freethrow;';variants.append(raw)
+        raw=self.multiple_coach_rows();raw.pop(2);variants.append(raw)
+        raw=self.multiple_coach_rows();raw[2]['event_description']='Individual, foul technical classa;1freethrow;';variants.append(raw)
+        extras=[event('Commits Foul','B',text='Other, foul personal'),
+                event('Turnover','B',text='Team, turnover offensive team;'),
+                event('Jumpball (held ball)','A',text='Team, jumpball heldball'),
+                event('Layup','A',result='made',value=2)]
+        variants.extend(self.multiple_coach_rows()+[e] for e in extras)
+        for raw in variants:
+            _,_,_,repairs,_=classify(raw)
+            self.assertNotIn('multiple_coach_actual_ft_count_multiset',repairs)
+
+    def test_canceled_contact_pair_does_not_activate_compound_turnover_alternatives(self):
+        penalty=[event('Turnover','B',text='Defender, turnover offensive'),
+                 event('Commits Foul','B',text='Defender, foul technical contactdeadball;'),
+                 event('Turnover','A',text='Shooter, turnover offensive'),
+                 event('Commits Foul','A',text='Shooter, foul technical contactdeadball;')]
+        _,turnovers,issues,repairs,events=classify(penalty)
+        self.assertFalse(issues)
+        self.assertEqual(turnovers,{1,3})
+        self.assertIn('offsetting_penalties_with_other_fts',repairs)
+        self.assertNotIn('compound_retained_technical_turnover_alternative',repairs)
+        self.assertFalse(any(e.get('technical_to_control_uncertain')
+                             or e.get('retained_technical_to_control_uncertain') for e in events))
+        before=event('Layup','A',clock='19:10',result='made',value=2)
+        after=event('Layup','B',clock='18:50',result='made',value=2)
+        result=reconstruct(game([before,*penalty,after]))
+        control=reconstruct(game([before,after]))
+        self.assertTrue(result['boundary_eligible'],result['issues'])
+        self.assertEqual(result['counts'],control['counts'])
+        self.assertEqual(result['scoring'],control['scoring'])
+
+    def compound_rows(self,*,last_made=True,turnover_text='Defender, turnover offensive'):
+        return [
+            event('Commits Foul','B',text='Defender, foul personal shooting;2freethrow;'),
+            event('Draw Foul','A',text='Shooter, foulon'),
+            event('Free Throw','A',result='made',value=1,text='Shooter, freethrow 1of2 made'),
+            event('Commits Foul','B',text='Defender, foul technical contactdeadball;2freethrow;'),
+            event('Turnover','B',text=turnover_text),
+            event('Free Throw','A',result='missed',value=1,text='Shooter, freethrow 1of2 missed'),
+            event('Free Throw','A',result='made',value=1,text='Shooter, freethrow 2of2 made'),
+            event('Free Throw','A',result='made' if last_made else 'missed',value=1,
+                  text='Shooter, freethrow 2of2 '+('made' if last_made else 'missed'))]
+
+    def compound_retained(self,**kwargs):
+        return classify(self.compound_rows(**kwargs))
+
+    def test_both_compound_pairings_produce_identical_complete_graph_counts(self):
+        from unittest.mock import patch
+        import penalties
+        raw=[event('Layup','B',clock='19:10',result='made',value=2),*self.compound_rows(),
+             event('Layup','A',clock='18:50',result='made',value=2)]
+        original=penalties.split_ft_groups
+        def alternate(shots,events,issue,repair):
+            parts=original(shots,events,issue,repair)
+            if len(parts)==2 and parts[0][0].get('compound_ft_control_multiset'):
+                return [[parts[0][0],parts[1][1]],[parts[1][0],parts[0][1]]]
+            return parts
+        first=reconstruct(game(raw))
+        with patch('penalties.split_ft_groups',alternate):
+            second=reconstruct(game(raw))
+        self.assertTrue(first['boundary_eligible'],first['issues'])
+        self.assertTrue(second['boundary_eligible'],second['issues'])
+        self.assertEqual(first['counts'],second['counts'])
+        self.assertEqual(first['scoring'],second['scoring'])
+        self.assertEqual(first['scoring'],first['allocated_scoring'])
+        self.assertEqual(second['scoring'],second['allocated_scoring'])
+
+    def test_compound_equal_final_results_preserve_both_pairing_options(self):
+        trips,turnovers,issues,repairs,events=self.compound_retained()
+        self.assertFalse(issues)
+        self.assertEqual({t['kind'] for t in trips},{'deadball_ft','retained_ft'})
+        self.assertTrue(all(t['penalty_assignment_identity_uncertain'] for t in trips))
+        self.assertTrue(all(len(t['compound_ft_pairing_options'])==2 for t in trips))
+        self.assertEqual(sorted(e['id'] for t in trips for e in t['events']),[3,6,7,8])
+        self.assertEqual([e['attempt'] for e in events if e['kind']=='ft'],[1,1,2,2])
+        self.assertEqual(turnovers,{5})
+        self.assertTrue(events[4]['retained_technical_to_control_uncertain'])
+        self.assertIn('compound_numbered_ft_control_multiset',repairs)
+
+    def test_compound_different_terminal_outcomes_are_not_arbitrarily_paired(self):
+        trips,_,issues,repairs,_=self.compound_retained(last_made=False)
+        self.assertEqual(len(trips),1)
+        self.assertIn('unresolved_penalty_assignment',issues)
+        self.assertNotIn('compound_numbered_ft_control_multiset',repairs)
+
+    def test_compound_does_not_statisticalize_offensive_goaltending(self):
+        trips,turnovers,_,_,events=self.compound_retained(turnover_text='Defender, turnover offensivegoaltending')
+        self.assertNotIn(5,turnovers)
+        self.assertFalse(events[4].get('retained_technical_to_control_uncertain'))
+        self.assertIn('ft_trip',{t['kind'] for t in trips})
+
+    def test_replacement_shooter_in_resumed_ordinary_cycle_after_technical(self):
+        ordinary=ft(player='Original')
+        ordinary[0]['event_description']='Replacement, freethrow 1of2 made'
+        raw=[event('Draw Foul','A',text='Original, foulon'),
+             event('Commits Foul','B',text='Defender, foul personal shooting;2freethrow;'),
+             event('Commits Foul','B',text='Team, foul coachTechnical classa;2freethrow;'),
+             *ft(player='Original',made=False),*ordinary]
+        trips,_,issues,repairs,events=classify(raw)
+        self.assertFalse(issues)
+        self.assertEqual([t['kind'] for t in trips],['technical_ft','ft_trip'])
+        self.assertEqual(trips[1]['result'],'made')
+        self.assertEqual([e['player'] for e in trips[1]['events']],['replacement','original'])
+        self.assertEqual(sorted(e['id'] for t in trips for e in t['events']),
+                         sorted(e['id'] for e in events if e['kind']=='ft'))
+        self.assertIn('replacement_shooter_after_technical_penalty',repairs)
+
+    def test_replacement_cycle_requires_technical_assessed_before_first_attempt(self):
+        ordinary=ft(player='Original')
+        ordinary[0]['event_description']='Replacement, freethrow 1of2 made'
+        _,_,_,repairs,_=classify([
+            event('Draw Foul','A',text='Original, foulon'),
+            event('Commits Foul','B',text='Defender, foul personal shooting;2freethrow;'),
+            *ft(player='Original',made=False),
+            event('Commits Foul','B',text='Team, foul coachTechnical classa;2freethrow;'),*ordinary])
+        self.assertNotIn('replacement_shooter_after_technical_penalty',repairs)
+
+    def test_bonus_marked_technical_uses_complete_distinct_actual_trip(self):
+        raw=[event('Draw Foul','A',text='Ordinary, foulon'),
+             event('Commits Foul','B',text='Defender, foul personal oneandone;'),
+             event('Commits Foul','B',text='Team, foul adminTechnical coachclassb;oneandone;'),
+             *ft(player='Technical'),*ft(player='Ordinary',made=False)]
+        trips,_,issues,repairs,events=classify(raw)
+        self.assertFalse(issues)
+        self.assertEqual([t['kind'] for t in trips],['technical_ft','ft_trip'])
+        self.assertTrue(trips[0]['penalty_class_uncertain'])
+        self.assertEqual(trips[0]['penalty_effective_award'],2)
+        self.assertEqual(events[2]['text'],raw[2]['event_description'])
+        self.assertIsNone(events[2]['award'])
+        self.assertEqual(sum(len(t['events']) for t in trips),4)
+        self.assertIn('technical_bonus_label_count_reconciled',repairs)
+
+    def test_explicit_class_b_one_shot_award_cannot_absorb_two_actual_fts(self):
+        _,_,issues,repairs,_=classify([
+            event('Draw Foul','A',text='Ordinary, foulon'),
+            event('Commits Foul','B',text='Defender, foul personal oneandone;'),
+            event('Commits Foul','B',text='Team, foul adminTechnical coachclassb;oneandone;1freethrow;'),
+            *ft(player='Technical'),*ft(player='Ordinary')])
+        self.assertIn('unresolved_penalty_assignment',issues)
+        self.assertNotIn('technical_bonus_label_count_reconciled',repairs)
+
+    def test_bonus_marked_technical_requires_distinct_identified_ordinary_shooter(self):
+        _,_,issues,repairs,_=classify([
+            event('Draw Foul','A',text='Ordinary, foulon'),
+            event('Commits Foul','B',text='Defender, foul personal oneandone;'),
+            event('Commits Foul','B',text='Team, foul adminTechnical coachclassb;oneandone;'),
+            *ft(player='Ordinary'),*ft(player='Ordinary')])
+        self.assertIn('unresolved_penalty_assignment',issues)
+        self.assertNotIn('technical_bonus_label_count_reconciled',repairs)
+
+    def test_offensive_goaltending_remains_live_beside_class_b_technical(self):
+        _,turnovers,issues,_,events=classify([
+            event('Turnover','B',text='Defender, turnover offensivegoaltending'),
+            event('Commits Foul','B',text='Defender, foul adminTechnical classb;1freethrow;'),
+            event('Free Throw','A',result='missed',value=1,text='Shooter, freethrow 1of1 missed')])
+        self.assertFalse(issues)
+        self.assertNotIn(events[0]['id'],turnovers)
+        self.assertEqual(events[0]['kind'],'to')
+
+    def coach_multiset(self,extra=None):
+        return classify([
+            event('Commits Foul','B',text='Team, foul coachTechnical classa;2freethrow;'),
+            event('Turnover','B',text='Team, turnover offensive team;'),
+            *ft(),
+            event('Turnover','B',text='Team, turnover offensive team;'),
+            event('Commits Foul','B',text='Team, foul coachTechnical classa;2freethrow;'),
+            *ft(),*(extra or [])])
+
+    def test_two_administered_coach_technicals_match_two_team_turnover_credits(self):
+        trips,turnovers,issues,repairs,events=self.coach_multiset()
+        self.assertFalse(issues)
+        self.assertEqual(len(trips),2)
+        self.assertTrue(all(t['kind']=='technical_ft' for t in trips))
+        self.assertEqual(turnovers,{e['id'] for e in events if e['kind']=='to' and e['player']=='team'})
+        self.assertEqual(len(turnovers),2)
+        self.assertIn('coach_technical_turnover_control_multiset',repairs)
+        self.assertEqual(sum(len(t['events']) for t in trips),4)
+
+    def test_coach_turnover_multiset_rejects_competing_steal(self):
+        _,turnovers,_,repairs,_=self.coach_multiset([
+            event('Steal','A',text='Defender, steal')])
+        self.assertFalse(turnovers)
+        self.assertNotIn('coach_technical_turnover_control_multiset',repairs)
+
+    def test_coach_turnover_multiset_requires_equal_credit_counts(self):
+        _,turnovers,_,repairs,_=self.coach_multiset([
+            event('Turnover','B',text='Team, turnover offensive team;')])
+        self.assertFalse(turnovers)
+        self.assertNotIn('coach_technical_turnover_control_multiset',repairs)
+
+    def test_duplicate_equal_coach_charges_have_interchangeable_offset_roles(self):
+        trips,turnovers,issues,repairs,events=classify([
+            event('Commits Foul','A',text='Team, foul coachTechnical classa;'),
+            event('Turnover','A',text='Team, turnover offensive team;'),
+            event('Commits Foul','B',text='Team, foul coachTechnical classa;'),
+            event('Commits Foul','B',text='Team, foul coachTechnical classa;2freethrow;'),
+            event('Turnover','B',text='Team, turnover offensive team;'),*ft()])
+        self.assertFalse(issues)
+        self.assertEqual(len(trips),1)
+        self.assertEqual(trips[0]['kind'],'technical_ft')
+        self.assertEqual(turnovers,{e['id'] for e in events if e['kind']=='to' and e['player']=='team'})
+        self.assertIn('penalty_assignment_control_invariant',repairs)
+        self.assertEqual(len([e for e in events if e['special']]),3)
+
+    def test_different_coach_penalty_classes_do_not_share_offset_identity(self):
+        _,_,issues,_,_=classify([
+            event('Commits Foul','A',text='Team, foul coachTechnical classa;2freethrow;'),
+            event('Commits Foul','B',text='Team, foul coachTechnical classa;2freethrow;'),
+            event('Commits Foul','B',text='Team, foul coachTechnical classb;2freethrow;'),*ft()])
+        self.assertIn('ambiguous_penalty_assignment',issues)
+
+    def test_coach_turnover_multiset_rejects_competing_ordinary_offensive_foul(self):
+        _,turnovers,_,repairs,_=self.coach_multiset([
+            event('Commits Foul','B',text='Team, foul offensive')])
+        self.assertFalse(turnovers)
+        self.assertNotIn('coach_technical_turnover_control_multiset',repairs)
+
+    def putback_technical_rebound(self,*,oreb=True,made=True,putback_player='Putback'):
+        return classify([
+            event('Layup','A',clock='19:01',result='missed',value=2,text='Putback, 2pt layup missed'),
+            *([event('Offensive Rebound','A',text='Putback, rebound offensive')] if oreb else []),
+            event('Layup','A',result='made' if made else 'missed',value=2,
+                  text=f'{putback_player}, 2pt layup 2ndchance; '+('made' if made else 'missed')),
+            event('Commits Foul','B',text='Defender, foul adminTechnical classb;1freethrow;'),
+            event('Free Throw','A',result='missed',value=1,text='Shooter, freethrow 1of1 missed'),
+            event('Defensive Rebound','B',text='Team, rebound defensive team;')])
+
+    def test_explicit_completed_putback_resolves_prior_miss_before_technical_rebound(self):
+        _,_,issues,repairs,events=self.putback_technical_rebound()
+        self.assertFalse(issues)
+        rebound=next(e for e in events if e['text']=='Team, rebound defensive team;')
+        self.assertEqual(rebound['kind'],'deadball')
+        self.assertEqual(events[1]['kind'],'oreb')
+        self.assertIn('technical_ft_statistical_rebound',repairs)
+
+    def test_putback_proof_requires_recorded_rebound_and_made_same_player_shot(self):
+        for arguments in [{'oreb':False},{'made':False},{'putback_player':'SomeoneElse'}]:
+            with self.subTest(arguments=arguments):
+                _,_,_,_,events=self.putback_technical_rebound(**arguments)
+                rebound=next(e for e in events if e['text']=='Team, rebound defensive team;')
+                self.assertEqual(rebound['kind'],'dreb')
+
     def test_completed_ordinary_trip_is_separate_from_later_other_team_technical(self):
         earlier=[{**e,'clock':'19:01'} for e in ft(made=False)]
         trips,_,issues,_,_=classify([

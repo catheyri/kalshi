@@ -197,6 +197,8 @@ def ft_stoppage_windows(actions, repair, tolerance=5):
     only the intervening clock interval, and still require count invariance.
     No shot/turnover-only interval is widened. Raw event clocks are untouched.
     """
+    from endpoint_time import preserve_endpoint_times, record_horn_window
+    actions = preserve_endpoint_times(actions, repair)
     intervals = []
     for a in actions:
         if a["kind"] not in ["ft_trip", "and_one", "retained_ft", "technical_ft"]:
@@ -220,6 +222,7 @@ def ft_stoppage_windows(actions, repair, tolerance=5):
         members = [a for a in result if a["period"] == p and start <= a["time"] <= end]
         if len(members) > 12:
             continue  # No hidden pruning of an unmanageably large search.
+        record_horn_window(members, end, repair)
         for a in members:
             a["time"] = end
         changed = True
@@ -229,13 +232,23 @@ def ft_stoppage_windows(actions, repair, tolerance=5):
 
 
 def transitions(state, action, teams, length, *, bucket_initial_owner=None, prior_endings=0):
+    endpoint_options = action.get("endpoint_time_options", [])
+    if len(endpoint_options) > 1:
+        outcomes = []
+        for endpoint_time in endpoint_options:
+            variant = {**action, "endpoint_time": endpoint_time, "endpoint_time_options": []}
+            for outcome in transitions(state, variant, teams, length,
+                                       bucket_initial_owner=bucket_initial_owner, prior_endings=prior_endings):
+                if outcome not in outcomes:
+                    outcomes.append(outcome)
+        return outcomes
     owner, miss = state
     kind, team = action["kind"], action["team"]
     who = teams.index(team) if team in teams else -1
     # At 00:00 a transfer grants entitlement but does not automatically count
     # another possession. Rounded timestamps can still contain a real ensuing
     # steal/shot: -2/-3 remember home/away entitlement until such an action.
-    after = lambda t: 1 - t if action["time"] < length else -2 - (1 - t)
+    after = lambda t: 1 - t if action.get("endpoint_time", action["time"]) < length else -2 - (1 - t)
     entitled = -owner - 2 if owner <= -2 else owner
     # Outcome: (new owner, new miss), terminal offense or -1, initial owner or -1.
     if kind == "statistical_to":
@@ -409,7 +422,7 @@ def solve(actions, teams, periods, issue, repair):
             if step["action"].get("observed_foul_award") and step["ended"] >= 0 and step["before"][1] < 0:
                 repair("retained_penalty_control_award" if step["action"].get("retained_ball_award") else "observed_foul_award_without_turnover_row", step["action"]["events"], "Explicit foul award establishes opponent control at or before the award; no statistical turnover or exact change-of-control time is invented. Evidence IDs: " + str(step["action"].get("foul_award_evidence")))
             if step["action"].get("retention_candidate") and step["ended"] < 0:
-                repair("off_ball_foul_basket_retention", step["action"]["events"], "Distinct offensive teammate fouled during made basket; full control search uniquely selects retained offense. Evidence IDs: " + str(step["action"].get("retention_evidence_ids")))
+                repair("off_ball_foul_basket_retention", step["action"]["events"], "Ordinary nonshooting foul during made basket; this complete path retains offense and every surviving path has identical counts. Evidence IDs: " + str(step["action"].get("retention_evidence_ids")))
             if step["action"].get("allow_pending_miss") and step["before"][0] == step["before"][1] and step["before"][0] >= 0:
                 repair("explicit_second_chance_continuation", step["action"]["events"], "Source explicitly marks second-chance offense; same team continues its pending miss without inventing a rebound statistic.")
         for time, bucket in sorted(buckets.items()):

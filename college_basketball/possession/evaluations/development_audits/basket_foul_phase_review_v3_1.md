@@ -1,0 +1,13 @@
+# Made baskets and ordinary foul phases
+
+The development audit found an unsupported Brown–Penn count certificate, then tested the source pattern across all 2,671 inspected games. Two accepted complete graphs also omitted an in-flight retained-basket alternative: Akron–Omaha (`401720945`) and VMI–Western Carolina (`401809381`). The original unique-player rule missed their multiple fouls and drawn players at one clock.
+
+The possession convention treats an ordinary basket as an endpoint and can include subsequent unfinished entitlement at a period boundary. It does not infer a new opposing possession ending from a same-clock foul and bare post-basket entitlement alone. The NCAA [Basketball Statisticians' Manual](https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/Stats_Manuals/Basketball.pdf), Section 4 Article 2 and A.R. 5, exempts approximately simultaneous contact from the statistical-turnover requirement. That exception does not prove a new live possession began and ended. A separate same-clock foul ending still requires independent control evidence.
+
+The source-phase helper keeps both ordinary basket-ending and retained-basket interpretations when an ordinary nonshooting foul, an opposing Draw Foul, and a made field goal share a source clock. It does not require a unique foul/player match, does not infer shooting contact from scorer identity, and excludes grouped and-ones and explicit special/offensive fouls. Existing distinct-player retention candidates already represent these two interpretations.
+
+The initial exploratory post-basket transition was not retained: allowing an endpoint in a transition kernel does not supply source evidence of a separate opponent possession. In particular, Brown–Penn's hypothetical34/33 branch is not established by the source; the complete33/32 retained-basket witness is sufficient to disprove the old33/33 certificate. Direct arithmetic certificates reject the basket/foul phase until they independently enumerate it; only a complete graph with invariant counts can qualify.
+
+The broad exploratory probe also found a different held-ball/ordinary-foul alternative in `401827621`. That probe temporarily enabled an incoming-control foul award as well as a post-basket award. It is not evidence of another basket-phase counterexample, and the production helper does not add that incoming-control interpretation.
+
+These are model-consistency checks, not assertions of historical event order. No source event, score, turnover or rebound is invented or removed. The old87.4% fresh result and later development counterexamples remain preserved; these changes require another frozen, untouched evaluation.

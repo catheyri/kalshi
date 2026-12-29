@@ -1,0 +1,87 @@
+{
+  "engine_hashes": {
+    "engine_files": [
+      "additional_control.py",
+      "control_repairs.py",
+      "count_ledger.py",
+      "cross_source.py",
+      "deadball_awards.py",
+      "event_alignment.py",
+      "fetch_reference_summaries.py",
+      "held_awards.py",
+      "held_control_evidence.py",
+      "held_rebound_awards.py",
+      "hybrid_counts.py",
+      "isolated_ft.py",
+      "ordering.py",
+      "penalties.py",
+      "penalty_control_repairs.py",
+      "prefix_control_evidence.py",
+      "rebound_clock_windows.py",
+      "rebound_foul_awards.py",
+      "reconstruct.py",
+      "reference_adapter.py",
+      "source_normalization.py"
+    ],
+    "engine_sha256": "c720d8b5bf3aa15bc9f8fecff70752d088e21d06c43fd17eba9ca22f91802b46",
+    "validator_files": [
+      "evaluate_v3_1.py",
+      "validate.py"
+    ],
+    "validator_sha256": "519311b1adecaf0ee8e20192ab3e07a4f4784f1ad3600342a6d6a7acc7eedc10",
+    "selection_sha256": "368464edb126e2da286704f4ca3206c4a92b559b5a72786659c237942b3dc092",
+    "bulk_manifest_sha256": "09937d069e66b046fd5433b9e9be89bf99ae76b26462dd40870209e6a354f30c",
+    "reference_inputs_sha256": "499ab1bf7c4ae090c157371decb9de822fb77737f19335913bbe57899c17d34a"
+  },
+  "end_hashes": {
+    "engine_files": [
+      "additional_control.py",
+      "control_repairs.py",
+      "count_ledger.py",
+      "cross_source.py",
+      "deadball_awards.py",
+      "event_alignment.py",
+      "fetch_reference_summaries.py",
+      "held_awards.py",
+      "held_control_evidence.py",
+      "held_rebound_awards.py",
+      "hybrid_counts.py",
+      "isolated_ft.py",
+      "ordering.py",
+      "penalties.py",
+      "penalty_control_repairs.py",
+      "prefix_control_evidence.py",
+      "rebound_clock_windows.py",
+      "rebound_foul_awards.py",
+      "reconstruct.py",
+      "reference_adapter.py",
+      "source_normalization.py"
+    ],
+    "engine_sha256": "c720d8b5bf3aa15bc9f8fecff70752d088e21d06c43fd17eba9ca22f91802b46",
+    "validator_files": [
+      "evaluate_v3_1.py",
+      "validate.py"
+    ],
+    "validator_sha256": "519311b1adecaf0ee8e20192ab3e07a4f4784f1ad3600342a6d6a7acc7eedc10",
+    "selection_sha256": "368464edb126e2da286704f4ca3206c4a92b559b5a72786659c237942b3dc092",
+    "bulk_manifest_sha256": "09937d069e66b046fd5433b9e9be89bf99ae76b26462dd40870209e6a354f30c",
+    "reference_inputs_sha256": "499ab1bf7c4ae090c157371decb9de822fb77737f19335913bbe57899c17d34a"
+  },
+  "bundle_unchanged_during_run": true,
+  "summary": {
+    "periods": 5516,
+    "ledger_eligible": 5004,
+    "overlap": 4932,
+    "ledger_no_agreement": 406,
+    "ledger_count_ambiguity": 55,
+    "additional_periods": 72,
+    "deadball_foul_award_conflict": 16,
+    "full_graph_control_required": 22,
+    "unadministered_technical_requires_full_graph": 6,
+    "unsupported_ledger_action": 3,
+    "ambiguous_team_rebound_foul_control": 4
+  },
+  "mismatches": [],
+  "script_sha256": "4ad974a7c78472a154aaaf3c173b285b500cc0076dd5ee651f7d58a0c38a70d6",
+  "description": "All2671 previously inspected games only; current prepared actions after cross-source penalty-clock/held-award evidence and ordinary/rebound-foul/deadball/named-held-rebound/held-control/technical-control/refreshed-foul helpers, graph versus two-ledger counts. Independent event-alignment fallback is not applied. Preparation and source eligibility gates are not assessed."
+}

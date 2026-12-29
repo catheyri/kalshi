@@ -13,6 +13,52 @@ def prepared(raw):
 
 
 class ReboundFoulTests(unittest.TestCase):
+    def terminal_miss_sample(self):
+        return [event('Layup', clock='19:02', result='missed', value=2),
+            event('Defensive Rebound', 'B', text='Rebounder, rebound defensive'),
+            event('Commits Foul', 'B', text='Other, foul personal oneandone;'),
+            event('Draw Foul', text='Player, foulon'),
+            event('Free Throw', result='made', value=1, text='Player, freethrow 1of2 made'),
+            event('Free Throw', result='missed', value=1, text='Player, freethrow 2of2 missed'),
+            event('Defensive Rebound', 'B', clock='18:59', text='Other, rebound defensive')]
+
+    def test_actual_rebound_can_establish_control_before_missed_bonus(self):
+        from reconstruct import reconstruct
+        r = reconstruct(game(self.terminal_miss_sample()))
+        self.assertTrue(r['boundary_eligible'], r['issues'])
+        self.assertEqual(r['period_count_proof'][0], (2, 2))
+        self.assertIn('named_rebound_ordinary_foul_control', [x['code'] for x in r['repairs']])
+        self.assertFalse(r['exact_event_order'])
+
+    def test_two_same_clock_rebounds_remain_exchangeable(self):
+        from reconstruct import reconstruct
+        raw = self.terminal_miss_sample()
+        raw[-1]['clock'] = '19:00'
+        r = reconstruct(game(raw))
+        self.assertTrue(r['boundary_eligible'], r['issues'])
+        self.assertEqual(r['period_count_proof'][0], (2, 2))
+        actions = prepared(raw)
+        foul = next(a for a in actions if a['kind'] == 'foul')
+        self.assertFalse({2, 7} & set(foul.get('must_follow_ids', [])))
+
+    def test_same_clock_foul_after_prior_shot_requires_named_rebound(self):
+        raw = self.terminal_miss_sample()
+        raw[1]['event_description'] = 'Team, rebound defensive team;'
+        self.assertFalse(any(a.get('observed_rebound_control') for a in prepared(raw)))
+
+    def test_second_chance_free_throws_do_not_prove_new_fouler_possession(self):
+        raw = self.terminal_miss_sample()
+        for row in raw:
+            if row['event_type'] == 'Free Throw':
+                row['event_description'] += ' 2ndchance;'
+        self.assertFalse(any(a.get('observed_rebound_control') for a in prepared(raw)))
+
+    def test_second_rebound_requires_another_observed_miss(self):
+        raw = self.terminal_miss_sample()
+        raw[-2].update(event_result='made', event_description='Player, freethrow 2of2 made')
+        raw[-1]['clock'] = '19:00'
+        self.assertFalse(any(a.get('observed_rebound_control') for a in prepared(raw)))
+
     def bonus_sample(self, final='made'):
         return [event('Layup', clock='19:01', result='missed', value=2),
                 event('Commits Foul', 'B', text='Other, foul personal oneandone;'),

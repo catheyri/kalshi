@@ -4,12 +4,43 @@ This is intentionally conservative. It never supplies a representative event
 path, invents a rebound/transfer, or uses a box/provider count to select a result.
 The caller must independently verify scores, all core counts AND live OREB/DREB
 against boxes before accepting this certificate for game-level pace.
+It must never override multiple supported counts from a complete event graph.
 """
 
 from itertools import product
 
 ATTEMPT = {"fg", "ft_trip", "and_one", "and_one_violation", "to"}
 NEUTRAL = {"deadball_ft", "technical_ft", "statistical_to", "foul", "deadball", "jump_win"}
+
+
+def _unmodeled_made_basket_foul_phases(actions, events):
+    """Identify unrepresented retained-basket versus ordinary-ending phases.
+
+    Positively observed nonshooting contact does not establish a FG endpoint:
+    the basket can count during retained offense, or end the offense in an
+    ordinary phase. Until both source-supported phases are represented,
+    arithmetic agreement cannot supply an invariant scalar certificate.
+    """
+    evidence = []
+    for made in actions:
+        if made["kind"] != "fg" or made["result"] != "made" or made.get("retention_candidate"):
+            continue
+        for foul in events:
+            text = foul["text"].casefold()
+            if (foul["type"] != "Commits Foul" or foul.get("special")
+                    or (foul["period"], foul["time"]) != (made["period"], made["time"])
+                    or foul["team"] == made["team"]
+                    or any(word in text for word in ["offensive", "double", "simultaneous", "challenge"])
+                    or ("shooting" in text and "nonshooting" not in text)):
+                continue
+            drawn = [e for e in events if e["type"] == "Draw Foul"
+                     and (e["period"], e["time"], e["team"]) ==
+                     (made["period"], made["time"], made["team"])]
+            if drawn:
+                evidence.append({"made_fg_event_id": made["id"], "foul_event_id": foul["id"],
+                                 "drawn_event_ids": [e["id"] for e in drawn],
+                                 "unmodeled_phases": ["basket_with_retained_control", "ordinary_basket_ending"]})
+    return evidence
 
 
 def _first_owners(actions, teams):
@@ -375,6 +406,17 @@ def certify_counts(actions, events, teams, periods, *, accounted_held_awards=Fal
     proof, all_evidence = [], []
     for period in periods:
         aa = [a for a in actions if a["period"] == period]
+        unmodeled_baskets = _unmodeled_made_basket_foul_phases(aa, events)
+        if unmodeled_baskets:
+            return reject("unmodeled_made_basket_foul_phase", period=period, evidence=unmodeled_baskets)
+        if any(a.get("deadball_foul_award_conflict") for a in aa):
+            return reject("deadball_foul_award_conflict", period=period)
+        graph_only = [flag for flag in ["retained_technical_to_control_uncertain", "compound_ft_control_multiset",
+                                        "isolated_made_ft_requires_reference", "rebound_technical_to_control_uncertain",
+                                        "basket_foul_phase_requires_graph", "multiple_coach_technical_count_multiset"]
+                      if any(a.get(flag) for a in aa)]
+        if graph_only:
+            return reject("full_graph_control_required", period=period, flags=graph_only)
         if any(a.get("unadministered_technical_turnover") for a in aa):
             return reject("unadministered_technical_requires_full_graph", period=period)
         if not accounted_held_awards and any(a["kind"] == "held" for a in aa):

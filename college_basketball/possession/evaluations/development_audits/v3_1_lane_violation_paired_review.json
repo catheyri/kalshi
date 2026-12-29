@@ -1,0 +1,1016 @@
+[
+  {
+    "game_id": "401581086",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Massachusetts": 84,
+      "UMass Lowell": 84
+    },
+    "after_counts": {
+      "Massachusetts": 84,
+      "UMass Lowell": 84
+    }
+  },
+  {
+    "game_id": "401581759",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Colorado": 69,
+      "Iona": 70
+    },
+    "after_counts": {
+      "Colorado": 69,
+      "Iona": 70
+    }
+  },
+  {
+    "game_id": "401581864",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "ULM": 68,
+      "Northwestern St.": 69
+    },
+    "after_counts": {
+      "ULM": 68,
+      "Northwestern St.": 69
+    }
+  },
+  {
+    "game_id": "401583753",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Cincinnati": 75,
+      "Detroit Mercy": 75
+    },
+    "after_counts": {
+      "Cincinnati": 75,
+      "Detroit Mercy": 75
+    }
+  },
+  {
+    "game_id": "401587180",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Dartmouth": 61,
+      "Princeton": 61
+    },
+    "after_counts": {
+      "Dartmouth": 61,
+      "Princeton": 61
+    }
+  },
+  {
+    "game_id": "401587327",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Tennessee St.": 68,
+      "Eastern Ill.": 67
+    },
+    "after_counts": {
+      "Tennessee St.": 68,
+      "Eastern Ill.": 67
+    }
+  },
+  {
+    "game_id": "401587918",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Furman": 66,
+      "Western Caro.": 66
+    },
+    "after_counts": {
+      "Furman": 66,
+      "Western Caro.": 66
+    }
+  },
+  {
+    "game_id": "401588704",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Eastern Mich.": 62,
+      "Miami (OH)": 62
+    },
+    "after_counts": {
+      "Eastern Mich.": 62,
+      "Miami (OH)": 62
+    }
+  },
+  {
+    "game_id": "401589502",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Central Conn. St.": 71,
+      "LIU": 71
+    },
+    "after_counts": {
+      "Central Conn. St.": 71,
+      "LIU": 71
+    }
+  },
+  {
+    "game_id": "401589713",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Saint Mary's (CA)": 68,
+      "Pepperdine": 67
+    },
+    "after_counts": {
+      "Saint Mary's (CA)": 68,
+      "Pepperdine": 67
+    }
+  },
+  {
+    "game_id": "401589723",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Saint Mary's (CA)": 66,
+      "San Diego": 65
+    },
+    "after_counts": {
+      "Saint Mary's (CA)": 66,
+      "San Diego": 65
+    }
+  },
+  {
+    "game_id": "401589725",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "San Francisco": 68,
+      "Pepperdine": 67
+    },
+    "after_counts": {
+      "San Francisco": 68,
+      "Pepperdine": 67
+    }
+  },
+  {
+    "game_id": "401591369",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "UConn": 66,
+      "Mississippi Val.": 66
+    },
+    "after_counts": {
+      "UConn": 66,
+      "Mississippi Val.": 66
+    }
+  },
+  {
+    "game_id": "401594612",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Arkansas St.": 70,
+      "Jackson St.": 69
+    },
+    "after_counts": {
+      "Arkansas St.": 70,
+      "Jackson St.": 69
+    }
+  },
+  {
+    "game_id": "401597408",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Southern Ill.": 66,
+      "North Dakota St.": 66
+    },
+    "after_counts": {
+      "Southern Ill.": 66,
+      "North Dakota St.": 66
+    }
+  },
+  {
+    "game_id": "401597944",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "San Diego St.": 66,
+      "Colorado St.": 67
+    },
+    "after_counts": {
+      "San Diego St.": 66,
+      "Colorado St.": 67
+    }
+  },
+  {
+    "game_id": "401599442",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "St. John's (NY)": 75,
+      "Xavier": 75
+    },
+    "after_counts": {
+      "St. John's (NY)": 75,
+      "Xavier": 75
+    }
+  },
+  {
+    "game_id": "401600623",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Drexel": 68,
+      "UNCW": 68
+    },
+    "after_counts": {
+      "Drexel": 68,
+      "UNCW": 68
+    }
+  },
+  {
+    "game_id": "401600812",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "San Jose St.": 69,
+      "Fresno St.": 69
+    },
+    "after_counts": {
+      "San Jose St.": 69,
+      "Fresno St.": 69
+    }
+  },
+  {
+    "game_id": "401601267",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "High Point": 68,
+      "Radford": 67
+    },
+    "after_counts": {
+      "High Point": 68,
+      "Radford": 67
+    }
+  },
+  {
+    "game_id": "401601275",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Radford": 72,
+      "Longwood": 71
+    },
+    "after_counts": {
+      "Radford": 72,
+      "Longwood": 71
+    }
+  },
+  {
+    "game_id": "401601494",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Morgan St.": 78,
+      "Chicago St.": 78
+    },
+    "after_counts": {
+      "Morgan St.": 78,
+      "Chicago St.": 78
+    }
+  },
+  {
+    "game_id": "401602629",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Gardner-Webb": 77,
+      "North Greenville": 77
+    },
+    "after_counts": {
+      "Gardner-Webb": 77,
+      "North Greenville": 77
+    }
+  },
+  {
+    "game_id": "401604141",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "North Carolina": 74,
+      "Wake Forest": 73
+    },
+    "after_counts": {
+      "North Carolina": 74,
+      "Wake Forest": 73
+    }
+  },
+  {
+    "game_id": "401604159",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Clemson": 74,
+      "Louisville": 73
+    },
+    "after_counts": {
+      "Clemson": 74,
+      "Louisville": 73
+    }
+  },
+  {
+    "game_id": "401604234",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Louisville": 71,
+      "Boston College": 71
+    },
+    "after_counts": {
+      "Louisville": 71,
+      "Boston College": 71
+    }
+  },
+  {
+    "game_id": "401606992",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "San Diego": 80,
+      "Westcliff": 79
+    },
+    "after_counts": {
+      "San Diego": 80,
+      "Westcliff": 79
+    }
+  },
+  {
+    "game_id": "401607389",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Arizona St.": 71,
+      "Southern California": 73
+    },
+    "after_counts": {
+      "Arizona St.": 71,
+      "Southern California": 73
+    }
+  },
+  {
+    "game_id": "401621842",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "UNLV": 90,
+      "Bethesda (CA)": 89
+    },
+    "after_counts": {
+      "UNLV": 90,
+      "Bethesda (CA)": 89
+    }
+  },
+  {
+    "game_id": "401625547",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "St. Bonaventure": 59,
+      "La Salle": 60
+    },
+    "after_counts": {
+      "St. Bonaventure": 59,
+      "La Salle": 60
+    }
+  },
+  {
+    "game_id": "401625619",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Iona": 57,
+      "Manhattan": 59
+    },
+    "after_counts": {
+      "Iona": 57,
+      "Manhattan": 59
+    }
+  },
+  {
+    "game_id": "401700336",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Morehead St.": 65,
+      "Tennessee Tech": 66
+    },
+    "after_counts": {
+      "Morehead St.": 65,
+      "Tennessee Tech": 66
+    }
+  },
+  {
+    "game_id": "401706513",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "St. Thomas (MN)": 77,
+      "South Dakota": 77
+    },
+    "after_counts": {
+      "St. Thomas (MN)": 77,
+      "South Dakota": 77
+    }
+  },
+  {
+    "game_id": "401709990",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Long Beach St.": 72,
+      "UC Davis": 72
+    },
+    "after_counts": {
+      "Long Beach St.": 72,
+      "UC Davis": 72
+    }
+  },
+  {
+    "game_id": "401709999",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "UCLA": 75,
+      "New Mexico": 76
+    },
+    "after_counts": {
+      "UCLA": 75,
+      "New Mexico": 76
+    }
+  },
+  {
+    "game_id": "401714385",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "UC San Diego": 63,
+      "Hawaii": 64
+    },
+    "after_counts": {
+      "UC San Diego": 63,
+      "Hawaii": 64
+    }
+  },
+  {
+    "game_id": "401714415",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Youngstown St.": 76,
+      "Detroit Mercy": 76
+    },
+    "after_counts": {
+      "Youngstown St.": 76,
+      "Detroit Mercy": 76
+    }
+  },
+  {
+    "game_id": "401714581",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Southern Miss.": 75,
+      "Ga. Southern": 75
+    },
+    "after_counts": {
+      "Southern Miss.": 75,
+      "Ga. Southern": 75
+    }
+  },
+  {
+    "game_id": "401715307",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Memphis": 76,
+      "Missouri": 76
+    },
+    "after_counts": {
+      "Memphis": 76,
+      "Missouri": 76
+    }
+  },
+  {
+    "game_id": "401715318",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Ole Miss": 71,
+      "Grambling": 73
+    },
+    "after_counts": {
+      "Ole Miss": 71,
+      "Grambling": 73
+    }
+  },
+  {
+    "game_id": "401715643",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Texas Tech": 69,
+      "Lamar University": 69
+    },
+    "after_counts": {
+      "Texas Tech": 69,
+      "Lamar University": 69
+    }
+  },
+  {
+    "game_id": "401716056",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "North Carolina": 75,
+      "Dayton": 75
+    },
+    "after_counts": {
+      "North Carolina": 75,
+      "Dayton": 75
+    }
+  },
+  {
+    "game_id": "401716114",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "UIW": 66,
+      "Ark.-Pine Bluff": 67
+    },
+    "after_counts": {
+      "UIW": 66,
+      "Ark.-Pine Bluff": 67
+    }
+  },
+  {
+    "game_id": "401719092",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Seton Hall": 72,
+      "DePaul": 74
+    },
+    "after_counts": {
+      "Seton Hall": 72,
+      "DePaul": 74
+    }
+  },
+  {
+    "game_id": "401719121",
+    "before": false,
+    "after": true,
+    "before_counts": {
+      "Seton Hall": 66,
+      "Providence": 67
+    },
+    "after_counts": {
+      "Seton Hall": 65,
+      "Providence": 66
+    }
+  },
+  {
+    "game_id": "401719217",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Oklahoma St.": 76,
+      "Green Bay": 74
+    },
+    "after_counts": {
+      "Oklahoma St.": 76,
+      "Green Bay": 74
+    }
+  },
+  {
+    "game_id": "401720809",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "New Hampshire": 64,
+      "Binghamton": 64
+    },
+    "after_counts": {
+      "New Hampshire": 64,
+      "Binghamton": 64
+    }
+  },
+  {
+    "game_id": "401721822",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Radford": 76,
+      "Bucknell": 75
+    },
+    "after_counts": {
+      "Radford": 76,
+      "Bucknell": 75
+    }
+  },
+  {
+    "game_id": "401721970",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Jacksonville": 73,
+      "Florida Tech": 72
+    },
+    "after_counts": {
+      "Jacksonville": 73,
+      "Florida Tech": 72
+    }
+  },
+  {
+    "game_id": "401722239",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Nevada": 72,
+      "Texas Southern": 71
+    },
+    "after_counts": {
+      "Nevada": 72,
+      "Texas Southern": 71
+    }
+  },
+  {
+    "game_id": "401722428",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Wyoming": 74,
+      "Utah Tech": 73
+    },
+    "after_counts": {
+      "Wyoming": 74,
+      "Utah Tech": 73
+    }
+  },
+  {
+    "game_id": "401722431",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Wyoming": 68,
+      "New Mexico": 69
+    },
+    "after_counts": {
+      "Wyoming": 68,
+      "New Mexico": 69
+    }
+  },
+  {
+    "game_id": "401722467",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Valparaiso": 86,
+      "Indiana St.": 86
+    },
+    "after_counts": {
+      "Valparaiso": 86,
+      "Indiana St.": 86
+    }
+  },
+  {
+    "game_id": "401724410",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Richmond": 60,
+      "Duquesne": 60
+    },
+    "after_counts": {
+      "Richmond": 60,
+      "Duquesne": 60
+    }
+  },
+  {
+    "game_id": "401724411",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Fordham": 69,
+      "Rhode Island": 69
+    },
+    "after_counts": {
+      "Fordham": 69,
+      "Rhode Island": 69
+    }
+  },
+  {
+    "game_id": "401727842",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "South Carolina St.": 93,
+      "Morris": 92
+    },
+    "after_counts": {
+      "South Carolina St.": 93,
+      "Morris": 92
+    }
+  },
+  {
+    "game_id": "401729733",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Baylor": 62,
+      "Tennessee": 61
+    },
+    "after_counts": {
+      "Baylor": 62,
+      "Tennessee": 61
+    }
+  },
+  {
+    "game_id": "401729816",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Detroit Mercy": 70,
+      "Rhode Island": 70
+    },
+    "after_counts": {
+      "Detroit Mercy": 70,
+      "Rhode Island": 70
+    }
+  },
+  {
+    "game_id": "401744157",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Mississippi St.": 75,
+      "LSU": 74
+    },
+    "after_counts": {
+      "Mississippi St.": 75,
+      "LSU": 74
+    }
+  },
+  {
+    "game_id": "401809094",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "UC San Diego": 68,
+      "UC Santa Barbara": 68
+    },
+    "after_counts": {
+      "UC San Diego": 68,
+      "UC Santa Barbara": 68
+    }
+  },
+  {
+    "game_id": "401812291",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Fordham": 67,
+      "FDU": 68
+    },
+    "after_counts": {
+      "Fordham": 67,
+      "FDU": 68
+    }
+  },
+  {
+    "game_id": "401813451",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Duquesne": 74,
+      "William & Mary": 76
+    },
+    "after_counts": {
+      "Duquesne": 74,
+      "William & Mary": 76
+    }
+  },
+  {
+    "game_id": "401817438",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Notre Dame": 63,
+      "Idaho": 63
+    },
+    "after_counts": {
+      "Notre Dame": 63,
+      "Idaho": 63
+    }
+  },
+  {
+    "game_id": "401819883",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Kansas": 71,
+      "A&M-Corpus Christi": 70
+    },
+    "after_counts": {
+      "Kansas": 71,
+      "A&M-Corpus Christi": 70
+    }
+  },
+  {
+    "game_id": "401822734",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "VCU": 75,
+      "Wagner": 75
+    },
+    "after_counts": {
+      "VCU": 75,
+      "Wagner": 75
+    }
+  },
+  {
+    "game_id": "401823432",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "UMBC": 67,
+      "Buffalo": 67
+    },
+    "after_counts": {
+      "UMBC": 67,
+      "Buffalo": 67
+    }
+  },
+  {
+    "game_id": "401823529",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Arizona": 75,
+      "Abilene Christian": 74
+    },
+    "after_counts": {
+      "Arizona": 75,
+      "Abilene Christian": 74
+    }
+  },
+  {
+    "game_id": "401825450",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Oregon": 67,
+      "Michigan": 69
+    },
+    "after_counts": {
+      "Oregon": 67,
+      "Michigan": 69
+    }
+  },
+  {
+    "game_id": "401826705",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Florida St.": 76,
+      "Alcorn": 76
+    },
+    "after_counts": {
+      "Florida St.": 76,
+      "Alcorn": 76
+    }
+  },
+  {
+    "game_id": "401826803",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Rice": 76,
+      "Biblical Stud. (TX)": 77
+    },
+    "after_counts": {
+      "Rice": 76,
+      "Biblical Stud. (TX)": 77
+    }
+  },
+  {
+    "game_id": "401826899",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Louisiana Tech": 66,
+      "Indiana St.": 66
+    },
+    "after_counts": {
+      "Louisiana Tech": 66,
+      "Indiana St.": 66
+    }
+  },
+  {
+    "game_id": "401827604",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Arizona": 80,
+      "Kansas St.": 80
+    },
+    "after_counts": {
+      "Arizona": 80,
+      "Kansas St.": 80
+    }
+  },
+  {
+    "game_id": "401827703",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "TCU": 73,
+      "Arizona St.": 72
+    },
+    "after_counts": {
+      "TCU": 73,
+      "Arizona St.": 72
+    }
+  },
+  {
+    "game_id": "401828363",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Davidson": 60,
+      "Rhode Island": 61
+    },
+    "after_counts": {
+      "Davidson": 60,
+      "Rhode Island": 61
+    }
+  },
+  {
+    "game_id": "401829045",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "FIU": 73,
+      "James Madison": 72
+    },
+    "after_counts": {
+      "FIU": 73,
+      "James Madison": 72
+    }
+  },
+  {
+    "game_id": "401829420",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Georgia": 78,
+      "Florida A&M": 79
+    },
+    "after_counts": {
+      "Georgia": 78,
+      "Florida A&M": 79
+    }
+  },
+  {
+    "game_id": "401829456",
+    "before": false,
+    "after": false,
+    "before_counts": {
+      "Western Ill.": 78,
+      "North Dakota": 78
+    },
+    "after_counts": {
+      "Western Ill.": 78,
+      "North Dakota": 78
+    }
+  },
+  {
+    "game_id": "401830321",
+    "before": true,
+    "after": true,
+    "before_counts": {
+      "Colorado St.": 65,
+      "New Mexico": 65
+    },
+    "after_counts": {
+      "Colorado St.": 65,
+      "New Mexico": 65
+    }
+  }
+]

@@ -1,0 +1,546 @@
+{
+  "scope": "All four newly accepted count-certificate methods in known4 that were outside the64 known3 certificate reviews. Their counts were previously accepted unchanged by complete graphs. No new holdout inspected.",
+  "known4_engine_sha256": "6b6dd98999c4c224d070d0f0c7e8ac2bc15185f54ab6e6c13024dbbcc10db695",
+  "finding": "A from-turnover tag identifies the origin of an offense, not necessarily the unique turnover sharing its display clock. A named shooter can have received the prior turnover offense and then make another steal after scoring. The same-clock edge removes the supported first-basket-before-second-turnover path.",
+  "status": "Resolved by a narrow positive non-turnover-origin guard; four earlier-origin alternatives preserved and all four games regain complete graphs.",
+  "games": [
+    {
+      "game_id": "401721793",
+      "counts": {
+        "Holy Cross": 63,
+        "New Hampshire": 63
+      },
+      "source_chain_event_ids": [
+        180,
+        182,
+        183,
+        185
+      ],
+      "source_events": [
+        {
+          "id": 172,
+          "period": 1,
+          "clock": "02:51",
+          "team": "Holy Cross",
+          "type": "Commits Foul",
+          "description": "Jaiden Feroah, foul personal shooting;2freethrow;"
+        },
+        {
+          "id": 173,
+          "period": 1,
+          "clock": "02:51",
+          "team": "New Hampshire",
+          "type": "Draw Foul",
+          "description": "Jon O'Neill, foulon"
+        },
+        {
+          "id": 174,
+          "period": 1,
+          "clock": "02:51",
+          "team": "New Hampshire",
+          "type": "Free Throw",
+          "description": "Jon O'Neill, freethrow 1of2 fastbreak;  missed"
+        },
+        {
+          "id": 175,
+          "period": 1,
+          "clock": "02:51",
+          "team": "New Hampshire",
+          "type": "Free Throw",
+          "description": "Jon O'Neill, freethrow 2of2 fastbreak;  made"
+        },
+        {
+          "id": 180,
+          "period": 1,
+          "clock": "02:29",
+          "team": "Holy Cross",
+          "type": "Turnover",
+          "description": "Aidan Richard, turnover badpass"
+        },
+        {
+          "id": 181,
+          "period": 1,
+          "clock": "02:29",
+          "team": "New Hampshire",
+          "type": "Steal",
+          "description": "Rex Sunderland, steal"
+        },
+        {
+          "id": 182,
+          "period": 1,
+          "clock": "01:59",
+          "team": "New Hampshire",
+          "type": "Layup",
+          "description": "Jon O'Neill, 2pt layup fromturnover;pointsinthepaint;  made - Sami Pissis, assist"
+        },
+        {
+          "id": 183,
+          "period": 1,
+          "clock": "01:59",
+          "team": "Holy Cross",
+          "type": "Turnover",
+          "description": "Aidan Richard, turnover lostball"
+        },
+        {
+          "id": 184,
+          "period": 1,
+          "clock": "01:59",
+          "team": "New Hampshire",
+          "type": "Steal",
+          "description": "Jon O'Neill, steal"
+        },
+        {
+          "id": 185,
+          "period": 1,
+          "clock": "01:59",
+          "team": "New Hampshire",
+          "type": "Layup",
+          "description": "Jon O'Neill, 2pt layup pointsinthepaint;fromturnover;  made - Sami Pissis, assist"
+        },
+        {
+          "id": 186,
+          "period": 1,
+          "clock": "01:59",
+          "team": "Holy Cross",
+          "type": "Timeout",
+          "description": "Team, timeout short"
+        },
+        {
+          "id": 189,
+          "period": 1,
+          "clock": "01:50",
+          "team": "Holy Cross",
+          "type": "Free Throw",
+          "description": "Tyler Boston, freethrow 2of2   missed"
+        },
+        {
+          "id": 190,
+          "period": 1,
+          "clock": "01:50",
+          "team": "Holy Cross",
+          "type": "Deadball Rebound",
+          "description": "Team, rebound offensivedeadball"
+        },
+        {
+          "id": 191,
+          "period": 1,
+          "clock": "01:50",
+          "team": "Holy Cross",
+          "type": "Free Throw",
+          "description": "Tyler Boston, freethrow 1of2   missed"
+        },
+        {
+          "id": 192,
+          "period": 1,
+          "clock": "01:50",
+          "team": "New Hampshire",
+          "type": "Defensive Rebound",
+          "description": "Davide Poser, rebound defensive"
+        }
+      ],
+      "incorrect_dependency": [
+        183,
+        182
+      ],
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401721793.json",
+      "artifact_sha256": "918aef4f97eab0fe6b3de432f9fde52d4f09aafef35140e893fc339bfd81f6de",
+      "review_status": "source_causality_counterexample_to_added_edge_not_a_demonstrated_aggregate_count_error"
+    },
+    {
+      "game_id": "401724707",
+      "counts": {
+        "Texas Southern": 66,
+        "Texas St.": 65
+      },
+      "source_chain_event_ids": [
+        379,
+        384,
+        385,
+        387
+      ],
+      "source_events": [
+        {
+          "id": 376,
+          "period": 2,
+          "clock": "05:13",
+          "team": "Texas St.",
+          "type": "Layup",
+          "description": "Kaden Gumbs, 2pt drivinglayup 2ndchance;pointsinthepaint;  missed"
+        },
+        {
+          "id": 377,
+          "period": 2,
+          "clock": "05:08",
+          "team": "Texas St.",
+          "type": "Offensive Rebound",
+          "description": "Tylan Pope, rebound offensive"
+        },
+        {
+          "id": 378,
+          "period": 2,
+          "clock": "05:08",
+          "team": "Texas St.",
+          "type": "Layup",
+          "description": "Tylan Pope, 2pt tipinlayup 2ndchance;pointsinthepaint;  made"
+        },
+        {
+          "id": 379,
+          "period": 2,
+          "clock": "04:52",
+          "team": "Texas Southern",
+          "type": "Turnover",
+          "description": "Kavion McClain, turnover badpass"
+        },
+        {
+          "id": 384,
+          "period": 2,
+          "clock": "04:31",
+          "team": "Texas St.",
+          "type": "Layup",
+          "description": "Kaden Gumbs, 2pt drivinglayup fromturnover;pointsinthepaint;  made"
+        },
+        {
+          "id": 385,
+          "period": 2,
+          "clock": "04:31",
+          "team": "Texas Southern",
+          "type": "Turnover",
+          "description": "Zytarious Mortle, turnover lostball"
+        },
+        {
+          "id": 386,
+          "period": 2,
+          "clock": "04:31",
+          "team": "Texas St.",
+          "type": "Steal",
+          "description": "Kaden Gumbs, steal"
+        },
+        {
+          "id": 387,
+          "period": 2,
+          "clock": "04:16",
+          "team": "Texas St.",
+          "type": "Dunk",
+          "description": "Tylan Pope, 2pt dunk fromturnover;pointsinthepaint;  made - Kaden Gumbs, assist"
+        },
+        {
+          "id": 388,
+          "period": 2,
+          "clock": "04:16",
+          "team": "Texas Southern",
+          "type": "Commits Foul",
+          "description": "Zytarious Mortle, foul personal shooting;1freethrow;"
+        },
+        {
+          "id": 389,
+          "period": 2,
+          "clock": "04:16",
+          "team": "Texas St.",
+          "type": "Draw Foul",
+          "description": "Tylan Pope, foulon"
+        },
+        {
+          "id": 390,
+          "period": 2,
+          "clock": "04:15",
+          "team": "Texas St.",
+          "type": "Free Throw",
+          "description": "Tylan Pope, freethrow 1of1 fromturnover;  missed"
+        },
+        {
+          "id": 391,
+          "period": 2,
+          "clock": "04:14",
+          "team": "Texas St.",
+          "type": "Offensive Rebound",
+          "description": "Joshua O'Garro, rebound offensive"
+        },
+        {
+          "id": 392,
+          "period": 2,
+          "clock": "04:02",
+          "team": "Texas St.",
+          "type": "Turnover",
+          "description": "Tylan Pope, turnover lostball"
+        }
+      ],
+      "incorrect_dependency": [
+        385,
+        384
+      ],
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401724707.json",
+      "artifact_sha256": "88098c7db346a909a18aa6aa0b09974bed2210aff826f51c902ab692fadc4e1f",
+      "review_status": "source_causality_counterexample_to_added_edge_not_a_demonstrated_aggregate_count_error"
+    },
+    {
+      "game_id": "401817457",
+      "counts": {
+        "SMU": 80,
+        "Arkansas St.": 81
+      },
+      "source_chain_event_ids": [
+        531,
+        533,
+        534,
+        536
+      ],
+      "source_events": [
+        {
+          "id": 525,
+          "period": 2,
+          "clock": "01:23",
+          "team": "Arkansas St.",
+          "type": "Free Throw",
+          "description": "Chudi Dioramma, freethrow 2of2   made"
+        },
+        {
+          "id": 526,
+          "period": 2,
+          "clock": "01:06",
+          "team": "SMU",
+          "type": "Two Point Jumper",
+          "description": "B.J. Davis-Ray, 2pt turnaroundjumpshot   made"
+        },
+        {
+          "id": 527,
+          "period": 2,
+          "clock": "00:50",
+          "team": "Arkansas St.",
+          "type": "Three Point Jumper",
+          "description": "TJ Caldwell, 3pt pullupjumpshot   missed"
+        },
+        {
+          "id": 528,
+          "period": 2,
+          "clock": "00:46",
+          "team": "Arkansas St.",
+          "type": "Offensive Rebound",
+          "description": "Christian Harmon, rebound offensive"
+        },
+        {
+          "id": 529,
+          "period": 2,
+          "clock": "00:40",
+          "team": "Arkansas St.",
+          "type": "Turnover",
+          "description": "Fredy-Salam Sylla, turnover lostball"
+        },
+        {
+          "id": 530,
+          "period": 2,
+          "clock": "00:28",
+          "team": "SMU",
+          "type": "Three Point Jumper",
+          "description": "B.J. Edwards, 3pt pullupjumpshot fromturnover;  made - B.J. Davis-Ray, assist"
+        },
+        {
+          "id": 531,
+          "period": 2,
+          "clock": "00:17",
+          "team": "Arkansas St.",
+          "type": "Turnover",
+          "description": "TJ Caldwell, turnover lostball"
+        },
+        {
+          "id": 532,
+          "period": 2,
+          "clock": "00:17",
+          "team": "SMU",
+          "type": "Steal",
+          "description": "B.J. Edwards, steal"
+        },
+        {
+          "id": 533,
+          "period": 2,
+          "clock": "00:13",
+          "team": "SMU",
+          "type": "Dunk",
+          "description": "B.J. Edwards, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made - Mitchell Holmes, assist"
+        },
+        {
+          "id": 534,
+          "period": 2,
+          "clock": "00:13",
+          "team": "Arkansas St.",
+          "type": "Turnover",
+          "description": "Royal Blue Smith, turnover lostball"
+        },
+        {
+          "id": 535,
+          "period": 2,
+          "clock": "00:13",
+          "team": "SMU",
+          "type": "Steal",
+          "description": "B.J. Edwards, steal"
+        },
+        {
+          "id": 536,
+          "period": 2,
+          "clock": "00:09",
+          "team": "SMU",
+          "type": "Dunk",
+          "description": "B.J. Davis-Ray, 2pt dunk pointsinthepaint;fromturnover;  made - B.J. Edwards, assist"
+        }
+      ],
+      "incorrect_dependency": [
+        534,
+        533
+      ],
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401817457.json",
+      "artifact_sha256": "5df46f381e4f939628bdd6cde0892d6f2509a2fd061a11671dbc21f8b4842578",
+      "review_status": "source_causality_counterexample_to_added_edge_not_a_demonstrated_aggregate_count_error"
+    },
+    {
+      "game_id": "401824131",
+      "counts": {
+        "UC Davis": 73,
+        "Seattle U": 73
+      },
+      "source_chain_event_ids": [
+        339,
+        341,
+        342,
+        344
+      ],
+      "source_events": [
+        {
+          "id": 331,
+          "period": 2,
+          "clock": "12:49",
+          "team": "Seattle U",
+          "type": "Free Throw",
+          "description": "Will Heimbrodt, freethrow 1of1   made"
+        },
+        {
+          "id": 334,
+          "period": 2,
+          "clock": "12:20",
+          "team": "Seattle U",
+          "type": "Commits Foul",
+          "description": "Miles Amos, foul personal shooting;2freethrow;"
+        },
+        {
+          "id": 335,
+          "period": 2,
+          "clock": "12:20",
+          "team": "UC Davis",
+          "type": "Deadball Rebound",
+          "description": "Team, rebound offensivedeadball"
+        },
+        {
+          "id": 336,
+          "period": 2,
+          "clock": "12:20",
+          "team": "UC Davis",
+          "type": "Free Throw",
+          "description": "Niko Rocak, freethrow 1of2   missed"
+        },
+        {
+          "id": 337,
+          "period": 2,
+          "clock": "12:20",
+          "team": "UC Davis",
+          "type": "Draw Foul",
+          "description": "Niko Rocak, foulon"
+        },
+        {
+          "id": 338,
+          "period": 2,
+          "clock": "12:20",
+          "team": "UC Davis",
+          "type": "Free Throw",
+          "description": "Niko Rocak, freethrow 2of2   made"
+        },
+        {
+          "id": 339,
+          "period": 2,
+          "clock": "12:07",
+          "team": "Seattle U",
+          "type": "Turnover",
+          "description": "Miles Amos, turnover lostball"
+        },
+        {
+          "id": 340,
+          "period": 2,
+          "clock": "12:07",
+          "team": "UC Davis",
+          "type": "Steal",
+          "description": "Brayden Fagbemi, steal"
+        },
+        {
+          "id": 341,
+          "period": 2,
+          "clock": "12:04",
+          "team": "UC Davis",
+          "type": "Layup",
+          "description": "Brayden Fagbemi, 2pt layup fromturnover;pointsinthepaint;  made"
+        },
+        {
+          "id": 342,
+          "period": 2,
+          "clock": "12:04",
+          "team": "Seattle U",
+          "type": "Turnover",
+          "description": "Miles Amos, turnover badpass"
+        },
+        {
+          "id": 343,
+          "period": 2,
+          "clock": "12:04",
+          "team": "UC Davis",
+          "type": "Steal",
+          "description": "Brayden Fagbemi, steal"
+        },
+        {
+          "id": 344,
+          "period": 2,
+          "clock": "11:54",
+          "team": "Seattle U",
+          "type": "Commits Foul",
+          "description": "Miles Amos, foul personal shooting;2freethrow;"
+        },
+        {
+          "id": 345,
+          "period": 2,
+          "clock": "11:54",
+          "team": "UC Davis",
+          "type": "Draw Foul",
+          "description": "Brayden Fagbemi, foulon"
+        },
+        {
+          "id": 346,
+          "period": 2,
+          "clock": "11:52",
+          "team": "UC Davis",
+          "type": "Free Throw",
+          "description": "Brayden Fagbemi, freethrow 1of2 fromturnover;  made"
+        },
+        {
+          "id": 347,
+          "period": 2,
+          "clock": "11:52",
+          "team": "UC Davis",
+          "type": "Free Throw",
+          "description": "Brayden Fagbemi, freethrow 2of2 fromturnover;  made"
+        }
+      ],
+      "incorrect_dependency": [
+        342,
+        341
+      ],
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401824131.json",
+      "artifact_sha256": "ea7a4270efeab587acf4cdf5e4cb8126e2197edc2e1519bac9e66b35846f7343",
+      "review_status": "source_causality_counterexample_to_added_edge_not_a_demonstrated_aggregate_count_error"
+    }
+  ],
+  "resolution": {
+    "paired_review_path": "turnover_origin_guard_paired_v3_1.json",
+    "paired_review_sha256": "4246b4fbb1adae3396f3dc7ac1525e336a03ed17ba820bc5201a55fb05f54dae",
+    "games_reviewed": 122,
+    "eligibility_changes": 0,
+    "accepted_count_changes": 0,
+    "old_dependency_count": 126,
+    "new_dependency_count": 6,
+    "original_positive_horn_case": "401600131 retains69/69"
+  }
+}

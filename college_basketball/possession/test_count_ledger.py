@@ -13,6 +13,22 @@ def ledger(raw):
 
 
 class LedgerTests(unittest.TestCase):
+    def test_full_graph_only_and_source_conflict_flags_reject_direct_certificate(self):
+        for flag, reason in [('retained_technical_to_control_uncertain', 'full_graph_control_required'),
+                             ('compound_ft_control_multiset', 'full_graph_control_required'),
+                             ('isolated_made_ft_requires_reference', 'full_graph_control_required'),
+                             ('rebound_technical_to_control_uncertain', 'full_graph_control_required'),
+                             ('multiple_coach_technical_count_multiset', 'full_graph_control_required'),
+                             ('basket_foul_phase_requires_graph', 'full_graph_control_required'),
+                             ('deadball_foul_award_conflict', 'deadball_foul_award_conflict')]:
+            with self.subTest(flag=flag):
+                es = normalize(game([event('Layup', result='made', value=2)]), lambda *a,**kw: None)
+                aa = prepare(es, lambda *a,**kw: None, lambda *a: None)
+                aa[0][flag] = True
+                result = certify_counts(aa, es, ['A','B'], [1])
+                self.assertFalse(result['eligible'])
+                self.assertEqual(result['reason'], reason)
+
     def test_known_attempt_and_endpoint_identity(self):
         data = game([event('won Jumpball', clock='20:00'),
                      event('Layup', result='missed', value=2),

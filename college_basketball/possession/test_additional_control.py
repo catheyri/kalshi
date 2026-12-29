@@ -19,6 +19,85 @@ def prepare(rows):
 
 
 class AdditionalControlTests(unittest.TestCase):
+    def test_distinct_later_and_one_does_not_hide_prior_nonshooting_award(self):
+        import ordering
+        for later_clock,drawn_player,expected in [('18:58','Scorer',True),('18:59','Scorer',False),('18:58','Wrong',False)]:
+            rows=game([event('Layup','B',clock='19:05',result='missed',value=2),
+                       event('Defensive Rebound',clock='19:01',text='Rebounder, rebound defensive'),
+                       event('Commits Foul',clock='18:59',text='Defender, foul personal'),
+                       event('Draw Foul','B',clock='18:59',text='Other, foulon'),
+                       event('Layup','B',clock=later_clock,result='made',value=2,text='Scorer, 2pt layup made'),
+                       event('Draw Foul','B',clock=later_clock,text=f'{drawn_player}, foulon'),
+                       event('Commits Foul',clock=later_clock,text='Defender, foul personal shooting;1freethrow;'),
+                       event('Free Throw','B',clock=later_clock,result='made',value=1,text='Scorer, freethrow 1of1 made')])
+            es=normalize(rows,lambda *a,**kw:None)
+            acts=ordering.prepare(es,lambda *a,**kw:None,lambda *a:None)
+            out=ordinary_award_evidence(acts,es,None,lambda *a:None)
+            first=next(a for a in out if a['id']==3)
+            self.assertEqual(bool(first.get('observed_foul_award')),expected)
+            if expected:self.assertEqual(first['foul_award_drawn_players'],['other'])
+
+    def test_completed_made_award_separates_later_turnover(self):
+        import ordering
+        from additional_control import _completed_award_before_later_turnover
+        for result,description,expected in [('made','Player, turnover badpass',True),
+                                             ('missed','Player, turnover badpass',False),
+                                             ('made','Player, turnover offensive',False)]:
+            rows=game([event('Layup',clock='19:04',result='missed',value=2),
+                       event('Offensive Rebound',clock='19:02',text='Player, rebound offensive'),
+                       event('Commits Foul',clock='19:02',text='Player, foul personal nonshooting;2freethrow;'),
+                       event('Draw Foul','B',clock='19:02',text='Other, foulon'),
+                       event('Free Throw','B',clock='19:02',result='made',value=1,text='Other, freethrow 1of2 made'),
+                       event('Free Throw','B',clock='19:02',result=result,value=1,text=f'Other, freethrow 2of2 {result}'),
+                       event('Turnover',clock='18:51',text=description)])
+            es=normalize(rows,lambda *a,**kw:None)
+            acts=ordering.prepare(es,lambda *a,**kw:None,lambda *a:None)
+            foul=next(a for a in acts if a['id']==3);turnover=next(e for e in es if e['id']==7)
+            self.assertEqual(bool(_completed_award_before_later_turnover(foul,turnover,acts,es)),expected)
+            repairs=[];out=ordinary_award_evidence(acts,es,None,lambda code,*a:repairs.append(code))
+            self.assertEqual('completed_ordinary_award_precedes_later_turnover' in repairs,expected)
+            self.assertEqual(len(next(a for a in out if a['kind']=='ft_trip')['events']),2)
+            self.assertEqual(next(a for a in out if a['id']==7)['kind'],'to')
+
+    def test_later_opponent_shot_does_not_place_rebound_before_earlier_ft_award(self):
+        import ordering
+        rows=game([event('Layup','B',clock='19:02',result='missed',value=2),
+                   event('Defensive Rebound',clock='19:01',text='Teammate, rebound defensive'),
+                   event('Commits Foul','B',text='Other, foul personal shooting;2freethrow;'),
+                   event('Draw Foul',text='Player, foulon'),
+                   event('Free Throw',result='made',value=1,text='Player, freethrow 1of2 made'),
+                   event('Layup','B',result='missed',value=2),
+                   event('Defensive Rebound',text='Player, rebound defensive'),
+                   event('Free Throw',result='made',value=1,text='Player, freethrow 2of2 made')])
+        es=normalize(rows,lambda *a,**kw:None)
+        actions=ordering.prepare(es,lambda *a,**kw:None,lambda *a:None)
+        out=ordinary_award_evidence(actions,es,None,lambda *a:None)
+        self.assertFalse(next(a for a in out if a['kind']=='dreb').get('must_follow_ids'))
+        self.assertFalse(next(a for a in out if a['kind']=='foul').get('must_follow_ids'))
+        solved=ordering.solve(out,['A','B'],[1],lambda *a,**kw:None,lambda *a:None)
+        self.assertIsNotNone(solved)
+
+    def test_replacement_and_one_keeps_separately_assigned_special_award(self):
+        import ordering
+        rows=game([event('Layup',result='made',value=2,text='Scorer, 2pt layup made'),
+                   event('Commits Foul',text='Teammate, foul technical contactdeadball;2freethrow;'),
+                   event('Turnover',text='Teammate, turnover offensive'),
+                   event('Commits Foul','B',text='Other, foul personal shooting;1freethrow;'),
+                   event('Draw Foul',text='Scorer, foulon'),
+                   event('Free Throw',result='made',value=1,text='Substitute, freethrow 1of1 made'),
+                   event('Free Throw','B',result='made',value=1,text='Other, freethrow 1of2 made'),
+                   event('Free Throw','B',result='made',value=1,text='Other, freethrow 2of2 made')])
+        for complete in [True,False]:
+            es=normalize(rows if complete else rows[:-2]+rows[-1:],lambda *a,**kw:None)
+            actions=ordering.prepare(es,lambda *a,**kw:None,lambda *a:None)
+            out=ordinary_award_evidence(actions,es,None,lambda *a:None)
+            merged=[a for a in out if a['kind']=='and_one']
+            self.assertEqual(bool(merged),complete)
+            if complete:
+                self.assertEqual([e['player'] for e in merged[0]['events']],['scorer','substitute'])
+                self.assertTrue(merged[0]['penalty_shooter_identity_uncertain'])
+                self.assertEqual(len(next(a for a in out if a['kind']=='retained_ft')['events']),2)
+
     def test_refresh_propagates_held_proof_without_changing_action_groups(self):
         acts,es=prepare([event('Offensive Rebound',clock='19:01'),
                         event('Jumpball (held ball)',clock='19:00',text='Team, jumpball heldball'),
@@ -357,11 +436,11 @@ class AdditionalControlTests(unittest.TestCase):
             foul=next(a for a in result if a['kind']=='foul')
             self.assertFalse(foul.get('observed_rebound_control',False))
 
-    def test_named_rebound_foul_window_keeps_five_second_bound(self):
+    def test_generic_rebound_foul_window_keeps_five_second_bound_without_exact_drawn_clock(self):
         from reconstruct import reconstruct
         rows=game([event('Layup',clock='19:02',result='missed',value=2),
                    event('Commits Foul',clock='19:00',text='Player, foul personal'),
-                   event('Draw Foul','B',clock='19:00',text='Rebounder, foulon'),
+                   event('Draw Foul','B',clock='18:59',text='Rebounder, foulon'),
                    event('Defensive Rebound','B',clock='18:54',text='Rebounder, rebound defensive')])
         self.assertFalse(reconstruct(rows)['boundary_eligible'])
 

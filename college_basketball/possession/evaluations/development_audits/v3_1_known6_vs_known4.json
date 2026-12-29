@@ -1,0 +1,221 @@
+{
+  "scope": "Development comparison only: original1671 known games plus all1000 formerly held-out v3 games. New v3.1 holdout not loaded.",
+  "previous_engine_sha256": [
+    "6b6dd98999c4c224d070d0f0c7e8ac2bc15185f54ab6e6c13024dbbcc10db695"
+  ],
+  "current_engine_sha256": "715c8e64526079a4031378b467a3d8bbd7d7bca31d4c8e3c01a6a19c53b0d57d",
+  "summary": {
+    "games": 2671,
+    "before_eligible": 2412,
+    "after_eligible": 2409,
+    "after_coverage": 0.901909397229502,
+    "accepted_in_both": 2409,
+    "unchanged_counts": 2403,
+    "gained": 0,
+    "lost": 3,
+    "changed_accepted_counts": 6,
+    "lost_blockers": {
+      "ambiguous_possession_count": 3
+    }
+  },
+  "gained": [],
+  "lost": [
+    {
+      "game_id": "401823775",
+      "season": 2026,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "before_counts": {
+        "San Diego St.": 78,
+        "New Mexico": 78
+      },
+      "after_counts": {
+        "San Diego St.": 80,
+        "New Mexico": 80
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "unresolved",
+      "before_artifact": "data/possession/v3_1/known/6b6dd98999c4/401823775.json",
+      "after_artifact": "data/possession/v3_1/known/715c8e645260/401823775.json"
+    },
+    {
+      "game_id": "401827657",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "before_counts": {
+        "West Virginia": 60,
+        "Baylor": 60
+      },
+      "after_counts": {
+        "West Virginia": 61,
+        "Baylor": 61
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "unresolved",
+      "before_artifact": "data/possession/v3_1/known/6b6dd98999c4/401827657.json",
+      "after_artifact": "data/possession/v3_1/known/715c8e645260/401827657.json"
+    },
+    {
+      "game_id": "401723718",
+      "season": 2025,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "before_counts": {
+        "Delaware St.": 78,
+        "Morgan St.": 79
+      },
+      "after_counts": {
+        "Delaware St.": 79,
+        "Morgan St.": 80
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "unresolved",
+      "before_artifact": "data/possession/v3_1/known/6b6dd98999c4/401723718.json",
+      "after_artifact": "data/possession/v3_1/known/715c8e645260/401723718.json"
+    }
+  ],
+  "changed_accepted_counts": [
+    {
+      "game_id": "401706458",
+      "season": 2025,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": true,
+      "before_blockers": [],
+      "after_blockers": [],
+      "before_counts": {
+        "Western Caro.": 74,
+        "VMI": 75
+      },
+      "after_counts": {
+        "Western Caro.": 75,
+        "VMI": 75
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/6b6dd98999c4/401706458.json",
+      "after_artifact": "data/possession/v3_1/known/715c8e645260/401706458.json"
+    },
+    {
+      "game_id": "401597949",
+      "season": 2024,
+      "special_foul_game": true,
+      "before_eligible": true,
+      "after_eligible": true,
+      "before_blockers": [],
+      "after_blockers": [],
+      "before_counts": {
+        "San Diego St.": 70,
+        "Boise St.": 71
+      },
+      "after_counts": {
+        "San Diego St.": 71,
+        "Boise St.": 71
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/6b6dd98999c4/401597949.json",
+      "after_artifact": "data/possession/v3_1/known/715c8e645260/401597949.json"
+    },
+    {
+      "game_id": "401625519",
+      "season": 2024,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": true,
+      "before_blockers": [],
+      "after_blockers": [],
+      "before_counts": {
+        "High Point": 73,
+        "Longwood": 74
+      },
+      "after_counts": {
+        "High Point": 73,
+        "Longwood": 75
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/6b6dd98999c4/401625519.json",
+      "after_artifact": "data/possession/v3_1/known/715c8e645260/401625519.json"
+    },
+    {
+      "game_id": "401593972",
+      "season": 2024,
+      "special_foul_game": true,
+      "before_eligible": true,
+      "after_eligible": true,
+      "before_blockers": [],
+      "after_blockers": [],
+      "before_counts": {
+        "Stanford": 74,
+        "Eastern Wash.": 75
+      },
+      "after_counts": {
+        "Stanford": 74,
+        "Eastern Wash.": 76
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/6b6dd98999c4/401593972.json",
+      "after_artifact": "data/possession/v3_1/known/715c8e645260/401593972.json"
+    },
+    {
+      "game_id": "401808881",
+      "season": 2026,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": true,
+      "before_blockers": [],
+      "after_blockers": [],
+      "before_counts": {
+        "Lamar University": 57,
+        "McNeese": 59
+      },
+      "after_counts": {
+        "Lamar University": 58,
+        "McNeese": 59
+      },
+      "before_ordering_status": "count_certified",
+      "after_ordering_status": "count_certified",
+      "before_artifact": "data/possession/v3_1/known/6b6dd98999c4/401808881.json",
+      "after_artifact": "data/possession/v3_1/known/715c8e645260/401808881.json"
+    },
+    {
+      "game_id": "401811115",
+      "season": 2026,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": true,
+      "before_blockers": [],
+      "after_blockers": [],
+      "before_counts": {
+        "South Dakota": 67,
+        "Mt. Marty": 67
+      },
+      "after_counts": {
+        "South Dakota": 67,
+        "Mt. Marty": 68
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/6b6dd98999c4/401811115.json",
+      "after_artifact": "data/possession/v3_1/known/715c8e645260/401811115.json"
+    }
+  ]
+}

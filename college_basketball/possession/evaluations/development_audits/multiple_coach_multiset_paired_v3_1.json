@@ -1,0 +1,96 @@
+{
+  "cohort": "Six known games with multiple same-clock coach Class A markers; no fresh games.",
+  "comparison": "Production helper disabled versus enabled; all other current code and inputs unchanged.",
+  "games": [
+    {
+      "game_id": "401581525",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "Texas Tech": 62,
+        "Michigan": 60
+      },
+      "after_counts": {
+        "Texas Tech": 62,
+        "Michigan": 60
+      },
+      "ordering_status": "count_invariant",
+      "blockers": []
+    },
+    {
+      "game_id": "401581727",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "Merrimack": 77,
+        "N.C. A&T": 76
+      },
+      "after_counts": {
+        "Merrimack": 77,
+        "N.C. A&T": 76
+      },
+      "ordering_status": "count_invariant",
+      "blockers": []
+    },
+    {
+      "game_id": "401599470",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "St. John's (NY)": 70,
+        "Butler": 70
+      },
+      "after_counts": {
+        "St. John's (NY)": 70,
+        "Butler": 70
+      },
+      "ordering_status": "count_invariant",
+      "blockers": []
+    },
+    {
+      "game_id": "401603461",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "Houston": 66,
+        "Oklahoma St.": 65
+      },
+      "after_counts": {
+        "Houston": 66,
+        "Oklahoma St.": 65
+      },
+      "ordering_status": "count_invariant",
+      "blockers": []
+    },
+    {
+      "game_id": "401809115",
+      "before": true,
+      "after": true,
+      "before_counts": {
+        "UC Santa Barbara": 69,
+        "UC Irvine": 69
+      },
+      "after_counts": {
+        "UC Santa Barbara": 69,
+        "UC Irvine": 69
+      },
+      "ordering_status": "count_invariant",
+      "blockers": []
+    },
+    {
+      "game_id": "401831232",
+      "before": false,
+      "after": true,
+      "before_counts": {
+        "UTEP": 72,
+        "North Dakota St.": 70
+      },
+      "after_counts": {
+        "UTEP": 68,
+        "North Dakota St.": 66
+      },
+      "ordering_status": "count_invariant",
+      "blockers": []
+    }
+  ]
+}

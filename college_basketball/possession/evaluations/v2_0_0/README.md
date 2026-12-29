@@ -1,12 +1,14 @@
+> Historical version 2.0.0 report. The matching implementation is preserved at Git commit `4a970b4`; linked unversioned source files may now contain newer code.
+
 # NCAA event possession reconstruction
 
-Version **2.0.0** reconstructs possessions from NCAA-derived event facts, independently of the golf project and upstream possession labels. The fresh **1,000-game** test accepts **606 games (60.6%)** for game-level pace. See the [validation report](validation_report.md) and [exclusion audit](exclusion_review.json).
+Version **2.0.0** reconstructs possessions from NCAA-derived event facts, independently of the golf project and upstream possession labels. The fresh **1,000-game** test accepts **606 games (60.6%)** for game-level pace. See the [validation report](validation_report.md) and [exclusion audit](../../exclusion_review.json).
 
 **300 was the previous validation sample, not the downloaded dataset.** The local archive has **102,693 NCAA PBP games across 18 season labels, 2010–2027**, with 2027 partial. Seasons 2024–2026 contain 18,833 NCAA games. A complete archive inventory is in the exclusion audit. Validation samples deliberately include unavailable reference data and do not replace failures.
 
 ## Inputs and reconstruction
 
-[reconstruct.py](reconstruct.py) reads event team, description, type, result, shot value, period, clock and original play number. It does not read provider possession numbers/owners/durations, FT-trip IDs, and-one flags or rebuilt scores. [ordering.py](ordering.py) supplies the v2 control-state search. Boxes and provider counts are only used afterward by [validate.py](validate.py).
+[reconstruct.py](../../reconstruct.py) reads event team, description, type, result, shot value, period, clock and original play number. It does not read provider possession numbers/owners/durations, FT-trip IDs, and-one flags or rebuilt scores. [ordering.py](../../ordering.py) supplies the v2 control-state search. Boxes and provider counts are only used afterward by [validate.py](../../validate.py).
 
 The new search consumes every live/scoring action and retains all feasible control states and count vectors across each period. Same-clock actions may be reordered, but a game needs **one possible per-team count vector for every period**. Distinct paths that finish with the same owner but different counts cannot be collapsed. Search limits fail closed. A representative path is exported when counts agree; its exact chronology is not asserted.
 
@@ -53,7 +55,7 @@ college_basketball/.venv/bin/python college_basketball/possession/validate.py --
 college_basketball/.venv/bin/python college_basketball/possession/review_exclusions.py
 ```
 
-Dependencies remain in `college_basketball/data_collection/requirements.txt`. The holdout checks [frozen_engine.json](frozen_engine.json) against the combined `reconstruct.py`/`ordering.py` hash, validator hash and [selection hash](validation_sample.json). All source Parquet hashes are verified. Use `--manifest college_basketball/<inventory_path>/manifest.json` from the report to reproduce a prior downloaded snapshot.
+Dependencies remain in `college_basketball/data_collection/requirements.txt`. The holdout checks [frozen_engine.json](../../frozen_engine.json) against the combined `reconstruct.py`/`ordering.py` hash, validator hash and [selection hash](../../validation_sample.json). All source Parquet hashes are verified. Use `--manifest college_basketball/<inventory_path>/manifest.json` from the report to reproduce a prior downloaded snapshot.
 
 A changed engine or gate requires a new evaluation version and fresh test games, not replacement of this freeze while claiming the same untouched test. Version 2 was frozen after 60 development games, 600 previously inspected regression games and 55 tests. Its 1,000 held-out games were selected before development (seed 20270101; 333/333/334 by season), excluding all previously inspected games. No holdout-driven changes were made.
 
@@ -83,11 +85,11 @@ print(c.execute("SELECT * FROM games WHERE eligible_for_pace LIMIT 10").fetchall
 
 ## Evaluation history
 
-- [Current fresh holdout](holdout_results.json): 1,000 games, version 2.0.
-- [Regression results](regression_results.json): 600 prior test games, not fresh evidence.
-- [Exclusion comparison and 15 targeted cases](exclusion_review.json): all prior games accounted for, source excerpts and explicit uncertainty.
-- [Development](development_results.json) and [known diagnostics](diagnostic_results.json): never pooled into untouched test rates.
-- [Archived version 1.1](evaluations/v1_1_0/validation_report.md): 69/300 fresh acceptance; original code commit `9171b28`.
-- [Archived version 1.0](evaluations/v1_0_0/holdout_results.json): original code commit `5492272`.
+- [Current fresh holdout](../../holdout_results.json): 1,000 games, version 2.0.
+- [Regression results](../../regression_results.json): 600 prior test games, not fresh evidence.
+- [Exclusion comparison and 15 targeted cases](../../exclusion_review.json): all prior games accounted for, source excerpts and explicit uncertainty.
+- [Development](../../development_results.json) and [known diagnostics](../../diagnostic_results.json): never pooled into untouched test rates.
+- [Archived version 1.1](../../evaluations/v1_1_0/validation_report.md): 69/300 fresh acceptance; original code commit `9171b28`.
+- [Archived version 1.0](../../evaluations/v1_0_0/holdout_results.json): original code commit `5492272`.
 
 No raw source files or golf code/environments were changed. Data attribution remains SportsDataverse's NCAA-derived and ESPN-derived archives; exact URLs and hashes are recorded in the result files.

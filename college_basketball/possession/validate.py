@@ -75,12 +75,12 @@ def check_game(tables):
     from event_alignment import cross_source_scoring_foul_phases
     raw, phase_repairs = cross_source_scoring_foul_phases(raw, tables["espn_pbp"])
     cross_repairs += phase_repairs
-    result = reconstruct(raw)
+    result = reconstruct(raw, tables["espn_pbp"])
     if raw and not result["boundary_eligible"]:
         from event_alignment import cross_source_event_clocks
         aligned, alignment_repairs = cross_source_event_clocks(raw, tables["espn_pbp"])
         if alignment_repairs:
-            alternative = reconstruct(aligned)
+            alternative = reconstruct(aligned, tables["espn_pbp"])
             conflict = result.get("count_certificate", {}).get("eligible") and result["counts"] != alternative["counts"]
             if (alternative["boundary_eligible"] or alternative.get("count_certificate", {}).get("eligible")) and not conflict:
                 alternative["source_chronology_diagnostics"] = result["issues"]
@@ -135,7 +135,7 @@ def check_game(tables):
         archived_stat_errors = {k: {"events": v, "box": archived_box[BOX_STATS[k]]} for k, v in stats.items() if v != archived_box[BOX_STATS[k]]}
         rebound_errors = {}
         held_rebound_proof = any(r["code"] == "named_rebound_identifies_simultaneous_held_award" for r in result["repairs"])
-        rebound_foul_proof = any(r["code"] in ["same_clock_rebound_before_nonshooting_award", "made_bonus_rebound_before_foul_award"] for r in result["repairs"])
+        rebound_foul_proof = any(r["code"] in ["same_clock_rebound_before_nonshooting_award", "made_bonus_rebound_before_foul_award", "named_rebound_ordinary_foul_control"] for r in result["repairs"])
         held_control_proof = any(r["code"] == "named_control_held_retention_requires_stat_match" for r in result["repairs"])
         if result.get("count_certificate", {}).get("eligible") or held_rebound_proof or rebound_foul_proof or held_control_proof:
             for kind, field in [("Offensive Rebound", "offensive_rebounds"), ("Defensive Rebound", "defensive_rebounds")]:
@@ -202,6 +202,9 @@ def check_game(tables):
             blockers.append("large_provider_count_gap")
     if any(x["code"] == "unadministered_ordinary_technical_marker" and (x.get("detail") or {}).get("requires_full_graph_control_proof") for x in result["issues"]) and result.get("ordering_status") not in ["unique", "count_invariant"]:
         blockers.append("technical_turnover_requires_complete_graph")
+    if (any(r["code"] == "isolated_made_ft_count_evidence" for r in result["repairs"])
+            and result.get("ordering_status") not in ["unique", "count_invariant"]):
+        blockers.append("isolated_ft_requires_complete_graph")
     pace_issues = [] if result.get("count_certificate", {}).get("eligible") else result["issues"]
     def marker_control_proven(marker):
         detail = marker.get("detail") or {}
@@ -222,12 +225,27 @@ def check_game(tables):
         if qualified_markers:
             warnings.append("ordinary_technical_marker_administration_unknown_counts_reconciled")
             pace_issues = [x for x in pace_issues if x not in qualified_markers]
+    if (result.get("ordering_status") in ["unique", "count_invariant"] and len(teams) == 2
+            and all(t["score_match"] and not t["box_stat_errors"] for t in teams.values())):
+        terminal_proofs = [r for r in result["repairs"] if r["code"] == "isolated_made_ft_count_evidence"
+                           and isinstance(r.get("detail"), dict)
+                           and r["detail"].get("requires_full_graph") is True
+                           and r["detail"].get("requires_external_all_core") is True
+                           and r["detail"].get("numbering_status") == "unresolved"]
+        qualified_trips = [x for x in pace_issues if x["code"] == "incomplete_ft_trip"
+                           and len(x.get("event_ids", [])) == 1
+                           and any(r["detail"].get("candidate_ft_ids") == x["event_ids"]
+                                   and set(x["event_ids"]) <= set(r["event_ids"])
+                                   for r in terminal_proofs)]
+        if qualified_trips:
+            warnings.append("isolated_ft_numbering_unresolved_terminal_count_qualified")
+            pace_issues = [x for x in pace_issues if x not in qualified_trips]
     blockers += [x["code"] for x in pace_issues]
     reference_certificate = None
     reference_only = {"large_provider_count_gap", "large_box_estimate_gap"}
     if blockers and set(blockers) <= reference_only and result.get("ordering_status") in ["unique", "count_invariant"]:
         from hybrid_counts import independent_ledger
-        corroboration = independent_ledger(raw)
+        corroboration = independent_ledger(raw, tables["espn_pbp"])
         rebounds_agree = all(sum(x["event_type"] == kind and "deadball" not in (x["event_description"] or "").lower() for x in raw if x["event_team"] == raw[0][side]) == matched_boxes[side].get(field)
                              for side in ["home", "away"] for kind, field in [("Offensive Rebound", "offensive_rebounds"), ("Defensive Rebound", "defensive_rebounds")])
         if corroboration["eligible"] and corroboration["counts"] == result["counts"] and rebounds_agree:

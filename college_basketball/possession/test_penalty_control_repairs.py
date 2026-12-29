@@ -15,6 +15,86 @@ def candidates(raw):
 
 
 class PenaltyControlTests(unittest.TestCase):
+    def rebound_technical(self, *, tech_class='b', rebound_player='Defender', late_rebound=False, extra=None):
+        label='admintechnical classb;1freethrow;' if tech_class=='b' else 'technical classa;2freethrow;'
+        raw=[event('Layup','B',clock='19:10',result='missed',value=2),
+             event('Offensive Rebound','B',text=f'{rebound_player}, rebound offensive'),
+             event('Turnover','B',text='Defender, turnover offensive'),
+             event('Commits Foul','B',text=f'Defender, foul {label}'),
+             event('Free Throw','A',result='made',value=1,
+                   text='Shooter, freethrow 1of1 made' if tech_class=='b' else 'Shooter, freethrow 1of2 made')]
+        if tech_class=='a':raw.append(event('Free Throw','A',result='made',value=1,text='Shooter, freethrow 2of2 made'))
+        if late_rebound:raw.insert(3,raw.pop(1))
+        raw.extend(extra or [])
+        raw.append(event('Layup','A',clock='18:50',result='made',value=2))
+        return raw
+
+    def test_exact_player_rebound_proves_control_before_technical_turnover(self):
+        for tech_class in ['a','b']:
+            with self.subTest(tech_class=tech_class):
+                raw=self.rebound_technical(tech_class=tech_class)
+                action=candidates(raw)[0]
+                self.assertTrue(action['rebound_technical_to_control_uncertain'])
+                self.assertEqual(action['technical_to_control_evidence']['resolving_rebound_ids'],[2])
+                self.assertIn(2,action['must_follow_ids'])
+                self.assertEqual({ending for _,ending,_ in transitions((1,-1),action,['A','B'],1200)},{-1,1})
+                result=reconstruct(game(raw))
+                self.assertTrue(result['boundary_eligible'],result['issues'])
+                self.assertIn(result['ordering_status'],['unique','count_invariant'])
+                self.assertEqual(result['scoring'],result['allocated_scoring'])
+
+    def test_rebound_technical_requires_exact_player_and_source_order(self):
+        for raw in [self.rebound_technical(rebound_player='Other'),self.rebound_technical(late_rebound=True)]:
+            self.assertFalse(any(a.get('rebound_technical_to_control_uncertain') for a in candidates(raw)))
+
+    def test_rebound_technical_rejects_competing_control_or_corroborated_live_to(self):
+        for extra in [event('Commits Foul','B',text='Defender, foul offensive'),
+                      event('Steal','A',text='Shooter, steal'),
+                      event('Jumpball (Held)','B',text='Team, jumpball heldball'),
+                      event('Layup','B',result='made',value=2)]:
+            with self.subTest(extra=extra['event_type']):
+                self.assertFalse(any(a.get('rebound_technical_to_control_uncertain')
+                                     for a in candidates(self.rebound_technical(extra=[extra]))))
+
+    def test_class_b_without_independent_prior_miss_stays_statistical(self):
+        raw=self.rebound_technical()
+        raw[0]=event('Turnover','A',clock='19:10')
+        self.assertFalse(any(a.get('technical_to_control_uncertain') for a in candidates(raw)))
+
+    def pending_and_one(self,*,extra=None,late_turnover=False):
+        raw=[event('Layup','A',result='made',value=2,text='Shooter, 2pt layup made'),
+             event('Commits Foul','A',text='Defender, foul technical contactdeadball;2freethrow;'),
+             event('Turnover','A',text='Defender, turnover offensive'),
+             event('Commits Foul','B',text='Opponent, foul personal shooting;1freethrow;'),
+             event('Draw Foul','A',text='Shooter, foulon'),
+             event('Free Throw','A',result='made',value=1,text='Shooter, freethrow 1of1 made'),
+             event('Free Throw','B',result='made',value=1,text='Selected, freethrow 1of2 made'),
+             event('Free Throw','B',result='made',value=1,text='Selected, freethrow 2of2 made')]
+        if late_turnover:
+            raw.append(raw.pop(2))
+        return raw+(extra or [])
+
+    def test_contact_technical_during_and_one_retains_both_turnover_roles(self):
+        raw=self.pending_and_one()
+        action=candidates(raw)[0]
+        self.assertTrue(action['retained_technical_to_control_uncertain'])
+        self.assertEqual({ending for _,ending,_ in transitions((0,-1),action,['A','B'],1200)},{-1,0})
+        result=reconstruct(game(raw))
+        self.assertTrue(result['boundary_eligible'],result['issues'])
+        self.assertIn(result['ordering_status'],['unique','count_invariant'])
+        self.assertEqual(result['scoring'],result['allocated_scoring'])
+
+    def test_contact_technical_and_one_proof_rejects_late_turnover(self):
+        self.assertFalse(candidates(self.pending_and_one(late_turnover=True)))
+
+    def test_contact_technical_and_one_proof_rejects_competing_live_evidence(self):
+        alternatives=[event('Steal','B',text='Opponent, steal'),
+                      event('Commits Foul','A',text='Defender, foul offensive'),
+                      event('Layup','B',result='made',value=2,text='Opponent, 2pt layup made')]
+        for extra in alternatives:
+            with self.subTest(extra=extra['event_type']):
+                self.assertFalse(candidates(self.pending_and_one(extra=[extra])))
+
     def test_unadministered_marker_retains_both_roles_and_needs_complete_graph(self):
         for next_team in ['A','B']:
             raw=[event('Layup','A',clock='19:10',result='made',value=2),

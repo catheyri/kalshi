@@ -1,0 +1,21 @@
+{
+  "engine_sha256": "715c8e64526079a4031378b467a3d8bbd7d7bca31d4c8e3c01a6a19c53b0d57d",
+  "comparison": "v3_1_known6_vs_known4.json",
+  "screened_accepted_games": 58,
+  "outside_screen_count_or_eligibility_changes": 0,
+  "six_count_corrections_and_three_withdrawals_match_prior_review": true,
+  "summary": {
+    "games": 2671,
+    "before_eligible": 2412,
+    "after_eligible": 2409,
+    "after_coverage": 0.901909397229502,
+    "accepted_in_both": 2409,
+    "unchanged_counts": 2403,
+    "gained": 0,
+    "lost": 3,
+    "changed_accepted_counts": 6,
+    "lost_blockers": {
+      "ambiguous_possession_count": 3
+    }
+  }
+}
