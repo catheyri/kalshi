@@ -1,0 +1,213 @@
+"""Validate reconstruction on frozen development or held-out game selections."""
+
+import argparse
+from collections import Counter
+from datetime import datetime, timezone
+import hashlib
+import json
+from pathlib import Path
+
+import duckdb
+
+from reconstruct import VERSION, reconstruct
+
+ROOT = Path(__file__).resolve().parents[1]
+HERE = Path(__file__).parent
+DATASETS = ["ncaa_pbp", "ncaa_possessions", "ncaa_team_box", "espn_pbp", "espn_team_box", "espn_schedule"]
+BOX_STATS = {"fga": "field_goals_attempted", "fgm": "field_goals_made", "tpa": "three_point_field_goals_attempted",
+             "tpm": "three_point_field_goals_made", "fta": "free_throws_attempted", "ftm": "free_throws_made", "to": "total_turnovers"}
+
+
+def read_rows(c, query, args=None):
+    r = c.execute(query, args or [])
+    keys = [x[0] for x in r.description]
+    return [dict(zip(keys, row)) for row in r.fetchall()]
+
+
+def sha(path):
+    with path.open("rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
+
+def save(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(json.dumps(value, indent=2, default=str) + "\n")
+    temporary.replace(path)
+
+
+def check_game(tables):
+    raw = tables["ncaa_pbp"]
+    result = reconstruct(raw)
+    blockers, teams = [], {}
+    if not raw:
+        return result, {"eligible_for_pace": False, "blockers": ["missing_ncaa_events"], "teams": {}}
+    if len({x["contest_id"] for x in raw}) != 1:
+        blockers.append("ambiguous_ncaa_game_mapping")
+    if len(tables["espn_team_box"]) != 2 or len(tables["espn_schedule"]) != 1:
+        return result, {"eligible_for_pace": False, "blockers": ["missing_or_ambiguous_box_or_schedule"], "teams": {}}
+    schedule = tables["espn_schedule"][0]
+    if not schedule["status_type_completed"]:
+        blockers.append("game_not_completed")
+    if schedule.get("status_period") is None or int(schedule["status_period"]) != max(result.get("periods") or [0]):
+        blockers.append("period_count_disagreement")
+    for side in ["home", "away"]:
+        box = [b for b in tables["espn_team_box"] if b["team_home_away"] == side]
+        if len(box) != 1:
+            blockers.append("ambiguous_team_box")
+            continue
+        box = box[0]
+        name = raw[0][side]
+        rows = [x for x in raw if x["event_team"] == name]
+        stats = {
+            "fga": sum(x["event_type"] in {"Three Point Jumper", "Two Point Jumper", "Layup", "Dunk", "Hook", "Tip In"} for x in rows),
+            "fgm": sum(x["event_type"] in {"Three Point Jumper", "Two Point Jumper", "Layup", "Dunk", "Hook", "Tip In"} and x["event_result"] == "made" for x in rows),
+            "tpa": sum(x["event_type"] == "Three Point Jumper" for x in rows),
+            "tpm": sum(x["event_type"] == "Three Point Jumper" and x["event_result"] == "made" for x in rows),
+            "fta": sum(x["event_type"] == "Free Throw" for x in rows),
+            "ftm": sum(x["event_type"] == "Free Throw" and x["event_result"] == "made" for x in rows),
+            "to": sum(x["event_type"] == "Turnover" for x in rows),
+        }
+        stat_errors = {k: {"events": v, "box": box[BOX_STATS[k]]} for k, v in stats.items() if v != box[BOX_STATS[k]]}
+        score_match = result["allocated_scoring"][name] == box["team_score"] == int(schedule[side + "_score"])
+        if not score_match:
+            blockers.append("score_mismatch")
+        if stat_errors:
+            blockers.append("box_stat_mismatch")
+        old = [p for p in tables["ncaa_possessions"] if p["poss_team"] == name]
+        espn = {p["possession_number"] for p in tables["espn_pbp"] if p["offense_team_id"] == box["team_id"] and p["possession_number"] is not None}
+        nb = [b for b in tables["ncaa_team_box"] if b["team"] == name]
+        teams[side] = {
+            "name": name, "box_name": box["team_display_name"], "box_score": box["team_score"],
+            "reconstructed_score": result["allocated_scoring"][name], "score_match": score_match,
+            "reconstructed_possessions": result["counts"][name], "ncaa_provider_possessions": len(old) if old else None,
+            "ncaa_provider_naive_points": sum(p["pts"] for p in old) if old else None,
+            "espn_provider_possessions": len(espn) if espn else None,
+            "box_stat_errors": stat_errors,
+            "assist_disagreement": bool(nb and nb[0]["ast"] != box["assists"]),
+            "box_estimate": (box["field_goals_attempted"] - box["offensive_rebounds"] + box["total_turnovers"] + .475 * box["free_throws_attempted"])
+                if all(box[k] is not None for k in ["field_goals_attempted", "offensive_rebounds", "total_turnovers", "free_throws_attempted"]) else None,
+        }
+    duration = sum(p.get("duration_seconds", 0) for p in result["possessions"])
+    if duration != 60 * result.get("game_minutes", 0):
+        blockers.append("duration_coverage_mismatch")
+    for period in result.get("periods", []):
+        counts = [sum(p["period"] == period and p["offense"] == team for p in result["possessions"]) for team in [result["home"], result["away"]]]
+        if abs(counts[0] - counts[1]) > 1:
+            blockers.append("period_possession_imbalance")
+    diagnostics = {}
+    if len(teams) == 2 and result.get("game_minutes"):
+        factor = 40 / result["game_minutes"]
+        reconstructed = sum(t["reconstructed_possessions"] for t in teams.values()) / 2 * factor
+        for label in ["ncaa_provider_possessions", "espn_provider_possessions", "box_estimate"]:
+            if all(t[label] is not None for t in teams.values()):
+                reference = sum(t[label] for t in teams.values()) / 2 * factor
+                diagnostics[label] = {"reference_per_40": reference, "difference_per_40": reconstructed - reference}
+                # References are not ground truth; large disagreement sends a
+                # game to review instead of adjusting its reconstructed count.
+                if abs(reconstructed - reference) > (5 if label == "box_estimate" else 2):
+                    blockers.append("large_box_estimate_gap" if label == "box_estimate" else "large_provider_count_gap")
+    blockers += [x["code"] for x in result["issues"]]
+    eligible = not blockers and len(teams) == 2
+    candidate = sum(result["counts"].values()) / 2 * 40 / result["game_minutes"] if result.get("game_minutes") else None
+    quality = {
+        "eligible_for_pace": eligible, "blockers": sorted(set(blockers)), "teams": teams,
+        "pace_per_40": candidate if eligible else None,
+        "diagnostic_count_average_per_40": candidate,
+        "comparisons": diagnostics,
+        "periods": result.get("periods"), "duration_coverage_seconds": duration,
+        "rows": len(raw), "event_score_conserved": result["scoring"] == result["allocated_scoring"],
+        "lineup_complete_rows": sum(all(x.get(f"{s}_{i}") and x.get(f"{s}_{i}_player_id") for s in ["home", "away"] for i in range(1, 6)) for x in raw),
+        "special_foul_game": any("technical" in (x["event_description"] or "").lower() or "flagrant" in (x["event_description"] or "").lower() for x in raw),
+        "repairs": result["repairs"], "issues": result["issues"],
+    }
+    return result, quality
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--cohort", choices=["development", "holdout", "diagnostic"], default="development")
+    parser.add_argument("--manifest", type=Path, default=ROOT / "data/bulk/manifest.json")
+    args = parser.parse_args()
+    selection = json.loads((HERE / "validation_sample.json").read_text())
+    manifest = json.loads(args.manifest.read_text())
+    if args.cohort == "diagnostic":
+        games = [{"game_id": g["game_id"], "season": g["season"]} for g in json.loads((ROOT / "research/sample_validation.json").read_text())["games"]]
+        games.append({"game_id": "401708421", "season": 2025})  # Known flagrant-scoring case; never part of random rates.
+    else:
+        games = selection[args.cohort]
+    files = [f for f in manifest["files"] if f["season"] in [2024, 2025, 2026] and f["dataset"] in DATASETS]
+    if len(files) != 18 or any(f["status"] != "verified" for f in files):
+        raise ValueError("Need all six verified datasets for 2024–2026")
+    for f in files:
+        if sha(ROOT / f["path"]) != f["sha256"]:
+            raise ValueError(f"Changed input: {f['path']}")
+    engine_sha = sha(HERE / "reconstruct.py")
+    if args.cohort == "holdout":
+        frozen = json.loads((HERE / "frozen_engine.json").read_text())
+        if frozen["engine_sha256"] != engine_sha or frozen["validator_sha256"] != sha(Path(__file__)) or frozen["selection_sha256"] != sha(HERE / "validation_sample.json"):
+            raise ValueError("Freeze engine, validator, and selection before held-out validation; changes require a new evaluation version")
+    c = duckdb.connect(config={"threads": 2, "memory_limit": "1GB"})
+    c.execute("CREATE TABLE selected_games(season INTEGER, game_id VARCHAR)")
+    c.executemany("INSERT INTO selected_games VALUES (?,?)", [(g["season"], g["game_id"]) for g in games])
+    for dataset in DATASETS:
+        c.read_parquet([str(ROOT / f["path"]) for f in files if f["dataset"] == dataset], union_by_name=True).create_view("source_" + dataset)
+        key = "espn_game_id" if dataset.startswith("ncaa") else "game_id"
+        c.execute(f"CREATE TABLE {dataset} AS SELECT s.* FROM source_{dataset} s JOIN selected_games g ON s.season=g.season AND cast(s.{key} AS VARCHAR)=g.game_id")
+    cache = ROOT / "data/possession" / args.cohort / engine_sha[:12]
+    records = []
+    exported_possessions = []
+    for i, game in enumerate(games, 1):
+        tables = {}
+        for dataset in DATASETS:
+            key = "espn_game_id" if dataset.startswith("ncaa") else "game_id"
+            tables[dataset] = read_rows(c, f"SELECT * FROM {dataset} WHERE season=? AND cast({key} AS VARCHAR)=?", [game["season"], game["game_id"]])
+        result, quality = check_game(tables)
+        save(cache / (game["game_id"] + ".json"), {"game": game, "reconstruction": result, "quality": quality})
+        # Store compact raw evidence for each flagged/repaired event, enough to
+        # inspect boundaries without committing entire source event streams.
+        interesting = {eid for x in result.get("issues", []) + result.get("repairs", []) for eid in x.get("event_ids", [])}
+        evidence = [{k: e[k] for k in ["game_play_number", "period", "clock", "event_team", "event_description"]}
+                    for e in tables["ncaa_pbp"] if any(isinstance(eid, int) and abs(e["game_play_number"] - eid) <= 1 for eid in interesting)]
+        save(cache / (game["game_id"] + "_evidence.json"), evidence)
+        records.append({**game, **quality, "artifact": str((cache / (game["game_id"] + ".json")).relative_to(ROOT))})
+        for p in result["possessions"]:
+            exported_possessions.append({"game_id": game["game_id"], "season": game["season"],
+                **{k: p[k] for k in ["possession_id", "period", "offense", "start_seconds", "end_seconds", "start_reason", "end_reason", "duration_seconds"]},
+                "home": result["home"], "away": result["away"], "home_points": p["points"][result["home"]],
+                "away_points": p["points"][result["away"]], "event_ids": p["event_ids"],
+                "eligible_for_pace": quality["eligible_for_pace"]})
+        if i % 25 == 0 or i == len(games):
+            print(f"{args.cohort}: {i}/{len(games)} checked", flush=True)
+    save(cache / "possession_export.json", exported_possessions)
+    save(cache / "game_export.json", [{"game_id": g["game_id"], "season": g["season"],
+        "eligible_for_pace": g["eligible_for_pace"], "pace_per_40": g.get("pace_per_40"),
+        "blockers": g["blockers"], "artifact": g["artifact"]} for g in records])
+    for name in ["possession", "game"]:
+        source = str(cache / (name + "_export.json")).replace("'", "''")
+        target = str(cache / (name + "s.parquet")).replace("'", "''")
+        c.execute(f"COPY (SELECT * FROM read_json_auto('{source}', format='array')) TO '{target}' (FORMAT PARQUET)")
+    c.close()
+    eligible = [g for g in records if g["eligible_for_pace"]]
+    summary = {
+        "games": len(records), "eligible_for_pace": len(eligible),
+        "scoring_matches_box": sum(len(g["teams"]) == 2 and all(t["score_match"] for t in g["teams"].values()) for g in records),
+        "core_box_stats_match": sum(len(g["teams"]) == 2 and all(not t["box_stat_errors"] for t in g["teams"].values()) for g in records),
+        "event_score_conserved": sum(g.get("event_score_conserved", False) for g in records),
+        "overtime_games": sum(max(g.get("periods") or [0]) > 2 for g in records),
+        "overtime_eligible": sum(max(g.get("periods") or [0]) > 2 for g in eligible),
+        "special_foul_games": sum(g.get("special_foul_game", False) for g in records),
+        "games_with_repairs": sum(bool(g.get("repairs")) for g in records),
+        "blocker_game_counts": dict(Counter(code for g in records for code in g["blockers"])),
+        "repair_game_counts": dict(Counter(code for g in records for code in {x["code"] for x in g.get("repairs", [])})),
+    }
+    report = {"version": VERSION, "cohort": args.cohort, "created_at_utc": datetime.now(timezone.utc).isoformat(),
+              "engine_sha256": engine_sha, "validator_sha256": sha(Path(__file__)), "selection_sha256": sha(HERE / "validation_sample.json"),
+              "inventory_path": manifest["inventory_path"], "inputs": [{k: f[k] for k in ["path", "sha256", "dataset", "season", "url"]} for f in files],
+              "summary": summary, "games": records}
+    save(HERE / (args.cohort + "_results.json"), report)
+    print(json.dumps(summary, indent=2))
+
+
+if __name__ == "__main__":
+    main()
