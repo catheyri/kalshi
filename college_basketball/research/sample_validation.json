@@ -1,0 +1,3310 @@
+{
+  "audited_at_utc": "2026-12-29T09:05:54.122619+00:00",
+  "seed": 20261229,
+  "sampling": "Stratified random sample without replacement: 3/3/4 games from completed ESPN schedules for ending years 2024/2025/2026. Sorted IDs, Python random.Random(seed). No PBP-availability filter or replacements.",
+  "population_counts": {
+    "2024": 6243,
+    "2025": 6292,
+    "2026": 6300
+  },
+  "allocation": {
+    "2024": 3,
+    "2025": 3,
+    "2026": 4
+  },
+  "manifest": "data/bulk/manifest.json",
+  "manifest_sha256": "09937d069e66b046fd5433b9e9be89bf99ae76b26462dd40870209e6a354f30c",
+  "inventory_path": "data/bulk/inventories/20261229T044500029324Z",
+  "inputs": [
+    {
+      "dataset": "ncaa_pbp",
+      "season": 2026,
+      "path": "data/bulk/sources/ncaa_pbp/947485381/ncaa_mbb_pbp_2026.parquet",
+      "sha256": "0e45b3661f13aaf6122872d5e40ba8110d19a528c78f12fd94bc122e7391672a",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2026.parquet",
+      "asset_id": 947485381
+    },
+    {
+      "dataset": "ncaa_pbp",
+      "season": 2025,
+      "path": "data/bulk/sources/ncaa_pbp/950835255/ncaa_mbb_pbp_2025.parquet",
+      "sha256": "1313d3ce4df82b67362920dfdbb257b0535051f766beaf3bf68b43abc7db6764",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2025.parquet",
+      "asset_id": 950835255
+    },
+    {
+      "dataset": "ncaa_pbp",
+      "season": 2024,
+      "path": "data/bulk/sources/ncaa_pbp/950835384/ncaa_mbb_pbp_2024.parquet",
+      "sha256": "fcb584226999b36aa66cc64d45daedba983085cc57a6e5a10d9c749f2fb73b60",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2024.parquet",
+      "asset_id": 950835384
+    },
+    {
+      "dataset": "ncaa_possessions",
+      "season": 2026,
+      "path": "data/bulk/sources/ncaa_possessions/947484271/ncaa_mbb_possessions_2026.parquet",
+      "sha256": "05687557a9c1fb4c719687584fe42f4755b49e4ee58088c617d26a85e2bfe037",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2026.parquet",
+      "asset_id": 947484271
+    },
+    {
+      "dataset": "ncaa_possessions",
+      "season": 2025,
+      "path": "data/bulk/sources/ncaa_possessions/950834813/ncaa_mbb_possessions_2025.parquet",
+      "sha256": "4fcb958183e83b2b6da0f5be425603a5975471ad6445c4e1faa84215ee7bd59c",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2025.parquet",
+      "asset_id": 950834813
+    },
+    {
+      "dataset": "ncaa_possessions",
+      "season": 2024,
+      "path": "data/bulk/sources/ncaa_possessions/950834344/ncaa_mbb_possessions_2024.parquet",
+      "sha256": "c3ad8c7116c43d10cd4ea451d61423f27a89a1a08381e2e7a56bbcec78be26db",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2024.parquet",
+      "asset_id": 950834344
+    },
+    {
+      "dataset": "ncaa_schedule",
+      "season": 2026,
+      "path": "data/bulk/sources/ncaa_schedule/947484033/ncaa_mbb_schedule_2026.parquet",
+      "sha256": "3c875ea432248d74566391f7104fa5cce21478f33e5f4a711486b22556d2da9c",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_schedule/ncaa_mbb_schedule_2026.parquet",
+      "asset_id": 947484033
+    },
+    {
+      "dataset": "ncaa_schedule",
+      "season": 2025,
+      "path": "data/bulk/sources/ncaa_schedule/947481629/ncaa_mbb_schedule_2025.parquet",
+      "sha256": "700f0ffbe14e8280b716db8c9a9e4ec924aa0b5b4d0e4b9df59f732c3084061d",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_schedule/ncaa_mbb_schedule_2025.parquet",
+      "asset_id": 947481629
+    },
+    {
+      "dataset": "ncaa_schedule",
+      "season": 2024,
+      "path": "data/bulk/sources/ncaa_schedule/947477101/ncaa_mbb_schedule_2024.parquet",
+      "sha256": "91e1bbb556b32fef860b490fd4ec1ff37a4d87f95047701f449c3ee93d6f8816",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_schedule/ncaa_mbb_schedule_2024.parquet",
+      "asset_id": 947477101
+    },
+    {
+      "dataset": "ncaa_team_box",
+      "season": 2026,
+      "path": "data/bulk/sources/ncaa_team_box/938513231/ncaa_mbb_team_box_2026.parquet",
+      "sha256": "e6862f34f80aca2873cc4c9e91599cedf507626547dc18ec1f8ecc20d7a9a107",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2026.parquet",
+      "asset_id": 938513231
+    },
+    {
+      "dataset": "ncaa_team_box",
+      "season": 2025,
+      "path": "data/bulk/sources/ncaa_team_box/950834046/ncaa_mbb_team_box_2025.parquet",
+      "sha256": "4b1c0996466e22ca3e2cfb967cc5d3ac1363e7f25cf1c603d0c26ebc94408ade",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2025.parquet",
+      "asset_id": 950834046
+    },
+    {
+      "dataset": "ncaa_team_box",
+      "season": 2024,
+      "path": "data/bulk/sources/ncaa_team_box/950833670/ncaa_mbb_team_box_2024.parquet",
+      "sha256": "257c1d8e45dc0832a415cb4e4537fb7c963690d726c7903a659694f8a0651a62",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2024.parquet",
+      "asset_id": 950833670
+    },
+    {
+      "dataset": "espn_pbp",
+      "season": 2026,
+      "path": "data/bulk/sources/espn_pbp/959609636/play_by_play_2026.parquet",
+      "sha256": "c73e48aa08790148d83127a06ab60560b158b1a09ff92ca8ec30ba8adef712c8",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_pbp/play_by_play_2026.parquet",
+      "asset_id": 959609636
+    },
+    {
+      "dataset": "espn_pbp",
+      "season": 2025,
+      "path": "data/bulk/sources/espn_pbp/956222681/play_by_play_2025.parquet",
+      "sha256": "b4f2aa6a82b02fada375d453489f65667d433a65e8b86733427ccbf86766a9b7",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_pbp/play_by_play_2025.parquet",
+      "asset_id": 956222681
+    },
+    {
+      "dataset": "espn_pbp",
+      "season": 2024,
+      "path": "data/bulk/sources/espn_pbp/956188223/play_by_play_2024.parquet",
+      "sha256": "488ba5268b0df59a9f14b35c3c5e940ffd0cc6d68f67da30a59d8959604639c6",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_pbp/play_by_play_2024.parquet",
+      "asset_id": 956188223
+    },
+    {
+      "dataset": "espn_schedule",
+      "season": 2026,
+      "path": "data/bulk/sources/espn_schedule/540063494/mbb_schedule_2026.parquet",
+      "sha256": "480896940f9502e537513386efa1ece6ed9cac0bcd8bd30f3493aa6254912aec",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2026.parquet",
+      "asset_id": 540063494
+    },
+    {
+      "dataset": "espn_schedule",
+      "season": 2025,
+      "path": "data/bulk/sources/espn_schedule/476258610/mbb_schedule_2025.parquet",
+      "sha256": "e01bf54b51c8d71b00cd8144e9a022ed170af2c2e57787b1cef672340891c45b",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2025.parquet",
+      "asset_id": 476258610
+    },
+    {
+      "dataset": "espn_schedule",
+      "season": 2024,
+      "path": "data/bulk/sources/espn_schedule/203075540/mbb_schedule_2024.parquet",
+      "sha256": "27889ecf392a9a6281e7898dc39d51a2f4a4576f689533dda0d67c4d57d52602",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2024.parquet",
+      "asset_id": 203075540
+    },
+    {
+      "dataset": "espn_team_box",
+      "season": 2026,
+      "path": "data/bulk/sources/espn_team_box/868650057/team_box_2026.parquet",
+      "sha256": "9cc4a0b24281f81187d59d924280b14cd0b8e0eb7db47f272889b5b8204ed712",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2026.parquet",
+      "asset_id": 868650057
+    },
+    {
+      "dataset": "espn_team_box",
+      "season": 2025,
+      "path": "data/bulk/sources/espn_team_box/955059245/team_box_2025.parquet",
+      "sha256": "338bde1740a76b2afa0cdd87c56bfac9c500359fb27fdd5d68f02bf71e926ed6",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2025.parquet",
+      "asset_id": 955059245
+    },
+    {
+      "dataset": "espn_team_box",
+      "season": 2024,
+      "path": "data/bulk/sources/espn_team_box/868417462/team_box_2024.parquet",
+      "sha256": "1bcd0510d61d63d64971dc3bc44d582ac7ebc6d45142ebaa99cb62d4b2f7ec01",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2024.parquet",
+      "asset_id": 868417462
+    }
+  ],
+  "limitations": [
+    "Small sample is diagnostic, not a population error-rate estimate. No overtime games happened to be selected.",
+    "Provider-processed NCAA boxes and schedules share the event lineage; ESPN box scores provide a separate comparison, not guaranteed independent official adjudication.",
+    "Pace uses each provider's possession labels. Box estimate FGA - ORB + TO + 0.475*FTA is a heuristic, not a gold-standard count.",
+    "Clock, scoring and lineup checks cannot prove all event boundaries or substitutions are correct. No source records were changed."
+  ],
+  "games": [
+    {
+      "season": 2024,
+      "game_id": "401606134",
+      "date": "2023-11-19T18:00Z",
+      "home_display_name": "South Alabama Jaguars",
+      "away_display_name": "SIU Edwardsville Cougars",
+      "source_rows": {
+        "espn_pbp": 263,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 369,
+        "ncaa_possessions": 122,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "3957069",
+      "ncaa": {
+        "rows": 369,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:01",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 369
+        },
+        "score_rebuilt_flag_rows": 1,
+        "score_rebuilt_examples": [
+          {
+            "game_play_number": 312,
+            "period": 2,
+            "clock": "03:35",
+            "event_description": "Isiah  Gaiter , rebound defensive",
+            "event_team": "South Alabama",
+            "poss_num": 105,
+            "poss_team": "SIUE",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 73,
+            "away_score": 66,
+            "home_running_score": 73,
+            "away_running_score": 65
+          }
+        ],
+        "lineup_statuses": {
+          "CLEAN": 369
+        },
+        "rows_with_missing_lineup_names": 0,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 0,
+        "missing_event_team_espn_ids": 0,
+        "named_player_events_missing_player_id": 0,
+        "missing_lineup_name_examples": [],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 263,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 10,
+          "possession_number": 0,
+          "offense_team_id": 0,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 102,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 263
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "South Alabama Jaguars",
+          "ncaa_name": "South Alabama",
+          "espn_team_id": 6,
+          "ncaa_espn_team_id": "6",
+          "scores": {
+            "espn_box": 86,
+            "espn_box_shot_arithmetic": 86,
+            "espn_schedule": 86,
+            "ncaa_schedule": 86,
+            "ncaa_derived_box": 86.0,
+            "ncaa_possessions_by_owner": 86,
+            "ncaa_made_events_by_scoring_team": 86,
+            "ncaa_final_running_score": 86,
+            "espn_made_events_by_scoring_team": 86,
+            "espn_possessions_by_scoring_team": 86,
+            "espn_events_by_possession_owner": 86,
+            "espn_final_running_score": 86
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 61,
+          "espn_possessions": 60,
+          "ncaa_box_o_poss": 61.0,
+          "box_possession_estimate": 62.4
+        },
+        "away": {
+          "name": "SIU Edwardsville Cougars",
+          "ncaa_name": "SIUE",
+          "espn_team_id": 2565,
+          "ncaa_espn_team_id": "2565",
+          "scores": {
+            "espn_box": 74,
+            "espn_box_shot_arithmetic": 74,
+            "espn_schedule": 74,
+            "ncaa_schedule": 74,
+            "ncaa_derived_box": 74.0,
+            "ncaa_possessions_by_owner": 74,
+            "ncaa_made_events_by_scoring_team": 74,
+            "ncaa_final_running_score": 74,
+            "espn_made_events_by_scoring_team": 74,
+            "espn_possessions_by_scoring_team": 74,
+            "espn_events_by_possession_owner": 74,
+            "espn_final_running_score": 74
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 61,
+          "espn_possessions": 60,
+          "ncaa_box_o_poss": 61.0,
+          "box_possession_estimate": 63.225
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 3,
+        "max_duration_seconds": 52,
+        "summed_duration_seconds": 2399,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [],
+        "ncaa_pace_per_40": 61.0,
+        "espn_pace_per_40": 60.0,
+        "box_estimated_pace_per_40": 62.8125
+      },
+      "status": "audited"
+    },
+    {
+      "season": 2024,
+      "game_id": "401604202",
+      "date": "2024-02-22T00:00Z",
+      "home_display_name": "Louisville Cardinals",
+      "away_display_name": "Notre Dame Fighting Irish",
+      "source_rows": {
+        "espn_pbp": 302,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 424,
+        "ncaa_possessions": 131,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "3968750",
+      "ncaa": {
+        "rows": 424,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:06",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 424
+        },
+        "score_rebuilt_flag_rows": 2,
+        "score_rebuilt_examples": [
+          {
+            "game_play_number": 26,
+            "period": 1,
+            "clock": "16:46",
+            "event_description": "Team, rebound offensivedeadball",
+            "event_team": "Notre Dame",
+            "poss_num": 10,
+            "poss_team": "Notre Dame",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 4,
+            "away_score": 7,
+            "home_running_score": 4,
+            "away_running_score": 6
+          },
+          {
+            "game_play_number": 369,
+            "period": 2,
+            "clock": "03:26",
+            "event_description": "Tre White, freethrow 2of2 fromturnover;  missed",
+            "event_team": "Louisville",
+            "poss_num": 119,
+            "poss_team": "Louisville",
+            "ft_trip_id": 13,
+            "ft_number": 2,
+            "ft_attempts": 2,
+            "home_score": 48,
+            "away_score": 69,
+            "home_running_score": 47,
+            "away_running_score": 69
+          }
+        ],
+        "lineup_statuses": {
+          "CLEAN": 424
+        },
+        "rows_with_missing_lineup_names": 0,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 0,
+        "missing_event_team_espn_ids": 0,
+        "named_player_events_missing_player_id": 0,
+        "missing_lineup_name_examples": [],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 302,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 11,
+          "possession_number": 0,
+          "offense_team_id": 0,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 121,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 302
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "Louisville Cardinals",
+          "ncaa_name": "Louisville",
+          "espn_team_id": 97,
+          "ncaa_espn_team_id": "97",
+          "scores": {
+            "espn_box": 50,
+            "espn_box_shot_arithmetic": 50,
+            "espn_schedule": 50,
+            "ncaa_schedule": 50,
+            "ncaa_derived_box": 50.0,
+            "ncaa_possessions_by_owner": 50,
+            "ncaa_made_events_by_scoring_team": 50,
+            "ncaa_final_running_score": 50,
+            "espn_made_events_by_scoring_team": 50,
+            "espn_possessions_by_scoring_team": 50,
+            "espn_events_by_possession_owner": 50,
+            "espn_final_running_score": 50
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 66,
+          "espn_possessions": 67,
+          "ncaa_box_o_poss": 66.0,
+          "box_possession_estimate": 66.6
+        },
+        "away": {
+          "name": "Notre Dame Fighting Irish",
+          "ncaa_name": "Notre Dame",
+          "espn_team_id": 87,
+          "ncaa_espn_team_id": "87",
+          "scores": {
+            "espn_box": 72,
+            "espn_box_shot_arithmetic": 72,
+            "espn_schedule": 72,
+            "ncaa_schedule": 72,
+            "ncaa_derived_box": 72.0,
+            "ncaa_possessions_by_owner": 72,
+            "ncaa_made_events_by_scoring_team": 72,
+            "ncaa_final_running_score": 72,
+            "espn_made_events_by_scoring_team": 72,
+            "espn_possessions_by_scoring_team": 72,
+            "espn_events_by_possession_owner": 72,
+            "espn_final_running_score": 72
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 65,
+          "espn_possessions": 66,
+          "ncaa_box_o_poss": 65.0,
+          "box_possession_estimate": 65.8
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 0,
+        "max_duration_seconds": 40,
+        "summed_duration_seconds": 2394,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [],
+        "ncaa_pace_per_40": 65.5,
+        "espn_pace_per_40": 66.5,
+        "box_estimated_pace_per_40": 66.19999999999999
+      },
+      "status": "audited"
+    },
+    {
+      "season": 2024,
+      "game_id": "401583721",
+      "date": "2023-12-09T18:00Z",
+      "home_display_name": "Queens University Royals",
+      "away_display_name": "Carolina University Bruins",
+      "source_rows": {
+        "espn_pbp": 338,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 534,
+        "ncaa_possessions": 145,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "3959641",
+      "ncaa": {
+        "rows": 534,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:14",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 534
+        },
+        "score_rebuilt_flag_rows": 4,
+        "score_rebuilt_examples": [
+          {
+            "game_play_number": 449,
+            "period": 2,
+            "clock": "07:35",
+            "event_description": "Luka Suster, freethrow 2of2 fastbreak;  missed",
+            "event_team": "CarolinaU",
+            "poss_num": 117,
+            "poss_team": "CarolinaU",
+            "ft_trip_id": 18,
+            "ft_number": 2,
+            "ft_attempts": 2,
+            "home_score": 86,
+            "away_score": 53,
+            "home_running_score": 86,
+            "away_running_score": 52
+          },
+          {
+            "game_play_number": 450,
+            "period": 2,
+            "clock": "07:35",
+            "event_description": "BJ McLaurin, rebound defensive",
+            "event_team": "Queens (NC)",
+            "poss_num": 117,
+            "poss_team": "CarolinaU",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 86,
+            "away_score": 53,
+            "home_running_score": 86,
+            "away_running_score": 52
+          },
+          {
+            "game_play_number": 471,
+            "period": 2,
+            "clock": "05:32",
+            "event_description": "Deyton Albury, freethrow 2of2 2ndchance;  missed",
+            "event_team": "Queens (NC)",
+            "poss_num": 124,
+            "poss_team": "Queens (NC)",
+            "ft_trip_id": 20,
+            "ft_number": 2,
+            "ft_attempts": 2,
+            "home_score": 95,
+            "away_score": 56,
+            "home_running_score": 94,
+            "away_running_score": 56
+          },
+          {
+            "game_play_number": 472,
+            "period": 2,
+            "clock": "05:32",
+            "event_description": "Team, rebound defensive team;",
+            "event_team": "CarolinaU",
+            "poss_num": 124,
+            "poss_team": "Queens (NC)",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 95,
+            "away_score": 56,
+            "home_running_score": 94,
+            "away_running_score": 56
+          }
+        ],
+        "lineup_statuses": {
+          "CLEAN": 534
+        },
+        "rows_with_missing_lineup_names": 0,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 534,
+        "missing_event_team_espn_ids": 240,
+        "named_player_events_missing_player_id": 235,
+        "missing_lineup_name_examples": [],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 338,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 12,
+          "possession_number": 0,
+          "offense_team_id": 0,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [
+          {
+            "event": {
+              "game_play_number": 130,
+              "id": 401583721101966801,
+              "period_number": 1,
+              "clock_display_value": "3:31",
+              "text": "Deyton Albury made Three Point Jumper.",
+              "team_id": 2511,
+              "possession_number": 62,
+              "offense_team_id": 2511,
+              "ft_trip_id": null
+            },
+            "score_change_home_away": [
+              2,
+              0
+            ],
+            "event_points_home_away": [
+              3,
+              0
+            ],
+            "ncaa_events_at_same_time": [
+              {
+                "game_play_number": 208,
+                "period": 1,
+                "clock": "03:31",
+                "event_description": "Deyton Albury, 2pt hookshot pointsinthepaint;  made",
+                "event_team": "Queens (NC)",
+                "poss_num": 62,
+                "poss_team": "Queens (NC)",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          }
+        ],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 132,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "espn": 338
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "Queens University Royals",
+          "ncaa_name": "Queens (NC)",
+          "espn_team_id": 2511,
+          "ncaa_espn_team_id": "2511",
+          "scores": {
+            "espn_box": 112,
+            "espn_box_shot_arithmetic": 112,
+            "espn_schedule": 112,
+            "ncaa_schedule": 112,
+            "ncaa_derived_box": 112.0,
+            "ncaa_possessions_by_owner": 112,
+            "ncaa_made_events_by_scoring_team": 112,
+            "ncaa_final_running_score": 112,
+            "espn_made_events_by_scoring_team": 113,
+            "espn_possessions_by_scoring_team": 113,
+            "espn_events_by_possession_owner": 113,
+            "espn_final_running_score": 112
+          },
+          "all_scores_match": false,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 72,
+          "espn_possessions": 72,
+          "ncaa_box_o_poss": 72.0,
+          "box_possession_estimate": 73.925
+        },
+        "away": {
+          "name": "Carolina University Bruins",
+          "ncaa_name": "CarolinaU",
+          "espn_team_id": 108942,
+          "ncaa_espn_team_id": null,
+          "scores": {
+            "espn_box": 64,
+            "espn_box_shot_arithmetic": 64,
+            "espn_schedule": 64,
+            "ncaa_schedule": 64,
+            "ncaa_derived_box": 64.0,
+            "ncaa_possessions_by_owner": 64,
+            "ncaa_made_events_by_scoring_team": 64,
+            "ncaa_final_running_score": 64,
+            "espn_made_events_by_scoring_team": 64,
+            "espn_possessions_by_scoring_team": 64,
+            "espn_events_by_possession_owner": 64,
+            "espn_final_running_score": 64
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 73,
+          "espn_possessions": 73,
+          "ncaa_box_o_poss": 73.0,
+          "box_possession_estimate": 73.75
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 0,
+        "max_duration_seconds": 64,
+        "summed_duration_seconds": 2386,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [],
+        "ncaa_pace_per_40": 72.5,
+        "espn_pace_per_40": 72.5,
+        "box_estimated_pace_per_40": 73.8375
+      },
+      "status": "audited"
+    },
+    {
+      "season": 2025,
+      "game_id": "401720878",
+      "date": "2024-11-12T02:00Z",
+      "home_display_name": "Idaho State Bengals",
+      "away_display_name": "Southern Oregon Raiders",
+      "source_rows": {
+        "espn_pbp": 315,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 485,
+        "ncaa_possessions": 132,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "5737065",
+      "ncaa": {
+        "rows": 485,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 485
+        },
+        "score_rebuilt_flag_rows": 5,
+        "score_rebuilt_examples": [
+          {
+            "game_play_number": 403,
+            "period": 2,
+            "clock": "05:37",
+            "event_description": "Team, rebound offensivedeadball",
+            "event_team": "Southern Ore.",
+            "poss_num": 114,
+            "poss_team": "Southern Ore.",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 77,
+            "away_score": 57,
+            "home_running_score": 77,
+            "away_running_score": 56
+          },
+          {
+            "game_play_number": 404,
+            "period": 2,
+            "clock": "05:37",
+            "event_description": "Khalil Chatman, freethrow 3of3 fastbreak;  missed",
+            "event_team": "Southern Ore.",
+            "poss_num": 114,
+            "poss_team": "Southern Ore.",
+            "ft_trip_id": 13,
+            "ft_number": 3,
+            "ft_attempts": 3,
+            "home_score": 77,
+            "away_score": 57,
+            "home_running_score": 77,
+            "away_running_score": 56
+          },
+          {
+            "game_play_number": 405,
+            "period": 2,
+            "clock": "05:37",
+            "event_description": "Khalil Chatman, freethrow 2of3 fastbreak;  missed",
+            "event_team": "Southern Ore.",
+            "poss_num": 114,
+            "poss_team": "Southern Ore.",
+            "ft_trip_id": 13,
+            "ft_number": 2,
+            "ft_attempts": 3,
+            "home_score": 77,
+            "away_score": 57,
+            "home_running_score": 77,
+            "away_running_score": 56
+          },
+          {
+            "game_play_number": 469,
+            "period": 2,
+            "clock": "01:26",
+            "event_description": "Jake O'Neil, rebound defensive",
+            "event_team": "Idaho St.",
+            "poss_num": 128,
+            "poss_team": "Southern Ore.",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 85,
+            "away_score": 61,
+            "home_running_score": 85,
+            "away_running_score": 60
+          },
+          {
+            "game_play_number": 470,
+            "period": 2,
+            "clock": "01:26",
+            "event_description": "Mason Whittaker, freethrow 2of2   missed",
+            "event_team": "Southern Ore.",
+            "poss_num": 128,
+            "poss_team": "Southern Ore.",
+            "ft_trip_id": 16,
+            "ft_number": 2,
+            "ft_attempts": 2,
+            "home_score": 85,
+            "away_score": 61,
+            "home_running_score": 85,
+            "away_running_score": 60
+          }
+        ],
+        "lineup_statuses": {
+          "CLEAN": 485
+        },
+        "rows_with_missing_lineup_names": 0,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 485,
+        "missing_event_team_espn_ids": 216,
+        "named_player_events_missing_player_id": 209,
+        "missing_lineup_name_examples": [],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 315,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 12,
+          "possession_number": 1,
+          "offense_team_id": 1,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 1,
+        "score_change_vs_event_mismatches": [
+          {
+            "event": {
+              "game_play_number": 175,
+              "id": 401720878102827801,
+              "period_number": 2,
+              "clock_display_value": "17:21",
+              "text": null,
+              "team_id": 304,
+              "possession_number": 73,
+              "offense_team_id": 304,
+              "ft_trip_id": null
+            },
+            "score_change_home_away": [
+              2,
+              0
+            ],
+            "event_points_home_away": [
+              0,
+              0
+            ],
+            "ncaa_events_at_same_time": [
+              {
+                "game_play_number": 277,
+                "period": 2,
+                "clock": "17:21",
+                "event_description": "Evan Otten, 2pt hookshot pointsinthepaint;  made - Dylan Darling, assist",
+                "event_team": "Idaho St.",
+                "poss_num": 73,
+                "poss_team": "Idaho St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          }
+        ],
+        "missing_event_text": 1,
+        "field_goals_missing_shot_value": 2,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "espn": 315
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "Idaho State Bengals",
+          "ncaa_name": "Idaho St.",
+          "espn_team_id": 304,
+          "ncaa_espn_team_id": "304",
+          "scores": {
+            "espn_box": 87,
+            "espn_box_shot_arithmetic": 87,
+            "espn_schedule": 87,
+            "ncaa_schedule": 87,
+            "ncaa_derived_box": 87.0,
+            "ncaa_possessions_by_owner": 87,
+            "ncaa_made_events_by_scoring_team": 87,
+            "ncaa_final_running_score": 87,
+            "espn_made_events_by_scoring_team": 85,
+            "espn_possessions_by_scoring_team": 85,
+            "espn_events_by_possession_owner": 85,
+            "espn_final_running_score": 87
+          },
+          "all_scores_match": false,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 66,
+          "espn_possessions": 66,
+          "ncaa_box_o_poss": 66.0,
+          "box_possession_estimate": 66.025
+        },
+        "away": {
+          "name": "Southern Oregon Raiders",
+          "ncaa_name": "Southern Ore.",
+          "espn_team_id": 2584,
+          "ncaa_espn_team_id": null,
+          "scores": {
+            "espn_box": 63,
+            "espn_box_shot_arithmetic": 63,
+            "espn_schedule": 63,
+            "ncaa_schedule": 63,
+            "ncaa_derived_box": 63.0,
+            "ncaa_possessions_by_owner": 63,
+            "ncaa_made_events_by_scoring_team": 63,
+            "ncaa_final_running_score": 63,
+            "espn_made_events_by_scoring_team": 63,
+            "espn_possessions_by_scoring_team": 63,
+            "espn_events_by_possession_owner": 63,
+            "espn_final_running_score": 63
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [],
+          "ncaa_possessions": 66,
+          "espn_possessions": 65,
+          "ncaa_box_o_poss": 66.0,
+          "box_possession_estimate": 65.175
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 2,
+        "max_duration_seconds": 70,
+        "summed_duration_seconds": 2400,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [],
+        "ncaa_pace_per_40": 66.0,
+        "espn_pace_per_40": 65.5,
+        "box_estimated_pace_per_40": 65.6
+      },
+      "status": "audited"
+    },
+    {
+      "season": 2025,
+      "game_id": "401714313",
+      "date": "2025-01-03T02:30Z",
+      "home_display_name": "Cal State Bakersfield Roadrunners",
+      "away_display_name": "UC Davis Aggies",
+      "source_rows": {
+        "espn_pbp": 360,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 523,
+        "ncaa_possessions": 131,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "5728670",
+      "ncaa": {
+        "rows": 523,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:04",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 523
+        },
+        "score_rebuilt_flag_rows": 2,
+        "score_rebuilt_examples": [
+          {
+            "game_play_number": 433,
+            "period": 2,
+            "clock": "04:10",
+            "event_description": "CJ Hardy, freethrow 2of3   missed",
+            "event_team": "CSU Bakersfield",
+            "poss_num": 109,
+            "poss_team": "CSU Bakersfield",
+            "ft_trip_id": 26,
+            "ft_number": 2,
+            "ft_attempts": 3,
+            "home_score": 56,
+            "away_score": 52,
+            "home_running_score": 55,
+            "away_running_score": 52
+          },
+          {
+            "game_play_number": 434,
+            "period": 2,
+            "clock": "04:10",
+            "event_description": "Team, rebound offensivedeadball",
+            "event_team": "CSU Bakersfield",
+            "poss_num": 109,
+            "poss_team": "CSU Bakersfield",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 56,
+            "away_score": 52,
+            "home_running_score": 55,
+            "away_running_score": 52
+          }
+        ],
+        "lineup_statuses": {
+          "CLEAN": 523
+        },
+        "rows_with_missing_lineup_names": 68,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 401,
+        "missing_event_team_espn_ids": 0,
+        "named_player_events_missing_player_id": 39,
+        "missing_lineup_name_examples": [
+          {
+            "game_play_number": 33,
+            "period": 1,
+            "clock": "16:37",
+            "names": [
+              "CJ.HARDY",
+              "JEMEL.JONES",
+              "MARVIN.MCGHEE",
+              "SHAKIR.ODUNEWU",
+              null,
+              "CONNOR.SEVILLA",
+              "LEO.DEBRUHL",
+              "NIKO.ROCAK",
+              "NILS.COOPER",
+              "TY.JOHNSON"
+            ]
+          },
+          {
+            "game_play_number": 34,
+            "period": 1,
+            "clock": "16:37",
+            "names": [
+              "CJ.HARDY",
+              "JEMEL.JONES",
+              "MARVIN.MCGHEE",
+              "SHAKIR.ODUNEWU",
+              null,
+              "CONNOR.SEVILLA",
+              "LEO.DEBRUHL",
+              "NIKO.ROCAK",
+              "NILS.COOPER",
+              "TY.JOHNSON"
+            ]
+          },
+          {
+            "game_play_number": 35,
+            "period": 1,
+            "clock": "16:37",
+            "names": [
+              "CJ.HARDY",
+              "JEMEL.JONES",
+              "MARVIN.MCGHEE",
+              "SHAKIR.ODUNEWU",
+              null,
+              "CONNOR.SEVILLA",
+              "LEO.DEBRUHL",
+              "NIKO.ROCAK",
+              "NILS.COOPER",
+              "TY.JOHNSON"
+            ]
+          }
+        ],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 360,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 12,
+          "possession_number": 0,
+          "offense_team_id": 0,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 360
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "Cal State Bakersfield Roadrunners",
+          "ncaa_name": "CSU Bakersfield",
+          "espn_team_id": 2934,
+          "ncaa_espn_team_id": "2934",
+          "scores": {
+            "espn_box": 75,
+            "espn_box_shot_arithmetic": 75,
+            "espn_schedule": 75,
+            "ncaa_schedule": 75,
+            "ncaa_derived_box": 75.0,
+            "ncaa_possessions_by_owner": 75,
+            "ncaa_made_events_by_scoring_team": 75,
+            "ncaa_final_running_score": 75,
+            "espn_made_events_by_scoring_team": 75,
+            "espn_possessions_by_scoring_team": 75,
+            "espn_events_by_possession_owner": 75,
+            "espn_final_running_score": 75
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [],
+          "ncaa_possessions": 66,
+          "espn_possessions": 65,
+          "ncaa_box_o_poss": 66.0,
+          "box_possession_estimate": 66.675
+        },
+        "away": {
+          "name": "UC Davis Aggies",
+          "ncaa_name": "UC Davis",
+          "espn_team_id": 302,
+          "ncaa_espn_team_id": "302",
+          "scores": {
+            "espn_box": 64,
+            "espn_box_shot_arithmetic": 64,
+            "espn_schedule": 64,
+            "ncaa_schedule": 64,
+            "ncaa_derived_box": 64.0,
+            "ncaa_possessions_by_owner": 64,
+            "ncaa_made_events_by_scoring_team": 64,
+            "ncaa_final_running_score": 64,
+            "espn_made_events_by_scoring_team": 64,
+            "espn_possessions_by_scoring_team": 64,
+            "espn_events_by_possession_owner": 64,
+            "espn_final_running_score": 64
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [],
+          "ncaa_possessions": 65,
+          "espn_possessions": 64,
+          "ncaa_box_o_poss": 65.0,
+          "box_possession_estimate": 64.3
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 3,
+        "max_duration_seconds": 77,
+        "summed_duration_seconds": 2396,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [
+          {
+            "poss_nums": [
+              111,
+              112
+            ],
+            "team": "CSU Bakersfield",
+            "events": [
+              {
+                "game_play_number": 442,
+                "period": 2,
+                "clock": "03:42",
+                "event_description": "CJ Hardy, 2pt dunk pointsinthepaint;  made",
+                "event_team": "CSU Bakersfield",
+                "poss_num": 111,
+                "poss_team": "CSU Bakersfield",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 443,
+                "period": 2,
+                "clock": "03:42",
+                "event_description": "Leo DeBruhl, foul personal shooting;1freethrow;",
+                "event_team": "UC Davis",
+                "poss_num": 111,
+                "poss_team": "CSU Bakersfield",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 444,
+                "period": 2,
+                "clock": "03:42",
+                "event_description": "CJ Hardy, foulon",
+                "event_team": "CSU Bakersfield",
+                "poss_num": 111,
+                "poss_team": "CSU Bakersfield",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 445,
+                "period": 2,
+                "clock": "03:42",
+                "event_description": "Pablo Tamba, substitution in",
+                "event_team": "UC Davis",
+                "poss_num": 111,
+                "poss_team": "CSU Bakersfield",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 446,
+                "period": 2,
+                "clock": "03:42",
+                "event_description": "Leo DeBruhl, substitution out",
+                "event_team": "UC Davis",
+                "poss_num": 111,
+                "poss_team": "CSU Bakersfield",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 447,
+                "period": 2,
+                "clock": "03:41",
+                "event_description": "CJ Hardy, freethrow 1of1   made",
+                "event_team": "CSU Bakersfield",
+                "poss_num": 112,
+                "poss_team": "CSU Bakersfield",
+                "ft_trip_id": 27,
+                "ft_number": 1,
+                "ft_attempts": 1
+              },
+              {
+                "game_play_number": 448,
+                "period": 2,
+                "clock": "03:36",
+                "event_description": "Corey Stephenson, rebound defensive",
+                "event_team": "CSU Bakersfield",
+                "poss_num": 112,
+                "poss_team": "CSU Bakersfield",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          }
+        ],
+        "ncaa_pace_per_40": 65.5,
+        "espn_pace_per_40": 64.5,
+        "box_estimated_pace_per_40": 65.4875
+      },
+      "status": "audited"
+    },
+    {
+      "season": 2025,
+      "game_id": "401727130",
+      "date": "2025-03-07T00:30Z",
+      "home_display_name": "South Carolina State Bulldogs",
+      "away_display_name": "North Carolina Central Eagles",
+      "source_rows": {
+        "espn_pbp": 487,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 510,
+        "ncaa_possessions": 151,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "5735109",
+      "ncaa": {
+        "rows": 510,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:28",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [
+          [
+            {
+              "game_play_number": 446,
+              "period": 2,
+              "clock": "03:49",
+              "event_description": "Keishon Porter, freethrow 1of2 fastbreak;  made",
+              "event_team": "N.C. Central",
+              "poss_num": 134,
+              "poss_team": "N.C. Central",
+              "ft_trip_id": 16,
+              "ft_number": 1,
+              "ft_attempts": 2
+            },
+            {
+              "game_play_number": 453,
+              "period": 2,
+              "clock": "03:44",
+              "event_description": "Keishon Porter, freethrow 2of2 fastbreak;  missed",
+              "event_team": "N.C. Central",
+              "poss_num": 135,
+              "poss_team": "N.C. Central",
+              "ft_trip_id": 16,
+              "ft_number": 2,
+              "ft_attempts": 2
+            }
+          ]
+        ],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 510
+        },
+        "score_rebuilt_flag_rows": 0,
+        "score_rebuilt_examples": [],
+        "lineup_statuses": {
+          "CLEAN": 510
+        },
+        "rows_with_missing_lineup_names": 0,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 62,
+        "missing_event_team_espn_ids": 0,
+        "named_player_events_missing_player_id": 6,
+        "missing_lineup_name_examples": [],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 487,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 10,
+          "possession_number": 13,
+          "offense_team_id": 13,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 487
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "South Carolina State Bulldogs",
+          "ncaa_name": "South Carolina St.",
+          "espn_team_id": 2569,
+          "ncaa_espn_team_id": "2569",
+          "scores": {
+            "espn_box": 87,
+            "espn_box_shot_arithmetic": 87,
+            "espn_schedule": 87,
+            "ncaa_schedule": 87,
+            "ncaa_derived_box": 87.0,
+            "ncaa_possessions_by_owner": 87,
+            "ncaa_made_events_by_scoring_team": 87,
+            "ncaa_final_running_score": 87,
+            "espn_made_events_by_scoring_team": 87,
+            "espn_possessions_by_scoring_team": 87,
+            "espn_events_by_possession_owner": 87,
+            "espn_final_running_score": 87
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [],
+          "ncaa_possessions": 74,
+          "espn_possessions": 74,
+          "ncaa_box_o_poss": 74.0,
+          "box_possession_estimate": 73.65
+        },
+        "away": {
+          "name": "North Carolina Central Eagles",
+          "ncaa_name": "N.C. Central",
+          "espn_team_id": 2428,
+          "ncaa_espn_team_id": "2428",
+          "scores": {
+            "espn_box": 71,
+            "espn_box_shot_arithmetic": 71,
+            "espn_schedule": 71,
+            "ncaa_schedule": 71,
+            "ncaa_derived_box": 71.0,
+            "ncaa_possessions_by_owner": 71,
+            "ncaa_made_events_by_scoring_team": 71,
+            "ncaa_final_running_score": 71,
+            "espn_made_events_by_scoring_team": 71,
+            "espn_possessions_by_scoring_team": 71,
+            "espn_events_by_possession_owner": 71,
+            "espn_final_running_score": 71
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [],
+          "ncaa_possessions": 77,
+          "espn_possessions": 75,
+          "ncaa_box_o_poss": 77.0,
+          "box_possession_estimate": 72.55
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 2,
+        "max_duration_seconds": 43,
+        "summed_duration_seconds": 2372,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [
+          {
+            "poss_nums": [
+              54,
+              55
+            ],
+            "team": "South Carolina St.",
+            "events": [
+              {
+                "game_play_number": 182,
+                "period": 1,
+                "clock": "06:08",
+                "event_description": "Mitchell Taylor, 2pt jumpshot fromturnover;  missed",
+                "event_team": "South Carolina St.",
+                "poss_num": 54,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 183,
+                "period": 1,
+                "clock": "06:06",
+                "event_description": "Mitchell Taylor, foulon",
+                "event_team": "South Carolina St.",
+                "poss_num": 54,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 184,
+                "period": 1,
+                "clock": "06:06",
+                "event_description": "Jaqai Murray, foul personal",
+                "event_team": "N.C. Central",
+                "poss_num": 54,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 185,
+                "period": 1,
+                "clock": "06:06",
+                "event_description": "Dionte Johnson, rebound defensive",
+                "event_team": "N.C. Central",
+                "poss_num": 54,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 186,
+                "period": 1,
+                "clock": "06:06",
+                "event_description": "Jayden Johnson, substitution out",
+                "event_team": "South Carolina St.",
+                "poss_num": 54,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 187,
+                "period": 1,
+                "clock": "06:06",
+                "event_description": "Mitchell Taylor, substitution out",
+                "event_team": "South Carolina St.",
+                "poss_num": 54,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 188,
+                "period": 1,
+                "clock": "06:06",
+                "event_description": "Caleb McCarty, substitution in",
+                "event_team": "South Carolina St.",
+                "poss_num": 54,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 189,
+                "period": 1,
+                "clock": "06:06",
+                "event_description": "Florian Tenebay, substitution in",
+                "event_team": "South Carolina St.",
+                "poss_num": 54,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 190,
+                "period": 1,
+                "clock": "06:03",
+                "event_description": "Davion Everett, 2pt jumpshot   missed",
+                "event_team": "South Carolina St.",
+                "poss_num": 55,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 191,
+                "period": 1,
+                "clock": "06:00",
+                "event_description": "Dionte Johnson, rebound defensive",
+                "event_team": "N.C. Central",
+                "poss_num": 55,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          },
+          {
+            "poss_nums": [
+              61,
+              62
+            ],
+            "team": "South Carolina St.",
+            "events": [
+              {
+                "game_play_number": 203,
+                "period": 1,
+                "clock": "04:34",
+                "event_description": "Colin McKenzie, 3pt jumpshot   missed",
+                "event_team": "South Carolina St.",
+                "poss_num": 61,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 204,
+                "period": 1,
+                "clock": "04:32",
+                "event_description": "Jaqai Murray, rebound defensive",
+                "event_team": "N.C. Central",
+                "poss_num": 61,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 205,
+                "period": 1,
+                "clock": "04:32",
+                "event_description": "Jaqai Murray, foul personal",
+                "event_team": "N.C. Central",
+                "poss_num": 61,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 206,
+                "period": 1,
+                "clock": "04:32",
+                "event_description": "Davion Everett, foulon",
+                "event_team": "South Carolina St.",
+                "poss_num": 61,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 207,
+                "period": 1,
+                "clock": "04:32",
+                "event_description": "Jaqai Murray, substitution out",
+                "event_team": "N.C. Central",
+                "poss_num": 61,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 208,
+                "period": 1,
+                "clock": "04:32",
+                "event_description": "Timmy Adedire, substitution in",
+                "event_team": "N.C. Central",
+                "poss_num": 61,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 209,
+                "period": 1,
+                "clock": "04:27",
+                "event_description": "Davion Everett, 2pt jumpshot   missed",
+                "event_team": "South Carolina St.",
+                "poss_num": 62,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 210,
+                "period": 1,
+                "clock": "04:22",
+                "event_description": "Davion Everett, rebound offensive",
+                "event_team": "South Carolina St.",
+                "poss_num": 62,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 211,
+                "period": 1,
+                "clock": "04:18",
+                "event_description": "Michael Teal, 3pt jumpshot 2ndchance;  missed",
+                "event_team": "South Carolina St.",
+                "poss_num": 62,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 212,
+                "period": 1,
+                "clock": "04:16",
+                "event_description": "Floyd Rideau Jr., rebound defensive",
+                "event_team": "N.C. Central",
+                "poss_num": 62,
+                "poss_team": "South Carolina St.",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          },
+          {
+            "poss_nums": [
+              100,
+              101
+            ],
+            "team": "N.C. Central",
+            "events": [
+              {
+                "game_play_number": 348,
+                "period": 2,
+                "clock": "13:06",
+                "event_description": "Perry Smith Jr., 2pt layup pointsinthepaint;  missed",
+                "event_team": "N.C. Central",
+                "poss_num": 100,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 349,
+                "period": 2,
+                "clock": "13:02",
+                "event_description": "Omar Croskey, rebound defensive",
+                "event_team": "South Carolina St.",
+                "poss_num": 100,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 350,
+                "period": 2,
+                "clock": "13:00",
+                "event_description": "Po'Boigh King, 2pt layup pointsinthepaint;  made",
+                "event_team": "N.C. Central",
+                "poss_num": 101,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          },
+          {
+            "poss_nums": [
+              117,
+              118
+            ],
+            "team": "N.C. Central",
+            "events": [
+              {
+                "game_play_number": 394,
+                "period": 2,
+                "clock": "08:39",
+                "event_description": "Jayden Johnson, substitution out",
+                "event_team": "South Carolina St.",
+                "poss_num": 117,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 395,
+                "period": 2,
+                "clock": "08:39",
+                "event_description": "Caleb McCarty, substitution in",
+                "event_team": "South Carolina St.",
+                "poss_num": 117,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 396,
+                "period": 2,
+                "clock": "08:39",
+                "event_description": "Dionte Johnson, substitution in",
+                "event_team": "N.C. Central",
+                "poss_num": 117,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 397,
+                "period": 2,
+                "clock": "08:39",
+                "event_description": "Mitchell Taylor, substitution in",
+                "event_team": "South Carolina St.",
+                "poss_num": 117,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 398,
+                "period": 2,
+                "clock": "08:39",
+                "event_description": "Drayton Jones, substitution out",
+                "event_team": "South Carolina St.",
+                "poss_num": 117,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 399,
+                "period": 2,
+                "clock": "08:39",
+                "event_description": "Isaac Parson, substitution out",
+                "event_team": "N.C. Central",
+                "poss_num": 117,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 400,
+                "period": 2,
+                "clock": "08:39",
+                "event_description": "Timmy Adedire, freethrow 1of1   made",
+                "event_team": "N.C. Central",
+                "poss_num": 117,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": 14,
+                "ft_number": 1,
+                "ft_attempts": 1
+              },
+              {
+                "game_play_number": 401,
+                "period": 2,
+                "clock": "08:38",
+                "event_description": "Timmy Adedire, 2pt layup pointsinthepaint;  made - Perry Smith Jr., assist",
+                "event_team": "N.C. Central",
+                "poss_num": 118,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 402,
+                "period": 2,
+                "clock": "08:38",
+                "event_description": "Timmy Adedire, foulon",
+                "event_team": "N.C. Central",
+                "poss_num": 118,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 403,
+                "period": 2,
+                "clock": "08:38",
+                "event_description": "Drayton Jones, foul personal shooting;1freethrow;",
+                "event_team": "South Carolina St.",
+                "poss_num": 118,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          },
+          {
+            "poss_nums": [
+              134,
+              135
+            ],
+            "team": "N.C. Central",
+            "events": [
+              {
+                "game_play_number": 444,
+                "period": 2,
+                "clock": "03:50",
+                "event_description": "Keishon Porter, foulon",
+                "event_team": "N.C. Central",
+                "poss_num": 134,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 445,
+                "period": 2,
+                "clock": "03:50",
+                "event_description": "D'Shay Wright, foul personal shooting;2freethrow;",
+                "event_team": "South Carolina St.",
+                "poss_num": 134,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 446,
+                "period": 2,
+                "clock": "03:49",
+                "event_description": "Keishon Porter, freethrow 1of2 fastbreak;  made",
+                "event_team": "N.C. Central",
+                "poss_num": 134,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": 16,
+                "ft_number": 1,
+                "ft_attempts": 2
+              },
+              {
+                "game_play_number": 447,
+                "period": 2,
+                "clock": "03:49",
+                "event_description": "Florian Tenebay, substitution in",
+                "event_team": "South Carolina St.",
+                "poss_num": 134,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 448,
+                "period": 2,
+                "clock": "03:49",
+                "event_description": "John Seay-Oliver, substitution in",
+                "event_team": "South Carolina St.",
+                "poss_num": 134,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 449,
+                "period": 2,
+                "clock": "03:49",
+                "event_description": "Mitchell Taylor, substitution out",
+                "event_team": "South Carolina St.",
+                "poss_num": 134,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 450,
+                "period": 2,
+                "clock": "03:49",
+                "event_description": "Jamal Miles, substitution in",
+                "event_team": "South Carolina St.",
+                "poss_num": 134,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 451,
+                "period": 2,
+                "clock": "03:49",
+                "event_description": "Wilson Dubinsky, substitution out",
+                "event_team": "South Carolina St.",
+                "poss_num": 134,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 452,
+                "period": 2,
+                "clock": "03:49",
+                "event_description": "Colin McKenzie, substitution out",
+                "event_team": "South Carolina St.",
+                "poss_num": 134,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 453,
+                "period": 2,
+                "clock": "03:44",
+                "event_description": "Keishon Porter, freethrow 2of2 fastbreak;  missed",
+                "event_team": "N.C. Central",
+                "poss_num": 135,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": 16,
+                "ft_number": 2,
+                "ft_attempts": 2
+              },
+              {
+                "game_play_number": 454,
+                "period": 2,
+                "clock": "03:42",
+                "event_description": "Florian Tenebay, rebound defensive",
+                "event_team": "South Carolina St.",
+                "poss_num": 135,
+                "poss_team": "N.C. Central",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          }
+        ],
+        "ncaa_pace_per_40": 75.5,
+        "espn_pace_per_40": 74.5,
+        "box_estimated_pace_per_40": 73.1
+      },
+      "status": "audited"
+    },
+    {
+      "season": 2026,
+      "game_id": "401824948",
+      "date": "2025-11-15T22:00Z",
+      "home_display_name": "Lipscomb Bisons",
+      "away_display_name": "Bryan Lions",
+      "source_rows": {
+        "espn_pbp": 511,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 525,
+        "ncaa_possessions": 150,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "6483670",
+      "ncaa": {
+        "rows": 525,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:03",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 525
+        },
+        "score_rebuilt_flag_rows": 0,
+        "score_rebuilt_examples": [],
+        "lineup_statuses": {
+          "CLEAN": 525
+        },
+        "rows_with_missing_lineup_names": 0,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 525,
+        "missing_event_team_espn_ids": 247,
+        "named_player_events_missing_player_id": 233,
+        "missing_lineup_name_examples": [],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 511,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 13,
+          "possession_number": 19,
+          "offense_team_id": 19,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 136,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 511
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "Lipscomb Bisons",
+          "ncaa_name": "Lipscomb",
+          "espn_team_id": 288,
+          "ncaa_espn_team_id": "288",
+          "scores": {
+            "espn_box": 98,
+            "espn_box_shot_arithmetic": 98,
+            "espn_schedule": 98,
+            "ncaa_schedule": 98,
+            "ncaa_derived_box": 98.0,
+            "ncaa_possessions_by_owner": 98,
+            "ncaa_made_events_by_scoring_team": 98,
+            "ncaa_final_running_score": 98,
+            "espn_made_events_by_scoring_team": 98,
+            "espn_possessions_by_scoring_team": 98,
+            "espn_events_by_possession_owner": 98,
+            "espn_final_running_score": 98
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 75,
+          "espn_possessions": 76,
+          "ncaa_box_o_poss": 75.0,
+          "box_possession_estimate": 75.55
+        },
+        "away": {
+          "name": "Bryan Lions",
+          "ncaa_name": "Bryan",
+          "espn_team_id": 2081,
+          "ncaa_espn_team_id": null,
+          "scores": {
+            "espn_box": 53,
+            "espn_box_shot_arithmetic": 53,
+            "espn_schedule": 53,
+            "ncaa_schedule": 53,
+            "ncaa_derived_box": 53.0,
+            "ncaa_possessions_by_owner": 53,
+            "ncaa_made_events_by_scoring_team": 53,
+            "ncaa_final_running_score": 53,
+            "espn_made_events_by_scoring_team": 53,
+            "espn_possessions_by_scoring_team": 53,
+            "espn_events_by_possession_owner": 53,
+            "espn_final_running_score": 53
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 75,
+          "espn_possessions": 76,
+          "ncaa_box_o_poss": 75.0,
+          "box_possession_estimate": 75.75
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 3,
+        "max_duration_seconds": 44,
+        "summed_duration_seconds": 2397,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [],
+        "ncaa_pace_per_40": 75.0,
+        "espn_pace_per_40": 76.0,
+        "box_estimated_pace_per_40": 75.65
+      },
+      "status": "audited"
+    },
+    {
+      "season": 2026,
+      "game_id": "401812785",
+      "date": "2025-11-04T00:00Z",
+      "home_display_name": "UConn Huskies",
+      "away_display_name": "New Haven Chargers",
+      "source_rows": {
+        "espn_pbp": 414,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 433,
+        "ncaa_possessions": 132,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "6439383",
+      "ncaa": {
+        "rows": 433,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:22",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 433
+        },
+        "score_rebuilt_flag_rows": 3,
+        "score_rebuilt_examples": [
+          {
+            "game_play_number": 55,
+            "period": 1,
+            "clock": "14:12",
+            "event_description": "Malachi Smith, freethrow 2of2 fastbreak;  missed",
+            "event_team": "UConn",
+            "poss_num": 19,
+            "poss_team": "UConn",
+            "ft_trip_id": 3,
+            "ft_number": 2,
+            "ft_attempts": 2,
+            "home_score": 11,
+            "away_score": 7,
+            "home_running_score": 10,
+            "away_running_score": 7
+          },
+          {
+            "game_play_number": 330,
+            "period": 2,
+            "clock": "09:19",
+            "event_description": "Maison Adeleye, rebound defensive",
+            "event_team": "New Haven",
+            "poss_num": 103,
+            "poss_team": "UConn",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 60,
+            "away_score": 44,
+            "home_running_score": 59,
+            "away_running_score": 44
+          },
+          {
+            "game_play_number": 331,
+            "period": 2,
+            "clock": "09:19",
+            "event_description": "Jaylin Stewart, freethrow 2of2   missed",
+            "event_team": "UConn",
+            "poss_num": 103,
+            "poss_team": "UConn",
+            "ft_trip_id": 14,
+            "ft_number": 2,
+            "ft_attempts": 2,
+            "home_score": 60,
+            "away_score": 44,
+            "home_running_score": 59,
+            "away_running_score": 44
+          }
+        ],
+        "lineup_statuses": {
+          "CLEAN": 433
+        },
+        "rows_with_missing_lineup_names": 0,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 0,
+        "missing_event_team_espn_ids": 0,
+        "named_player_events_missing_player_id": 0,
+        "missing_lineup_name_examples": [],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 414,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 13,
+          "possession_number": 5,
+          "offense_team_id": 5,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 108,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 414
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "UConn Huskies",
+          "ncaa_name": "UConn",
+          "espn_team_id": 41,
+          "ncaa_espn_team_id": "41",
+          "scores": {
+            "espn_box": 79,
+            "espn_box_shot_arithmetic": 79,
+            "espn_schedule": 79,
+            "ncaa_schedule": 79,
+            "ncaa_derived_box": 79.0,
+            "ncaa_possessions_by_owner": 79,
+            "ncaa_made_events_by_scoring_team": 79,
+            "ncaa_final_running_score": 79,
+            "espn_made_events_by_scoring_team": 79,
+            "espn_possessions_by_scoring_team": 79,
+            "espn_events_by_possession_owner": 79,
+            "espn_final_running_score": 79
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 66,
+          "espn_possessions": 65,
+          "ncaa_box_o_poss": 66.0,
+          "box_possession_estimate": 67.5
+        },
+        "away": {
+          "name": "New Haven Chargers",
+          "ncaa_name": "New Haven",
+          "espn_team_id": 2441,
+          "ncaa_espn_team_id": "2441",
+          "scores": {
+            "espn_box": 55,
+            "espn_box_shot_arithmetic": 55,
+            "espn_schedule": 55,
+            "ncaa_schedule": 55,
+            "ncaa_derived_box": 55.0,
+            "ncaa_possessions_by_owner": 55,
+            "ncaa_made_events_by_scoring_team": 55,
+            "ncaa_final_running_score": 55,
+            "espn_made_events_by_scoring_team": 55,
+            "espn_possessions_by_scoring_team": 55,
+            "espn_events_by_possession_owner": 55,
+            "espn_final_running_score": 55
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 66,
+          "espn_possessions": 65,
+          "ncaa_box_o_poss": 66.0,
+          "box_possession_estimate": 65.65
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 0,
+        "max_duration_seconds": 51,
+        "summed_duration_seconds": 2378,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [
+          {
+            "poss_nums": [
+              20,
+              21
+            ],
+            "team": "New Haven",
+            "events": [
+              {
+                "game_play_number": 61,
+                "period": 1,
+                "clock": "14:11",
+                "event_description": "Zoumana Traore, rebound defensive",
+                "event_team": "New Haven",
+                "poss_num": 20,
+                "poss_team": "New Haven",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 62,
+                "period": 1,
+                "clock": "14:01",
+                "event_description": "Kheni Briggs, 2pt drivinglayup pointsinthepaint;  made",
+                "event_team": "New Haven",
+                "poss_num": 21,
+                "poss_team": "New Haven",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          }
+        ],
+        "ncaa_pace_per_40": 66.0,
+        "espn_pace_per_40": 65.0,
+        "box_estimated_pace_per_40": 66.575
+      },
+      "status": "audited"
+    },
+    {
+      "season": 2026,
+      "game_id": "401830012",
+      "date": "2026-03-07T19:00Z",
+      "home_display_name": "Dartmouth Big Green",
+      "away_display_name": "Cornell Big Red",
+      "source_rows": {
+        "espn_pbp": 521,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 547,
+        "ncaa_possessions": 156,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "6478296",
+      "ncaa": {
+        "rows": 547,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:15",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 547
+        },
+        "score_rebuilt_flag_rows": 2,
+        "score_rebuilt_examples": [
+          {
+            "game_play_number": 372,
+            "period": 2,
+            "clock": "13:30",
+            "event_description": "Kaspar Sepp, foul personal shooting;oneandone;",
+            "event_team": "Cornell",
+            "poss_num": 110,
+            "poss_team": "Dartmouth",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 55,
+            "away_score": 74,
+            "home_running_score": 54,
+            "away_running_score": 74
+          },
+          {
+            "game_play_number": 373,
+            "period": 2,
+            "clock": "13:30",
+            "event_description": "Anton Strelnikov, foulon",
+            "event_team": "Dartmouth",
+            "poss_num": 110,
+            "poss_team": "Dartmouth",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 55,
+            "away_score": 74,
+            "home_running_score": 54,
+            "away_running_score": 74
+          }
+        ],
+        "lineup_statuses": {
+          "CLEAN": 547
+        },
+        "rows_with_missing_lineup_names": 0,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 0,
+        "missing_event_team_espn_ids": 0,
+        "named_player_events_missing_player_id": 0,
+        "missing_lineup_name_examples": [],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 521,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 13,
+          "possession_number": 15,
+          "offense_team_id": 15,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 124,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 521
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "Dartmouth Big Green",
+          "ncaa_name": "Dartmouth",
+          "espn_team_id": 159,
+          "ncaa_espn_team_id": "159",
+          "scores": {
+            "espn_box": 90,
+            "espn_box_shot_arithmetic": 90,
+            "espn_schedule": 90,
+            "ncaa_schedule": 90,
+            "ncaa_derived_box": 90.0,
+            "ncaa_possessions_by_owner": 90,
+            "ncaa_made_events_by_scoring_team": 90,
+            "ncaa_final_running_score": 90,
+            "espn_made_events_by_scoring_team": 90,
+            "espn_possessions_by_scoring_team": 90,
+            "espn_events_by_possession_owner": 90,
+            "espn_final_running_score": 90
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 78,
+          "espn_possessions": 77,
+          "ncaa_box_o_poss": 77.0,
+          "box_possession_estimate": 77.675
+        },
+        "away": {
+          "name": "Cornell Big Red",
+          "ncaa_name": "Cornell",
+          "espn_team_id": 172,
+          "ncaa_espn_team_id": "172",
+          "scores": {
+            "espn_box": 111,
+            "espn_box_shot_arithmetic": 111,
+            "espn_schedule": 111,
+            "ncaa_schedule": 111,
+            "ncaa_derived_box": 111.0,
+            "ncaa_possessions_by_owner": 111,
+            "ncaa_made_events_by_scoring_team": 111,
+            "ncaa_final_running_score": 111,
+            "espn_made_events_by_scoring_team": 111,
+            "espn_possessions_by_scoring_team": 111,
+            "espn_events_by_possession_owner": 111,
+            "espn_final_running_score": 111
+          },
+          "all_scores_match": true,
+          "stat_differences": [],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 78,
+          "espn_possessions": 77,
+          "ncaa_box_o_poss": 78.0,
+          "box_possession_estimate": 78.125
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 1,
+        "max_duration_seconds": 38,
+        "summed_duration_seconds": 2385,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [],
+        "ncaa_pace_per_40": 78.0,
+        "espn_pace_per_40": 77.0,
+        "box_estimated_pace_per_40": 77.9
+      },
+      "status": "audited"
+    },
+    {
+      "season": 2026,
+      "game_id": "401828716",
+      "date": "2026-02-28T21:00Z",
+      "home_display_name": "Morgan State Bears",
+      "away_display_name": "Howard Bison",
+      "source_rows": {
+        "espn_pbp": 503,
+        "espn_schedule": 1,
+        "espn_team_box": 2,
+        "ncaa_pbp": 534,
+        "ncaa_possessions": 147,
+        "ncaa_team_box": 2,
+        "ncaa_schedule": 1
+      },
+      "contest_id": "6428844",
+      "ncaa": {
+        "rows": 534,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": null,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period": 0,
+          "clock": 0,
+          "event_team": 0,
+          "poss_num": 0,
+          "poss_team": 0,
+          "home_running_score": 0,
+          "away_running_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "00:22",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 0,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 534
+        },
+        "score_rebuilt_flag_rows": 2,
+        "score_rebuilt_examples": [
+          {
+            "game_play_number": 221,
+            "period": 1,
+            "clock": "01:44",
+            "event_description": "Eugene Alvin, rebound defensive",
+            "event_team": "Morgan St.",
+            "poss_num": 65,
+            "poss_team": "Howard",
+            "ft_trip_id": null,
+            "ft_number": null,
+            "ft_attempts": null,
+            "home_score": 19,
+            "away_score": 30,
+            "home_running_score": 19,
+            "away_running_score": 29
+          },
+          {
+            "game_play_number": 222,
+            "period": 1,
+            "clock": "01:44",
+            "event_description": "Bryce Harris, freethrow 2of2 2ndchance;  missed",
+            "event_team": "Howard",
+            "poss_num": 65,
+            "poss_team": "Howard",
+            "ft_trip_id": 11,
+            "ft_number": 2,
+            "ft_attempts": 2,
+            "home_score": 19,
+            "away_score": 30,
+            "home_running_score": 19,
+            "away_running_score": 29
+          }
+        ],
+        "lineup_statuses": {
+          "CLEAN": 534
+        },
+        "rows_with_missing_lineup_names": 0,
+        "rows_with_duplicate_lineup_names": 0,
+        "rows_with_missing_lineup_player_ids": 0,
+        "missing_event_team_espn_ids": 0,
+        "named_player_events_missing_player_id": 0,
+        "missing_lineup_name_examples": [],
+        "game_seconds_disagree_with_clock": 0
+      },
+      "espn": {
+        "rows": 503,
+        "duplicate_play_numbers": 0,
+        "duplicate_full_rows": 0,
+        "duplicate_source_ids": 0,
+        "invalid_or_missing_clocks": 0,
+        "backward_clock_steps": 0,
+        "missing_fields": {
+          "period_number": 0,
+          "clock_display_value": 0,
+          "team_id": 13,
+          "possession_number": 9,
+          "offense_team_id": 9,
+          "home_score": 0,
+          "away_score": 0
+        },
+        "periods": [
+          1,
+          2
+        ],
+        "final_clock": "0:00",
+        "score_regressions": [],
+        "scoring_without_possession": [],
+        "scoring_for_other_possession_team": [],
+        "missing_scoring_value": 0,
+        "zero_or_invalid_scoring_value": 0,
+        "score_change_vs_event_mismatches": [],
+        "missing_event_text": 0,
+        "field_goals_missing_shot_value": 133,
+        "split_free_throw_trips": [],
+        "order_repaired_rows": 0,
+        "score_sources": {
+          "rebuilt": 503
+        }
+      },
+      "teams": {
+        "home": {
+          "name": "Morgan State Bears",
+          "ncaa_name": "Morgan St.",
+          "espn_team_id": 2415,
+          "ncaa_espn_team_id": "2415",
+          "scores": {
+            "espn_box": 59,
+            "espn_box_shot_arithmetic": 59,
+            "espn_schedule": 59,
+            "ncaa_schedule": 59,
+            "ncaa_derived_box": 59.0,
+            "ncaa_possessions_by_owner": 59,
+            "ncaa_made_events_by_scoring_team": 59,
+            "ncaa_final_running_score": 59,
+            "espn_made_events_by_scoring_team": 59,
+            "espn_possessions_by_scoring_team": 59,
+            "espn_events_by_possession_owner": 59,
+            "espn_final_running_score": 59
+          },
+          "all_scores_match": true,
+          "stat_differences": [
+            {
+              "source": "ncaa_derived_box",
+              "stat": "ast",
+              "value": 5.0,
+              "espn_box": 6
+            }
+          ],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 73,
+          "espn_possessions": 71,
+          "ncaa_box_o_poss": 73.0,
+          "box_possession_estimate": 71.3
+        },
+        "away": {
+          "name": "Howard Bison",
+          "ncaa_name": "Howard",
+          "espn_team_id": 47,
+          "ncaa_espn_team_id": "47",
+          "scores": {
+            "espn_box": 84,
+            "espn_box_shot_arithmetic": 84,
+            "espn_schedule": 84,
+            "ncaa_schedule": 84,
+            "ncaa_derived_box": 84.0,
+            "ncaa_possessions_by_owner": 84,
+            "ncaa_made_events_by_scoring_team": 84,
+            "ncaa_final_running_score": 84,
+            "espn_made_events_by_scoring_team": 84,
+            "espn_possessions_by_scoring_team": 84,
+            "espn_events_by_possession_owner": 84,
+            "espn_final_running_score": 84
+          },
+          "all_scores_match": true,
+          "stat_differences": [
+            {
+              "source": "ncaa_derived_box",
+              "stat": "ast",
+              "value": 18.0,
+              "espn_box": 17
+            }
+          ],
+          "unavailable_stat_comparisons": [
+            {
+              "source": "espn_events",
+              "stat": "tpa"
+            },
+            {
+              "source": "espn_events",
+              "stat": "tpm"
+            }
+          ],
+          "ncaa_possessions": 74,
+          "espn_possessions": 72,
+          "ncaa_box_o_poss": 73.0,
+          "box_possession_estimate": 72.775
+        }
+      },
+      "possessions": {
+        "duplicate_keys": 0,
+        "missing_pbp_keys": [],
+        "missing_table_keys": [],
+        "event_points_or_owner_mismatches": [],
+        "negative_or_missing_duration": 0,
+        "zero_duration": 6,
+        "max_duration_seconds": 44,
+        "summed_duration_seconds": 2378,
+        "regulation_plus_ot_seconds": 2400,
+        "same_team_consecutive_within_period": [
+          {
+            "poss_nums": [
+              34,
+              35
+            ],
+            "team": "Howard",
+            "events": [
+              {
+                "game_play_number": 124,
+                "period": 1,
+                "clock": "10:08",
+                "event_description": "Alex Cotton, foulon",
+                "event_team": "Howard",
+                "poss_num": 34,
+                "poss_team": "Howard",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 125,
+                "period": 1,
+                "clock": "10:08",
+                "event_description": "Alfred Worrell Jr., foul personal",
+                "event_team": "Morgan St.",
+                "poss_num": 34,
+                "poss_team": "Howard",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 126,
+                "period": 1,
+                "clock": "10:06",
+                "event_description": "Cedric Taylor III, 2pt layup pointsinthepaint;  made",
+                "event_team": "Howard",
+                "poss_num": 34,
+                "poss_team": "Howard",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              },
+              {
+                "game_play_number": 127,
+                "period": 1,
+                "clock": "09:34",
+                "event_description": "Alex Cotton, 3pt jumpshot   made",
+                "event_team": "Howard",
+                "poss_num": 35,
+                "poss_team": "Howard",
+                "ft_trip_id": null,
+                "ft_number": null,
+                "ft_attempts": null
+              }
+            ]
+          }
+        ],
+        "ncaa_pace_per_40": 73.5,
+        "espn_pace_per_40": 71.5,
+        "box_estimated_pace_per_40": 72.0375
+      },
+      "status": "audited"
+    }
+  ]
+}

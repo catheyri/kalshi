@@ -7,6 +7,7 @@ Independent research area for a potential college basketball model. Initial scop
 - [Play-by-play deep dive](research/play_by_play_sources.md): verified bulk events, school JSON/HTML/PDF sources, and possession/pace reconstruction requirements.
 - [Reproducible PBP audit](research/audit_play_by_play.py) and [results](research/play_by_play_audit.json): a full sampled season plus school/ESPN source checks.
 - [Data collection](data_collection/README.md): resumable, versioned historical downloads and a local query catalog.
+- [Ten-game validation](research/sample_validation.md): random sample from 2023–24 through 2025–26; scoring reconciliation, possession-boundary issues, and field/lineup completeness.
 
 ## Project boundary
 
