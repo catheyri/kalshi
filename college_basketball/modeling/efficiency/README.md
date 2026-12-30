@@ -2,6 +2,8 @@
 
 This implements the efficiency portion discussed in **Research Basketball Betting Models**: compare additive and multiplicative opponent adjustments, estimate offense and defense jointly, and use shrinkage and chronological forecasts. It lives separately from the pace experiment and has no golf dependencies.
 
+The [home-margin bias investigation](bias_v1/report.md) traces the venue/shrinkage problem and tests a structural candidate on a fresh 2027-season period. The candidate improves same-conference home forecasts but fails the aggregate promotion rule; v0 remains the default.
+
 ## Targets and coverage
 
 The target is each team's **regulation points per own regulation possession**. `dataset/v1` supplies canonical team IDs, reconciled period scores, and reconstructed period possession counts. First and second halves are summed separately for each team; overtime scoring and possessions are excluded from the target, while the regulation portions of overtime games remain usable. The ingestion adapter checks identities, duplicate keys, score reconciliation, source hashes, and that the two exposures reproduce the certified regulation pace.

@@ -1,0 +1,9 @@
+{
+  "default_model": "efficiency_v0",
+  "candidate_status": "not_promoted",
+  "fresh_comparison_sha256": "d5e9c94a20c659d6e48135194cb6db6373e538fd38559827c40c25ed0ca31fa9",
+  "protocol_sha256": "6142c90e4ebc9ff4e9b73541f40c3a62b7b7a41c595356220b03efd47b5aa4e7",
+  "reason": "Absolute aggregate bias decreased only slightly; aggregate margin MAE increased, failing the locked no-MAE-increase condition. Conference slice improved, different-conference slice worsened.",
+  "next_experiment": "Freeze a conference-specific application while preserving v0 elsewhere, then compare on later data. This combination has not been evaluated as an untouched candidate.",
+  "next_period_not_yet_available": "January-March 2027 conference play"
+}

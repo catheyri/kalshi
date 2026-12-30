@@ -1,0 +1,606 @@
+{
+  "score_or_side_mismatches": {
+    "sql": "select count(*) from espn_schedule s join espn_team_box b on s.game_id=b.game_id and s.season=b.season where s.season=2026 and s.status_type_completed and (case when cast(s.home_id as varchar)=cast(b.team_id as varchar) then s.home_score when cast(s.away_id as varchar)=cast(b.team_id as varchar) then s.away_score end != b.team_score or case when cast(s.home_id as varchar)=cast(b.team_id as varchar) then 'home' when cast(s.away_id as varchar)=cast(b.team_id as varchar) then 'away' end != b.team_home_away)",
+    "results": [
+      {
+        "count_star()": 0
+      }
+    ]
+  },
+  "venue_metadata": {
+    "sql": "select neutral_site,case when venue_id=home_venue_id then 'home_arena' when venue_id=away_venue_id then 'away_arena' else 'neither_primary_arena' end relation,count(*) games from espn_schedule where season=2026 and status_type_completed and home_conference_id is not null and away_conference_id is not null group by 1,2 order by 1,2",
+    "results": [
+      {
+        "neutral_site": false,
+        "relation": "home_arena",
+        "games": 4979
+      },
+      {
+        "neutral_site": false,
+        "relation": "neither_primary_arena",
+        "games": 73
+      },
+      {
+        "neutral_site": true,
+        "relation": "away_arena",
+        "games": 4
+      },
+      {
+        "neutral_site": true,
+        "relation": "home_arena",
+        "games": 2
+      },
+      {
+        "neutral_site": true,
+        "relation": "neither_primary_arena",
+        "games": 694
+      }
+    ]
+  },
+  "ncaa_espn_team_points": {
+    "sql": "select count(*) matched_team_games,count(*) filter(where n.pts!=b.team_score) disagreement from ncaa_team_box n join espn_team_box b on n.espn_game_id=b.game_id and n.team_espn_team_id=b.team_id and n.season=b.season where n.season=2026",
+    "results": [
+      {
+        "matched_team_games": 12046,
+        "disagreement": 10
+      }
+    ]
+  },
+  "scope": "2026 development data; discrepancy counts do not reclassify venue metadata. Independent home/away IDs used.",
+  "ncaa_box_disagreements_detail": {
+    "sql": "select n.espn_game_id,n.team_espn_team_id,n.pts,b.team_score,g.pace_tier,g.home_team_name,g.away_team_name,g.regulation_pace from bulk.ncaa_team_box n join bulk.espn_team_box b on n.espn_game_id=b.game_id and n.team_espn_team_id=b.team_id and n.season=b.season join g on cast(n.espn_game_id as varchar)=g.game_id where n.season=2026 and n.pts!=b.team_score",
+    "results": [
+      {
+        "espn_game_id": "401824356",
+        "team_espn_team_id": "104",
+        "pts": 74.0,
+        "team_score": 76,
+        "pace_tier": "strict",
+        "home_team_name": "Northeastern Huskies",
+        "away_team_name": "Boston University Terriers",
+        "regulation_pace": 67.5,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket 2ndchance;fromturnover;pointsinthepaint;  made"
+        ],
+        "reconstructed_scoring": {
+          "Northeastern": 75,
+          "Boston U.": 76
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "Northeastern",
+            "box_name": "Northeastern Huskies",
+            "box_score": 75,
+            "espn_team_id": 111,
+            "espn_home_away": "home",
+            "reconstructed_score": 75,
+            "score_match": true,
+            "reconstructed_possessions": 77,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 75,
+            "espn_provider_possessions": 75,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 74.35
+          },
+          "away": {
+            "name": "Boston U.",
+            "box_name": "Boston University Terriers",
+            "box_score": 76,
+            "espn_team_id": 104,
+            "espn_home_away": "away",
+            "reconstructed_score": 76,
+            "score_match": true,
+            "reconstructed_possessions": 76,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 74,
+            "espn_provider_possessions": 77,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 74.5
+          }
+        }
+      },
+      {
+        "espn_game_id": "401809415",
+        "team_espn_team_id": "2390",
+        "pts": 100.0,
+        "team_score": 102,
+        "pace_tier": "strict",
+        "home_team_name": "Miami Hurricanes",
+        "away_team_name": "Stetson Hatters",
+        "regulation_pace": 78.0,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket pointsinthepaint;2ndchance;  made"
+        ],
+        "reconstructed_scoring": {
+          "Miami (FL)": 102,
+          "Stetson": 61
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "Miami (FL)",
+            "box_name": "Miami Hurricanes",
+            "box_score": 102,
+            "espn_team_id": 2390,
+            "espn_home_away": "home",
+            "reconstructed_score": 102,
+            "score_match": true,
+            "reconstructed_possessions": 78,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 100,
+            "espn_provider_possessions": 78,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 79.35
+          },
+          "away": {
+            "name": "Stetson",
+            "box_name": "Stetson Hatters",
+            "box_score": 61,
+            "espn_team_id": 56,
+            "espn_home_away": "away",
+            "reconstructed_score": 61,
+            "score_match": true,
+            "reconstructed_possessions": 78,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 61,
+            "espn_provider_possessions": 77,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 78.35
+          }
+        }
+      },
+      {
+        "espn_game_id": "401828286",
+        "team_espn_team_id": "166",
+        "pts": 68.0,
+        "team_score": 70,
+        "pace_tier": "strict",
+        "home_team_name": "New Mexico State Aggies",
+        "away_team_name": "Tulsa Golden Hurricane",
+        "regulation_pace": 70.5,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket 2ndchance;pointsinthepaint;  made"
+        ],
+        "reconstructed_scoring": {
+          "Tulsa": 83,
+          "New Mexico St.": 70
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "Tulsa",
+            "box_name": "Tulsa Golden Hurricane",
+            "box_score": 83,
+            "espn_team_id": 202,
+            "espn_home_away": "away",
+            "reconstructed_score": 83,
+            "score_match": true,
+            "reconstructed_possessions": 70,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 83,
+            "espn_provider_possessions": null,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 68.625
+          },
+          "away": {
+            "name": "New Mexico St.",
+            "box_name": "New Mexico State Aggies",
+            "box_score": 70,
+            "espn_team_id": 166,
+            "espn_home_away": "home",
+            "reconstructed_score": 70,
+            "score_match": true,
+            "reconstructed_possessions": 71,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 68,
+            "espn_provider_possessions": null,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 71.35
+          }
+        }
+      },
+      {
+        "espn_game_id": "401828154",
+        "team_espn_team_id": "249",
+        "pts": 46.0,
+        "team_score": 48,
+        "pace_tier": "strict",
+        "home_team_name": "Memphis Tigers",
+        "away_team_name": "North Texas Mean Green",
+        "regulation_pace": 68.0,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket 2ndchance;fromturnover;pointsinthepaint;  made"
+        ],
+        "reconstructed_scoring": {
+          "Memphis": 57,
+          "North Texas": 48
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "Memphis",
+            "box_name": "Memphis Tigers",
+            "box_score": 57,
+            "espn_team_id": 235,
+            "espn_home_away": "home",
+            "reconstructed_score": 57,
+            "score_match": true,
+            "reconstructed_possessions": 68,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 57,
+            "espn_provider_possessions": 68,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 65.125
+          },
+          "away": {
+            "name": "North Texas",
+            "box_name": "North Texas Mean Green",
+            "box_score": 48,
+            "espn_team_id": 249,
+            "espn_home_away": "away",
+            "reconstructed_score": 48,
+            "score_match": true,
+            "reconstructed_possessions": 68,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 46,
+            "espn_provider_possessions": 68,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 67.8
+          }
+        }
+      },
+      {
+        "espn_game_id": "401823784",
+        "team_espn_team_id": "328",
+        "pts": 70.0,
+        "team_score": 72,
+        "pace_tier": "strict",
+        "home_team_name": "San Diego State Aztecs",
+        "away_team_name": "Utah State Aggies",
+        "regulation_pace": 69.0,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket 2ndchance;fromturnover;pointsinthepaint;  made"
+        ],
+        "reconstructed_scoring": {
+          "San Diego St.": 89,
+          "Utah St.": 72
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "San Diego St.",
+            "box_name": "San Diego State Aztecs",
+            "box_score": 89,
+            "espn_team_id": 21,
+            "espn_home_away": "home",
+            "reconstructed_score": 89,
+            "score_match": true,
+            "reconstructed_possessions": 69,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 89,
+            "espn_provider_possessions": 68,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 70.675
+          },
+          "away": {
+            "name": "Utah St.",
+            "box_name": "Utah State Aggies",
+            "box_score": 72,
+            "espn_team_id": 328,
+            "espn_home_away": "away",
+            "reconstructed_score": 72,
+            "score_match": true,
+            "reconstructed_possessions": 69,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 70,
+            "espn_provider_possessions": 68,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 68.4
+          }
+        }
+      },
+      {
+        "espn_game_id": "401812169",
+        "team_espn_team_id": "160",
+        "pts": 61.0,
+        "team_score": 63,
+        "pace_tier": "strict",
+        "home_team_name": "Binghamton Bearcats",
+        "away_team_name": "New Hampshire Wildcats",
+        "regulation_pace": 62.5,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket pointsinthepaint;  made"
+        ],
+        "reconstructed_scoring": {
+          "Binghamton": 65,
+          "New Hampshire": 63
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "Binghamton",
+            "box_name": "Binghamton Bearcats",
+            "box_score": 65,
+            "espn_team_id": 2066,
+            "espn_home_away": "home",
+            "reconstructed_score": 65,
+            "score_match": true,
+            "reconstructed_possessions": 63,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 65,
+            "espn_provider_possessions": 63,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 62.225
+          },
+          "away": {
+            "name": "New Hampshire",
+            "box_name": "New Hampshire Wildcats",
+            "box_score": 63,
+            "espn_team_id": 160,
+            "espn_home_away": "away",
+            "reconstructed_score": 63,
+            "score_match": true,
+            "reconstructed_possessions": 62,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 61,
+            "espn_provider_possessions": 62,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 63.175
+          }
+        }
+      },
+      {
+        "espn_game_id": "401828468",
+        "team_espn_team_id": "2325",
+        "pts": 74.0,
+        "team_score": 76,
+        "pace_tier": "strict",
+        "home_team_name": "Saint Joseph's Hawks",
+        "away_team_name": "La Salle Explorers",
+        "regulation_pace": 69.0,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket pointsinthepaint;  made"
+        ],
+        "reconstructed_scoring": {
+          "Saint Joseph's": 88,
+          "La Salle": 76
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "Saint Joseph's",
+            "box_name": "Saint Joseph's Hawks",
+            "box_score": 88,
+            "espn_team_id": 2603,
+            "espn_home_away": "home",
+            "reconstructed_score": 88,
+            "score_match": true,
+            "reconstructed_possessions": 69,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 86,
+            "espn_provider_possessions": 68,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 69.575
+          },
+          "away": {
+            "name": "La Salle",
+            "box_name": "La Salle Explorers",
+            "box_score": 76,
+            "espn_team_id": 2325,
+            "espn_home_away": "away",
+            "reconstructed_score": 76,
+            "score_match": true,
+            "reconstructed_possessions": 69,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 76,
+            "espn_provider_possessions": 68,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 67.975
+          }
+        }
+      },
+      {
+        "espn_game_id": "401820790",
+        "team_espn_team_id": "97",
+        "pts": 90.0,
+        "team_score": 92,
+        "pace_tier": "strict",
+        "home_team_name": "Miami Hurricanes",
+        "away_team_name": "Louisville Cardinals",
+        "regulation_pace": 65.5,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket pointsinthepaint;  made"
+        ],
+        "reconstructed_scoring": {
+          "Miami (FL)": 89,
+          "Louisville": 92
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "Miami (FL)",
+            "box_name": "Miami Hurricanes",
+            "box_score": 89,
+            "espn_team_id": 2390,
+            "espn_home_away": "home",
+            "reconstructed_score": 89,
+            "score_match": true,
+            "reconstructed_possessions": 66,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 89,
+            "espn_provider_possessions": 64,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 64.925
+          },
+          "away": {
+            "name": "Louisville",
+            "box_name": "Louisville Cardinals",
+            "box_score": 92,
+            "espn_team_id": 97,
+            "espn_home_away": "away",
+            "reconstructed_score": 92,
+            "score_match": true,
+            "reconstructed_possessions": 65,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 90,
+            "espn_provider_possessions": 65,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 63.975
+          }
+        }
+      },
+      {
+        "espn_game_id": "401851282",
+        "team_espn_team_id": "239",
+        "pts": 77.0,
+        "team_score": 79,
+        "pace_tier": "strict",
+        "home_team_name": "Arizona State Sun Devils",
+        "away_team_name": "Baylor Bears",
+        "regulation_pace": 72.5,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket pointsinthepaint;  made"
+        ],
+        "reconstructed_scoring": {
+          "Arizona St.": 83,
+          "Baylor": 79
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "Arizona St.",
+            "box_name": "Arizona State Sun Devils",
+            "box_score": 83,
+            "espn_team_id": 9,
+            "espn_home_away": "home",
+            "reconstructed_score": 83,
+            "score_match": true,
+            "reconstructed_possessions": 73,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 83,
+            "espn_provider_possessions": 72,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 70.45
+          },
+          "away": {
+            "name": "Baylor",
+            "box_name": "Baylor Bears",
+            "box_score": 79,
+            "espn_team_id": 239,
+            "espn_home_away": "away",
+            "reconstructed_score": 79,
+            "score_match": true,
+            "reconstructed_possessions": 72,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 77,
+            "espn_provider_possessions": 73,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 71.075
+          }
+        }
+      },
+      {
+        "espn_game_id": "401856496",
+        "team_espn_team_id": "26",
+        "pts": 73.0,
+        "team_score": 75,
+        "pace_tier": "estimated",
+        "home_team_name": "UCLA Bruins",
+        "away_team_name": "UCF Knights",
+        "regulation_pace": 71.5,
+        "wrong_basket_events": [
+          "Team, 2pt wrongbasket pointsinthepaint;  made"
+        ],
+        "reconstructed_scoring": {
+          "UCLA": 75,
+          "UCF": 71
+        },
+        "quality_team_checks": {
+          "home": {
+            "name": "UCLA",
+            "box_name": "UCLA Bruins",
+            "box_score": 75,
+            "espn_team_id": 26,
+            "espn_home_away": "home",
+            "reconstructed_score": 75,
+            "score_match": true,
+            "reconstructed_possessions": 72,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 73,
+            "espn_provider_possessions": 73,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 69.55
+          },
+          "away": {
+            "name": "UCF",
+            "box_name": "UCF Knights",
+            "box_score": 71,
+            "espn_team_id": 2116,
+            "espn_home_away": "away",
+            "reconstructed_score": 71,
+            "score_match": true,
+            "reconstructed_possessions": 73,
+            "ncaa_provider_possessions": null,
+            "ncaa_provider_naive_points": 71,
+            "espn_provider_possessions": 73,
+            "box_stat_errors": {},
+            "archived_box_stat_errors": {},
+            "rebound_stat_errors": {},
+            "assist_disagreement": false,
+            "box_estimate": 71.6
+          }
+        }
+      }
+    ]
+  },
+  "ncaa_box_disagreement_explanation": "All ten two-point differences coincide with a wrong-basket event omitted from the provider aggregate pts column. Our reconstruction allocates these points and checks schedule/ESPN scores; the efficiency target uses reconciled schedule period scores, not ncaa_team_box.pts."
+}

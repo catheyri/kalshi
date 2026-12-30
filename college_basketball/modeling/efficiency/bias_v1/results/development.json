@@ -1,0 +1,710 @@
+{
+  "paired_only": {
+    "2025": {
+      "ppp": {
+        "games": 5115,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10230,
+        "mae": 10.888525818985979,
+        "rmse": 13.693232483106797,
+        "bias": 0.08608339647013857
+      },
+      "scores": {
+        "games": 5764,
+        "team_points": {
+          "observations": 11528,
+          "mae": 7.828154595931655,
+          "rmse": 9.877073387825561,
+          "bias": -0.013300855375396653
+        },
+        "regulation_total": {
+          "observations": 5764,
+          "mae": 12.397688843412858,
+          "rmse": 15.614573976643182,
+          "bias": -0.026601710750793178
+        },
+        "regulation_home_margin": {
+          "observations": 5764,
+          "mae": 9.352821028133498,
+          "rmse": 12.100057618123362,
+          "bias": -1.5291016176116607
+        }
+      },
+      "slices": {
+        "home": {
+          "games": 5025,
+          "team_points": {
+            "observations": 10050,
+            "mae": 7.86921461954858,
+            "rmse": 9.921119938145106,
+            "bias": -0.0537370680312068
+          },
+          "regulation_total": {
+            "observations": 5025,
+            "mae": 12.382223702870544,
+            "rmse": 15.606217271605876,
+            "bias": -0.10747413606241357
+          },
+          "regulation_home_margin": {
+            "observations": 5025,
+            "mae": 9.451145443827182,
+            "rmse": 12.25399795085962,
+            "bias": -1.542672069411957
+          }
+        },
+        "neutral": {
+          "games": 739,
+          "team_points": {
+            "observations": 1478,
+            "mae": 7.54895754765689,
+            "rmse": 9.572195584515226,
+            "bias": 0.2616544471894831
+          },
+          "regulation_total": {
+            "observations": 739,
+            "mae": 12.502847613676918,
+            "rmse": 15.67127913981775,
+            "bias": 0.5233088943789665
+          },
+          "regulation_home_margin": {
+            "observations": 739,
+            "mae": 8.684241611542461,
+            "rmse": 10.996304986438137,
+            "bias": -1.4368262180223665
+          }
+        },
+        "conference_home": {
+          "games": 3380,
+          "team_points": {
+            "observations": 6760,
+            "mae": 7.6538937496110115,
+            "rmse": 9.644158103337553,
+            "bias": -0.04248397206842047
+          },
+          "regulation_total": {
+            "observations": 3380,
+            "mae": 12.384910462211185,
+            "rmse": 15.619703975782306,
+            "bias": -0.0849679441368409
+          },
+          "regulation_home_margin": {
+            "observations": 3380,
+            "mae": 8.83251477555084,
+            "rmse": 11.316536121871215,
+            "bias": -0.09750398484024794
+          }
+        },
+        "nonconference_home": {
+          "games": 1645,
+          "team_points": {
+            "observations": 3290,
+            "mae": 8.311636832551004,
+            "rmse": 10.467223254967124,
+            "bias": -0.0768589308605186
+          },
+          "regulation_total": {
+            "observations": 1645,
+            "mae": 12.37670318823749,
+            "rmse": 15.578469347015282,
+            "bias": -0.15371786172103713
+          },
+          "regulation_home_margin": {
+            "observations": 1645,
+            "mae": 10.722252835179182,
+            "rmse": 13.984360674746755,
+            "bias": -4.512075185431639
+          }
+        }
+      }
+    },
+    "2026": {
+      "ppp": {
+        "games": 5157,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10314,
+        "mae": 11.070412789987525,
+        "rmse": 13.832454223933972,
+        "bias": 0.12237423811028476
+      },
+      "scores": {
+        "games": 5752,
+        "team_points": {
+          "observations": 11504,
+          "mae": 8.176478860879069,
+          "rmse": 10.22791371148722,
+          "bias": 0.0979513865009846
+        },
+        "regulation_total": {
+          "observations": 5752,
+          "mae": 13.20161846267878,
+          "rmse": 16.46695891943177,
+          "bias": 0.1959027730019692
+        },
+        "regulation_home_margin": {
+          "observations": 5752,
+          "mae": 9.435182943374176,
+          "rmse": 12.135902912608504,
+          "bias": -1.0623000537249245
+        }
+      },
+      "slices": {
+        "home": {
+          "games": 5052,
+          "team_points": {
+            "observations": 10104,
+            "mae": 8.192967742349673,
+            "rmse": 10.248863926535746,
+            "bias": 0.04360669994885529
+          },
+          "regulation_total": {
+            "observations": 5052,
+            "mae": 13.229132337137694,
+            "rmse": 16.485677784989637,
+            "bias": 0.08721339989771054
+          },
+          "regulation_home_margin": {
+            "observations": 5052,
+            "mae": 9.471877673203764,
+            "rmse": 12.181103197497428,
+            "bias": -1.1891860125035765
+          }
+        },
+        "neutral": {
+          "games": 700,
+          "team_points": {
+            "observations": 1400,
+            "mae": 8.057476247751225,
+            "rmse": 10.075421374889894,
+            "bias": 0.49016475287435224
+          },
+          "regulation_total": {
+            "observations": 700,
+            "mae": 13.003046900155324,
+            "rmse": 16.331226000954505,
+            "bias": 0.9803295057487047
+          },
+          "regulation_home_margin": {
+            "observations": 700,
+            "mae": 9.170351836089774,
+            "rmse": 11.80455508827419,
+            "bias": -0.14654596265385303
+          }
+        },
+        "conference_home": {
+          "games": 3390,
+          "team_points": {
+            "observations": 6780,
+            "mae": 7.8405110127017945,
+            "rmse": 9.796646080188875,
+            "bias": 0.20454507398487842
+          },
+          "regulation_total": {
+            "observations": 3390,
+            "mae": 12.923830844174978,
+            "rmse": 16.07166159714845,
+            "bias": 0.40909014796975685
+          },
+          "regulation_home_margin": {
+            "observations": 3390,
+            "mae": 8.800177665218856,
+            "rmse": 11.20708665035941,
+            "bias": 0.32784663165565836
+          }
+        },
+        "nonconference_home": {
+          "games": 1662,
+          "team_points": {
+            "observations": 3324,
+            "mae": 8.911877678274045,
+            "rmse": 11.114363048555319,
+            "bias": -0.2846611026877984
+          },
+          "regulation_total": {
+            "observations": 1662,
+            "mae": 13.851859209065257,
+            "rmse": 17.299461864399273,
+            "bias": -0.569322205375597
+          },
+          "regulation_home_margin": {
+            "observations": 1662,
+            "mae": 10.84195169671089,
+            "rmse": 13.958684862928987,
+            "bias": -4.283494474416816
+          }
+        }
+      }
+    }
+  },
+  "interaction_only": {
+    "2025": {
+      "ppp": {
+        "games": 5115,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10230,
+        "mae": 10.907053452820321,
+        "rmse": 13.686286564348483,
+        "bias": 0.0962886123698875
+      },
+      "scores": {
+        "games": 5764,
+        "team_points": {
+          "observations": 11528,
+          "mae": 7.835731036719222,
+          "rmse": 9.87813036330283,
+          "bias": -0.006853732442203039
+        },
+        "regulation_total": {
+          "observations": 5764,
+          "mae": 12.399589425636606,
+          "rmse": 15.615952406476001,
+          "bias": -0.013707464884406119
+        },
+        "regulation_home_margin": {
+          "observations": 5764,
+          "mae": 9.409468827079797,
+          "rmse": 12.101729972871546,
+          "bias": -0.1260047382643943
+        }
+      },
+      "slices": {
+        "home": {
+          "games": 5025,
+          "team_points": {
+            "observations": 10050,
+            "mae": 7.872008786851923,
+            "rmse": 9.916150368981326,
+            "bias": -0.047205554656639184
+          },
+          "regulation_total": {
+            "observations": 5025,
+            "mae": 12.38375691657868,
+            "rmse": 15.60726563559288,
+            "bias": -0.09441110931327833
+          },
+          "regulation_home_margin": {
+            "observations": 5025,
+            "mae": 9.498076674992666,
+            "rmse": 12.236560462034888,
+            "bias": 0.08371750865630712
+          }
+        },
+        "neutral": {
+          "games": 739,
+          "team_points": {
+            "observations": 1478,
+            "mae": 7.589052153881844,
+            "rmse": 9.615618972356764,
+            "bias": 0.2675277379604243
+          },
+          "regulation_total": {
+            "observations": 739,
+            "mae": 12.507246202383657,
+            "rmse": 15.674892438491963,
+            "bias": 0.5350554759208483
+          },
+          "regulation_home_margin": {
+            "observations": 739,
+            "mae": 8.806959441745358,
+            "rmse": 11.14173505015699,
+            "bias": -1.5520592589362814
+          }
+        },
+        "conference_home": {
+          "games": 3380,
+          "team_points": {
+            "observations": 6760,
+            "mae": 7.664467918787254,
+            "rmse": 9.655140031516492,
+            "bias": -0.041420754377902796
+          },
+          "regulation_total": {
+            "observations": 3380,
+            "mae": 12.386814462046175,
+            "rmse": 15.620789938644288,
+            "bias": -0.08284150875580551
+          },
+          "regulation_home_margin": {
+            "observations": 3380,
+            "mae": 8.859295602048777,
+            "rmse": 11.352437527047595,
+            "bias": -0.24899756891475439
+          }
+        },
+        "nonconference_home": {
+          "games": 1645,
+          "team_points": {
+            "observations": 3290,
+            "mae": 8.298445342510636,
+            "rmse": 10.431976721688915,
+            "bias": -0.05909164884638335
+          },
+          "regulation_total": {
+            "observations": 1645,
+            "mae": 12.377474543520842,
+            "rmse": 15.579440253878985,
+            "bias": -0.11818329769276663
+          },
+          "regulation_home_margin": {
+            "observations": 1645,
+            "mae": 10.810587329430561,
+            "rmse": 13.877521200245116,
+            "bias": 0.7673509203220749
+          }
+        }
+      }
+    },
+    "2026": {
+      "ppp": {
+        "games": 5157,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10314,
+        "mae": 11.07882348269392,
+        "rmse": 13.845092763000785,
+        "bias": 0.13298385569938193
+      },
+      "scores": {
+        "games": 5752,
+        "team_points": {
+          "observations": 11504,
+          "mae": 8.172887325022451,
+          "rmse": 10.239129685619178,
+          "bias": 0.10461307651962909
+        },
+        "regulation_total": {
+          "observations": 5752,
+          "mae": 13.202341777770414,
+          "rmse": 16.466614456534362,
+          "bias": 0.20922615303925818
+        },
+        "regulation_home_margin": {
+          "observations": 5752,
+          "mae": 9.489591916014279,
+          "rmse": 12.174141251668027,
+          "bias": 0.2048208698737438
+        }
+      },
+      "slices": {
+        "home": {
+          "games": 5052,
+          "team_points": {
+            "observations": 10104,
+            "mae": 8.18537079232321,
+            "rmse": 10.256341984952016,
+            "bias": 0.04964843579073803
+          },
+          "regulation_total": {
+            "observations": 5052,
+            "mae": 13.228111706047997,
+            "rmse": 16.48314920802439,
+            "bias": 0.09929687158147606
+          },
+          "regulation_home_margin": {
+            "observations": 5052,
+            "mae": 9.526840816245825,
+            "rmse": 12.209668129607898,
+            "bias": 0.2685961428323853
+          }
+        },
+        "neutral": {
+          "games": 700,
+          "team_points": {
+            "observations": 1400,
+            "mae": 8.082792358160393,
+            "rmse": 10.114037520650404,
+            "bias": 0.5013007407515689
+          },
+          "regulation_total": {
+            "observations": 700,
+            "mae": 13.016356523972759,
+            "rmse": 16.346784871862173,
+            "bias": 1.0026014815031377
+          },
+          "regulation_home_margin": {
+            "observations": 700,
+            "mae": 9.22076128177175,
+            "rmse": 11.914597946618034,
+            "bias": -0.25545438582205204
+          }
+        },
+        "conference_home": {
+          "games": 3390,
+          "team_points": {
+            "observations": 6780,
+            "mae": 7.839569892538764,
+            "rmse": 9.799315194487235,
+            "bias": 0.20412886386086337
+          },
+          "regulation_total": {
+            "observations": 3390,
+            "mae": 12.92311507225108,
+            "rmse": 16.070910533146005,
+            "bias": 0.4082577277217266
+          },
+          "regulation_home_margin": {
+            "observations": 3390,
+            "mae": 8.811726485425968,
+            "rmse": 11.217492935556068,
+            "bias": -0.07421518657250939
+          }
+        },
+        "nonconference_home": {
+          "games": 1662,
+          "team_points": {
+            "observations": 3324,
+            "mae": 8.890704757587518,
+            "rmse": 11.130520556918915,
+            "bias": -0.2654470221862324
+          },
+          "regulation_total": {
+            "observations": 1662,
+            "mae": 13.850216753323302,
+            "rmse": 17.2935600321816,
+            "bias": -0.5308940443724645
+          },
+          "regulation_home_margin": {
+            "observations": 1662,
+            "mae": 10.985467519903654,
+            "rmse": 14.01737253857902,
+            "bias": 0.9678322479362318
+          }
+        }
+      }
+    }
+  },
+  "paired_plus_nonconference": {
+    "2025": {
+      "ppp": {
+        "games": 5115,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10230,
+        "mae": 10.90526776220664,
+        "rmse": 13.68138887812627,
+        "bias": 0.0961004531724337
+      },
+      "scores": {
+        "games": 5764,
+        "team_points": {
+          "observations": 11528,
+          "mae": 7.8340906253971685,
+          "rmse": 9.874810589975644,
+          "bias": -0.006985179981727441
+        },
+        "regulation_total": {
+          "observations": 5764,
+          "mae": 12.399361161399439,
+          "rmse": 15.615855026448969,
+          "bias": -0.013970359963454644
+        },
+        "regulation_home_margin": {
+          "observations": 5764,
+          "mae": 9.403341253484438,
+          "rmse": 12.091013544964245,
+          "bias": -0.05065877909063185
+        }
+      },
+      "slices": {
+        "home": {
+          "games": 5025,
+          "team_points": {
+            "observations": 10050,
+            "mae": 7.870124417264657,
+            "rmse": 9.912352373346758,
+            "bias": -0.047384560664321604
+          },
+          "regulation_total": {
+            "observations": 5025,
+            "mae": 12.383490805372393,
+            "rmse": 15.607156181686781,
+            "bias": -0.09476912132864299
+          },
+          "regulation_home_margin": {
+            "observations": 5025,
+            "mae": 9.490983602929292,
+            "rmse": 12.224385228468897,
+            "bias": 0.1701306254996554
+          }
+        },
+        "neutral": {
+          "games": 739,
+          "team_points": {
+            "observations": 1478,
+            "mae": 7.589070592739326,
+            "rmse": 9.615650607588043,
+            "bias": 0.26771967513334105
+          },
+          "regulation_total": {
+            "observations": 739,
+            "mae": 12.507275287293766,
+            "rmse": 15.6748768023315,
+            "bias": 0.5354393502666825
+          },
+          "regulation_home_margin": {
+            "observations": 739,
+            "mae": 8.807396996433852,
+            "rmse": 11.141866255729466,
+            "bias": -1.5519669767444797
+          }
+        },
+        "conference_home": {
+          "games": 3380,
+          "team_points": {
+            "observations": 6760,
+            "mae": 7.662815961703759,
+            "rmse": 9.651603649851282,
+            "bias": -0.0414814305531523
+          },
+          "regulation_total": {
+            "observations": 3380,
+            "mae": 12.386445699744792,
+            "rmse": 15.620629530901672,
+            "bias": -0.08296286110630423
+          },
+          "regulation_home_margin": {
+            "observations": 3380,
+            "mae": 8.853217019521315,
+            "rmse": 11.340623665108238,
+            "bias": -0.10160608165344803
+          }
+        },
+        "nonconference_home": {
+          "games": 1645,
+          "team_points": {
+            "observations": 3290,
+            "mae": 8.296083432338119,
+            "rmse": 10.427673752583662,
+            "bias": -0.05951378849152664
+          },
+          "regulation_total": {
+            "observations": 1645,
+            "mae": 12.377419350674087,
+            "rmse": 15.57943577248614,
+            "bias": -0.11902757698305341
+          },
+          "regulation_home_margin": {
+            "observations": 1645,
+            "mae": 10.801409774308596,
+            "rmse": 13.864584399550825,
+            "bias": 0.7284710936926581
+          }
+        }
+      }
+    },
+    "2026": {
+      "ppp": {
+        "games": 5157,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10314,
+        "mae": 11.079856322077031,
+        "rmse": 13.844598941388863,
+        "bias": 0.13273298450518511
+      },
+      "scores": {
+        "games": 5752,
+        "team_points": {
+          "observations": 11504,
+          "mae": 8.173236341972958,
+          "rmse": 10.237820265377394,
+          "bias": 0.10445399447922056
+        },
+        "regulation_total": {
+          "observations": 5752,
+          "mae": 13.202733296041174,
+          "rmse": 16.467051240177206,
+          "bias": 0.20890798895844112
+        },
+        "regulation_home_margin": {
+          "observations": 5752,
+          "mae": 9.484675020051652,
+          "rmse": 12.16914453024807,
+          "bias": 0.42241024175913977
+        }
+      },
+      "slices": {
+        "home": {
+          "games": 5052,
+          "team_points": {
+            "observations": 10104,
+            "mae": 8.185764133317646,
+            "rmse": 10.254858575305407,
+            "bias": 0.04951464106232138
+          },
+          "regulation_total": {
+            "observations": 5052,
+            "mae": 13.228588828361758,
+            "rmse": 16.483686227735117,
+            "bias": 0.09902928212464272
+          },
+          "regulation_home_margin": {
+            "observations": 5052,
+            "mae": 9.521189890007008,
+            "rmse": 12.203957798338822,
+            "bias": 0.5163939191555872
+          }
+        },
+        "neutral": {
+          "games": 700,
+          "team_points": {
+            "observations": 1400,
+            "mae": 8.08282148215386,
+            "rmse": 10.114001273461925,
+            "bias": 0.5009591565680416
+          },
+          "regulation_total": {
+            "observations": 700,
+            "mae": 13.016130225636074,
+            "rmse": 16.34649219767329,
+            "bias": 1.0019183131360831
+          },
+          "regulation_home_margin": {
+            "observations": 700,
+            "mae": 9.221141987173858,
+            "rmse": 11.914876410175815,
+            "bias": -0.25588338425064927
+          }
+        },
+        "conference_home": {
+          "games": 3390,
+          "team_points": {
+            "observations": 6780,
+            "mae": 7.841762870691382,
+            "rmse": 9.800140914389194,
+            "bias": 0.20432494649478453
+          },
+          "regulation_total": {
+            "observations": 3390,
+            "mae": 12.923903772147725,
+            "rmse": 16.071851955116518,
+            "bias": 0.40864989298956905
+          },
+          "regulation_home_margin": {
+            "observations": 3390,
+            "mae": 8.810633804165615,
+            "rmse": 11.219029481214395,
+            "bias": 0.3283591462617826
+          }
+        },
+        "nonconference_home": {
+          "games": 1662,
+          "team_points": {
+            "observations": 3324,
+            "mae": 8.887427358530061,
+            "rmse": 11.12488157519842,
+            "bias": -0.26625367146237783
+          },
+          "regulation_total": {
+            "observations": 1662,
+            "mae": 13.850058347354281,
+            "rmse": 17.29333142243458,
+            "bias": -0.5325073429247557
+          },
+          "regulation_home_margin": {
+            "observations": 1662,
+            "mae": 10.970519090369416,
+            "rmse": 13.999737446202122,
+            "bias": 0.8999305497873549
+          }
+        }
+      }
+    }
+  }
+}
