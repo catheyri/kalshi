@@ -1,0 +1,45 @@
+{
+  "version": "lineups-1.0.0",
+  "created_at_utc": "2026-12-30T02:02:51.338741+00:00",
+  "engine_sha256": "53be73c1938946e6b34c9e623e3ee635cd5b86b7234b0e7ce2fa7ba4d7a0a0fa",
+  "selection_sha256": "a546edd129bc7f490edef6766e327d823ebfe061fcb26bfe154dd081a520a1e4",
+  "player_box_manifest_sha256": "199ab02b61a21fa2bf0c5ea828dda2c519d62b73701ffa281a732318a41ae00b",
+  "source_files": [
+    {
+      "path": "data/bulk/sources/ncaa_pbp/947485381/ncaa_mbb_pbp_2026.parquet",
+      "sha256": "0e45b3661f13aaf6122872d5e40ba8110d19a528c78f12fd94bc122e7391672a"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_pbp/950835255/ncaa_mbb_pbp_2025.parquet",
+      "sha256": "1313d3ce4df82b67362920dfdbb257b0535051f766beaf3bf68b43abc7db6764"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_pbp/950835384/ncaa_mbb_pbp_2024.parquet",
+      "sha256": "fcb584226999b36aa66cc64d45daedba983085cc57a6e5a10d9c749f2fb73b60"
+    },
+    {
+      "path": "data/bulk/sources/espn_pbp/959609636/play_by_play_2026.parquet",
+      "sha256": "c73e48aa08790148d83127a06ab60560b158b1a09ff92ca8ec30ba8adef712c8"
+    },
+    {
+      "path": "data/bulk/sources/espn_pbp/956222681/play_by_play_2025.parquet",
+      "sha256": "b4f2aa6a82b02fada375d453489f65667d433a65e8b86733427ccbf86766a9b7"
+    },
+    {
+      "path": "data/bulk/sources/espn_pbp/956188223/play_by_play_2024.parquet",
+      "sha256": "488ba5268b0df59a9f14b35c3c5e940ffd0cc6d68f67da30a59d8959604639c6"
+    },
+    {
+      "path": "data/bulk/sources/espn_schedule/540063494/mbb_schedule_2026.parquet",
+      "sha256": "480896940f9502e537513386efa1ece6ed9cac0bcd8bd30f3493aa6254912aec"
+    },
+    {
+      "path": "data/bulk/sources/espn_schedule/476258610/mbb_schedule_2025.parquet",
+      "sha256": "e01bf54b51c8d71b00cd8144e9a022ed170af2c2e57787b1cef672340891c45b"
+    },
+    {
+      "path": "data/bulk/sources/espn_schedule/203075540/mbb_schedule_2024.parquet",
+      "sha256": "27889ecf392a9a6281e7898dc39d51a2f4a4576f689533dda0d67c4d57d52602"
+    }
+  ]
+}

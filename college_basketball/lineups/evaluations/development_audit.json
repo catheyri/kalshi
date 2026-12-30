@@ -1,0 +1,2303 @@
+{
+  "cohort": "development",
+  "engine_sha256": "53be73c1938946e6b34c9e623e3ee635cd5b86b7234b0e7ce2fa7ba4d7a0a0fa",
+  "checks_passed": [
+    "source_and_frozen_engine_hashes",
+    "all_selected_games_retained",
+    "team_and_joint_time_partitions",
+    "exactly_five_players_in_unique_lineups",
+    "disjoint_team_rosters",
+    "minute_bounds_reconciled_to_stints",
+    "five_player_exposure_conservation",
+    "eligible_stint_identity_and_minute_checks",
+    "aggregate_totals",
+    "json_parquet_round_trip"
+  ],
+  "totals": {
+    "games": 30,
+    "game_seconds": 73200,
+    "joint_identified_seconds": 70199.0,
+    "joint_reliable_seconds": 70199.0,
+    "games_with_reliable_stretches": 29,
+    "fully_retained_games": 27,
+    "games_without_joint_reliable_stretches": 1
+  },
+  "by_season": {
+    "2024": {
+      "games": 10,
+      "game_seconds": 24000,
+      "joint_identified_seconds": 24000.0,
+      "joint_reliable_seconds": 24000.0
+    },
+    "2025": {
+      "games": 10,
+      "game_seconds": 24300,
+      "joint_identified_seconds": 24000.0,
+      "joint_reliable_seconds": 24000.0
+    },
+    "2026": {
+      "games": 10,
+      "game_seconds": 24900,
+      "joint_identified_seconds": 22199.0,
+      "joint_reliable_seconds": 22199.0
+    }
+  },
+  "export_rows": {
+    "games": 30,
+    "team_stints": 1327,
+    "joint_stints": 982,
+    "player_minutes": 593
+  },
+  "partial_games_retained": [
+    {
+      "game_id": "401709995",
+      "season": 2025,
+      "game_seconds": 2700,
+      "joint_reliable_seconds": 2400.0
+    },
+    {
+      "game_id": "401823954",
+      "season": 2026,
+      "game_seconds": 3000,
+      "joint_reliable_seconds": 2699.0
+    }
+  ],
+  "issue_counts": {
+    "incomplete_substitution_pair": 1,
+    "duplicate_same_clock_substitution": 1,
+    "local_lineup_reset": 1
+  },
+  "fully_identified_played_players": 564,
+  "within_60_seconds": 562,
+  "within_display_tolerance": 562,
+  "within_display_plus_clock_allowance": 564,
+  "absolute_minute_error_seconds": {
+    "mean": 16.074468085106382,
+    "median": 14.0,
+    "p95": 35.0,
+    "max": 61.0
+  },
+  "fully_identified_played_players_on_teams_with_retained_stints": 564,
+  "retained_team_player_mae_seconds": 16.074468085106382,
+  "conflict_teams": [
+    {
+      "game_id": "401829051",
+      "season": 2026,
+      "team": "Miami-Hamilton",
+      "team_id": "124809",
+      "issue_counts": {
+        "local_lineup_reset": 1
+      },
+      "unmapped_names": [
+        {
+          "name": "Chauncey Brashers",
+          "event_id": 200
+        },
+        {
+          "name": "Trevor Norris",
+          "event_id": 203
+        },
+        {
+          "name": "Allen Mallory",
+          "event_id": 229
+        },
+        {
+          "name": "Cory Davis",
+          "event_id": 236
+        },
+        {
+          "name": "Hakeem Smith",
+          "event_id": 424
+        },
+        {
+          "name": "Carter Yarbrough",
+          "event_id": 446
+        },
+        {
+          "name": "Jason Priah",
+          "event_id": 447
+        }
+      ],
+      "players": [
+        {
+          "player_id": "5325370",
+          "name": "Kaleb Wanamaker",
+          "lower_seconds": 0,
+          "upper_seconds": 49.0,
+          "box_seconds": 1800.0,
+          "box_tolerance_seconds": 60.0
+        },
+        {
+          "player_id": "5325372",
+          "name": "Terrell Pollard",
+          "lower_seconds": 0,
+          "upper_seconds": 49.0,
+          "box_seconds": 1740.0,
+          "box_tolerance_seconds": 60.0
+        },
+        {
+          "player_id": "5325373",
+          "name": "Michael Akindele",
+          "lower_seconds": 0,
+          "upper_seconds": 49.0,
+          "box_seconds": 180.0,
+          "box_tolerance_seconds": 60.0
+        },
+        {
+          "player_id": "5325374",
+          "name": "Aamir Roger",
+          "lower_seconds": 0,
+          "upper_seconds": 49.0,
+          "box_seconds": 1140.0,
+          "box_tolerance_seconds": 60.0
+        }
+      ]
+    }
+  ],
+  "cross_source_identity_bridge_count": 500,
+  "cross_source_noncanonical_aliases": [
+    {
+      "game_id": "401602352",
+      "team": "Ark.-Pine Bluff",
+      "name": "Lonnell Martin",
+      "player_id": "4897914",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 1,
+          "elapsed": 9.0,
+          "ncaa_event_id": 3,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352101804801
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 1,
+          "elapsed": 20.0,
+          "ncaa_event_id": 6,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352101805901
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 1,
+          "elapsed": 25.0,
+          "ncaa_event_id": 8,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352101806401
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 1,
+          "elapsed": 642.0,
+          "ncaa_event_id": 151,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352101908101
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 1,
+          "elapsed": 676.0,
+          "ncaa_event_id": 154,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352101915501
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 1,
+          "elapsed": 899.0,
+          "ncaa_event_id": 191,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352101949801
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 1,
+          "elapsed": 1029.0,
+          "ncaa_event_id": 225,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352101974801
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 1,
+          "elapsed": 1196.0,
+          "ncaa_event_id": 251,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352101999501
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 153.0,
+          "ncaa_event_id": 269,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102827201
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 360.0,
+          "ncaa_event_id": 302,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102859901
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 407.0,
+          "ncaa_event_id": 305,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102868601
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 536.0,
+          "ncaa_event_id": 352,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102889501
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 810.0,
+          "ncaa_event_id": 432,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102936901
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 879.0,
+          "ncaa_event_id": 437,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102947801
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 888.0,
+          "ncaa_event_id": 446,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102948701
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 968.0,
+          "ncaa_event_id": 458,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102964701
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 979.0,
+          "ncaa_event_id": 462,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102965801
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 1026.0,
+          "ncaa_event_id": 466,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102974501
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 1140.0,
+          "ncaa_event_id": 504,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102989901
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 1150.0,
+          "ncaa_event_id": 508,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102994902
+        },
+        {
+          "name": "Lonnell Martin",
+          "player_id": "4897914",
+          "period": 2,
+          "elapsed": 1178.0,
+          "ncaa_event_id": 522,
+          "ncaa_player_id": "8376412",
+          "espn_event_id": 401602352102997701
+        }
+      ]
+    },
+    {
+      "game_id": "401602352",
+      "team": "Ark.-Pine Bluff",
+      "name": "Ismael  Plet",
+      "player_id": "4702662",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 1,
+          "elapsed": 57.0,
+          "ncaa_event_id": 10,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352101809601
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 1,
+          "elapsed": 94.0,
+          "ncaa_event_id": 16,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352101817301
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 1,
+          "elapsed": 178.0,
+          "ncaa_event_id": 25,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352101829701
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 1,
+          "elapsed": 443.0,
+          "ncaa_event_id": 103,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352101876201
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 1,
+          "elapsed": 512.0,
+          "ncaa_event_id": 119,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352101887101
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 1,
+          "elapsed": 528.0,
+          "ncaa_event_id": 128,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352101888701
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 1,
+          "elapsed": 1054.0,
+          "ncaa_event_id": 229,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352101977301
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 1,
+          "elapsed": 1105.0,
+          "ncaa_event_id": 232,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352101986401
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 2,
+          "elapsed": 98.0,
+          "ncaa_event_id": 262,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352102817701
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 2,
+          "elapsed": 280.0,
+          "ncaa_event_id": 290,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352102847901
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 2,
+          "elapsed": 319.0,
+          "ncaa_event_id": 296,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352102855801
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 2,
+          "elapsed": 356.0,
+          "ncaa_event_id": 301,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352102859501
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 2,
+          "elapsed": 610.0,
+          "ncaa_event_id": 382,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352102904901
+        },
+        {
+          "name": "Ismael  Plet",
+          "player_id": "4702662",
+          "period": 2,
+          "elapsed": 668.0,
+          "ncaa_event_id": 400,
+          "ncaa_player_id": "8178459",
+          "espn_event_id": 401602352102914702
+        }
+      ]
+    },
+    {
+      "game_id": "401602352",
+      "team": "Ark.-Pine Bluff",
+      "name": "Robert  Lewis",
+      "player_id": "5108826",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Robert  Lewis",
+          "player_id": "5108826",
+          "period": 1,
+          "elapsed": 414.0,
+          "ncaa_event_id": 94,
+          "ncaa_player_id": "8180287",
+          "espn_event_id": 401602352101869301
+        },
+        {
+          "name": "Robert  Lewis",
+          "player_id": "5108826",
+          "period": 1,
+          "elapsed": 485.0,
+          "ncaa_event_id": 111,
+          "ncaa_player_id": "8180287",
+          "espn_event_id": 401602352101884401
+        },
+        {
+          "name": "Robert  Lewis",
+          "player_id": "5108826",
+          "period": 2,
+          "elapsed": 750.0,
+          "ncaa_event_id": 420,
+          "ncaa_player_id": "8180287",
+          "espn_event_id": 401602352102926901
+        },
+        {
+          "name": "Robert  Lewis",
+          "player_id": "5108826",
+          "period": 2,
+          "elapsed": 1160.0,
+          "ncaa_event_id": 517,
+          "ncaa_player_id": "8180287",
+          "espn_event_id": 401602352102995901
+        }
+      ]
+    },
+    {
+      "game_id": "401602352",
+      "team": "Ark.-Pine Bluff",
+      "name": "Trejon  Ware",
+      "player_id": "4908501",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Trejon  Ware",
+          "player_id": "4908501",
+          "period": 1,
+          "elapsed": 601.0,
+          "ncaa_event_id": 145,
+          "ncaa_player_id": "8177907",
+          "espn_event_id": 401602352101904001
+        },
+        {
+          "name": "Trejon  Ware",
+          "player_id": "4908501",
+          "period": 1,
+          "elapsed": 681.0,
+          "ncaa_event_id": 157,
+          "ncaa_player_id": "8177907",
+          "espn_event_id": 401602352101916002
+        },
+        {
+          "name": "Trejon  Ware",
+          "player_id": "4908501",
+          "period": 1,
+          "elapsed": 739.0,
+          "ncaa_event_id": 163,
+          "ncaa_player_id": "8177907",
+          "espn_event_id": 401602352101925802
+        },
+        {
+          "name": "Trejon  Ware",
+          "player_id": "4908501",
+          "period": 1,
+          "elapsed": 866.0,
+          "ncaa_event_id": 188,
+          "ncaa_player_id": "8177907",
+          "espn_event_id": 401602352101946501
+        },
+        {
+          "name": "Trejon  Ware",
+          "player_id": "4908501",
+          "period": 2,
+          "elapsed": 129.0,
+          "ncaa_event_id": 265,
+          "ncaa_player_id": "8177907",
+          "espn_event_id": 401602352102824801
+        },
+        {
+          "name": "Trejon  Ware",
+          "player_id": "4908501",
+          "period": 2,
+          "elapsed": 721.0,
+          "ncaa_event_id": 416,
+          "ncaa_player_id": "8177907",
+          "espn_event_id": 401602352102924001
+        },
+        {
+          "name": "Trejon  Ware",
+          "player_id": "4908501",
+          "period": 2,
+          "elapsed": 842.0,
+          "ncaa_event_id": 435,
+          "ncaa_player_id": "8177907",
+          "espn_event_id": 401602352102944101
+        }
+      ]
+    },
+    {
+      "game_id": "401625591",
+      "team": "South Alabama",
+      "name": "Julian  Margrave",
+      "player_id": "5106459",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Julian  Margrave",
+          "player_id": "5106459",
+          "period": 1,
+          "elapsed": 55.0,
+          "ncaa_event_id": 7,
+          "ncaa_player_id": "8181810",
+          "espn_event_id": 401625591101809401
+        },
+        {
+          "name": "Julian  Margrave",
+          "player_id": "5106459",
+          "period": 1,
+          "elapsed": 818.0,
+          "ncaa_event_id": 158,
+          "ncaa_player_id": "8181810",
+          "espn_event_id": 401625591101937701
+        },
+        {
+          "name": "Julian  Margrave",
+          "player_id": "5106459",
+          "period": 1,
+          "elapsed": 1063.0,
+          "ncaa_event_id": 183,
+          "ncaa_player_id": "8181810",
+          "espn_event_id": 401625591101978201
+        },
+        {
+          "name": "Julian  Margrave",
+          "player_id": "5106459",
+          "period": 1,
+          "elapsed": 1197.0,
+          "ncaa_event_id": 208,
+          "ncaa_player_id": "8181810",
+          "espn_event_id": 401625591101999601
+        }
+      ]
+    },
+    {
+      "game_id": "401625591",
+      "team": "South Alabama",
+      "name": "Samuel  Tabe",
+      "player_id": "5176684",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 1,
+          "elapsed": 149.0,
+          "ncaa_event_id": 19,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591101826801
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 1,
+          "elapsed": 332.0,
+          "ncaa_event_id": 52,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591101857101
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 1,
+          "elapsed": 354.0,
+          "ncaa_event_id": 59,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591101859301
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 1,
+          "elapsed": 383.0,
+          "ncaa_event_id": 61,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591101866201
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 1,
+          "elapsed": 412.0,
+          "ncaa_event_id": 69,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591101869101
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 1,
+          "elapsed": 591.0,
+          "ncaa_event_id": 100,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591101899001
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 1,
+          "elapsed": 596.0,
+          "ncaa_event_id": 102,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591101899501
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 1,
+          "elapsed": 597.0,
+          "ncaa_event_id": 103,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591101899601
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 1,
+          "elapsed": 652.0,
+          "ncaa_event_id": 120,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591101909101
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 2,
+          "elapsed": 268.0,
+          "ncaa_event_id": 262,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591102846701
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 2,
+          "elapsed": 286.0,
+          "ncaa_event_id": 269,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591102848501
+        },
+        {
+          "name": "Samuel  Tabe",
+          "player_id": "5176684",
+          "period": 2,
+          "elapsed": 349.0,
+          "ncaa_event_id": 288,
+          "ncaa_player_id": "8381926",
+          "espn_event_id": 401625591102858801
+        }
+      ]
+    },
+    {
+      "game_id": "401625591",
+      "team": "South Alabama",
+      "name": "Isiah  Gaiter",
+      "player_id": "5176680",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 1,
+          "elapsed": 258.0,
+          "ncaa_event_id": 36,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591101845701
+        },
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 1,
+          "elapsed": 274.0,
+          "ncaa_event_id": 38,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591101847302
+        },
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 1,
+          "elapsed": 291.0,
+          "ncaa_event_id": 45,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591101849001
+        },
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 1,
+          "elapsed": 559.0,
+          "ncaa_event_id": 92,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591101895801
+        },
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 1,
+          "elapsed": 1179.0,
+          "ncaa_event_id": 207,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591101997801
+        },
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 2,
+          "elapsed": 186.0,
+          "ncaa_event_id": 245,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591102834501
+        },
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 2,
+          "elapsed": 222.0,
+          "ncaa_event_id": 254,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591102838101
+        },
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 2,
+          "elapsed": 613.0,
+          "ncaa_event_id": 341,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591102905201
+        },
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 2,
+          "elapsed": 656.0,
+          "ncaa_event_id": 349,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591102909501
+        },
+        {
+          "name": "Isiah  Gaiter",
+          "player_id": "5176680",
+          "period": 2,
+          "elapsed": 735.0,
+          "ncaa_event_id": 370,
+          "ncaa_player_id": "8381918",
+          "espn_event_id": 401625591102925401
+        }
+      ]
+    },
+    {
+      "game_id": "401574564",
+      "team": "West Virginia",
+      "name": "Pat Suemnick",
+      "player_id": "4703002",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Pat Suemnick",
+          "player_id": "4703002",
+          "period": 1,
+          "elapsed": 533.0,
+          "ncaa_event_id": 81,
+          "ncaa_player_id": "8181274",
+          "espn_event_id": 401574564101889201
+        },
+        {
+          "name": "Pat Suemnick",
+          "player_id": "4703002",
+          "period": 1,
+          "elapsed": 583.0,
+          "ncaa_event_id": 94,
+          "ncaa_player_id": "8181274",
+          "espn_event_id": 401574564101898201
+        },
+        {
+          "name": "Pat Suemnick",
+          "player_id": "4703002",
+          "period": 1,
+          "elapsed": 604.0,
+          "ncaa_event_id": 103,
+          "ncaa_player_id": "8181274",
+          "espn_event_id": 401574564101904302
+        },
+        {
+          "name": "Pat Suemnick",
+          "player_id": "4703002",
+          "period": 2,
+          "elapsed": 184.0,
+          "ncaa_event_id": 275,
+          "ncaa_player_id": "8181274",
+          "espn_event_id": 401574564102834301
+        },
+        {
+          "name": "Pat Suemnick",
+          "player_id": "4703002",
+          "period": 2,
+          "elapsed": 184.0,
+          "ncaa_event_id": 276,
+          "ncaa_player_id": "8181274",
+          "espn_event_id": 401574564102834302
+        },
+        {
+          "name": "Pat Suemnick",
+          "player_id": "4703002",
+          "period": 2,
+          "elapsed": 393.0,
+          "ncaa_event_id": 334,
+          "ncaa_player_id": "8181274",
+          "espn_event_id": 401574564102867201
+        },
+        {
+          "name": "Pat Suemnick",
+          "player_id": "4703002",
+          "period": 2,
+          "elapsed": 765.0,
+          "ncaa_event_id": 411,
+          "ncaa_player_id": "8181274",
+          "espn_event_id": 401574564102928401
+        }
+      ]
+    },
+    {
+      "game_id": "401599559",
+      "team": "Georgetown",
+      "name": "Wayne Bristol",
+      "player_id": "4593375",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Wayne Bristol",
+          "player_id": "4593375",
+          "period": 1,
+          "elapsed": 637.0,
+          "ncaa_event_id": 89,
+          "ncaa_player_id": "8178072",
+          "espn_event_id": 401599559101907601
+        },
+        {
+          "name": "Wayne Bristol",
+          "player_id": "4593375",
+          "period": 1,
+          "elapsed": 669.0,
+          "ncaa_event_id": 103,
+          "ncaa_player_id": "8178072",
+          "espn_event_id": 401599559101914801
+        },
+        {
+          "name": "Wayne Bristol",
+          "player_id": "4593375",
+          "period": 1,
+          "elapsed": 923.0,
+          "ncaa_event_id": 155,
+          "ncaa_player_id": "8178072",
+          "espn_event_id": 401599559101956201
+        },
+        {
+          "name": "Wayne Bristol",
+          "player_id": "4593375",
+          "period": 1,
+          "elapsed": 925.0,
+          "ncaa_event_id": 156,
+          "ncaa_player_id": "8178072",
+          "espn_event_id": 401599559101956401
+        },
+        {
+          "name": "Wayne Bristol",
+          "player_id": "4593375",
+          "period": 1,
+          "elapsed": 1071.0,
+          "ncaa_event_id": 179,
+          "ncaa_player_id": "8178072",
+          "espn_event_id": 401599559101979001
+        },
+        {
+          "name": "Wayne Bristol",
+          "player_id": "4593375",
+          "period": 2,
+          "elapsed": 804.0,
+          "ncaa_event_id": 353,
+          "ncaa_player_id": "8178072",
+          "espn_event_id": 401599559102936302
+        },
+        {
+          "name": "Wayne Bristol",
+          "player_id": "4593375",
+          "period": 2,
+          "elapsed": 869.0,
+          "ncaa_event_id": 362,
+          "ncaa_player_id": "8178072",
+          "espn_event_id": 401599559102946801
+        }
+      ]
+    },
+    {
+      "game_id": "401599559",
+      "team": "Providence",
+      "name": "Davonte Gaines",
+      "player_id": "4431961",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 1,
+          "elapsed": 47.0,
+          "ncaa_event_id": 6,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559101808601
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 1,
+          "elapsed": 131.0,
+          "ncaa_event_id": 13,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559101825001
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 1,
+          "elapsed": 160.0,
+          "ncaa_event_id": 20,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559101827901
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 1,
+          "elapsed": 345.0,
+          "ncaa_event_id": 40,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559101858401
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 1,
+          "elapsed": 431.0,
+          "ncaa_event_id": 51,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559101875001
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 1,
+          "elapsed": 482.0,
+          "ncaa_event_id": 61,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559101884101
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 1,
+          "elapsed": 843.0,
+          "ncaa_event_id": 136,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559101944201
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 2,
+          "elapsed": 16.0,
+          "ncaa_event_id": 208,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559102805501
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 2,
+          "elapsed": 53.0,
+          "ncaa_event_id": 212,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559102809201
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 2,
+          "elapsed": 337.0,
+          "ncaa_event_id": 262,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559102857601
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 2,
+          "elapsed": 429.0,
+          "ncaa_event_id": 284,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559102874801
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 2,
+          "elapsed": 620.0,
+          "ncaa_event_id": 321,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559102905901
+        },
+        {
+          "name": "Davonte Gaines",
+          "player_id": "4431961",
+          "period": 2,
+          "elapsed": 989.0,
+          "ncaa_event_id": 385,
+          "ncaa_player_id": "8367042",
+          "espn_event_id": 401599559102966801
+        }
+      ]
+    },
+    {
+      "game_id": "401599559",
+      "team": "Providence",
+      "name": "Corey Floyd",
+      "player_id": "4684718",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Corey Floyd",
+          "player_id": "4684718",
+          "period": 1,
+          "elapsed": 64.0,
+          "ncaa_event_id": 7,
+          "ncaa_player_id": "8177686",
+          "espn_event_id": 401599559101814301
+        },
+        {
+          "name": "Corey Floyd",
+          "player_id": "4684718",
+          "period": 1,
+          "elapsed": 894.0,
+          "ncaa_event_id": 148,
+          "ncaa_player_id": "8177686",
+          "espn_event_id": 401599559101949301
+        },
+        {
+          "name": "Corey Floyd",
+          "player_id": "4684718",
+          "period": 1,
+          "elapsed": 901.0,
+          "ncaa_event_id": 151,
+          "ncaa_player_id": "8177686",
+          "espn_event_id": 401599559101954002
+        },
+        {
+          "name": "Corey Floyd",
+          "player_id": "4684718",
+          "period": 2,
+          "elapsed": 80.0,
+          "ncaa_event_id": 219,
+          "ncaa_player_id": "8177686",
+          "espn_event_id": 401599559102815901
+        },
+        {
+          "name": "Corey Floyd",
+          "player_id": "4684718",
+          "period": 2,
+          "elapsed": 216.0,
+          "ncaa_event_id": 235,
+          "ncaa_player_id": "8177686",
+          "espn_event_id": 401599559102837501
+        },
+        {
+          "name": "Corey Floyd",
+          "player_id": "4684718",
+          "period": 2,
+          "elapsed": 237.0,
+          "ncaa_event_id": 238,
+          "ncaa_player_id": "8177686",
+          "espn_event_id": 401599559102839601
+        },
+        {
+          "name": "Corey Floyd",
+          "player_id": "4684718",
+          "period": 2,
+          "elapsed": 596.0,
+          "ncaa_event_id": 309,
+          "ncaa_player_id": "8177686",
+          "espn_event_id": 401599559102899501
+        },
+        {
+          "name": "Corey Floyd",
+          "player_id": "4684718",
+          "period": 2,
+          "elapsed": 804.0,
+          "ncaa_event_id": 352,
+          "ncaa_player_id": "8177686",
+          "espn_event_id": 401599559102936301
+        },
+        {
+          "name": "Corey Floyd",
+          "player_id": "4684718",
+          "period": 2,
+          "elapsed": 964.0,
+          "ncaa_event_id": 375,
+          "ncaa_player_id": "8177686",
+          "espn_event_id": 401599559102964301
+        }
+      ]
+    },
+    {
+      "game_id": "401722556",
+      "team": "UIC",
+      "name": "Sasa Ciani",
+      "player_id": "5170078",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 1,
+          "elapsed": 363.0,
+          "ncaa_event_id": 60,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112860760
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 1,
+          "elapsed": 398.0,
+          "ncaa_event_id": 63,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112860879
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 1,
+          "elapsed": 496.0,
+          "ncaa_event_id": 77,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112861195
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 1,
+          "elapsed": 559.0,
+          "ncaa_event_id": 95,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112861890
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 1,
+          "elapsed": 677.0,
+          "ncaa_event_id": 118,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112862501
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 1,
+          "elapsed": 1074.0,
+          "ncaa_event_id": 186,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112864683
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 1,
+          "elapsed": 1092.0,
+          "ncaa_event_id": 188,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112864701
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 1,
+          "elapsed": 1119.0,
+          "ncaa_event_id": 197,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112864816
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 2,
+          "elapsed": 98.0,
+          "ncaa_event_id": 244,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112867178
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 2,
+          "elapsed": 227.0,
+          "ncaa_event_id": 273,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112867704
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 2,
+          "elapsed": 400.0,
+          "ncaa_event_id": 308,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112868389
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 2,
+          "elapsed": 468.0,
+          "ncaa_event_id": 319,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112868513
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 2,
+          "elapsed": 482.0,
+          "ncaa_event_id": 330,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112868649
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 2,
+          "elapsed": 482.0,
+          "ncaa_event_id": 331,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112868650
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 2,
+          "elapsed": 496.0,
+          "ncaa_event_id": 337,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112869004
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 2,
+          "elapsed": 541.0,
+          "ncaa_event_id": 339,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112869106
+        },
+        {
+          "name": "Sasa Ciani",
+          "player_id": "5170078",
+          "period": 2,
+          "elapsed": 593.0,
+          "ncaa_event_id": 344,
+          "ncaa_player_id": "9035739",
+          "espn_event_id": 401722556112869189
+        }
+      ]
+    },
+    {
+      "game_id": "401725718",
+      "team": "Cincinnati",
+      "name": "CJ Fredrick",
+      "player_id": "4397032",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "CJ Fredrick",
+          "player_id": "4397032",
+          "period": 1,
+          "elapsed": 570.0,
+          "ncaa_event_id": 72,
+          "ncaa_player_id": "9036376",
+          "espn_event_id": 401725718101896901
+        },
+        {
+          "name": "CJ Fredrick",
+          "player_id": "4397032",
+          "period": 1,
+          "elapsed": 1188.0,
+          "ncaa_event_id": 181,
+          "ncaa_player_id": "9036376",
+          "espn_event_id": 401725718101998701
+        }
+      ]
+    },
+    {
+      "game_id": "401725718",
+      "team": "BYU",
+      "name": "Mihailo Boskovic",
+      "player_id": "5243211",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Mihailo Boskovic",
+          "player_id": "5243211",
+          "period": 2,
+          "elapsed": 502.0,
+          "ncaa_event_id": 279,
+          "ncaa_player_id": "9033103",
+          "espn_event_id": 401725718102886101
+        },
+        {
+          "name": "Mihailo Boskovic",
+          "player_id": "5243211",
+          "period": 2,
+          "elapsed": 540.0,
+          "ncaa_event_id": 294,
+          "ncaa_player_id": "9033103",
+          "espn_event_id": 401725718102889901
+        },
+        {
+          "name": "Mihailo Boskovic",
+          "player_id": "5243211",
+          "period": 2,
+          "elapsed": 643.0,
+          "ncaa_event_id": 304,
+          "ncaa_player_id": "9033103",
+          "espn_event_id": 401725718102908201
+        },
+        {
+          "name": "Mihailo Boskovic",
+          "player_id": "5243211",
+          "period": 2,
+          "elapsed": 714.0,
+          "ncaa_event_id": 310,
+          "ncaa_player_id": "9033103",
+          "espn_event_id": 401725718102919301
+        },
+        {
+          "name": "Mihailo Boskovic",
+          "player_id": "5243211",
+          "period": 2,
+          "elapsed": 736.0,
+          "ncaa_event_id": 319,
+          "ncaa_player_id": "9033103",
+          "espn_event_id": 401725718102925501
+        },
+        {
+          "name": "Mihailo Boskovic",
+          "player_id": "5243211",
+          "period": 2,
+          "elapsed": 751.0,
+          "ncaa_event_id": 320,
+          "ncaa_player_id": "9033103",
+          "espn_event_id": 401725718102927001
+        },
+        {
+          "name": "Mihailo Boskovic",
+          "player_id": "5243211",
+          "period": 2,
+          "elapsed": 1153.0,
+          "ncaa_event_id": 402,
+          "ncaa_player_id": "9033103",
+          "espn_event_id": 401725718102995201
+        },
+        {
+          "name": "Mihailo Boskovic",
+          "player_id": "5243211",
+          "period": 2,
+          "elapsed": 1200.0,
+          "ncaa_event_id": 405,
+          "ncaa_player_id": "9033103",
+          "espn_event_id": 401725718102999902
+        }
+      ]
+    },
+    {
+      "game_id": "401700380",
+      "team": "UT Martin",
+      "name": "Josu\u00e9 Grullon",
+      "player_id": "5243005",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Josu\u00e9 Grullon",
+          "player_id": "5243005",
+          "period": 2,
+          "elapsed": 553.0,
+          "ncaa_event_id": 338,
+          "ncaa_player_id": "9033046",
+          "espn_event_id": 401700380112673102
+        },
+        {
+          "name": "Josu\u00e9 Grullon",
+          "player_id": "5243005",
+          "period": 2,
+          "elapsed": 570.0,
+          "ncaa_event_id": 340,
+          "ncaa_player_id": "9033046",
+          "espn_event_id": 401700380112673175
+        },
+        {
+          "name": "Josu\u00e9 Grullon",
+          "player_id": "5243005",
+          "period": 2,
+          "elapsed": 648.0,
+          "ncaa_event_id": 358,
+          "ncaa_player_id": "9033046",
+          "espn_event_id": 401700380112674290
+        }
+      ]
+    },
+    {
+      "game_id": "401722029",
+      "team": "Wagner",
+      "name": "RJ Greene",
+      "player_id": "5106593",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 368.0,
+          "ncaa_event_id": 58,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101864704
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 490.0,
+          "ncaa_event_id": 80,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101884901
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 537.0,
+          "ncaa_event_id": 91,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101889601
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 741.0,
+          "ncaa_event_id": 138,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101926002
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 768.0,
+          "ncaa_event_id": 141,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101928701
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 829.0,
+          "ncaa_event_id": 146,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101938801
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 865.0,
+          "ncaa_event_id": 150,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101946401
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 869.0,
+          "ncaa_event_id": 151,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101946801
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 1152.0,
+          "ncaa_event_id": 199,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101995101
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 322.0,
+          "ncaa_event_id": 260,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102856101
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 390.0,
+          "ncaa_event_id": 271,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102866901
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 521.0,
+          "ncaa_event_id": 298,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102888001
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 599.0,
+          "ncaa_event_id": 309,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102899801
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 612.0,
+          "ncaa_event_id": 310,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102905101
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 662.0,
+          "ncaa_event_id": 317,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102914101
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 664.0,
+          "ncaa_event_id": 318,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102914301
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 713.0,
+          "ncaa_event_id": 323,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102919201
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 745.0,
+          "ncaa_event_id": 325,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102926401
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 919.0,
+          "ncaa_event_id": 340,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102955801
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 947.0,
+          "ncaa_event_id": 346,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102958601
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 973.0,
+          "ncaa_event_id": 348,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102965201
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 973.0,
+          "ncaa_event_id": 349,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102965202
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 986.0,
+          "ncaa_event_id": 351,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102966501
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 1064.0,
+          "ncaa_event_id": 365,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102978301
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 2,
+          "elapsed": 1157.0,
+          "ncaa_event_id": 384,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029102995601
+        },
+        {
+          "name": "RJ Greene",
+          "player_id": "5106593",
+          "period": 1,
+          "elapsed": 329.0,
+          "ncaa_event_id": 44,
+          "ncaa_player_id": "9027290",
+          "espn_event_id": 401722029101856801
+        }
+      ]
+    },
+    {
+      "game_id": "401722029",
+      "team": "Wagner",
+      "name": "Churchilll Bounds",
+      "player_id": "4703608",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Churchilll Bounds",
+          "player_id": "4703608",
+          "period": 1,
+          "elapsed": 427.0,
+          "ncaa_event_id": 63,
+          "ncaa_player_id": "8694499",
+          "espn_event_id": 401722029101874601
+        },
+        {
+          "name": "Churchilll Bounds",
+          "player_id": "4703608",
+          "period": 1,
+          "elapsed": 457.0,
+          "ncaa_event_id": 72,
+          "ncaa_player_id": "8694499",
+          "espn_event_id": 401722029101877601
+        },
+        {
+          "name": "Churchilll Bounds",
+          "player_id": "4703608",
+          "period": 2,
+          "elapsed": 1031.0,
+          "ncaa_event_id": 360,
+          "ncaa_player_id": "8694499",
+          "espn_event_id": 401722029102975004
+        },
+        {
+          "name": "Churchilll Bounds",
+          "player_id": "4703608",
+          "period": 2,
+          "elapsed": 1031.0,
+          "ncaa_event_id": 363,
+          "ncaa_player_id": "8694499",
+          "espn_event_id": 401722029102975005
+        },
+        {
+          "name": "Churchilll Bounds",
+          "player_id": "4703608",
+          "period": 2,
+          "elapsed": 1179.0,
+          "ncaa_event_id": 385,
+          "ncaa_player_id": "8694499",
+          "espn_event_id": 401722029102997801
+        }
+      ]
+    },
+    {
+      "game_id": "401827115",
+      "team": "Mississippi Val.",
+      "name": "X\u2019Zaevion Barnett",
+      "player_id": "5314777",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "X\u2019Zaevion Barnett",
+          "player_id": "5314777",
+          "period": 1,
+          "elapsed": 700.0,
+          "ncaa_event_id": 112,
+          "ncaa_player_id": "10809360",
+          "espn_event_id": 401827115117553888
+        },
+        {
+          "name": "X\u2019Zaevion Barnett",
+          "player_id": "5314777",
+          "period": 1,
+          "elapsed": 990.0,
+          "ncaa_event_id": 162,
+          "ncaa_player_id": "10809360",
+          "espn_event_id": 401827115117555598
+        },
+        {
+          "name": "X\u2019Zaevion Barnett",
+          "player_id": "5314777",
+          "period": 1,
+          "elapsed": 1071.0,
+          "ncaa_event_id": 167,
+          "ncaa_player_id": "10809360",
+          "espn_event_id": 401827115117555837
+        },
+        {
+          "name": "X\u2019Zaevion Barnett",
+          "player_id": "5314777",
+          "period": 1,
+          "elapsed": 1081.0,
+          "ncaa_event_id": 170,
+          "ncaa_player_id": "10809360",
+          "espn_event_id": 401827115117555879
+        },
+        {
+          "name": "X\u2019Zaevion Barnett",
+          "player_id": "5314777",
+          "period": 1,
+          "elapsed": 1176.0,
+          "ncaa_event_id": 199,
+          "ncaa_player_id": "10809360",
+          "espn_event_id": 401827115117556681
+        },
+        {
+          "name": "X\u2019Zaevion Barnett",
+          "player_id": "5314777",
+          "period": 2,
+          "elapsed": 549.0,
+          "ncaa_event_id": 297,
+          "ncaa_player_id": "10809360",
+          "espn_event_id": 401827115117561229
+        },
+        {
+          "name": "X\u2019Zaevion Barnett",
+          "player_id": "5314777",
+          "period": 2,
+          "elapsed": 798.0,
+          "ncaa_event_id": 357,
+          "ncaa_player_id": "10809360",
+          "espn_event_id": 401827115117562442
+        },
+        {
+          "name": "X\u2019Zaevion Barnett",
+          "player_id": "5314777",
+          "period": 2,
+          "elapsed": 1141.0,
+          "ncaa_event_id": 418,
+          "ncaa_player_id": "10809360",
+          "espn_event_id": 401827115117564012
+        }
+      ]
+    },
+    {
+      "game_id": "401812645",
+      "team": "Massachusetts",
+      "name": "Marcus Banks",
+      "player_id": "4897361",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 107.0,
+          "ncaa_event_id": 11,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114436544
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 128.0,
+          "ncaa_event_id": 14,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114436681
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 175.0,
+          "ncaa_event_id": 22,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114437037
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 271.0,
+          "ncaa_event_id": 49,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114438709
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 291.0,
+          "ncaa_event_id": 52,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114438883
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 560.0,
+          "ncaa_event_id": 105,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114441989
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 589.0,
+          "ncaa_event_id": 109,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114442120
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 596.0,
+          "ncaa_event_id": 110,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114442155
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 623.0,
+          "ncaa_event_id": 122,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114442379
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 657.0,
+          "ncaa_event_id": 128,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114442786
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 809.0,
+          "ncaa_event_id": 157,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114444694
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 1,
+          "elapsed": 1024.0,
+          "ncaa_event_id": 216,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114447826
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 2,
+          "elapsed": 336.0,
+          "ncaa_event_id": 338,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114455050
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 2,
+          "elapsed": 539.0,
+          "ncaa_event_id": 392,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114459109
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 2,
+          "elapsed": 647.0,
+          "ncaa_event_id": 430,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114460545
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 2,
+          "elapsed": 760.0,
+          "ncaa_event_id": 453,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114462142
+        },
+        {
+          "name": "Marcus Banks",
+          "player_id": "4897361",
+          "period": 2,
+          "elapsed": 1076.0,
+          "ncaa_event_id": 515,
+          "ncaa_player_id": "9961501",
+          "espn_event_id": 401812645114465247
+        }
+      ]
+    },
+    {
+      "game_id": "401812645",
+      "team": "Massachusetts",
+      "name": "Dwayne Wimbley",
+      "player_id": "5101843",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 1,
+          "elapsed": 569.0,
+          "ncaa_event_id": 106,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114442024
+        },
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 1,
+          "elapsed": 1030.0,
+          "ncaa_event_id": 217,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114447870
+        },
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 1,
+          "elapsed": 1163.0,
+          "ncaa_event_id": 247,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114449123
+        },
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 1,
+          "elapsed": 1183.0,
+          "ncaa_event_id": 249,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114449233
+        },
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 2,
+          "elapsed": 209.0,
+          "ncaa_event_id": 313,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114453384
+        },
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 2,
+          "elapsed": 399.0,
+          "ncaa_event_id": 356,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114456003
+        },
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 2,
+          "elapsed": 408.0,
+          "ncaa_event_id": 369,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114457403
+        },
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 2,
+          "elapsed": 458.0,
+          "ncaa_event_id": 375,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114457713
+        },
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 2,
+          "elapsed": 527.0,
+          "ncaa_event_id": 391,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114459008
+        },
+        {
+          "name": "Dwayne Wimbley",
+          "player_id": "5101843",
+          "period": 2,
+          "elapsed": 929.0,
+          "ncaa_event_id": 490,
+          "ncaa_player_id": "9961550",
+          "espn_event_id": 401812645114463691
+        }
+      ]
+    },
+    {
+      "game_id": "401812645",
+      "team": "Central Conn. St.",
+      "name": "Darin Smith",
+      "player_id": "5177229",
+      "method": "two_unique_raw_event_clocks",
+      "evidence": [
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 1,
+          "elapsed": 50.0,
+          "ncaa_event_id": 4,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114436108
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 1,
+          "elapsed": 572.0,
+          "ncaa_event_id": 107,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114442028
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 1,
+          "elapsed": 585.0,
+          "ncaa_event_id": 108,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114442060
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 1,
+          "elapsed": 680.0,
+          "ncaa_event_id": 130,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114442849
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 1,
+          "elapsed": 1058.0,
+          "ncaa_event_id": 225,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114448266
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 2,
+          "elapsed": 102.0,
+          "ncaa_event_id": 280,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114452024
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 2,
+          "elapsed": 159.0,
+          "ncaa_event_id": 299,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114452780
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 2,
+          "elapsed": 198.0,
+          "ncaa_event_id": 303,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114452973
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 2,
+          "elapsed": 209.0,
+          "ncaa_event_id": 311,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114453342
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 2,
+          "elapsed": 251.0,
+          "ncaa_event_id": 318,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114453608
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 2,
+          "elapsed": 587.0,
+          "ncaa_event_id": 401,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114459534
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 2,
+          "elapsed": 1049.0,
+          "ncaa_event_id": 507,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114465086
+        },
+        {
+          "name": "Darin Smith",
+          "player_id": "5177229",
+          "period": 2,
+          "elapsed": 1101.0,
+          "ncaa_event_id": 520,
+          "ncaa_player_id": "9334825",
+          "espn_event_id": 401812645114465296
+        }
+      ]
+    }
+  ],
+  "interpretation": "Retrospective consistency checks; neither rounded box minutes nor provider snapshots prove exact lineup timing. Minute conflicts remain unresolved, not automatically classified as bad box scores."
+}
