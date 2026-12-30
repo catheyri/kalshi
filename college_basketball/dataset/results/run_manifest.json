@@ -1,0 +1,179 @@
+{
+  "dataset_version": "1.0.0",
+  "created_at_utc": "2026-12-30T03:28:14.831201+00:00",
+  "seasons": [
+    2024,
+    2025,
+    2026
+  ],
+  "population": "Every completed game in the pinned ESPN schedule; no conference, source, pace, or lineup-success selection",
+  "games": 18835,
+  "by_season": {
+    "2024": 6243,
+    "2025": 6292,
+    "2026": 6300
+  },
+  "selection_sha256": "4edf6b7cd25375fbd59757b39328dc84f8dff1a2c065cd9574104feaaaacba9e",
+  "base_games_sha256": "ae2987d6544212ef936faaf53fddb3ca6309cccc797901bde7740d996c70b33a",
+  "fingerprints": {
+    "strict_engine_sha256": "65ea6fbf63dfc17a71eebdbe964e2e43bf7e7ffd92882939516b9c590a5ba481",
+    "strict_validator_sha256": "51d24b6257daa1a7539896c362f39891ca1939dcb16ac146e473f6c1da42c80c",
+    "strict_reference_inventory_sha256": "7258affee733a473c2198b13ae9274ecdf44010fbb015cc1f317f42421c10552",
+    "approximate_engine_sha256": "c2c4ca3b07872d5da7fc3f215222ff4c7d7389cc4e6a8ad20271c06df190f71c",
+    "lineup_engine_sha256": "53be73c1938946e6b34c9e623e3ee635cd5b86b7234b0e7ce2fa7ba4d7a0a0fa",
+    "uncertainty_floor": 1.0,
+    "bulk_manifest_sha256": "09937d069e66b046fd5433b9e9be89bf99ae76b26462dd40870209e6a354f30c",
+    "player_box_manifest_sha256": "199ab02b61a21fa2bf0c5ea828dda2c519d62b73701ffa281a732318a41ae00b",
+    "worker_sha256": "3ed16ab9b977a621c8e91caddfd636e360dfefaa87d0b681093c0cf51768ec10",
+    "common_sha256": "3bb98c56ea9e06903495d3d5f7173dc3b56a84ee0ced7154e738241fccd17303",
+    "sources": [
+      {
+        "path": "data/bulk/sources/ncaa_pbp/947485381/ncaa_mbb_pbp_2026.parquet",
+        "sha256": "0e45b3661f13aaf6122872d5e40ba8110d19a528c78f12fd94bc122e7391672a",
+        "dataset": "ncaa_pbp",
+        "season": 2026
+      },
+      {
+        "path": "data/bulk/sources/ncaa_pbp/950835255/ncaa_mbb_pbp_2025.parquet",
+        "sha256": "1313d3ce4df82b67362920dfdbb257b0535051f766beaf3bf68b43abc7db6764",
+        "dataset": "ncaa_pbp",
+        "season": 2025
+      },
+      {
+        "path": "data/bulk/sources/ncaa_pbp/950835384/ncaa_mbb_pbp_2024.parquet",
+        "sha256": "fcb584226999b36aa66cc64d45daedba983085cc57a6e5a10d9c749f2fb73b60",
+        "dataset": "ncaa_pbp",
+        "season": 2024
+      },
+      {
+        "path": "data/bulk/sources/ncaa_possessions/947484271/ncaa_mbb_possessions_2026.parquet",
+        "sha256": "05687557a9c1fb4c719687584fe42f4755b49e4ee58088c617d26a85e2bfe037",
+        "dataset": "ncaa_possessions",
+        "season": 2026
+      },
+      {
+        "path": "data/bulk/sources/ncaa_possessions/950834813/ncaa_mbb_possessions_2025.parquet",
+        "sha256": "4fcb958183e83b2b6da0f5be425603a5975471ad6445c4e1faa84215ee7bd59c",
+        "dataset": "ncaa_possessions",
+        "season": 2025
+      },
+      {
+        "path": "data/bulk/sources/ncaa_possessions/950834344/ncaa_mbb_possessions_2024.parquet",
+        "sha256": "c3ad8c7116c43d10cd4ea451d61423f27a89a1a08381e2e7a56bbcec78be26db",
+        "dataset": "ncaa_possessions",
+        "season": 2024
+      },
+      {
+        "path": "data/bulk/sources/ncaa_schedule/947484033/ncaa_mbb_schedule_2026.parquet",
+        "sha256": "3c875ea432248d74566391f7104fa5cce21478f33e5f4a711486b22556d2da9c",
+        "dataset": "ncaa_schedule",
+        "season": 2026
+      },
+      {
+        "path": "data/bulk/sources/ncaa_schedule/947481629/ncaa_mbb_schedule_2025.parquet",
+        "sha256": "700f0ffbe14e8280b716db8c9a9e4ec924aa0b5b4d0e4b9df59f732c3084061d",
+        "dataset": "ncaa_schedule",
+        "season": 2025
+      },
+      {
+        "path": "data/bulk/sources/ncaa_schedule/947477101/ncaa_mbb_schedule_2024.parquet",
+        "sha256": "91e1bbb556b32fef860b490fd4ec1ff37a4d87f95047701f449c3ee93d6f8816",
+        "dataset": "ncaa_schedule",
+        "season": 2024
+      },
+      {
+        "path": "data/bulk/sources/ncaa_team_box/938513231/ncaa_mbb_team_box_2026.parquet",
+        "sha256": "e6862f34f80aca2873cc4c9e91599cedf507626547dc18ec1f8ecc20d7a9a107",
+        "dataset": "ncaa_team_box",
+        "season": 2026
+      },
+      {
+        "path": "data/bulk/sources/ncaa_team_box/950834046/ncaa_mbb_team_box_2025.parquet",
+        "sha256": "4b1c0996466e22ca3e2cfb967cc5d3ac1363e7f25cf1c603d0c26ebc94408ade",
+        "dataset": "ncaa_team_box",
+        "season": 2025
+      },
+      {
+        "path": "data/bulk/sources/ncaa_team_box/950833670/ncaa_mbb_team_box_2024.parquet",
+        "sha256": "257c1d8e45dc0832a415cb4e4537fb7c963690d726c7903a659694f8a0651a62",
+        "dataset": "ncaa_team_box",
+        "season": 2024
+      },
+      {
+        "path": "data/bulk/sources/espn_pbp/959609636/play_by_play_2026.parquet",
+        "sha256": "c73e48aa08790148d83127a06ab60560b158b1a09ff92ca8ec30ba8adef712c8",
+        "dataset": "espn_pbp",
+        "season": 2026
+      },
+      {
+        "path": "data/bulk/sources/espn_pbp/956222681/play_by_play_2025.parquet",
+        "sha256": "b4f2aa6a82b02fada375d453489f65667d433a65e8b86733427ccbf86766a9b7",
+        "dataset": "espn_pbp",
+        "season": 2025
+      },
+      {
+        "path": "data/bulk/sources/espn_pbp/956188223/play_by_play_2024.parquet",
+        "sha256": "488ba5268b0df59a9f14b35c3c5e940ffd0cc6d68f67da30a59d8959604639c6",
+        "dataset": "espn_pbp",
+        "season": 2024
+      },
+      {
+        "path": "data/bulk/sources/espn_schedule/540063494/mbb_schedule_2026.parquet",
+        "sha256": "480896940f9502e537513386efa1ece6ed9cac0bcd8bd30f3493aa6254912aec",
+        "dataset": "espn_schedule",
+        "season": 2026
+      },
+      {
+        "path": "data/bulk/sources/espn_schedule/476258610/mbb_schedule_2025.parquet",
+        "sha256": "e01bf54b51c8d71b00cd8144e9a022ed170af2c2e57787b1cef672340891c45b",
+        "dataset": "espn_schedule",
+        "season": 2025
+      },
+      {
+        "path": "data/bulk/sources/espn_schedule/203075540/mbb_schedule_2024.parquet",
+        "sha256": "27889ecf392a9a6281e7898dc39d51a2f4a4576f689533dda0d67c4d57d52602",
+        "dataset": "espn_schedule",
+        "season": 2024
+      },
+      {
+        "path": "data/bulk/sources/espn_team_box/868650057/team_box_2026.parquet",
+        "sha256": "9cc4a0b24281f81187d59d924280b14cd0b8e0eb7db47f272889b5b8204ed712",
+        "dataset": "espn_team_box",
+        "season": 2026
+      },
+      {
+        "path": "data/bulk/sources/espn_team_box/955059245/team_box_2025.parquet",
+        "sha256": "338bde1740a76b2afa0cdd87c56bfac9c500359fb27fdd5d68f02bf71e926ed6",
+        "dataset": "espn_team_box",
+        "season": 2025
+      },
+      {
+        "path": "data/bulk/sources/espn_team_box/868417462/team_box_2024.parquet",
+        "sha256": "1bcd0510d61d63d64971dc3bc44d582ac7ebc6d45142ebaa99cb62d4b2f7ec01",
+        "dataset": "espn_team_box",
+        "season": 2024
+      },
+      {
+        "path": "data/player_box/sources/868429157/player_box_2024.parquet",
+        "sha256": "fa60cedde3d1d2a9d69051aeb2eb341366cd5600b603be379e938facc9347ac3",
+        "dataset": "player_boxes",
+        "season": 2024
+      },
+      {
+        "path": "data/player_box/sources/868539220/player_box_2025.parquet",
+        "sha256": "71d03a625de693e5b8291205022bb14a55f42aeae7be93f96b3d9e2818e13342",
+        "dataset": "player_boxes",
+        "season": 2025
+      },
+      {
+        "path": "data/player_box/sources/868699004/player_box_2026.parquet",
+        "sha256": "12ab6673e0d869245f4a7357ac29898a755f4c3358353cc3d2d14b3a87297c08",
+        "dataset": "player_boxes",
+        "season": 2026
+      }
+    ]
+  },
+  "prepare_sha256": "1943006671f9ea176053c093c6c8cb0e50961548c8622614e2cb5525fb752d5a",
+  "scope": "Full historical dataset build, not a fresh accuracy holdout or model-training run. Missing lanes and ambiguous stretches remain in denominator.",
+  "timing": "Retrospective outcomes; no live/as-of feature certification. Per-game reconstruction timeout 120 seconds; failures retained with reasons."
+}

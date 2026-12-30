@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "ncaa_pbp",
+    "season": 2025,
+    "game_id": null,
+    "rows": 439
+  },
+  {
+    "dataset": "espn_pbp",
+    "season": 2025,
+    "game_id": "401726454",
+    "rows": 319
+  },
+  {
+    "dataset": "espn_team_box",
+    "season": 2025,
+    "game_id": "401726454",
+    "rows": 2
+  },
+  {
+    "dataset": "player_boxes",
+    "season": 2025,
+    "game_id": "401726454",
+    "rows": 35
+  }
+]

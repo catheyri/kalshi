@@ -12,6 +12,8 @@ Independent research area for a potential college basketball model. Initial scop
 
 ## Project boundary
 
+The [full three-season dataset](dataset/README.md) materializes completed games from 2023–24 through 2025–26, with separate pace and lineup eligibility, identity checks, and [coverage reporting](dataset/coverage_report.md).
+
 Keep basketball code, dependencies, configuration, credentials, raw data, derived datasets, and models inside this directory. Do not import golf modules or reuse golf data, environments, databases, or collectors. Any future Kalshi collector should be independently implemented here.
 
 This branch contains research, a source audit, and a historical data collector. Local datasets belong in `data/`, which is ignored by this directory's `.gitignore`. Collection dependencies are in `data_collection/requirements.txt`; research dependencies are in `research/requirements.txt`. Both use this project's local `.venv/`. No trained model, paid subscription, or scheduled collector has been created.

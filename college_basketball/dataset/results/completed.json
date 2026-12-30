@@ -1,0 +1,25 @@
+{
+  "finished_at_utc": "2026-12-30T03:45:35.952734+00:00",
+  "games_audited": 18835,
+  "run_manifest_sha256": "78aeb0864e371438344bde9128fbe6f259512a7a47dbe1fc2190c700b1eb7aa0",
+  "artifact_inventory_sha256": "d05562eb78eaef3c4c0943fb1db3ca1430ad024ae7f765e9a5db414bd3389eb8",
+  "table_manifest_sha256": "a0fda877dccd1fdd6f20e6613a120a962ab88c36ecc40d1ffff06d5d79797a4d",
+  "summary_sha256": "2f0f1efdd448f757d3b5c70be2645bda8b935269d2f0f771d6bc2cde97d728b9",
+  "catalog_sha256": "6f8f2c69ccc861cf5d31e22a2bcf0dda2f4bb04aecf5cbd2dc62e15e3da5c2d1",
+  "coverage_sha256": "4632b6bf288987cdb4360ad262f5a61fdf5531860978aeea9cc788719c1bbcb2",
+  "finalizer_sha256": "46beab7b8b7330e17d0b12968cf26e7c01f81018883e2ca25f420c39ef1eaa9a",
+  "audit_sha256": "f45e3eb38c800e9d344ba2ba3326cefbb15c0b21e0c62858cf9c159e33e3dc4f",
+  "checks": [
+    "all_18835_schedule_games_present",
+    "frozen_inputs_and_engines_unchanged",
+    "pace_scoring_and_box_checks",
+    "canonical_home_away_by_team_id",
+    "period_count_conservation",
+    "team_and_joint_time_partitions",
+    "five_player_lineups",
+    "minute_bounds_recomputed",
+    "eligibility_rules",
+    "frozen_sample_regression",
+    "parquet_counts_and_exposure"
+  ]
+}
