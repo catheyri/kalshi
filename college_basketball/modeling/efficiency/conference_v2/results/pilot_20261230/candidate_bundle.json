@@ -1,0 +1,3718 @@
+{
+  "version": "efficiency_conference_v2",
+  "protocol_sha256": "7b31d0e3fda15d592463aae6300c06c1c2351df6a11b219a8aac59ccc37eafb6",
+  "baseline": {
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "season": 2027,
+    "as_of_day": 20819,
+    "baseline": 0.05547347342333571,
+    "context_coefficients": {
+      "venue": 0.0421578012008578,
+      "neutral": 0.010871504659456943,
+      "conference": 0.007990139367691515,
+      "season_progress": 0.027636151771187983
+    },
+    "team_effects": {
+      "103": {
+        "name": "Boston College Eagles",
+        "offense": 0.0375387515097457,
+        "defense": -0.035728724583550316
+      },
+      "104": {
+        "name": "Boston University Terriers",
+        "offense": 0.044901416158575035,
+        "defense": -0.003204646432658628
+      },
+      "107": {
+        "name": "Holy Cross Crusaders",
+        "offense": -0.10610597283832318,
+        "defense": 0.044395318489883595
+      },
+      "108": {
+        "name": "Harvard Crimson",
+        "offense": -0.04297012269541269,
+        "defense": -0.0038005722066618234
+      },
+      "111": {
+        "name": "Northeastern Huskies",
+        "offense": 0.0026845973984761964,
+        "defense": 0.0267623335950981
+      },
+      "112358": {
+        "name": "Long Island University Sharks",
+        "offense": -0.06905972257952893,
+        "defense": 0.01844763567425665
+      },
+      "113": {
+        "name": "Massachusetts Minutemen",
+        "offense": -0.05260226273710712,
+        "defense": -0.04461040463330721
+      },
+      "116": {
+        "name": "Mount St. Mary's Mountaineers",
+        "offense": -0.11276627038118206,
+        "defense": 0.040575961290212716
+      },
+      "119": {
+        "name": "Towson Tigers",
+        "offense": -0.047233438022639074,
+        "defense": -0.06257722579421825
+      },
+      "12": {
+        "name": "Arizona Wildcats",
+        "offense": 0.11448049419021199,
+        "defense": -0.09205908090168083
+      },
+      "120": {
+        "name": "Maryland Terrapins",
+        "offense": 0.03652740783192139,
+        "defense": -0.021545565012684665
+      },
+      "127": {
+        "name": "Michigan State Spartans",
+        "offense": 0.09893319069562106,
+        "defense": -0.09660669028171186
+      },
+      "13": {
+        "name": "Cal Poly Mustangs",
+        "offense": 0.015672708425981497,
+        "defense": 0.03883958748047896
+      },
+      "130": {
+        "name": "Michigan Wolverines",
+        "offense": 0.090357066524649,
+        "defense": -0.05091796758478615
+      },
+      "135": {
+        "name": "Minnesota Golden Gophers",
+        "offense": 0.0739636878673943,
+        "defense": -0.06326058969129997
+      },
+      "139": {
+        "name": "Saint Louis Billikens",
+        "offense": 0.0781851763999422,
+        "defense": -0.02886015891996606
+      },
+      "140": {
+        "name": "Kansas City Roos",
+        "offense": -0.0215160989683665,
+        "defense": 0.03915970017056755
+      },
+      "142": {
+        "name": "Missouri Tigers",
+        "offense": 0.05899032904516467,
+        "defense": -0.05010939793520254
+      },
+      "145": {
+        "name": "Ole Miss Rebels",
+        "offense": 0.06969882101369698,
+        "defense": -0.11399373845055735
+      },
+      "147": {
+        "name": "Montana State Bobcats",
+        "offense": 0.018359199481176047,
+        "defense": -0.01328048348796577
+      },
+      "149": {
+        "name": "Montana Grizzlies",
+        "offense": -0.04830787758163977,
+        "defense": 0.006875064212116665
+      },
+      "150": {
+        "name": "Duke Blue Devils",
+        "offense": 0.09468244381117685,
+        "defense": -0.13116243364534239
+      },
+      "151": {
+        "name": "East Carolina Pirates",
+        "offense": -0.05631054633591819,
+        "defense": 0.018080628527145554
+      },
+      "152": {
+        "name": "NC State Wolfpack",
+        "offense": 0.10931360383241372,
+        "defense": -0.019577601631091963
+      },
+      "153": {
+        "name": "North Carolina Tar Heels",
+        "offense": 0.0451925432246293,
+        "defense": -0.050931100090249634
+      },
+      "154": {
+        "name": "Wake Forest Demon Deacons",
+        "offense": 0.08755426500757274,
+        "defense": -0.020146844498549338
+      },
+      "155": {
+        "name": "North Dakota Fighting Hawks",
+        "offense": -0.034720018971935246,
+        "defense": 0.05970463272324095
+      },
+      "156": {
+        "name": "Creighton Bluejays",
+        "offense": 0.06438066544117017,
+        "defense": -0.055185749550931175
+      },
+      "158": {
+        "name": "Nebraska Cornhuskers",
+        "offense": 0.09713562326554345,
+        "defense": -0.09227863697160134
+      },
+      "159": {
+        "name": "Dartmouth Big Green",
+        "offense": -0.019063664777109076,
+        "defense": 0.01739954206594355
+      },
+      "16": {
+        "name": "Sacramento State Hornets",
+        "offense": -0.043703285803938535,
+        "defense": 0.01087977475842748
+      },
+      "160": {
+        "name": "New Hampshire Wildcats",
+        "offense": -0.11594512701690696,
+        "defense": -0.010578899121078103
+      },
+      "161": {
+        "name": "Fairleigh Dickinson Knights",
+        "offense": -0.07000902058070636,
+        "defense": 0.042088508161395026
+      },
+      "163": {
+        "name": "Princeton Tigers",
+        "offense": -0.005922058455299251,
+        "defense": -0.0029891150110309492
+      },
+      "164": {
+        "name": "Rutgers Scarlet Knights",
+        "offense": 0.07394891079229128,
+        "defense": -0.03342436982503276
+      },
+      "166": {
+        "name": "New Mexico State Aggies",
+        "offense": -0.028028159506666,
+        "defense": 0.0058446764005192125
+      },
+      "167": {
+        "name": "New Mexico Lobos",
+        "offense": 0.05960451137333236,
+        "defense": -0.038005092711938644
+      },
+      "171": {
+        "name": "Columbia Lions",
+        "offense": 0.021003804684038535,
+        "defense": 0.020355201094888833
+      },
+      "172": {
+        "name": "Cornell Big Red",
+        "offense": 0.028823093447462523,
+        "defense": 0.025940999091793916
+      },
+      "179": {
+        "name": "St. Bonaventure Bonnies",
+        "offense": 0.025253915082793836,
+        "defense": -0.007269323629403482
+      },
+      "183": {
+        "name": "Syracuse Orange",
+        "offense": 0.042108364064443675,
+        "defense": -0.09286945611905506
+      },
+      "189": {
+        "name": "Bowling Green Falcons",
+        "offense": 0.03601508206394078,
+        "defense": 0.05370956515367054
+      },
+      "193": {
+        "name": "Miami (OH) RedHawks",
+        "offense": 0.045700970555114566,
+        "defense": -0.006710939990147254
+      },
+      "194": {
+        "name": "Ohio State Buckeyes",
+        "offense": 0.08988221815948122,
+        "defense": -0.027439882272047834
+      },
+      "195": {
+        "name": "Ohio Bobcats",
+        "offense": 0.03017483569158381,
+        "defense": 0.022138230483617554
+      },
+      "197": {
+        "name": "Oklahoma State Cowboys",
+        "offense": 0.07328638196569615,
+        "defense": -0.07170737220044157
+      },
+      "198": {
+        "name": "Oral Roberts Golden Eagles",
+        "offense": 0.0011372284583437114,
+        "defense": 0.027106417782548773
+      },
+      "2": {
+        "name": "Auburn Tigers",
+        "offense": 0.093575188316743,
+        "defense": -0.07979237194884024
+      },
+      "2000": {
+        "name": "Abilene Christian Wildcats",
+        "offense": -0.004738819093493214,
+        "defense": 0.026225831392634166
+      },
+      "2005": {
+        "name": "Air Force Falcons",
+        "offense": -0.007864544049002916,
+        "defense": 0.06556617362737989
+      },
+      "2006": {
+        "name": "Akron Zips",
+        "offense": 0.03043096852099292,
+        "defense": -0.03704053483336424
+      },
+      "201": {
+        "name": "Oklahoma Sooners",
+        "offense": 0.03412598495203408,
+        "defense": -0.02709068532972692
+      },
+      "2010": {
+        "name": "Alabama A&M Bulldogs",
+        "offense": -0.05650683394125812,
+        "defense": 0.05792233201415694
+      },
+      "2011": {
+        "name": "Alabama State Hornets",
+        "offense": -0.06488755211857583,
+        "defense": 0.06398457591809074
+      },
+      "2016": {
+        "name": "Alcorn State Braves",
+        "offense": -0.1405152731851505,
+        "defense": 0.0986528565062819
+      },
+      "202": {
+        "name": "Tulsa Golden Hurricane",
+        "offense": 0.0445641528234408,
+        "defense": -0.050514638065340116
+      },
+      "2026": {
+        "name": "App State Mountaineers",
+        "offense": -0.009360272968458058,
+        "defense": -0.039107771585771896
+      },
+      "2029": {
+        "name": "Arkansas-Pine Bluff Golden Lions",
+        "offense": -0.13720873386215188,
+        "defense": 0.12519174737677785
+      },
+      "2031": {
+        "name": "Little Rock Trojans",
+        "offense": 0.004566656202642264,
+        "defense": 0.06928904373674216
+      },
+      "2032": {
+        "name": "Arkansas State Red Wolves",
+        "offense": 0.026584971871456173,
+        "defense": -0.00911245563872215
+      },
+      "204": {
+        "name": "Oregon State Beavers",
+        "offense": 0.06695104775183244,
+        "defense": 0.0030910037454988165
+      },
+      "2046": {
+        "name": "Austin Peay Governors",
+        "offense": -0.048132295458849346,
+        "defense": -0.0035750805169831004
+      },
+      "2050": {
+        "name": "Ball State Cardinals",
+        "offense": -0.06681948110818367,
+        "defense": 0.01156594320375705
+      },
+      "2057": {
+        "name": "Belmont Bruins",
+        "offense": -0.010904233072791956,
+        "defense": -0.020376421236151725
+      },
+      "2065": {
+        "name": "Bethune-Cookman Wildcats",
+        "offense": -0.011059055332633443,
+        "defense": 0.008762213301572319
+      },
+      "2066": {
+        "name": "Binghamton Bearcats",
+        "offense": -0.04727061064255908,
+        "defense": 0.06755161855668013
+      },
+      "2083": {
+        "name": "Bucknell Bison",
+        "offense": -0.06306662678294027,
+        "defense": 0.03971298506493471
+      },
+      "2084": {
+        "name": "Buffalo Bulls",
+        "offense": -0.00706844600143877,
+        "defense": -0.0024946068152194283
+      },
+      "2086": {
+        "name": "Butler Bulldogs",
+        "offense": 0.052748688677023065,
+        "defense": -0.012377163216649112
+      },
+      "2097": {
+        "name": "Campbell Fighting Camels",
+        "offense": 0.050282539903800154,
+        "defense": 0.043351239300223346
+      },
+      "2099": {
+        "name": "Canisius Golden Griffins",
+        "offense": -0.1204096346821571,
+        "defense": 0.08141464898891754
+      },
+      "21": {
+        "name": "San Diego State Aztecs",
+        "offense": 0.06369101215822784,
+        "defense": -0.06894037191369919
+      },
+      "2110": {
+        "name": "Central Arkansas Bears",
+        "offense": 0.006737081488646856,
+        "defense": -0.002662426364196746
+      },
+      "2115": {
+        "name": "Central Connecticut Blue Devils",
+        "offense": -0.06964313156427666,
+        "defense": 0.02024763154337201
+      },
+      "2116": {
+        "name": "UCF Knights",
+        "offense": 0.07097979938810212,
+        "defense": -0.0025232153382699655
+      },
+      "2117": {
+        "name": "Central Michigan Chippewas",
+        "offense": -0.024051415355856025,
+        "defense": 0.042638446765418
+      },
+      "2127": {
+        "name": "Charleston Southern Buccaneers",
+        "offense": -0.0142485921233542,
+        "defense": 0.029697306352191956
+      },
+      "213": {
+        "name": "Penn State Nittany Lions",
+        "offense": 0.028505315191858588,
+        "defense": -0.007046528379955502
+      },
+      "2130": {
+        "name": "Chicago State Cougars",
+        "offense": -0.0608716719571639,
+        "defense": 0.08671122426506045
+      },
+      "2132": {
+        "name": "Cincinnati Bearcats",
+        "offense": 0.04773129294242007,
+        "defense": -0.09984343294412609
+      },
+      "2142": {
+        "name": "Colgate Raiders",
+        "offense": 0.002361237367071711,
+        "defense": 0.0009658797758200917
+      },
+      "2154": {
+        "name": "Coppin State Eagles",
+        "offense": -0.11870014365797485,
+        "defense": 0.02452051767642364
+      },
+      "2166": {
+        "name": "Davidson Wildcats",
+        "offense": 0.0016900680378006095,
+        "defense": -0.06815349128260578
+      },
+      "2168": {
+        "name": "Dayton Flyers",
+        "offense": 0.02933964813255632,
+        "defense": -0.009775340121705587
+      },
+      "2169": {
+        "name": "Delaware State Hornets",
+        "offense": -0.11020850897722115,
+        "defense": 0.04185858360116621
+      },
+      "2172": {
+        "name": "Denver Pioneers",
+        "offense": 0.02938236774789811,
+        "defense": 0.0445022352540088
+      },
+      "2174": {
+        "name": "Detroit Mercy Titans",
+        "offense": -0.07615166391402833,
+        "defense": 0.061133999162738734
+      },
+      "218": {
+        "name": "Temple Owls",
+        "offense": 0.035094293084413385,
+        "defense": 0.02954075510690885
+      },
+      "2181": {
+        "name": "Drake Bulldogs",
+        "offense": 0.011573391857611864,
+        "defense": 0.012588591619369444
+      },
+      "2182": {
+        "name": "Drexel Dragons",
+        "offense": -0.03754585524546461,
+        "defense": 0.004580400003806546
+      },
+      "2184": {
+        "name": "Duquesne Dukes",
+        "offense": -0.00014658680274240131,
+        "defense": 0.021469913977645593
+      },
+      "219": {
+        "name": "Pennsylvania Quakers",
+        "offense": 0.0017415870758870193,
+        "defense": 0.0002610369170977011
+      },
+      "2193": {
+        "name": "East Tennessee State Buccaneers",
+        "offense": 0.00603930726327823,
+        "defense": 0.01217999611151678
+      },
+      "2197": {
+        "name": "Eastern Illinois Panthers",
+        "offense": -0.07596507161801529,
+        "defense": 0.07304343035662861
+      },
+      "2198": {
+        "name": "Eastern Kentucky Colonels",
+        "offense": -0.028301120796264328,
+        "defense": 0.058385224996427176
+      },
+      "2199": {
+        "name": "Eastern Michigan Eagles",
+        "offense": -0.02649399181291983,
+        "defense": -0.039195419392183004
+      },
+      "221": {
+        "name": "Pittsburgh Panthers",
+        "offense": 0.044046506648973666,
+        "defense": -0.06904003339894295
+      },
+      "2210": {
+        "name": "Elon Phoenix",
+        "offense": -0.000293598261710869,
+        "defense": 0.022400593817260648
+      },
+      "2217": {
+        "name": "Fairfield Stags",
+        "offense": -0.049016193679173654,
+        "defense": 0.007544249315838945
+      },
+      "222": {
+        "name": "Villanova Wildcats",
+        "offense": 0.03171453521022502,
+        "defense": -0.07215827479944234
+      },
+      "2226": {
+        "name": "Florida Atlantic Owls",
+        "offense": 0.005845026976760234,
+        "defense": 0.03689310961907678
+      },
+      "2229": {
+        "name": "Florida International Panthers",
+        "offense": 0.014349105211958474,
+        "defense": -0.0016262622429245798
+      },
+      "2230": {
+        "name": "Fordham Rams",
+        "offense": -0.001815020282060844,
+        "defense": -0.022350948044055144
+      },
+      "2239": {
+        "name": "Cal State Fullerton Titans",
+        "offense": 0.017712375981151496,
+        "defense": 0.000715128969697908
+      },
+      "2241": {
+        "name": "Gardner-Webb Runnin' Bulldogs",
+        "offense": -0.07000760431455144,
+        "defense": 0.06140929077212091
+      },
+      "2244": {
+        "name": "George Mason Patriots",
+        "offense": 0.0022256837149899466,
+        "defense": -0.06679306677764602
+      },
+      "2247": {
+        "name": "Georgia State Panthers",
+        "offense": 0.006418791838162657,
+        "defense": 0.03233012109031475
+      },
+      "225": {
+        "name": "Brown Bears",
+        "offense": -0.06453840742039288,
+        "defense": 0.0036898442564992917
+      },
+      "2250": {
+        "name": "Gonzaga Bulldogs",
+        "offense": 0.08386411524442064,
+        "defense": -0.10440703778063802
+      },
+      "2253": {
+        "name": "Grand Canyon Lopes",
+        "offense": 0.045836005464011606,
+        "defense": -0.058759636313988936
+      },
+      "2261": {
+        "name": "Hampton Pirates",
+        "offense": -0.09964238873311579,
+        "defense": 0.014890897088415282
+      },
+      "227": {
+        "name": "Rhode Island Rams",
+        "offense": 0.0048466481459309985,
+        "defense": -0.022353582036734806
+      },
+      "2272": {
+        "name": "High Point Panthers",
+        "offense": 0.022898927302300854,
+        "defense": -0.051099444966468274
+      },
+      "2275": {
+        "name": "Hofstra Pride",
+        "offense": -0.02010318542964537,
+        "defense": 0.015811741130523353
+      },
+      "2277": {
+        "name": "Houston Christian Huskies",
+        "offense": 0.023905302417708538,
+        "defense": 0.035451304629307144
+      },
+      "228": {
+        "name": "Clemson Tigers",
+        "offense": 0.007142822068297365,
+        "defense": -0.03411554000375873
+      },
+      "2287": {
+        "name": "Illinois State Redbirds",
+        "offense": 0.05598517793592781,
+        "defense": -0.025428781543340367
+      },
+      "2294": {
+        "name": "Iowa Hawkeyes",
+        "offense": 0.09249031527883116,
+        "defense": -0.0694207269685966
+      },
+      "2296": {
+        "name": "Jackson State Tigers",
+        "offense": -0.11932724909682284,
+        "defense": 0.036809518871426236
+      },
+      "23": {
+        "name": "San Jos\u00e9 State Spartans",
+        "offense": 0.021786813737521473,
+        "defense": 0.03366965032234164
+      },
+      "2305": {
+        "name": "Kansas Jayhawks",
+        "offense": 0.09465587672362638,
+        "defense": -0.10085072959874569
+      },
+      "2306": {
+        "name": "Kansas State Wildcats",
+        "offense": 0.007465781783437868,
+        "defense": -0.014285151323752035
+      },
+      "2309": {
+        "name": "Kent State Golden Flashes",
+        "offense": -0.007755569541022239,
+        "defense": -0.02462175961574303
+      },
+      "231": {
+        "name": "Furman Paladins",
+        "offense": 0.04053131741886064,
+        "defense": 0.0034642309527626474
+      },
+      "232": {
+        "name": "Charleston Cougars",
+        "offense": 0.009644157874122525,
+        "defense": 0.01213811094221269
+      },
+      "2320": {
+        "name": "Lamar Cardinals",
+        "offense": 0.026206232141632,
+        "defense": 0.02018240858189483
+      },
+      "2325": {
+        "name": "La Salle Explorers",
+        "offense": -0.017712011345300087,
+        "defense": 0.04460996365635932
+      },
+      "2329": {
+        "name": "Lehigh Mountain Hawks",
+        "offense": -0.042750477464802185,
+        "defense": 0.03701195868542597
+      },
+      "233": {
+        "name": "South Dakota Coyotes",
+        "offense": -0.024126754331198035,
+        "defense": 0.04851300988531506
+      },
+      "2330": {
+        "name": "Le Moyne Dolphins",
+        "offense": -0.06812008917860188,
+        "defense": 0.018861550141384294
+      },
+      "2335": {
+        "name": "Liberty Flames",
+        "offense": 0.06695364336788658,
+        "defense": 0.027494234941998198
+      },
+      "2344": {
+        "name": "Longwood Lancers",
+        "offense": 0.006290585905675637,
+        "defense": 0.045660989713105685
+      },
+      "2348": {
+        "name": "Louisiana Tech Bulldogs",
+        "offense": -0.05193539821292117,
+        "defense": -0.04078780637566904
+      },
+      "2349": {
+        "name": "UMass Lowell River Hawks",
+        "offense": -0.02788353875970016,
+        "defense": 0.009754478058455465
+      },
+      "235": {
+        "name": "Memphis Tigers",
+        "offense": 0.05913043903501693,
+        "defense": -0.023230013178605582
+      },
+      "2350": {
+        "name": "Loyola Chicago Ramblers",
+        "offense": -0.013560029172819886,
+        "defense": -0.04339917645706935
+      },
+      "2351": {
+        "name": "Loyola Marymount Lions",
+        "offense": -0.017269700449570057,
+        "defense": 0.0014969524813963034
+      },
+      "2352": {
+        "name": "Loyola Maryland Greyhounds",
+        "offense": -0.09287770036200563,
+        "defense": 0.04520044711382264
+      },
+      "236": {
+        "name": "Chattanooga Mocs",
+        "offense": 0.003297944762054432,
+        "defense": 0.054632218185426386
+      },
+      "2363": {
+        "name": "Manhattan Jaspers",
+        "offense": -0.035530623245585695,
+        "defense": 0.033991430357050635
+      },
+      "2368": {
+        "name": "Marist Red Foxes",
+        "offense": -0.101607636996751,
+        "defense": -0.02518332216199155
+      },
+      "2377": {
+        "name": "McNeese Cowboys",
+        "offense": 0.05750599561375058,
+        "defense": -0.010717830129214602
+      },
+      "2378": {
+        "name": "UMBC Retrievers",
+        "offense": -0.10145465050287104,
+        "defense": 0.014386398210290158
+      },
+      "2379": {
+        "name": "Maryland Eastern Shore Hawks",
+        "offense": -0.15103702297596075,
+        "defense": 0.041316938981589814
+      },
+      "238": {
+        "name": "Vanderbilt Commodores",
+        "offense": 0.1144094872716093,
+        "defense": -0.11761439697010773
+      },
+      "2382": {
+        "name": "Mercer Bears",
+        "offense": -0.0003619579607347331,
+        "defense": 0.0075325272502293214
+      },
+      "2385": {
+        "name": "Mercyhurst Lakers",
+        "offense": -0.0636939656712302,
+        "defense": 0.01141568234959082
+      },
+      "239": {
+        "name": "Baylor Bears",
+        "offense": 0.07312232224113221,
+        "defense": -0.07028336724346733
+      },
+      "2390": {
+        "name": "Miami Hurricanes",
+        "offense": 0.08972518659908796,
+        "defense": -0.09141516306479032
+      },
+      "2393": {
+        "name": "Middle Tennessee Blue Raiders",
+        "offense": -0.0067953428100236786,
+        "defense": 0.002649171746995444
+      },
+      "24": {
+        "name": "Stanford Cardinal",
+        "offense": 0.004066648482144657,
+        "defense": -0.05624406516404241
+      },
+      "2400": {
+        "name": "Mississippi Valley State Delta Devils",
+        "offense": -0.11778330939113604,
+        "defense": 0.0616825949349014
+      },
+      "2405": {
+        "name": "Monmouth Hawks",
+        "offense": -0.06910248516685409,
+        "defense": -0.008371544330355356
+      },
+      "2413": {
+        "name": "Morehead State Eagles",
+        "offense": -0.01883501263476162,
+        "defense": 0.06653314965065125
+      },
+      "2415": {
+        "name": "Morgan State Bears",
+        "offense": -0.10375045914769002,
+        "defense": 0.07813606800603391
+      },
+      "242": {
+        "name": "Rice Owls",
+        "offense": 0.018364601466316393,
+        "defense": 0.02031712047519807
+      },
+      "2426": {
+        "name": "Navy Midshipmen",
+        "offense": -0.07442730034254338,
+        "defense": 0.029801843900618935
+      },
+      "2427": {
+        "name": "UNC Asheville Bulldogs",
+        "offense": -0.03317051866750642,
+        "defense": 0.05007486371797053
+      },
+      "2428": {
+        "name": "North Carolina Central Eagles",
+        "offense": -0.08873801293681,
+        "defense": 0.05960775920072274
+      },
+      "2429": {
+        "name": "Charlotte 49ers",
+        "offense": 0.04730141152899017,
+        "defense": 0.00817632216702293
+      },
+      "2430": {
+        "name": "UNC Greensboro Spartans",
+        "offense": -0.0010038882381763674,
+        "defense": 0.04929659904136052
+      },
+      "2433": {
+        "name": "UL Monroe Warhawks",
+        "offense": -0.05827667172821906,
+        "defense": 0.06884091616218772
+      },
+      "2437": {
+        "name": "Omaha Mavericks",
+        "offense": -0.044460068409775164,
+        "defense": 0.026033708896360974
+      },
+      "2439": {
+        "name": "UNLV Rebels",
+        "offense": 0.01809001401429762,
+        "defense": 0.0029541347378879046
+      },
+      "2440": {
+        "name": "Nevada Wolf Pack",
+        "offense": 0.043020050085947746,
+        "defense": -0.050383005739566375
+      },
+      "2441": {
+        "name": "New Haven Chargers",
+        "offense": -0.12232320772068588,
+        "defense": 0.017691596491747664
+      },
+      "2443": {
+        "name": "LSU New Orleans Privateers",
+        "offense": -0.05123405221948893,
+        "defense": 0.053928063739786036
+      },
+      "2447": {
+        "name": "Nicholls Colonels",
+        "offense": -0.09325156195571538,
+        "defense": 0.014547481395763485
+      },
+      "2448": {
+        "name": "North Carolina A&T Aggies",
+        "offense": -0.029632061564817815,
+        "defense": 0.03180487733174877
+      },
+      "2449": {
+        "name": "North Dakota State Bison",
+        "offense": 0.02396011641872434,
+        "defense": 0.06417317925771455
+      },
+      "245": {
+        "name": "Texas A&M Aggies",
+        "offense": 0.0830733050324378,
+        "defense": -0.08231851073159864
+      },
+      "2450": {
+        "name": "Norfolk State Spartans",
+        "offense": -0.056769317089374806,
+        "defense": 0.05582570868274771
+      },
+      "2453": {
+        "name": "North Alabama Lions",
+        "offense": -0.05221339847990061,
+        "defense": 0.05552566023951015
+      },
+      "2454": {
+        "name": "North Florida Ospreys",
+        "offense": -0.027211269183421503,
+        "defense": 0.035684156296462176
+      },
+      "2458": {
+        "name": "Northern Colorado Bears",
+        "offense": -0.019392683705654584,
+        "defense": 0.039897499162425604
+      },
+      "2459": {
+        "name": "Northern Illinois Huskies",
+        "offense": 0.030054519410349943,
+        "defense": 0.02564308315897788
+      },
+      "2460": {
+        "name": "Northern Iowa Panthers",
+        "offense": -0.007055635123957992,
+        "defense": 0.007964519276728985
+      },
+      "2463": {
+        "name": "Cal State Northridge Matadors",
+        "offense": -0.020045086104443447,
+        "defense": -0.007096780799782196
+      },
+      "2464": {
+        "name": "Northern Arizona Lumberjacks",
+        "offense": 0.020734862952355423,
+        "defense": 0.06515059890459564
+      },
+      "2466": {
+        "name": "Northwestern State Demons",
+        "offense": -0.028529914771417617,
+        "defense": -0.008911990692316551
+      },
+      "2473": {
+        "name": "Oakland Golden Grizzlies",
+        "offense": -0.001784036654535405,
+        "defense": 0.07773677244877193
+      },
+      "248": {
+        "name": "Houston Cougars",
+        "offense": 0.11763172217266438,
+        "defense": -0.12986651608849006
+      },
+      "2483": {
+        "name": "Oregon Ducks",
+        "offense": 0.06340614448435102,
+        "defense": -0.005065846835497656
+      },
+      "249": {
+        "name": "North Texas Mean Green",
+        "offense": -0.039893267155400855,
+        "defense": -0.02580263396112977
+      },
+      "2492": {
+        "name": "Pepperdine Waves",
+        "offense": 0.020488055334497143,
+        "defense": 0.020672597346816344
+      },
+      "25": {
+        "name": "California Golden Bears",
+        "offense": 0.04799031018336727,
+        "defense": -0.02919859001524147
+      },
+      "250": {
+        "name": "UT Arlington Mavericks",
+        "offense": -0.012657801166363721,
+        "defense": 0.033437988479404365
+      },
+      "2501": {
+        "name": "Portland Pilots",
+        "offense": -0.0372115738763848,
+        "defense": 0.0003637148440603886
+      },
+      "2502": {
+        "name": "Portland State Vikings",
+        "offense": -0.008432754385388283,
+        "defense": -0.005877871889916403
+      },
+      "2504": {
+        "name": "Prairie View A&M Panthers",
+        "offense": -0.06979780820695335,
+        "defense": 0.0516265503827498
+      },
+      "2506": {
+        "name": "Presbyterian Blue Hose",
+        "offense": 0.003497243730696572,
+        "defense": 0.040837821298973016
+      },
+      "2507": {
+        "name": "Providence Friars",
+        "offense": 0.008784954900391575,
+        "defense": -0.07220208310010531
+      },
+      "2509": {
+        "name": "Purdue Boilermakers",
+        "offense": 0.11040424313043669,
+        "defense": -0.025772183240171956
+      },
+      "251": {
+        "name": "Texas Longhorns",
+        "offense": 0.10039471134435281,
+        "defense": -0.09375163461218446
+      },
+      "2511": {
+        "name": "Queens University Royals",
+        "offense": 0.051875945012772644,
+        "defense": 0.0606484156671056
+      },
+      "2514": {
+        "name": "Quinnipiac Bobcats",
+        "offense": -0.06041875652403082,
+        "defense": 0.04590757154381722
+      },
+      "2515": {
+        "name": "Radford Highlanders",
+        "offense": -0.03948824309680765,
+        "defense": 0.0006508780294713759
+      },
+      "252": {
+        "name": "BYU Cougars",
+        "offense": 0.09778470422324902,
+        "defense": -0.07482998508154817
+      },
+      "2520": {
+        "name": "Rider Broncs",
+        "offense": -0.07376306753840181,
+        "defense": 0.10043198767420053
+      },
+      "2523": {
+        "name": "Robert Morris Colonials",
+        "offense": -0.08617040256771069,
+        "defense": 0.023751958551752148
+      },
+      "2529": {
+        "name": "Sacred Heart Pioneers",
+        "offense": -0.002110786995380412,
+        "defense": 0.10177277484749803
+      },
+      "253": {
+        "name": "Southern Utah Thunderbirds",
+        "offense": -0.05284755025524745,
+        "defense": 0.044189314915250716
+      },
+      "2534": {
+        "name": "Sam Houston Bearkats",
+        "offense": 0.025439050938362216,
+        "defense": -0.040999631070948554
+      },
+      "2535": {
+        "name": "Samford Bulldogs",
+        "offense": 0.01396523198299558,
+        "defense": 0.02583907410102817
+      },
+      "2539": {
+        "name": "San Francisco Dons",
+        "offense": -0.025033965919364715,
+        "defense": -0.0359125706668599
+      },
+      "254": {
+        "name": "Utah Utes",
+        "offense": -0.019152556903692605,
+        "defense": 0.027441047590503607
+      },
+      "2540": {
+        "name": "UC Santa Barbara Gauchos",
+        "offense": 0.027390915166643576,
+        "defense": -0.047619640311760116
+      },
+      "2541": {
+        "name": "Santa Clara Broncos",
+        "offense": 0.07443677193288051,
+        "defense": -0.007648268704328112
+      },
+      "2545": {
+        "name": "SE Louisiana Lions",
+        "offense": -0.03904625754262313,
+        "defense": 0.03236281038985358
+      },
+      "2546": {
+        "name": "Southeast Missouri State Redhawks",
+        "offense": -0.01454191570096389,
+        "defense": 0.06513901742493851
+      },
+      "2547": {
+        "name": "Seattle U Redhawks",
+        "offense": -0.003513978767282239,
+        "defense": -0.088748545824796
+      },
+      "2550": {
+        "name": "Seton Hall Pirates",
+        "offense": -0.01033037729014621,
+        "defense": -0.1329662975813849
+      },
+      "256": {
+        "name": "James Madison Dukes",
+        "offense": 0.035097016042874116,
+        "defense": -0.002246896032992538
+      },
+      "2561": {
+        "name": "Siena Saints",
+        "offense": 0.043678023769010976,
+        "defense": 0.014731253477249798
+      },
+      "2565": {
+        "name": "SIU Edwardsville Cougars",
+        "offense": -0.0752281648964024,
+        "defense": -0.015191982938114
+      },
+      "2567": {
+        "name": "SMU Mustangs",
+        "offense": 0.07162274317292007,
+        "defense": -0.03166391236404655
+      },
+      "2569": {
+        "name": "South Carolina State Bulldogs",
+        "offense": -0.08984966462375431,
+        "defense": 0.02241806304585076
+      },
+      "257": {
+        "name": "Richmond Spiders",
+        "offense": 0.04192375852345916,
+        "defense": 0.014939579284507424
+      },
+      "2571": {
+        "name": "South Dakota State Jackrabbits",
+        "offense": 0.02708869673801803,
+        "defense": 0.018705750319725187
+      },
+      "2572": {
+        "name": "Southern Miss Golden Eagles",
+        "offense": -0.07533583518537584,
+        "defense": 0.04776662590043564
+      },
+      "2579": {
+        "name": "South Carolina Gamecocks",
+        "offense": 0.03529897880258112,
+        "defense": -0.04428028689932144
+      },
+      "258": {
+        "name": "Virginia Cavaliers",
+        "offense": 0.1055345476281008,
+        "defense": -0.10563355593298436
+      },
+      "2582": {
+        "name": "Southern Jaguars",
+        "offense": -0.05416508877723442,
+        "defense": 0.05658214186227002
+      },
+      "259": {
+        "name": "Virginia Tech Hokies",
+        "offense": 0.06259785334784225,
+        "defense": -0.044322923658270404
+      },
+      "2598": {
+        "name": "Saint Francis Red Wolves",
+        "offense": -0.036760939842880876,
+        "defense": 0.04464147510156318
+      },
+      "2599": {
+        "name": "St. John's Red Storm",
+        "offense": 0.08645217363842582,
+        "defense": -0.10659802427479433
+      },
+      "26": {
+        "name": "UCLA Bruins",
+        "offense": 0.11540163362994822,
+        "defense": -0.09010493985631392
+      },
+      "2603": {
+        "name": "Saint Joseph's Hawks",
+        "offense": -0.03125502924455496,
+        "defense": -0.05705135776254857
+      },
+      "2608": {
+        "name": "Saint Mary's Gaels",
+        "offense": 0.0935250852965859,
+        "defense": -0.0005418276818661894
+      },
+      "261": {
+        "name": "Vermont Catamounts",
+        "offense": 0.02691389242908581,
+        "defense": 0.049456389796284174
+      },
+      "2612": {
+        "name": "Saint Peter's Peacocks",
+        "offense": -0.07582981958531222,
+        "defense": 0.004216753578593989
+      },
+      "2617": {
+        "name": "Stephen F. Austin Lumberjacks",
+        "offense": 0.017470058661876398,
+        "defense": 0.0026731741087457407
+      },
+      "2619": {
+        "name": "Stony Brook Seawolves",
+        "offense": 0.002158033600294021,
+        "defense": -0.008934895139131323
+      },
+      "2623": {
+        "name": "Missouri State Bears",
+        "offense": -0.050689405984639134,
+        "defense": 0.009161689627273225
+      },
+      "2627": {
+        "name": "Tarleton State Texans",
+        "offense": -0.04505247240356451,
+        "defense": 0.011151496496769069
+      },
+      "2628": {
+        "name": "TCU Horned Frogs",
+        "offense": 0.08087740338243657,
+        "defense": -0.0528890174964617
+      },
+      "2630": {
+        "name": "UT Martin Skyhawks",
+        "offense": 0.016475524566798853,
+        "defense": -0.0009636968841730202
+      },
+      "2633": {
+        "name": "Tennessee Volunteers",
+        "offense": 0.04389876799953352,
+        "defense": -0.0920970730626832
+      },
+      "2634": {
+        "name": "Tennessee State Tigers",
+        "offense": -0.029338614454501602,
+        "defense": -0.03817925737097338
+      },
+      "2635": {
+        "name": "Tennessee Tech Golden Eagles",
+        "offense": 0.08026199823647813,
+        "defense": 0.011770128467307135
+      },
+      "2636": {
+        "name": "UTSA Roadrunners",
+        "offense": -0.051152110835149776,
+        "defense": 0.0610032893623769
+      },
+      "2638": {
+        "name": "UTEP Miners",
+        "offense": -0.03386027599492346,
+        "defense": -0.0070018677567856
+      },
+      "264": {
+        "name": "Washington Huskies",
+        "offense": 0.040568232846292525,
+        "defense": -0.00849906222295332
+      },
+      "2640": {
+        "name": "Texas Southern Tigers",
+        "offense": -0.0732721800773643,
+        "defense": 0.02977708155369012
+      },
+      "2641": {
+        "name": "Texas Tech Red Raiders",
+        "offense": 0.06114569181812423,
+        "defense": -0.13601875522986395
+      },
+      "2643": {
+        "name": "The Citadel Bulldogs",
+        "offense": -0.06594202807769349,
+        "defense": 0.05261936816306716
+      },
+      "2649": {
+        "name": "Toledo Rockets",
+        "offense": 0.0028928043855040685,
+        "defense": -0.00906879224630335
+      },
+      "265": {
+        "name": "Washington State Cougars",
+        "offense": -0.005429652964722567,
+        "defense": -0.0017964979200910884
+      },
+      "2653": {
+        "name": "Troy Trojans",
+        "offense": -0.008427081111140721,
+        "defense": 0.058721775260943666
+      },
+      "2655": {
+        "name": "Tulane Green Wave",
+        "offense": -0.012307439312442523,
+        "defense": 0.04302508884250317
+      },
+      "2670": {
+        "name": "VCU Rams",
+        "offense": 0.07820536248226499,
+        "defense": -0.023836353314228887
+      },
+      "2674": {
+        "name": "Valparaiso Beacons",
+        "offense": -0.009837402552266393,
+        "defense": -0.02973263850839932
+      },
+      "2678": {
+        "name": "VMI Keydets",
+        "offense": -0.05451673701080165,
+        "defense": 0.035226643652778715
+      },
+      "2681": {
+        "name": "Wagner Seahawks",
+        "offense": -0.10253043439252092,
+        "defense": 0.008713344891508221
+      },
+      "269": {
+        "name": "Marquette Golden Eagles",
+        "offense": 0.05817983248218866,
+        "defense": -0.1112695938656583
+      },
+      "2692": {
+        "name": "Weber State Wildcats",
+        "offense": -0.031558986353580856,
+        "defense": 0.06463832840996035
+      },
+      "2697": {
+        "name": "West Florida Argonauts",
+        "offense": -0.01814587623351546,
+        "defense": 0.055038098019930516
+      },
+      "2698": {
+        "name": "West Georgia Wolves",
+        "offense": -0.045871098891249816,
+        "defense": 0.04805195825011487
+      },
+      "27": {
+        "name": "UC Riverside Highlanders",
+        "offense": -0.07064903865288617,
+        "defense": 0.0021813114676521215
+      },
+      "270": {
+        "name": "Milwaukee Panthers",
+        "offense": -0.008302849187941481,
+        "defense": 0.04097748844460485
+      },
+      "2710": {
+        "name": "Western Illinois Leathernecks",
+        "offense": -0.06939458671171035,
+        "defense": 0.045199254123978426
+      },
+      "2711": {
+        "name": "Western Michigan Broncos",
+        "offense": 0.01670042191627245,
+        "defense": -0.015324713589977241
+      },
+      "2717": {
+        "name": "Western Carolina Catamounts",
+        "offense": 0.0025784611897024536,
+        "defense": 0.018446882665785008
+      },
+      "2724": {
+        "name": "Wichita State Shockers",
+        "offense": 0.04865181694350251,
+        "defense": -0.03817663131883082
+      },
+      "2729": {
+        "name": "William & Mary Tribe",
+        "offense": 0.012410408901629864,
+        "defense": 0.009779977837258343
+      },
+      "2737": {
+        "name": "Winthrop Eagles",
+        "offense": 0.02056708459450151,
+        "defense": 0.07779052295023059
+      },
+      "2739": {
+        "name": "Green Bay Phoenix",
+        "offense": 0.017656413829006335,
+        "defense": 0.02014340236153451
+      },
+      "2747": {
+        "name": "Wofford Terriers",
+        "offense": 0.010288012895504097,
+        "defense": 0.0667962425816671
+      },
+      "275": {
+        "name": "Wisconsin Badgers",
+        "offense": 0.030509059801114534,
+        "defense": -0.08371940368065135
+      },
+      "2750": {
+        "name": "Wright State Raiders",
+        "offense": 0.052462493259880415,
+        "defense": -0.013809199600163096
+      },
+      "2751": {
+        "name": "Wyoming Cowboys",
+        "offense": 0.05566212119385521,
+        "defense": -0.03611213307105306
+      },
+      "2752": {
+        "name": "Xavier Musketeers",
+        "offense": 0.027509748154815914,
+        "defense": -0.07847378930944725
+      },
+      "2754": {
+        "name": "Youngstown State Penguins",
+        "offense": -0.02621011395405598,
+        "defense": 0.011562856240576456
+      },
+      "2755": {
+        "name": "Grambling Tigers",
+        "offense": -0.050023454192412636,
+        "defense": 0.01751490631112482
+      },
+      "276": {
+        "name": "Marshall Thundering Herd",
+        "offense": -0.010402755774066661,
+        "defense": -0.021847503771036822
+      },
+      "277": {
+        "name": "West Virginia Mountaineers",
+        "offense": 0.0966240517636961,
+        "defense": -0.08861433313353419
+      },
+      "2771": {
+        "name": "Merrimack Warriors",
+        "offense": -0.02073921362386694,
+        "defense": -0.011310373194517753
+      },
+      "278": {
+        "name": "Fresno State Bulldogs",
+        "offense": -0.024089801816749065,
+        "defense": 0.029115373309856352
+      },
+      "279": {
+        "name": "Pacific Tigers",
+        "offense": 0.010635646966809603,
+        "defense": -0.02176626678453302
+      },
+      "28": {
+        "name": "UC San Diego Tritons",
+        "offense": -0.001800449626090268,
+        "defense": 0.05069406216859158
+      },
+      "2803": {
+        "name": "Bryant Bulldogs",
+        "offense": -0.07295445188428494,
+        "defense": 0.017732078396743886
+      },
+      "2815": {
+        "name": "Lindenwood Lions",
+        "offense": -0.08617003255779179,
+        "defense": -0.0003640929444932636
+      },
+      "282": {
+        "name": "Indiana State Sycamores",
+        "offense": -0.05060902576096159,
+        "defense": 0.01596801419760119
+      },
+      "2837": {
+        "name": "East Texas A&M Lions",
+        "offense": -0.03933886057170213,
+        "defense": 0.06083279808683009
+      },
+      "284": {
+        "name": "Stonehill Skyhawks",
+        "offense": -0.09802353921483102,
+        "defense": -0.015545989233299038
+      },
+      "2856": {
+        "name": "California Baptist Lancers",
+        "offense": -0.03907538139303501,
+        "defense": 0.04358972818545186
+      },
+      "2870": {
+        "name": "Purdue Fort Wayne Mastodons",
+        "offense": -0.061087871168251984,
+        "defense": 0.052890724984022204
+      },
+      "288": {
+        "name": "Lipscomb Bisons",
+        "offense": -0.0025239089440197092,
+        "defense": 0.05574281363371828
+      },
+      "2885": {
+        "name": "NJIT Highlanders",
+        "offense": -0.11328628523230737,
+        "defense": 0.023169178724668713
+      },
+      "290": {
+        "name": "Georgia Southern Eagles",
+        "offense": -0.03036283661305239,
+        "defense": 0.02450868480053752
+      },
+      "2900": {
+        "name": "St. Thomas Tommies",
+        "offense": 0.05501695245300956,
+        "defense": 0.015971490256394136
+      },
+      "2908": {
+        "name": "South Carolina Upstate Spartans",
+        "offense": -0.0729686838924432,
+        "defense": 0.031728064738471444
+      },
+      "2916": {
+        "name": "Incarnate Word Cardinals",
+        "offense": -0.07417508567860023,
+        "defense": 0.03211149202943392
+      },
+      "292": {
+        "name": "UT Rio Grande Valley Vaqueros",
+        "offense": -0.01128024276730122,
+        "defense": 0.0044595969918236784
+      },
+      "2934": {
+        "name": "Cal State Bakersfield Roadrunners",
+        "offense": -0.004053512652116682,
+        "defense": -0.0009493371973632913
+      },
+      "294": {
+        "name": "Jacksonville Dolphins",
+        "offense": -0.019999135710915716,
+        "defense": 0.06835869229667647
+      },
+      "295": {
+        "name": "Old Dominion Monarchs",
+        "offense": 0.02649738894032359,
+        "defense": -0.01372032844849037
+      },
+      "299": {
+        "name": "Long Beach State Beach",
+        "offense": 0.0003687701701624755,
+        "defense": 0.05445625221400369
+      },
+      "30": {
+        "name": "USC Trojans",
+        "offense": 0.06958499521247101,
+        "defense": -0.11011581975218122
+      },
+      "300": {
+        "name": "UC Irvine Anteaters",
+        "offense": -0.0006276663556076637,
+        "defense": -0.039100631029207716
+      },
+      "301": {
+        "name": "San Diego Toreros",
+        "offense": 0.004740067136344209,
+        "defense": -0.002154451263866906
+      },
+      "302": {
+        "name": "UC Davis Aggies",
+        "offense": -0.027100078542119165,
+        "defense": -0.012112275241538918
+      },
+      "304": {
+        "name": "Idaho State Bengals",
+        "offense": -0.021699348129127695,
+        "defense": 0.05353521441815888
+      },
+      "305": {
+        "name": "DePaul Blue Demons",
+        "offense": 0.01852675824996851,
+        "defense": -0.0999226383179956
+      },
+      "3084": {
+        "name": "Utah Valley Wolverines",
+        "offense": -0.022955212780466194,
+        "defense": -0.00917685141709912
+      },
+      "309": {
+        "name": "Louisiana Ragin' Cajuns",
+        "offense": -0.0723349196506841,
+        "defense": 0.007345927639614053
+      },
+      "3101": {
+        "name": "Utah Tech Trailblazers",
+        "offense": -0.0047177182369798915,
+        "defense": 0.048725089486802584
+      },
+      "311": {
+        "name": "Maine Black Bears",
+        "offense": -0.1067362476331887,
+        "defense": 0.02614955219110017
+      },
+      "314": {
+        "name": "Iona Gaels",
+        "offense": -0.047001814705584434,
+        "defense": -0.004471081331984236
+      },
+      "315": {
+        "name": "Niagara Purple Eagles",
+        "offense": -0.06239520072679578,
+        "defense": 0.06047635887805765
+      },
+      "322": {
+        "name": "Lafayette Leopards",
+        "offense": -0.062428264997930354,
+        "defense": 0.027902653114066603
+      },
+      "324": {
+        "name": "Coastal Carolina Chanticleers",
+        "offense": -0.04446377894612614,
+        "defense": -0.0010720418042629528
+      },
+      "325": {
+        "name": "Cleveland State Vikings",
+        "offense": -0.0429491943706035,
+        "defense": 0.08936255543622383
+      },
+      "326": {
+        "name": "Texas State Bobcats",
+        "offense": 0.05343824103270633,
+        "defense": -0.028758247073308835
+      },
+      "328": {
+        "name": "Utah State Aggies",
+        "offense": 0.14393402061610888,
+        "defense": -0.06928204097857457
+      },
+      "331": {
+        "name": "Eastern Washington Eagles",
+        "offense": -0.026127373960209373,
+        "defense": 0.018923518202171124
+      },
+      "333": {
+        "name": "Alabama Crimson Tide",
+        "offense": 0.08737116024442554,
+        "defense": -0.023817685819666087
+      },
+      "338": {
+        "name": "Kennesaw State Owls",
+        "offense": -0.02054922821903925,
+        "defense": -0.03880916004582717
+      },
+      "339": {
+        "name": "Evansville Purple Aces",
+        "offense": -0.027999547969901825,
+        "defense": 0.026004049223153435
+      },
+      "344": {
+        "name": "Mississippi State Bulldogs",
+        "offense": 0.06261778298524585,
+        "defense": -0.04723385253976745
+      },
+      "349": {
+        "name": "Army Black Knights",
+        "offense": -0.07318398213439664,
+        "defense": 0.04021898384110262
+      },
+      "350": {
+        "name": "UNC Wilmington Seahawks",
+        "offense": 0.07908923374681381,
+        "defense": 0.022871533034847343
+      },
+      "356": {
+        "name": "Illinois Fighting Illini",
+        "offense": 0.21503337922695281,
+        "defense": -0.10463848699937968
+      },
+      "357": {
+        "name": "Texas A&M-Corpus Christi Islanders",
+        "offense": -0.02039244911890057,
+        "defense": -0.0002462509480723596
+      },
+      "36": {
+        "name": "Colorado State Rams",
+        "offense": 0.04657580958728816,
+        "defense": 0.015920181908800495
+      },
+      "38": {
+        "name": "Colorado Buffaloes",
+        "offense": 0.052350541419741485,
+        "defense": -0.023247015463353823
+      },
+      "399": {
+        "name": "UAlbany Great Danes",
+        "offense": -0.0723424652192495,
+        "defense": 0.051893233980664866
+      },
+      "41": {
+        "name": "UConn Huskies",
+        "offense": 0.09191320027190163,
+        "defense": -0.0984695720097778
+      },
+      "43": {
+        "name": "Yale Bulldogs",
+        "offense": -0.009495331319558889,
+        "defense": 0.0036508803134735284
+      },
+      "44": {
+        "name": "American University Eagles",
+        "offense": 0.008080644073798618,
+        "defense": 0.02312931416213487
+      },
+      "45": {
+        "name": "George Washington Revolutionaries",
+        "offense": 0.055594219349657845,
+        "defense": -0.06601847057972791
+      },
+      "46": {
+        "name": "Georgetown Hoyas",
+        "offense": 0.06906007790226251,
+        "defense": 0.026790182743763487
+      },
+      "47": {
+        "name": "Howard Bison",
+        "offense": -0.05975047145213108,
+        "defense": -0.02326992927482961
+      },
+      "48": {
+        "name": "Delaware Blue Hens",
+        "offense": 0.007776430857881259,
+        "defense": -0.0041366726405773855
+      },
+      "5": {
+        "name": "UAB Blazers",
+        "offense": 0.008711927957627482,
+        "defense": 0.038447960847880845
+      },
+      "50": {
+        "name": "Florida A&M Rattlers",
+        "offense": -0.15614868215568342,
+        "defense": 0.06419986090826317
+      },
+      "52": {
+        "name": "Florida State Seminoles",
+        "offense": 0.06347253723257129,
+        "defense": -0.031212884650007634
+      },
+      "526": {
+        "name": "Florida Gulf Coast Eagles",
+        "offense": 0.016367670307793108,
+        "defense": 0.03881173197891991
+      },
+      "55": {
+        "name": "Jacksonville State Gamecocks",
+        "offense": -0.0021202087409651622,
+        "defense": 0.03580019477856208
+      },
+      "56": {
+        "name": "Stetson Hatters",
+        "offense": 0.0018796364420595347,
+        "defense": 0.08798270690771919
+      },
+      "57": {
+        "name": "Florida Gators",
+        "offense": 0.12248446860612425,
+        "defense": -0.08095942850665414
+      },
+      "58": {
+        "name": "South Florida Bulls",
+        "offense": 0.07147706652786039,
+        "defense": 0.006039579334072963
+      },
+      "59": {
+        "name": "Georgia Tech Yellow Jackets",
+        "offense": -0.008961676518322177,
+        "defense": 0.02022115176181457
+      },
+      "6": {
+        "name": "South Alabama Jaguars",
+        "offense": -0.01669401410780656,
+        "defense": 0.05467523746646631
+      },
+      "61": {
+        "name": "Georgia Bulldogs",
+        "offense": 0.0704737557949216,
+        "defense": -0.037096848483714535
+      },
+      "62": {
+        "name": "Hawai'i Rainbow Warriors",
+        "offense": -0.03300043799373711,
+        "defense": -0.0398977720735159
+      },
+      "66": {
+        "name": "Iowa State Cyclones",
+        "offense": 0.03332090995765186,
+        "defense": -0.15007471995786076
+      },
+      "68": {
+        "name": "Boise State Broncos",
+        "offense": 0.04730388999899289,
+        "defense": -0.011879777372064559
+      },
+      "70": {
+        "name": "Idaho Vandals",
+        "offense": 0.020635750515017946,
+        "defense": 0.02257450646109892
+      },
+      "71": {
+        "name": "Bradley Braves",
+        "offense": -0.07007646953162916,
+        "defense": 0.014731445354464292
+      },
+      "77": {
+        "name": "Northwestern Wildcats",
+        "offense": 0.007377029023274503,
+        "defense": 0.011636142202008681
+      },
+      "79": {
+        "name": "Southern Illinois Salukis",
+        "offense": 0.02682342457383241,
+        "defense": 0.00795127887107666
+      },
+      "8": {
+        "name": "Arkansas Razorbacks",
+        "offense": 0.0779974325414189,
+        "defense": -0.05465145641449159
+      },
+      "82": {
+        "name": "UIC Flames",
+        "offense": 0.02044421705089871,
+        "defense": -0.01732487181543419
+      },
+      "84": {
+        "name": "Indiana Hoosiers",
+        "offense": 0.12297444110862703,
+        "defense": -0.061440661992612805
+      },
+      "85": {
+        "name": "IU Indianapolis Jaguars",
+        "offense": -0.003941345814615385,
+        "defense": 0.05006172388447587
+      },
+      "87": {
+        "name": "Notre Dame Fighting Irish",
+        "offense": 0.08205944737682663,
+        "defense": 0.004432405497793997
+      },
+      "88": {
+        "name": "Southern Indiana Screaming Eagles",
+        "offense": -0.07073247005510809,
+        "defense": 0.013632750279147851
+      },
+      "9": {
+        "name": "Arizona State Sun Devils",
+        "offense": 0.05401391418679408,
+        "defense": -0.036173474595273605
+      },
+      "91": {
+        "name": "Bellarmine Knights",
+        "offense": 0.017523102423769112,
+        "defense": 0.05600040388377074
+      },
+      "93": {
+        "name": "Murray State Racers",
+        "offense": 0.044911998191418175,
+        "defense": -0.06533572330992467
+      },
+      "94": {
+        "name": "Northern Kentucky Norse",
+        "offense": -0.04082626350481897,
+        "defense": 0.0382474071718486
+      },
+      "96": {
+        "name": "Kentucky Wildcats",
+        "offense": 0.07315120183627423,
+        "defense": -0.03973452292789368
+      },
+      "97": {
+        "name": "Louisville Cardinals",
+        "offense": 0.053495419902433214,
+        "defense": -0.0467173712910778
+      },
+      "98": {
+        "name": "Western Kentucky Hilltoppers",
+        "offense": 0.029703967827284287,
+        "defense": -0.021598412002353462
+      },
+      "99": {
+        "name": "LSU Tigers",
+        "offense": 0.11518205268563404,
+        "defense": -0.05766645781182235
+      }
+    },
+    "unknown_team_effect": 0.0,
+    "positive_defense_means": "allows more scoring",
+    "units": "points per own regulation possession; coefficients in PPP or log PPP per family",
+    "warning": "Historical season-end fit; not a live/current-season forecast. No calibrated score distribution."
+  },
+  "corrected": {
+    "version": "efficiency_bias_v1",
+    "mode": "paired_plus_nonconference",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "season": 2027,
+    "as_of_day": 20819,
+    "baseline": 0.05536014261526367,
+    "context_coefficients": {
+      "venue": 0.015601260260683212,
+      "neutral": 0.010986687509733133,
+      "conference": 0.008813908644398653,
+      "season_progress": 0.027583519867830097,
+      "nonconference_venue": 0.03261452210963813
+    },
+    "team_effects": {
+      "103": {
+        "name": "Boston College Eagles",
+        "offense": 0.03448945463799912,
+        "defense": -0.03256814667947192
+      },
+      "104": {
+        "name": "Boston University Terriers",
+        "offense": 0.04851919967722297,
+        "defense": -0.00679374517620131
+      },
+      "107": {
+        "name": "Holy Cross Crusaders",
+        "offense": -0.10466837674486348,
+        "defense": 0.04287924416043377
+      },
+      "108": {
+        "name": "Harvard Crimson",
+        "offense": -0.0410140156906574,
+        "defense": -0.005777923941626357
+      },
+      "111": {
+        "name": "Northeastern Huskies",
+        "offense": 0.003988167979851235,
+        "defense": 0.02538734347420768
+      },
+      "112358": {
+        "name": "Long Island University Sharks",
+        "offense": -0.06741545864409962,
+        "defense": 0.016959602185402756
+      },
+      "113": {
+        "name": "Massachusetts Minutemen",
+        "offense": -0.05502218160984036,
+        "defense": -0.04218458470741155
+      },
+      "116": {
+        "name": "Mount St. Mary's Mountaineers",
+        "offense": -0.11243248795684013,
+        "defense": 0.039993969176568354
+      },
+      "119": {
+        "name": "Towson Tigers",
+        "offense": -0.04654079150995374,
+        "defense": -0.06340690870237792
+      },
+      "12": {
+        "name": "Arizona Wildcats",
+        "offense": 0.11093900714555564,
+        "defense": -0.08855222082717833
+      },
+      "120": {
+        "name": "Maryland Terrapins",
+        "offense": 0.033843617149373256,
+        "defense": -0.019040553094495274
+      },
+      "127": {
+        "name": "Michigan State Spartans",
+        "offense": 0.09453551536943898,
+        "defense": -0.09226821239465116
+      },
+      "13": {
+        "name": "Cal Poly Mustangs",
+        "offense": 0.014074629570536632,
+        "defense": 0.04049283337761315
+      },
+      "130": {
+        "name": "Michigan Wolverines",
+        "offense": 0.08643710186613017,
+        "defense": -0.0467726227802566
+      },
+      "135": {
+        "name": "Minnesota Golden Gophers",
+        "offense": 0.06926845727909867,
+        "defense": -0.05831446388217292
+      },
+      "139": {
+        "name": "Saint Louis Billikens",
+        "offense": 0.07435354265333531,
+        "defense": -0.024975284964503394
+      },
+      "140": {
+        "name": "Kansas City Roos",
+        "offense": -0.02071665281459394,
+        "defense": 0.03829543313318213
+      },
+      "142": {
+        "name": "Missouri Tigers",
+        "offense": 0.05533018354056087,
+        "defense": -0.04635398330068551
+      },
+      "145": {
+        "name": "Ole Miss Rebels",
+        "offense": 0.066432656724252,
+        "defense": -0.11051067285153796
+      },
+      "147": {
+        "name": "Montana State Bobcats",
+        "offense": 0.018305964567285664,
+        "defense": -0.013434350208502288
+      },
+      "149": {
+        "name": "Montana Grizzlies",
+        "offense": -0.04794059863588265,
+        "defense": 0.006388060261373072
+      },
+      "150": {
+        "name": "Duke Blue Devils",
+        "offense": 0.09092274282280657,
+        "defense": -0.12731265528422292
+      },
+      "151": {
+        "name": "East Carolina Pirates",
+        "offense": -0.0587055403406139,
+        "defense": 0.020503346608717086
+      },
+      "152": {
+        "name": "NC State Wolfpack",
+        "offense": 0.1039282525424933,
+        "defense": -0.013958299190142416
+      },
+      "153": {
+        "name": "North Carolina Tar Heels",
+        "offense": 0.03952148761281749,
+        "defense": -0.04531147152324621
+      },
+      "154": {
+        "name": "Wake Forest Demon Deacons",
+        "offense": 0.08412369681017624,
+        "defense": -0.01662272732214973
+      },
+      "155": {
+        "name": "North Dakota Fighting Hawks",
+        "offense": -0.0320130041251161,
+        "defense": 0.05691793603304059
+      },
+      "156": {
+        "name": "Creighton Bluejays",
+        "offense": 0.05992618614464002,
+        "defense": -0.05065538923127968
+      },
+      "158": {
+        "name": "Nebraska Cornhuskers",
+        "offense": 0.09452216942635605,
+        "defense": -0.08968161880548256
+      },
+      "159": {
+        "name": "Dartmouth Big Green",
+        "offense": -0.016846606391838256,
+        "defense": 0.014998969180403337
+      },
+      "16": {
+        "name": "Sacramento State Hornets",
+        "offense": -0.044772747884710765,
+        "defense": 0.012050268041997063
+      },
+      "160": {
+        "name": "New Hampshire Wildcats",
+        "offense": -0.11322028955202144,
+        "defense": -0.013297076992385932
+      },
+      "161": {
+        "name": "Fairleigh Dickinson Knights",
+        "offense": -0.06677702065767563,
+        "defense": 0.03884812434035741
+      },
+      "163": {
+        "name": "Princeton Tigers",
+        "offense": -0.004343505632431154,
+        "defense": -0.004705526663803878
+      },
+      "164": {
+        "name": "Rutgers Scarlet Knights",
+        "offense": 0.06967911655026483,
+        "defense": -0.02895133957718885
+      },
+      "166": {
+        "name": "New Mexico State Aggies",
+        "offense": -0.027515256786625565,
+        "defense": 0.005361654404566391
+      },
+      "167": {
+        "name": "New Mexico Lobos",
+        "offense": 0.05698604035763436,
+        "defense": -0.03537302729413619
+      },
+      "171": {
+        "name": "Columbia Lions",
+        "offense": 0.021867063090326593,
+        "defense": 0.019438989107060854
+      },
+      "172": {
+        "name": "Cornell Big Red",
+        "offense": 0.03181097479236567,
+        "defense": 0.022875505881038382
+      },
+      "179": {
+        "name": "St. Bonaventure Bonnies",
+        "offense": 0.023343031723304906,
+        "defense": -0.005276407953132903
+      },
+      "183": {
+        "name": "Syracuse Orange",
+        "offense": 0.0374728462990871,
+        "defense": -0.08799282204659
+      },
+      "189": {
+        "name": "Bowling Green Falcons",
+        "offense": 0.03609823378200954,
+        "defense": 0.053445672882872004
+      },
+      "193": {
+        "name": "Miami (OH) RedHawks",
+        "offense": 0.04524515200328985,
+        "defense": -0.006099174709821102
+      },
+      "194": {
+        "name": "Ohio State Buckeyes",
+        "offense": 0.08424338685017252,
+        "defense": -0.021503399115819218
+      },
+      "195": {
+        "name": "Ohio Bobcats",
+        "offense": 0.031945554227169805,
+        "defense": 0.020264845955398944
+      },
+      "197": {
+        "name": "Oklahoma State Cowboys",
+        "offense": 0.0685733459286629,
+        "defense": -0.06696883931230212
+      },
+      "198": {
+        "name": "Oral Roberts Golden Eagles",
+        "offense": 0.0018445125053962127,
+        "defense": 0.026409940543616218
+      },
+      "2": {
+        "name": "Auburn Tigers",
+        "offense": 0.08946701493330639,
+        "defense": -0.07550332806328561
+      },
+      "2000": {
+        "name": "Abilene Christian Wildcats",
+        "offense": -0.003030123473145763,
+        "defense": 0.024465877515619086
+      },
+      "2005": {
+        "name": "Air Force Falcons",
+        "offense": -0.009014240144848234,
+        "defense": 0.0666684241568863
+      },
+      "2006": {
+        "name": "Akron Zips",
+        "offense": 0.033359269469948764,
+        "defense": -0.03967002822297598
+      },
+      "201": {
+        "name": "Oklahoma Sooners",
+        "offense": 0.030172429366458135,
+        "defense": -0.023101403928840268
+      },
+      "2010": {
+        "name": "Alabama A&M Bulldogs",
+        "offense": -0.05366588700303964,
+        "defense": 0.05510376903415453
+      },
+      "2011": {
+        "name": "Alabama State Hornets",
+        "offense": -0.0607175041479663,
+        "defense": 0.060097917158839186
+      },
+      "2016": {
+        "name": "Alcorn State Braves",
+        "offense": -0.13667446059866675,
+        "defense": 0.09506843636941227
+      },
+      "202": {
+        "name": "Tulsa Golden Hurricane",
+        "offense": 0.042525404121271794,
+        "defense": -0.04838328454447003
+      },
+      "2026": {
+        "name": "App State Mountaineers",
+        "offense": -0.010164450620962006,
+        "defense": -0.03848880057795697
+      },
+      "2029": {
+        "name": "Arkansas-Pine Bluff Golden Lions",
+        "offense": -0.13296033984409641,
+        "defense": 0.12127556127518627
+      },
+      "2031": {
+        "name": "Little Rock Trojans",
+        "offense": 0.007861644105812138,
+        "defense": 0.06597306856125248
+      },
+      "2032": {
+        "name": "Arkansas State Red Wolves",
+        "offense": 0.030512168691052315,
+        "defense": -0.013061038769258012
+      },
+      "204": {
+        "name": "Oregon State Beavers",
+        "offense": 0.06270997972742272,
+        "defense": 0.007369643404000004
+      },
+      "2046": {
+        "name": "Austin Peay Governors",
+        "offense": -0.04723060451504191,
+        "defense": -0.004621187912634109
+      },
+      "2050": {
+        "name": "Ball State Cardinals",
+        "offense": -0.06369245043974237,
+        "defense": 0.008464180351018601
+      },
+      "2057": {
+        "name": "Belmont Bruins",
+        "offense": -0.012225824643626761,
+        "defense": -0.019068798572072245
+      },
+      "2065": {
+        "name": "Bethune-Cookman Wildcats",
+        "offense": -0.007804907937087353,
+        "defense": 0.005744091131336122
+      },
+      "2066": {
+        "name": "Binghamton Bearcats",
+        "offense": -0.04339006501496099,
+        "defense": 0.06366115014199913
+      },
+      "2083": {
+        "name": "Bucknell Bison",
+        "offense": -0.061624010637956445,
+        "defense": 0.03828466021681008
+      },
+      "2084": {
+        "name": "Buffalo Bulls",
+        "offense": -0.00662922729791685,
+        "defense": -0.003003964359866513
+      },
+      "2086": {
+        "name": "Butler Bulldogs",
+        "offense": 0.04875740939120745,
+        "defense": -0.008491942140749827
+      },
+      "2097": {
+        "name": "Campbell Fighting Camels",
+        "offense": 0.05298569868384081,
+        "defense": 0.04066931144240917
+      },
+      "2099": {
+        "name": "Canisius Golden Griffins",
+        "offense": -0.11598745399576851,
+        "defense": 0.07706155182699913
+      },
+      "21": {
+        "name": "San Diego State Aztecs",
+        "offense": 0.06015867230734262,
+        "defense": -0.06543158594133797
+      },
+      "2110": {
+        "name": "Central Arkansas Bears",
+        "offense": 0.008435532761441171,
+        "defense": -0.004444442502499935
+      },
+      "2115": {
+        "name": "Central Connecticut Blue Devils",
+        "offense": -0.06558246798806025,
+        "defense": 0.016260051088692443
+      },
+      "2116": {
+        "name": "UCF Knights",
+        "offense": 0.06638990746800405,
+        "defense": 0.002023160498407712
+      },
+      "2117": {
+        "name": "Central Michigan Chippewas",
+        "offense": -0.02317540633421242,
+        "defense": 0.04198277476848415
+      },
+      "2127": {
+        "name": "Charleston Southern Buccaneers",
+        "offense": -0.01064688343877165,
+        "defense": 0.026034457513254904
+      },
+      "213": {
+        "name": "Penn State Nittany Lions",
+        "offense": 0.02401890222357203,
+        "defense": -0.0018584141681624673
+      },
+      "2130": {
+        "name": "Chicago State Cougars",
+        "offense": -0.0567907107836482,
+        "defense": 0.08280923605311981
+      },
+      "2132": {
+        "name": "Cincinnati Bearcats",
+        "offense": 0.043262108908395616,
+        "defense": -0.09525383776499807
+      },
+      "2142": {
+        "name": "Colgate Raiders",
+        "offense": 0.004663553059478882,
+        "defense": -0.0013292211926062146
+      },
+      "2154": {
+        "name": "Coppin State Eagles",
+        "offense": -0.1150529086070017,
+        "defense": 0.021000127917640093
+      },
+      "2166": {
+        "name": "Davidson Wildcats",
+        "offense": -0.000855694703724013,
+        "defense": -0.0655619860121711
+      },
+      "2168": {
+        "name": "Dayton Flyers",
+        "offense": 0.026246131930297265,
+        "defense": -0.006712879682022688
+      },
+      "2169": {
+        "name": "Delaware State Hornets",
+        "offense": -0.105990728614763,
+        "defense": 0.03763193220564622
+      },
+      "2172": {
+        "name": "Denver Pioneers",
+        "offense": 0.03217527984553632,
+        "defense": 0.041774262615121585
+      },
+      "2174": {
+        "name": "Detroit Mercy Titans",
+        "offense": -0.07368748164514961,
+        "defense": 0.058696675014543814
+      },
+      "218": {
+        "name": "Temple Owls",
+        "offense": 0.03347854896078786,
+        "defense": 0.031204204079563702
+      },
+      "2181": {
+        "name": "Drake Bulldogs",
+        "offense": 0.009139675510937825,
+        "defense": 0.014834991401027236
+      },
+      "2182": {
+        "name": "Drexel Dragons",
+        "offense": -0.036600674256035054,
+        "defense": 0.0036742116094107954
+      },
+      "2184": {
+        "name": "Duquesne Dukes",
+        "offense": -0.002199902231680314,
+        "defense": 0.023639077399424637
+      },
+      "219": {
+        "name": "Pennsylvania Quakers",
+        "offense": 0.002401765640233043,
+        "defense": -0.0005457696205192706
+      },
+      "2193": {
+        "name": "East Tennessee State Buccaneers",
+        "offense": 0.007448049090468334,
+        "defense": 0.010608228994043354
+      },
+      "2197": {
+        "name": "Eastern Illinois Panthers",
+        "offense": -0.07291181416562231,
+        "defense": 0.07002338944775766
+      },
+      "2198": {
+        "name": "Eastern Kentucky Colonels",
+        "offense": -0.027062401411619846,
+        "defense": 0.0571499597512247
+      },
+      "2199": {
+        "name": "Eastern Michigan Eagles",
+        "offense": -0.025597749810060192,
+        "defense": -0.040187705271006506
+      },
+      "221": {
+        "name": "Pittsburgh Panthers",
+        "offense": 0.03972099235667916,
+        "defense": -0.06476854659354123
+      },
+      "2210": {
+        "name": "Elon Phoenix",
+        "offense": 0.0005643586952381554,
+        "defense": 0.021404457565659927
+      },
+      "2217": {
+        "name": "Fairfield Stags",
+        "offense": -0.0466253153337542,
+        "defense": 0.005045647143726759
+      },
+      "222": {
+        "name": "Villanova Wildcats",
+        "offense": 0.028128072085462752,
+        "defense": -0.0685201153659371
+      },
+      "2226": {
+        "name": "Florida Atlantic Owls",
+        "offense": 0.00386378033934856,
+        "defense": 0.03875523736952775
+      },
+      "2229": {
+        "name": "Florida International Panthers",
+        "offense": 0.014863329896360867,
+        "defense": -0.0022244651493521558
+      },
+      "2230": {
+        "name": "Fordham Rams",
+        "offense": -0.0023906417811417452,
+        "defense": -0.021746155290806788
+      },
+      "2239": {
+        "name": "Cal State Fullerton Titans",
+        "offense": 0.022565783141495557,
+        "defense": -0.003925086248335946
+      },
+      "2241": {
+        "name": "Gardner-Webb Runnin' Bulldogs",
+        "offense": -0.06812813818888423,
+        "defense": 0.05951474201032424
+      },
+      "2244": {
+        "name": "George Mason Patriots",
+        "offense": -0.0006883895121596842,
+        "defense": -0.06382513591282289
+      },
+      "2247": {
+        "name": "Georgia State Panthers",
+        "offense": 0.004134031209090975,
+        "defense": 0.03450583454673552
+      },
+      "225": {
+        "name": "Brown Bears",
+        "offense": -0.06180971795404906,
+        "defense": 0.0008424639809185905
+      },
+      "2250": {
+        "name": "Gonzaga Bulldogs",
+        "offense": 0.07979272829134754,
+        "defense": -0.10038389703163582
+      },
+      "2253": {
+        "name": "Grand Canyon Lopes",
+        "offense": 0.04255632884913748,
+        "defense": -0.055515789594098634
+      },
+      "2261": {
+        "name": "Hampton Pirates",
+        "offense": -0.09645054930260452,
+        "defense": 0.011733019386135272
+      },
+      "227": {
+        "name": "Rhode Island Rams",
+        "offense": 0.0022727374819026687,
+        "defense": -0.019785134342910918
+      },
+      "2272": {
+        "name": "High Point Panthers",
+        "offense": 0.02144341109696198,
+        "defense": -0.04977788224609322
+      },
+      "2275": {
+        "name": "Hofstra Pride",
+        "offense": -0.018606119971242948,
+        "defense": 0.014319431066691453
+      },
+      "2277": {
+        "name": "Houston Christian Huskies",
+        "offense": 0.027218665136753018,
+        "defense": 0.03255484210824098
+      },
+      "228": {
+        "name": "Clemson Tigers",
+        "offense": 0.0040974142414814,
+        "defense": -0.031316676827783926
+      },
+      "2287": {
+        "name": "Illinois State Redbirds",
+        "offense": 0.05549371849799488,
+        "defense": -0.024899821350813586
+      },
+      "2294": {
+        "name": "Iowa Hawkeyes",
+        "offense": 0.08860580990340937,
+        "defense": -0.06554704609702319
+      },
+      "2296": {
+        "name": "Jackson State Tigers",
+        "offense": -0.11540221824025827,
+        "defense": 0.033249078917404314
+      },
+      "23": {
+        "name": "San Jos\u00e9 State Spartans",
+        "offense": 0.019581395341277983,
+        "defense": 0.03572346223235849
+      },
+      "2305": {
+        "name": "Kansas Jayhawks",
+        "offense": 0.09009791723711201,
+        "defense": -0.09654965446759478
+      },
+      "2306": {
+        "name": "Kansas State Wildcats",
+        "offense": 0.0032372095716386084,
+        "defense": -0.009952057413102946
+      },
+      "2309": {
+        "name": "Kent State Golden Flashes",
+        "offense": -0.006927948148963587,
+        "defense": -0.025525258073396714
+      },
+      "231": {
+        "name": "Furman Paladins",
+        "offense": 0.03993747771949333,
+        "defense": 0.004044724793002663
+      },
+      "232": {
+        "name": "Charleston Cougars",
+        "offense": 0.009958057213092387,
+        "defense": 0.011764542376333773
+      },
+      "2320": {
+        "name": "Lamar Cardinals",
+        "offense": 0.028816580930596327,
+        "defense": 0.017841461738318656
+      },
+      "2325": {
+        "name": "La Salle Explorers",
+        "offense": -0.018225936941751772,
+        "defense": 0.04490588042566746
+      },
+      "2329": {
+        "name": "Lehigh Mountain Hawks",
+        "offense": -0.04160161947219572,
+        "defense": 0.03585672595362909
+      },
+      "233": {
+        "name": "South Dakota Coyotes",
+        "offense": -0.02384653350316537,
+        "defense": 0.04807680763080865
+      },
+      "2330": {
+        "name": "Le Moyne Dolphins",
+        "offense": -0.06484049371137453,
+        "defense": 0.01567715390076334
+      },
+      "2335": {
+        "name": "Liberty Flames",
+        "offense": 0.0663827800183822,
+        "defense": 0.027959352744084107
+      },
+      "2344": {
+        "name": "Longwood Lancers",
+        "offense": 0.008828386222506666,
+        "defense": 0.043009720972602285
+      },
+      "2348": {
+        "name": "Louisiana Tech Bulldogs",
+        "offense": -0.05247518914579191,
+        "defense": -0.04051643067097995
+      },
+      "2349": {
+        "name": "UMass Lowell River Hawks",
+        "offense": -0.025148485613010408,
+        "defense": 0.0069377070644929
+      },
+      "235": {
+        "name": "Memphis Tigers",
+        "offense": 0.0557497750032128,
+        "defense": -0.0200231814760545
+      },
+      "2350": {
+        "name": "Loyola Chicago Ramblers",
+        "offense": -0.015040642811752703,
+        "defense": -0.04185727427071086
+      },
+      "2351": {
+        "name": "Loyola Marymount Lions",
+        "offense": -0.019101085046384154,
+        "defense": 0.0033137962998579427
+      },
+      "2352": {
+        "name": "Loyola Maryland Greyhounds",
+        "offense": -0.09058063737904509,
+        "defense": 0.042841734569794794
+      },
+      "236": {
+        "name": "Chattanooga Mocs",
+        "offense": 0.007468299744642562,
+        "defense": 0.050198226658238136
+      },
+      "2363": {
+        "name": "Manhattan Jaspers",
+        "offense": -0.031071168353188773,
+        "defense": 0.029552258359982098
+      },
+      "2368": {
+        "name": "Marist Red Foxes",
+        "offense": -0.1009944762139306,
+        "defense": -0.025870111019273567
+      },
+      "2377": {
+        "name": "McNeese Cowboys",
+        "offense": 0.059447042961453984,
+        "defense": -0.012619978670543012
+      },
+      "2378": {
+        "name": "UMBC Retrievers",
+        "offense": -0.09874457429433654,
+        "defense": 0.011660714792632039
+      },
+      "2379": {
+        "name": "Maryland Eastern Shore Hawks",
+        "offense": -0.14648526896201444,
+        "defense": 0.03700613568953726
+      },
+      "238": {
+        "name": "Vanderbilt Commodores",
+        "offense": 0.11077706029505521,
+        "defense": -0.1139508099361048
+      },
+      "2382": {
+        "name": "Mercer Bears",
+        "offense": 0.0007021941026643258,
+        "defense": 0.006613734195964815
+      },
+      "2385": {
+        "name": "Mercyhurst Lakers",
+        "offense": -0.05962177476803822,
+        "defense": 0.007502101753757472
+      },
+      "239": {
+        "name": "Baylor Bears",
+        "offense": 0.06919300128920647,
+        "defense": -0.06633418403790674
+      },
+      "2390": {
+        "name": "Miami Hurricanes",
+        "offense": 0.08650977750240346,
+        "defense": -0.08813566055403092
+      },
+      "2393": {
+        "name": "Middle Tennessee Blue Raiders",
+        "offense": -0.006827441963894694,
+        "defense": 0.002655330597136622
+      },
+      "24": {
+        "name": "Stanford Cardinal",
+        "offense": -0.00029444531982081843,
+        "defense": -0.05189331928769613
+      },
+      "2400": {
+        "name": "Mississippi Valley State Delta Devils",
+        "offense": -0.11444284858153049,
+        "defense": 0.058635405269992655
+      },
+      "2405": {
+        "name": "Monmouth Hawks",
+        "offense": -0.06768372408025215,
+        "defense": -0.009744060315167818
+      },
+      "2413": {
+        "name": "Morehead State Eagles",
+        "offense": -0.015663449639395328,
+        "defense": 0.06334161930184462
+      },
+      "2415": {
+        "name": "Morgan State Bears",
+        "offense": -0.09997369412128197,
+        "defense": 0.07436005917813897
+      },
+      "242": {
+        "name": "Rice Owls",
+        "offense": 0.01818869038203264,
+        "defense": 0.02038495745770207
+      },
+      "2426": {
+        "name": "Navy Midshipmen",
+        "offense": -0.07207389437491492,
+        "defense": 0.027420908590808032
+      },
+      "2427": {
+        "name": "UNC Asheville Bulldogs",
+        "offense": -0.030964325992395358,
+        "defense": 0.047778460210336715
+      },
+      "2428": {
+        "name": "North Carolina Central Eagles",
+        "offense": -0.08422860875724059,
+        "defense": 0.05523006847995192
+      },
+      "2429": {
+        "name": "Charlotte 49ers",
+        "offense": 0.04499331836091435,
+        "defense": 0.010433833321320272
+      },
+      "2430": {
+        "name": "UNC Greensboro Spartans",
+        "offense": 0.0002314272005509806,
+        "defense": 0.047874263357866716
+      },
+      "2433": {
+        "name": "UL Monroe Warhawks",
+        "offense": -0.05659884781569291,
+        "defense": 0.06706627771522346
+      },
+      "2437": {
+        "name": "Omaha Mavericks",
+        "offense": -0.043099789350184214,
+        "defense": 0.02469966966643746
+      },
+      "2439": {
+        "name": "UNLV Rebels",
+        "offense": 0.014652181574347825,
+        "defense": 0.006378440116727111
+      },
+      "2440": {
+        "name": "Nevada Wolf Pack",
+        "offense": 0.039282988644911886,
+        "defense": -0.04668857589101174
+      },
+      "2441": {
+        "name": "New Haven Chargers",
+        "offense": -0.12056215424728264,
+        "defense": 0.015866927870246145
+      },
+      "2443": {
+        "name": "LSU New Orleans Privateers",
+        "offense": -0.04817790526739544,
+        "defense": 0.05089829457367727
+      },
+      "2447": {
+        "name": "Nicholls Colonels",
+        "offense": -0.09030841619286104,
+        "defense": 0.011493184174760362
+      },
+      "2448": {
+        "name": "North Carolina A&T Aggies",
+        "offense": -0.026543837886693088,
+        "defense": 0.02863690163070158
+      },
+      "2449": {
+        "name": "North Dakota State Bison",
+        "offense": 0.025425031054417093,
+        "defense": 0.0626309355333292
+      },
+      "245": {
+        "name": "Texas A&M Aggies",
+        "offense": 0.07858576672245499,
+        "defense": -0.0776875701039714
+      },
+      "2450": {
+        "name": "Norfolk State Spartans",
+        "offense": -0.053501001427881716,
+        "defense": 0.05270289312615679
+      },
+      "2453": {
+        "name": "North Alabama Lions",
+        "offense": -0.05062569880274654,
+        "defense": 0.05391508170004145
+      },
+      "2454": {
+        "name": "North Florida Ospreys",
+        "offense": -0.02555271721253843,
+        "defense": 0.03393407151267278
+      },
+      "2458": {
+        "name": "Northern Colorado Bears",
+        "offense": -0.013722233776082341,
+        "defense": 0.0343818025918024
+      },
+      "2459": {
+        "name": "Northern Illinois Huskies",
+        "offense": 0.03420813586571459,
+        "defense": 0.021599857950200113
+      },
+      "2460": {
+        "name": "Northern Iowa Panthers",
+        "offense": -0.00850698789764829,
+        "defense": 0.00942897182978981
+      },
+      "2463": {
+        "name": "Cal State Northridge Matadors",
+        "offense": -0.018247229814861037,
+        "defense": -0.008887653830084058
+      },
+      "2464": {
+        "name": "Northern Arizona Lumberjacks",
+        "offense": 0.02606329443275704,
+        "defense": 0.06001772804231421
+      },
+      "2466": {
+        "name": "Northwestern State Demons",
+        "offense": -0.026028145737588916,
+        "defense": -0.011438896847553542
+      },
+      "2473": {
+        "name": "Oakland Golden Grizzlies",
+        "offense": -5.056754249973402e-05,
+        "defense": 0.0760977568710841
+      },
+      "248": {
+        "name": "Houston Cougars",
+        "offense": 0.11310690192562971,
+        "defense": -0.12539704669078539
+      },
+      "2483": {
+        "name": "Oregon Ducks",
+        "offense": 0.059084211340296226,
+        "defense": -0.0007677911241994152
+      },
+      "249": {
+        "name": "North Texas Mean Green",
+        "offense": -0.0425718439457434,
+        "defense": -0.023145946137756217
+      },
+      "2492": {
+        "name": "Pepperdine Waves",
+        "offense": 0.019813956470283264,
+        "defense": 0.021309367521001082
+      },
+      "25": {
+        "name": "California Golden Bears",
+        "offense": 0.04357324327601381,
+        "defense": -0.024572575768939786
+      },
+      "250": {
+        "name": "UT Arlington Mavericks",
+        "offense": -0.00991969222146883,
+        "defense": 0.030643004961717065
+      },
+      "2501": {
+        "name": "Portland Pilots",
+        "offense": -0.03855107305094274,
+        "defense": 0.0016359545316694591
+      },
+      "2502": {
+        "name": "Portland State Vikings",
+        "offense": -0.0025860428633868743,
+        "defense": -0.011450105770324947
+      },
+      "2504": {
+        "name": "Prairie View A&M Panthers",
+        "offense": -0.06580914821403998,
+        "defense": 0.04791517546852185
+      },
+      "2506": {
+        "name": "Presbyterian Blue Hose",
+        "offense": 0.005607697411896027,
+        "defense": 0.03868124929293614
+      },
+      "2507": {
+        "name": "Providence Friars",
+        "offense": 0.004699871977469599,
+        "defense": -0.06805746116104287
+      },
+      "2509": {
+        "name": "Purdue Boilermakers",
+        "offense": 0.10550743602163631,
+        "defense": -0.020953224023690688
+      },
+      "251": {
+        "name": "Texas Longhorns",
+        "offense": 0.0971244148362161,
+        "defense": -0.09031471678865546
+      },
+      "2511": {
+        "name": "Queens University Royals",
+        "offense": 0.054349232042506856,
+        "defense": 0.05827588813818495
+      },
+      "2514": {
+        "name": "Quinnipiac Bobcats",
+        "offense": -0.05971362438080383,
+        "defense": 0.04484588233054194
+      },
+      "2515": {
+        "name": "Radford Highlanders",
+        "offense": -0.03716938789771099,
+        "defense": -0.0016733729410005043
+      },
+      "252": {
+        "name": "BYU Cougars",
+        "offense": 0.09292697119209971,
+        "defense": -0.0698942204167418
+      },
+      "2520": {
+        "name": "Rider Broncs",
+        "offense": -0.07198784735236767,
+        "defense": 0.09843739781692151
+      },
+      "2523": {
+        "name": "Robert Morris Colonials",
+        "offense": -0.08474527987198534,
+        "defense": 0.022236611549760265
+      },
+      "2529": {
+        "name": "Sacred Heart Pioneers",
+        "offense": -0.0027616257170293567,
+        "defense": 0.1022864382135785
+      },
+      "253": {
+        "name": "Southern Utah Thunderbirds",
+        "offense": -0.046743613721473634,
+        "defense": 0.038376994912224814
+      },
+      "2534": {
+        "name": "Sam Houston Bearkats",
+        "offense": 0.027933788273341087,
+        "defense": -0.04337994954072343
+      },
+      "2535": {
+        "name": "Samford Bulldogs",
+        "offense": 0.014702891250861345,
+        "defense": 0.02527141099870386
+      },
+      "2539": {
+        "name": "San Francisco Dons",
+        "offense": -0.027992465212695727,
+        "defense": -0.03301980859264301
+      },
+      "254": {
+        "name": "Utah Utes",
+        "offense": -0.0245150538910848,
+        "defense": 0.03291435138292241
+      },
+      "2540": {
+        "name": "UC Santa Barbara Gauchos",
+        "offense": 0.02713882579946309,
+        "defense": -0.04738247307858005
+      },
+      "2541": {
+        "name": "Santa Clara Broncos",
+        "offense": 0.07136040197884166,
+        "defense": -0.004643361850413622
+      },
+      "2545": {
+        "name": "SE Louisiana Lions",
+        "offense": -0.03561226576124746,
+        "defense": 0.028975056608400447
+      },
+      "2546": {
+        "name": "Southeast Missouri State Redhawks",
+        "offense": -0.011355365187518108,
+        "defense": 0.06192965918365145
+      },
+      "2547": {
+        "name": "Seattle U Redhawks",
+        "offense": -0.0049996012155871595,
+        "defense": -0.08739623107354275
+      },
+      "2550": {
+        "name": "Seton Hall Pirates",
+        "offense": -0.014569058676019682,
+        "defense": -0.12892456541940261
+      },
+      "256": {
+        "name": "James Madison Dukes",
+        "offense": 0.035583040667265434,
+        "defense": -0.0029395578198410507
+      },
+      "2561": {
+        "name": "Siena Saints",
+        "offense": 0.044656526111946586,
+        "defense": 0.01359704265445566
+      },
+      "2565": {
+        "name": "SIU Edwardsville Cougars",
+        "offense": -0.07209169878956326,
+        "defense": -0.018315269213950408
+      },
+      "2567": {
+        "name": "SMU Mustangs",
+        "offense": 0.06733969873133491,
+        "defense": -0.027276554732957762
+      },
+      "2569": {
+        "name": "South Carolina State Bulldogs",
+        "offense": -0.08509552819063827,
+        "defense": 0.017750860941039392
+      },
+      "257": {
+        "name": "Richmond Spiders",
+        "offense": 0.04009526738790955,
+        "defense": 0.016752248154368682
+      },
+      "2571": {
+        "name": "South Dakota State Jackrabbits",
+        "offense": 0.02860509478250317,
+        "defense": 0.01719167793664908
+      },
+      "2572": {
+        "name": "Southern Miss Golden Eagles",
+        "offense": -0.07350635788297868,
+        "defense": 0.04571588940529466
+      },
+      "2579": {
+        "name": "South Carolina Gamecocks",
+        "offense": 0.03124719395797337,
+        "defense": -0.04010419667703252
+      },
+      "258": {
+        "name": "Virginia Cavaliers",
+        "offense": 0.10035142401801549,
+        "defense": -0.10049462113941818
+      },
+      "2582": {
+        "name": "Southern Jaguars",
+        "offense": -0.05034222482394099,
+        "defense": 0.053048001062516795
+      },
+      "259": {
+        "name": "Virginia Tech Hokies",
+        "offense": 0.05806897157082306,
+        "defense": -0.03967223741498342
+      },
+      "2598": {
+        "name": "Saint Francis Red Wolves",
+        "offense": -0.03324925926598671,
+        "defense": 0.04116328762634363
+      },
+      "2599": {
+        "name": "St. John's Red Storm",
+        "offense": 0.08165447691055261,
+        "defense": -0.10169495781796782
+      },
+      "26": {
+        "name": "UCLA Bruins",
+        "offense": 0.110880161858143,
+        "defense": -0.08550424876782571
+      },
+      "2603": {
+        "name": "Saint Joseph's Hawks",
+        "offense": -0.03283905560035226,
+        "defense": -0.05551822501567866
+      },
+      "2608": {
+        "name": "Saint Mary's Gaels",
+        "offense": 0.08989994487685976,
+        "defense": 0.0030939134101771837
+      },
+      "261": {
+        "name": "Vermont Catamounts",
+        "offense": 0.030199330265037592,
+        "defense": 0.046179576265683746
+      },
+      "2612": {
+        "name": "Saint Peter's Peacocks",
+        "offense": -0.07364784050586211,
+        "defense": 0.0020482608467054073
+      },
+      "2617": {
+        "name": "Stephen F. Austin Lumberjacks",
+        "offense": 0.021203009061441742,
+        "defense": -0.0008763134941173216
+      },
+      "2619": {
+        "name": "Stony Brook Seawolves",
+        "offense": 0.003479875075583396,
+        "defense": -0.010413288559789246
+      },
+      "2623": {
+        "name": "Missouri State Bears",
+        "offense": -0.05119937993815133,
+        "defense": 0.009603239309661157
+      },
+      "2627": {
+        "name": "Tarleton State Texans",
+        "offense": -0.04315837580824998,
+        "defense": 0.009238535910703902
+      },
+      "2628": {
+        "name": "TCU Horned Frogs",
+        "offense": 0.07670629849808634,
+        "defense": -0.04869652387344537
+      },
+      "2630": {
+        "name": "UT Martin Skyhawks",
+        "offense": 0.02017277074862514,
+        "defense": -0.004653950445153113
+      },
+      "2633": {
+        "name": "Tennessee Volunteers",
+        "offense": 0.039269799978617174,
+        "defense": -0.08739426674902163
+      },
+      "2634": {
+        "name": "Tennessee State Tigers",
+        "offense": -0.026940425769525305,
+        "defense": -0.04053864673168626
+      },
+      "2635": {
+        "name": "Tennessee Tech Golden Eagles",
+        "offense": 0.08394899036230787,
+        "defense": 0.007917777558262703
+      },
+      "2636": {
+        "name": "UTSA Roadrunners",
+        "offense": -0.05135328585366271,
+        "defense": 0.06106659418463083
+      },
+      "2638": {
+        "name": "UTEP Miners",
+        "offense": -0.0349521322847244,
+        "defense": -0.005971810429383255
+      },
+      "264": {
+        "name": "Washington Huskies",
+        "offense": 0.03714259752609033,
+        "defense": -0.005037633744935926
+      },
+      "2640": {
+        "name": "Texas Southern Tigers",
+        "offense": -0.06997236599583948,
+        "defense": 0.026588541566541536
+      },
+      "2641": {
+        "name": "Texas Tech Red Raiders",
+        "offense": 0.05700049825086052,
+        "defense": -0.13172953453726136
+      },
+      "2643": {
+        "name": "The Citadel Bulldogs",
+        "offense": -0.06320865109508972,
+        "defense": 0.04967251273160483
+      },
+      "2649": {
+        "name": "Toledo Rockets",
+        "offense": 0.004985566641730524,
+        "defense": -0.011173923248195885
+      },
+      "265": {
+        "name": "Washington State Cougars",
+        "offense": -0.006855005557258257,
+        "defense": -0.0003680534091081217
+      },
+      "2653": {
+        "name": "Troy Trojans",
+        "offense": -0.006139956475108309,
+        "defense": 0.056386029348275045
+      },
+      "2655": {
+        "name": "Tulane Green Wave",
+        "offense": -0.014078520868989293,
+        "defense": 0.04479418527967755
+      },
+      "2670": {
+        "name": "VCU Rams",
+        "offense": 0.07574716830060789,
+        "defense": -0.021308280427047285
+      },
+      "2674": {
+        "name": "Valparaiso Beacons",
+        "offense": -0.010148956337651956,
+        "defense": -0.02950821949172045
+      },
+      "2678": {
+        "name": "VMI Keydets",
+        "offense": -0.049252193991412875,
+        "defense": 0.029952153989280635
+      },
+      "2681": {
+        "name": "Wagner Seahawks",
+        "offense": -0.0997400269443752,
+        "defense": 0.005937666447777371
+      },
+      "269": {
+        "name": "Marquette Golden Eagles",
+        "offense": 0.05441239886091299,
+        "defense": -0.10749148846982194
+      },
+      "2692": {
+        "name": "Weber State Wildcats",
+        "offense": -0.03329984913318525,
+        "defense": 0.0659921875854914
+      },
+      "2697": {
+        "name": "West Florida Argonauts",
+        "offense": -0.015850992709272555,
+        "defense": 0.05269241492571175
+      },
+      "2698": {
+        "name": "West Georgia Wolves",
+        "offense": -0.0441439448601943,
+        "defense": 0.04611427686800458
+      },
+      "27": {
+        "name": "UC Riverside Highlanders",
+        "offense": -0.0694794106266127,
+        "defense": 0.0012099346411919474
+      },
+      "270": {
+        "name": "Milwaukee Panthers",
+        "offense": -0.00609913030761798,
+        "defense": 0.038755979711103145
+      },
+      "2710": {
+        "name": "Western Illinois Leathernecks",
+        "offense": -0.06505259955885812,
+        "defense": 0.04089785234634037
+      },
+      "2711": {
+        "name": "Western Michigan Broncos",
+        "offense": 0.02055801240593616,
+        "defense": -0.019099811958753658
+      },
+      "2717": {
+        "name": "Western Carolina Catamounts",
+        "offense": 0.003326651136526635,
+        "defense": 0.017947603023793914
+      },
+      "2724": {
+        "name": "Wichita State Shockers",
+        "offense": 0.04484189449685752,
+        "defense": -0.03439596089509891
+      },
+      "2729": {
+        "name": "William & Mary Tribe",
+        "offense": 0.01431886226987671,
+        "defense": 0.0077724231401184824
+      },
+      "2737": {
+        "name": "Winthrop Eagles",
+        "offense": 0.023687587828363624,
+        "defense": 0.07469428397396177
+      },
+      "2739": {
+        "name": "Green Bay Phoenix",
+        "offense": 0.02483946810421279,
+        "defense": 0.013097849036118894
+      },
+      "2747": {
+        "name": "Wofford Terriers",
+        "offense": 0.010494068458657684,
+        "defense": 0.0665987539878503
+      },
+      "275": {
+        "name": "Wisconsin Badgers",
+        "offense": 0.02620402331494655,
+        "defense": -0.07949471640076008
+      },
+      "2750": {
+        "name": "Wright State Raiders",
+        "offense": 0.05040621878995793,
+        "defense": -0.012080759247816627
+      },
+      "2751": {
+        "name": "Wyoming Cowboys",
+        "offense": 0.05378726711242349,
+        "defense": -0.034283113004105595
+      },
+      "2752": {
+        "name": "Xavier Musketeers",
+        "offense": 0.02349411412985653,
+        "defense": -0.07426488673151742
+      },
+      "2754": {
+        "name": "Youngstown State Penguins",
+        "offense": -0.02814745826038573,
+        "defense": 0.013061792809707063
+      },
+      "2755": {
+        "name": "Grambling Tigers",
+        "offense": -0.046256468899343185,
+        "defense": 0.013831953073925348
+      },
+      "276": {
+        "name": "Marshall Thundering Herd",
+        "offense": -0.011217212100729151,
+        "defense": -0.02117650638648899
+      },
+      "277": {
+        "name": "West Virginia Mountaineers",
+        "offense": 0.09242808643891524,
+        "defense": -0.0842778962045304
+      },
+      "2771": {
+        "name": "Merrimack Warriors",
+        "offense": -0.016845382117864897,
+        "defense": -0.014925158350918195
+      },
+      "278": {
+        "name": "Fresno State Bulldogs",
+        "offense": -0.026970036554293902,
+        "defense": 0.03191851287618224
+      },
+      "279": {
+        "name": "Pacific Tigers",
+        "offense": 0.01073920934750797,
+        "defense": -0.02192937832749537
+      },
+      "28": {
+        "name": "UC San Diego Tritons",
+        "offense": -0.0015072143023068493,
+        "defense": 0.05041992621502049
+      },
+      "2803": {
+        "name": "Bryant Bulldogs",
+        "offense": -0.07142777886923359,
+        "defense": 0.016227870367915086
+      },
+      "2815": {
+        "name": "Lindenwood Lions",
+        "offense": -0.08301105777605479,
+        "defense": -0.0035141016981013566
+      },
+      "282": {
+        "name": "Indiana State Sycamores",
+        "offense": -0.050660083322196264,
+        "defense": 0.016026828696414266
+      },
+      "2837": {
+        "name": "East Texas A&M Lions",
+        "offense": -0.03646762028461007,
+        "defense": 0.05801938230356953
+      },
+      "284": {
+        "name": "Stonehill Skyhawks",
+        "offense": -0.0952685329489033,
+        "defense": -0.018370134291138266
+      },
+      "2856": {
+        "name": "California Baptist Lancers",
+        "offense": -0.042036454268601114,
+        "defense": 0.046439495259619476
+      },
+      "2870": {
+        "name": "Purdue Fort Wayne Mastodons",
+        "offense": -0.0553002347196387,
+        "defense": 0.04734880312353369
+      },
+      "288": {
+        "name": "Lipscomb Bisons",
+        "offense": -0.0003813962183590778,
+        "defense": 0.053544972416388344
+      },
+      "2885": {
+        "name": "NJIT Highlanders",
+        "offense": -0.11025177252159342,
+        "defense": 0.02009544087442882
+      },
+      "290": {
+        "name": "Georgia Southern Eagles",
+        "offense": -0.027979676496723282,
+        "defense": 0.022211342990336547
+      },
+      "2900": {
+        "name": "St. Thomas Tommies",
+        "offense": 0.05690200843778556,
+        "defense": 0.014026630123890427
+      },
+      "2908": {
+        "name": "South Carolina Upstate Spartans",
+        "offense": -0.07028229288185682,
+        "defense": 0.028962336164898215
+      },
+      "2916": {
+        "name": "Incarnate Word Cardinals",
+        "offense": -0.07128231730777324,
+        "defense": 0.02960144029958632
+      },
+      "292": {
+        "name": "UT Rio Grande Valley Vaqueros",
+        "offense": -0.01032327951350029,
+        "defense": 0.003096648339289423
+      },
+      "2934": {
+        "name": "Cal State Bakersfield Roadrunners",
+        "offense": 0.00030112256633578997,
+        "defense": -0.005384669878779917
+      },
+      "294": {
+        "name": "Jacksonville Dolphins",
+        "offense": -0.01830696423616742,
+        "defense": 0.06669107263938424
+      },
+      "295": {
+        "name": "Old Dominion Monarchs",
+        "offense": 0.02462584299381645,
+        "defense": -0.012039392275864503
+      },
+      "299": {
+        "name": "Long Beach State Beach",
+        "offense": 0.0016759497174076625,
+        "defense": 0.05315138980225493
+      },
+      "30": {
+        "name": "USC Trojans",
+        "offense": 0.06633729160519339,
+        "defense": -0.10674901482630642
+      },
+      "300": {
+        "name": "UC Irvine Anteaters",
+        "offense": 0.0018136920771415423,
+        "defense": -0.04133209299911001
+      },
+      "301": {
+        "name": "San Diego Toreros",
+        "offense": 0.0029573408866480633,
+        "defense": -0.0004208171039876179
+      },
+      "302": {
+        "name": "UC Davis Aggies",
+        "offense": -0.027293501052642288,
+        "defense": -0.012106517404764091
+      },
+      "304": {
+        "name": "Idaho State Bengals",
+        "offense": -0.0216058465889352,
+        "defense": 0.053206583771610735
+      },
+      "305": {
+        "name": "DePaul Blue Demons",
+        "offense": 0.013632049803949334,
+        "defense": -0.09463436904798467
+      },
+      "3084": {
+        "name": "Utah Valley Wolverines",
+        "offense": -0.022535603001629538,
+        "defense": -0.009627327171634958
+      },
+      "309": {
+        "name": "Louisiana Ragin' Cajuns",
+        "offense": -0.06862861673186584,
+        "defense": 0.0037181601762009647
+      },
+      "3101": {
+        "name": "Utah Tech Trailblazers",
+        "offense": 0.001071569883646295,
+        "defense": 0.04320981819723087
+      },
+      "311": {
+        "name": "Maine Black Bears",
+        "offense": -0.10419346463725501,
+        "defense": 0.023667007161890654
+      },
+      "314": {
+        "name": "Iona Gaels",
+        "offense": -0.044038869731231806,
+        "defense": -0.007301727403851405
+      },
+      "315": {
+        "name": "Niagara Purple Eagles",
+        "offense": -0.056481921329247044,
+        "defense": 0.0547467711723801
+      },
+      "322": {
+        "name": "Lafayette Leopards",
+        "offense": -0.061514918417008596,
+        "defense": 0.02685323881626115
+      },
+      "324": {
+        "name": "Coastal Carolina Chanticleers",
+        "offense": -0.04557606613359302,
+        "defense": -0.00020976497574803782
+      },
+      "325": {
+        "name": "Cleveland State Vikings",
+        "offense": -0.04088725881031786,
+        "defense": 0.0872713469917655
+      },
+      "326": {
+        "name": "Texas State Bobcats",
+        "offense": 0.05307074981920189,
+        "defense": -0.02844023438090512
+      },
+      "328": {
+        "name": "Utah State Aggies",
+        "offense": 0.14076087222922268,
+        "defense": -0.06620836199342439
+      },
+      "331": {
+        "name": "Eastern Washington Eagles",
+        "offense": -0.026379558816156355,
+        "defense": 0.019133916507169082
+      },
+      "333": {
+        "name": "Alabama Crimson Tide",
+        "offense": 0.08414815069280887,
+        "defense": -0.020606122461732636
+      },
+      "338": {
+        "name": "Kennesaw State Owls",
+        "offense": -0.02031007738946103,
+        "defense": -0.039067057544350914
+      },
+      "339": {
+        "name": "Evansville Purple Aces",
+        "offense": -0.027215238443129737,
+        "defense": 0.02510643680318684
+      },
+      "344": {
+        "name": "Mississippi State Bulldogs",
+        "offense": 0.05919820619213458,
+        "defense": -0.04385890220065249
+      },
+      "349": {
+        "name": "Army Black Knights",
+        "offense": -0.07159949040450912,
+        "defense": 0.03861749954356401
+      },
+      "350": {
+        "name": "UNC Wilmington Seahawks",
+        "offense": 0.0795942561084494,
+        "defense": 0.02231474238192315
+      },
+      "356": {
+        "name": "Illinois Fighting Illini",
+        "offense": 0.21254455376408207,
+        "defense": -0.10199982819347019
+      },
+      "357": {
+        "name": "Texas A&M-Corpus Christi Islanders",
+        "offense": -0.017974885100847496,
+        "defense": -0.0029360060121967507
+      },
+      "36": {
+        "name": "Colorado State Rams",
+        "offense": 0.042859838571637034,
+        "defense": 0.019706384390632884
+      },
+      "38": {
+        "name": "Colorado Buffaloes",
+        "offense": 0.04746846743521844,
+        "defense": -0.018323746774626937
+      },
+      "399": {
+        "name": "UAlbany Great Danes",
+        "offense": -0.06927795013708872,
+        "defense": 0.048813773720572926
+      },
+      "41": {
+        "name": "UConn Huskies",
+        "offense": 0.08919503255468174,
+        "defense": -0.0955878131221331
+      },
+      "43": {
+        "name": "Yale Bulldogs",
+        "offense": -0.008448847661070777,
+        "defense": 0.002603165883082944
+      },
+      "44": {
+        "name": "American University Eagles",
+        "offense": 0.009352758201297984,
+        "defense": 0.02182682304192319
+      },
+      "45": {
+        "name": "George Washington Revolutionaries",
+        "offense": 0.05301890542105408,
+        "defense": -0.06343347307561696
+      },
+      "46": {
+        "name": "Georgetown Hoyas",
+        "offense": 0.06521925441216037,
+        "defense": 0.030824686690494194
+      },
+      "47": {
+        "name": "Howard Bison",
+        "offense": -0.05674267296649443,
+        "defense": -0.026268940213585345
+      },
+      "48": {
+        "name": "Delaware Blue Hens",
+        "offense": 0.008261235055036918,
+        "defense": -0.00467900536372938
+      },
+      "5": {
+        "name": "UAB Blazers",
+        "offense": 0.006843829212400278,
+        "defense": 0.04022804768932606
+      },
+      "50": {
+        "name": "Florida A&M Rattlers",
+        "offense": -0.15272426035024406,
+        "defense": 0.06085209085623527
+      },
+      "52": {
+        "name": "Florida State Seminoles",
+        "offense": 0.060969346967880915,
+        "defense": -0.028683671836106213
+      },
+      "526": {
+        "name": "Florida Gulf Coast Eagles",
+        "offense": 0.01677353322068395,
+        "defense": 0.038313015618837314
+      },
+      "55": {
+        "name": "Jacksonville State Gamecocks",
+        "offense": -0.002497202639449718,
+        "defense": 0.036112828658868265
+      },
+      "56": {
+        "name": "Stetson Hatters",
+        "offense": 0.003767233661570735,
+        "defense": 0.08607872349471227
+      },
+      "57": {
+        "name": "Florida Gators",
+        "offense": 0.1187194924723011,
+        "defense": -0.07715830695695182
+      },
+      "58": {
+        "name": "South Florida Bulls",
+        "offense": 0.06939954522340215,
+        "defense": 0.008058282649208898
+      },
+      "59": {
+        "name": "Georgia Tech Yellow Jackets",
+        "offense": -0.01287046058403308,
+        "defense": 0.024239305254651764
+      },
+      "6": {
+        "name": "South Alabama Jaguars",
+        "offense": -0.016926058306705776,
+        "defense": 0.054849244767702844
+      },
+      "61": {
+        "name": "Georgia Bulldogs",
+        "offense": 0.06665248761053597,
+        "defense": -0.03321451065181901
+      },
+      "62": {
+        "name": "Hawai'i Rainbow Warriors",
+        "offense": -0.034442745610992545,
+        "defense": -0.038494704569684776
+      },
+      "66": {
+        "name": "Iowa State Cyclones",
+        "offense": 0.02988691331763541,
+        "defense": -0.1464301438761439
+      },
+      "68": {
+        "name": "Boise State Broncos",
+        "offense": 0.043619006693186343,
+        "defense": -0.008164740881193792
+      },
+      "70": {
+        "name": "Idaho Vandals",
+        "offense": 0.01964380049615351,
+        "defense": 0.023371517144569528
+      },
+      "71": {
+        "name": "Bradley Braves",
+        "offense": -0.0694361723253432,
+        "defense": 0.013910628346764391
+      },
+      "77": {
+        "name": "Northwestern Wildcats",
+        "offense": 0.002886940841786494,
+        "defense": 0.016355045731442586
+      },
+      "79": {
+        "name": "Southern Illinois Salukis",
+        "offense": 0.026460058835048584,
+        "defense": 0.008227772453031981
+      },
+      "8": {
+        "name": "Arkansas Razorbacks",
+        "offense": 0.07404207855698407,
+        "defense": -0.05055987294800825
+      },
+      "82": {
+        "name": "UIC Flames",
+        "offense": 0.022735972853338893,
+        "defense": -0.019576226939081287
+      },
+      "84": {
+        "name": "Indiana Hoosiers",
+        "offense": 0.11875031453882179,
+        "defense": -0.05700164528072791
+      },
+      "85": {
+        "name": "IU Indianapolis Jaguars",
+        "offense": 0.0008508713618930468,
+        "defense": 0.045409600451463875
+      },
+      "87": {
+        "name": "Notre Dame Fighting Irish",
+        "offense": 0.0773224937133841,
+        "defense": 0.009376648718086581
+      },
+      "88": {
+        "name": "Southern Indiana Screaming Eagles",
+        "offense": -0.06711524020611077,
+        "defense": 0.01004678033062735
+      },
+      "9": {
+        "name": "Arizona State Sun Devils",
+        "offense": 0.04989565766640028,
+        "defense": -0.03196673022245218
+      },
+      "91": {
+        "name": "Bellarmine Knights",
+        "offense": 0.020693029337268257,
+        "defense": 0.05285743759040792
+      },
+      "93": {
+        "name": "Murray State Racers",
+        "offense": 0.04317380962131693,
+        "defense": -0.06371554233366566
+      },
+      "94": {
+        "name": "Northern Kentucky Norse",
+        "offense": -0.04279443286113046,
+        "defense": 0.03988707588929377
+      },
+      "96": {
+        "name": "Kentucky Wildcats",
+        "offense": 0.0682566663643144,
+        "defense": -0.034697020729068606
+      },
+      "97": {
+        "name": "Louisville Cardinals",
+        "offense": 0.04965303995583713,
+        "defense": -0.042847412783758754
+      },
+      "98": {
+        "name": "Western Kentucky Hilltoppers",
+        "offense": 0.02906329301032519,
+        "defense": -0.021179142589292706
+      },
+      "99": {
+        "name": "LSU Tigers",
+        "offense": 0.1107996050524858,
+        "defense": -0.05322920725552937
+      }
+    },
+    "venue_pair_evidence": {
+      "previous_pairs": 1022,
+      "current_pairs": 13
+    },
+    "warning": "Historical pregame regulation mean model. Nonconference venue is a predictive scheduling/shrinkage adjustment, not a causal home-court estimate."
+  },
+  "promotion_status": "pilot_insufficient_evidence",
+  "default_changed": false
+}

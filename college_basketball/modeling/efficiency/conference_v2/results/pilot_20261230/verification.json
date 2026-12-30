@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-30T19:06:53.232960+00:00",
+  "protocol_sha256": "7b31d0e3fda15d592463aae6300c06c1c2351df6a11b219a8aac59ccc37eafb6",
+  "comparison_sha256": "49f7a040c4564756c5063b7a3f38be009c9d9b82e5dca1a88545f23d93050cf9",
+  "all_locked_sources_and_history_unchanged": true,
+  "snapshot_source_assets_verified": 7,
+  "reconstruction_artifacts_verified": 112,
+  "usable_regulation_counts_checked": 94,
+  "fresh_prediction_identities_verified": 66,
+  "prior_test_overlap": 0,
+  "routed_games": 14,
+  "exact_v0_copies": 52,
+  "reported_mae_and_bias_recomputed": true,
+  "candidate_component_prediction_parity_cases_verified": 3,
+  "candidate_status_metadata_intentionally_updated": true,
+  "candidate_cli_verified": true,
+  "new_unit_tests_passed": 9,
+  "original_v0_model_and_default_cli_match_git_head": true,
+  "confirmation_complete": false,
+  "default_changed": false
+}

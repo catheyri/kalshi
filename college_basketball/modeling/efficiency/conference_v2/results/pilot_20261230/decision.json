@@ -1,0 +1,18 @@
+{
+  "status": "pilot_insufficient_evidence",
+  "confirmation_period_complete": false,
+  "corrected_games": 14,
+  "corrected_weeks": 1,
+  "corrected_absolute_bias_reduced": false,
+  "corrected_mae_not_increased": true,
+  "corrected_mae_interval_below_zero": false,
+  "eligible_for_promotion": false,
+  "default_model": "v0",
+  "default_changed": false,
+  "meaning": "Promotion evidence is assessed once on the complete fixed period. Pilot results cannot change the default or tune the locked router.",
+  "source_complete_through_utc": "2026-12-29",
+  "aggregate_mae_not_increased": true,
+  "uncompleted_in_scope": 19,
+  "comparison_sha256": "49f7a040c4564756c5063b7a3f38be009c9d9b82e5dca1a88545f23d93050cf9",
+  "protocol_sha256": "7b31d0e3fda15d592463aae6300c06c1c2351df6a11b219a8aac59ccc37eafb6"
+}
