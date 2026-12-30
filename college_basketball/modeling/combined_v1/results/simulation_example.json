@@ -1,0 +1,47 @@
+{
+  "game_id": "401813272",
+  "date": "2025-11-03T23:30Z",
+  "home": "Georgetown Hoyas",
+  "away": "Morgan State Bears",
+  "variant": "p1e1u1",
+  "efficiency_correction_applied": false,
+  "mean_scores": [
+    81.11025398524649,
+    70.50795476416577
+  ],
+  "score_covariance": [
+    [
+      173.78305658612263,
+      26.364143572094257
+    ],
+    [
+      26.364143572094257,
+      149.3910735230902
+    ]
+  ],
+  "regulation_total": 151.61820874941225,
+  "regulation_home_margin": 10.602299221080713,
+  "regulation_total_sd": 19.388203043433432,
+  "regulation_margin_sd": 16.445237698647723,
+  "latest_allowed_outcome_start_day": 20393,
+  "scope": "Saved historical pregame forecast, continuous regulation scores. No overtime, integer-score settlement or current-game pricing.",
+  "default_changed": false,
+  "simulation": {
+    "draws": 20000,
+    "seed": 20261230,
+    "sample_mean_scores": [
+      81.24472400603364,
+      70.37606038276056
+    ],
+    "sample_score_covariance": [
+      [
+        175.8549624212544,
+        28.32731542933335
+      ],
+      [
+        28.32731542933335,
+        151.11380625413582
+      ]
+    ]
+  }
+}

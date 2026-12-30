@@ -1,0 +1,14 @@
+{
+  "recorded_at_utc": "2026-12-30T23:38:07.087684+00:00",
+  "candidate": "p1e1u1",
+  "baseline": "p0e0u0",
+  "comparison_sha256": "e698344b618d1aef4e516f761c63bdd91136ee360d988d738688f014d7bccff1",
+  "development_primary_loss_improved": true,
+  "development_margin_mae_improved": true,
+  "development_total_mae_improved": true,
+  "development_absolute_margin_bias_improved": true,
+  "fresh_confirmation": false,
+  "default_changed": false,
+  "promotion_eligible": false,
+  "disposition": "Retain the requested combined model as an explicit challenger. New prospective combined-model evidence is required before promotion; preserve existing protocols."
+}

@@ -1,0 +1,97 @@
+{
+  "version": "combined_v1",
+  "locked_at_utc": "2026-12-30T23:33:14.255245+00:00",
+  "evaluation": "Fixed-component chronological development comparison. Both seasons were previously inspected. No new tuning, fresh-holdout claim, or default promotion.",
+  "history_season": 2024,
+  "secondary_season": 2025,
+  "primary_season": 2026,
+  "pace_candidate": "2025-selected full_context; monthly drift SD 1, shrinkage 5, carryover .5, combined lane",
+  "efficiency_candidate": "Original paired_plus_nonconference correction only for nonneutral same-conference games; exact v0 PPP and conditional covariance elsewhere",
+  "uncertainty_candidate": "Selected ctx0_p0_e2: pooled residual covariance, no pace-rating/context term, efficiency curvature scale .02 times multiplier 2",
+  "baseline": "Released flat pace v0 plus efficiency v0, with exact unchanged plug-in score means. For distribution scoring only, attach earlier-error pooled joint covariance without added rating terms. No released distribution default exists.",
+  "research_references": [
+    "archived original drift + efficiency v0 joint distribution",
+    "archived selected uncertainty distribution on those original means"
+  ],
+  "score_center": "pace * PPP for all eight new combinations; no added covariance mean correction, fitted bias calibration, rounding or overtime. Variance method retains its fixed-center policy.",
+  "factorial": "All eight fixed combinations of {released,richer} pace, {v0,conference-only} efficiency, and {pooled,selected} uncertainty. Requested all-three model is primary regardless of ranking.",
+  "calibration": "Each mean model gets its own past pregame residuals and its own routed pregame covariance; 100-game prior, joint calibration begins in 2025, strict exposure only, same two-UTC-date lag.",
+  "population": "All reconciled-score in-scope games, including estimated and unavailable possession labels; common score population for every model. Strict exposure population for pace and PPP diagnostics.",
+  "primary_metric": "Average regulation total/margin Gaussian negative log density",
+  "secondary_metrics": [
+    "CRPS",
+    "total and margin MAE/RMSE/bias",
+    "50/80/90/95 coverage and widths",
+    "strict pace MAE",
+    "strict PPP MAE per 100 possessions"
+  ],
+  "subgroups": [
+    "conference home",
+    "nonconference home",
+    "neutral",
+    "first five either team",
+    "both fifteen-plus",
+    "strict",
+    "estimated",
+    "unavailable exposure",
+    "calendar month"
+  ],
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 20261230,
+    "blocks": "paired UTC calendar weeks",
+    "interval": "descriptive 95%; no correction for previous model search"
+  },
+  "uncertainty_limit": "Corrected Hessian includes its nonconference parameter and venue exposure offset, excluding the fixed venue coefficient. Pair-based venue and season-start priors are conditioned on; uncertainty in those estimates is not separately propagated.",
+  "default_changed": false,
+  "promotion": "Not permitted from reused development evidence; preserve prior protocols and register a separate prospective combination test if warranted.",
+  "artifact_indexes": [
+    "modeling/research_cycle_v1/ARTIFACT_INDEX.json",
+    "modeling/joint_uncertainty_v1/ARTIFACT_INDEX.json"
+  ],
+  "files": {
+    "data/modeling/research_cycle_v1/games.json": "c90d4c9d1cf388bf094ff333495d20b14144c58f419d94b39e50b11ded45807f",
+    "data/modeling/research_cycle_v1/02_context.npz": "67ee2513f8ee7f282838eb3de3eddf704c2b05d218bc018830f9b1b4d72369ad",
+    "data/modeling/efficiency_v0/games.json": "ed8424c94bebae882c847c6671eb3bae939a351ce03aec4d52028e59edeeeccc",
+    "data/modeling/joint_uncertainty_v1/features.npz": "42a12c432e569a34028e5cc40f3865e301395af0da182450e7a40e997280d27c",
+    "data/modeling/joint_uncertainty_v1/panel.json": "9fa84242783f1af3839d77636f40b0426d9da4e7c11ba8c8da95c33d8a60a01c",
+    "data/modeling/joint_uncertainty_v1/comparison.npz": "83f5de77df0d83117862150d30364a058cf44915833228fcd480175afade1b1d",
+    "modeling/results/pace_v0/selection.json": "7c55910d40513a077e22d43741f83f718cd4efca67fd4ded9901435907d99627",
+    "modeling/efficiency/results/v0/selection.json": "baddea472e764e1ba21443f8a2c2129c3ca3c712fa84d316b0b2c98dc0afa09b",
+    "modeling/efficiency/results/v0/model.json": "845393ba40833b4e3e5233fc81d6bc68d077d392fdf6cbb20642d36955529cce",
+    "modeling/efficiency/conference_v2/protocol.json": "7b31d0e3fda15d592463aae6300c06c1c2351df6a11b219a8aac59ccc37eafb6",
+    "modeling/efficiency/conference_v2/routing.py": "040ab82b1a94ea1e138be261883874c3eeced1eb940eb8bae15a77c82b0bbe43",
+    "modeling/efficiency/bias_v1/model_v1.py": "be89714d675002a13343239a2878c93988158efd9b9f5f6fd9bade6549f73a53",
+    "modeling/efficiency/bias_v1/predict_v1.py": "8de61d7a77fa48578ddbc3bab9f3fac02844c774c46831b4159504a60f6eee31",
+    "modeling/efficiency/model.py": "8b223827b5689c1f8461044ae5c913d65a127167a47b4f6a43ad82a39386b76e",
+    "modeling/efficiency/predict.py": "9b4f3445843f1d64b45a4876d4056b3656d91ea6b3f534e43b05339bb86fd58f",
+    "modeling/research_cycle_v1/PROSPECTIVE_PROTOCOL.md": "1e81d62c9270be4d283339ffdf55df138ec42c49146a762c9af62cc1e2158679",
+    "modeling/results/joint_uncertainty_v1/selection.json": "dd9b6fd4a12ee1af2c608492256cc18b9fae20d6db9e874119c1bad1b55f4089",
+    "modeling/results/research_cycle_v1/02_context/selection.json": "861134a5aa5fd9c139122ba16cc4b259c55aa32f277a08e8a75c0633a906d626",
+    "data/modeling/pace_v0/validation_predictions.json": "d973b98d293cc07476c2636f981f8b065d94199ab61b2f1d0ef13cc8d1ca2d22",
+    "data/modeling/efficiency_v0/bias_development_paired_plus_nonconference_2025.npz": "bc73e2158215ac0ded5040ca2cd0fd396ea767b2b7c6c0244ea776748d417eea",
+    "data/modeling/pace_v0/test_predictions.json": "91a996041131b307c7a927429a154650ef4c0e9e9189495e0ed5c018ac58005e",
+    "data/modeling/efficiency_v0/bias_development_paired_plus_nonconference_2026.npz": "79a1ff459bdacccedfb4f41192c7de3c10c0e37dec1f36fb949e743c7eda1bc4",
+    "modeling/research_cycle_v1/ARTIFACT_INDEX.json": "d08429be81d1d44b361ce1d66ba1e765be82fefb39f6d93c89578081318249d7",
+    "modeling/joint_uncertainty_v1/ARTIFACT_INDEX.json": "aca5894f6da0a35ada733effa92b4ce379226ec8123944ed8e198aa7ca04f6ac",
+    "modeling/combined_v1/dependencies.py": "c92028e10f0d7a2b3c175049fce7842643a58bc3798808c86c217f7768d840c6",
+    "modeling/combined_v1/uncertainty.py": "ee9a4a008a488f69e963a409f5f04a0172f36563b9a544708b902ab46d5ed14f",
+    "modeling/combined_v1/core.py": "082c02443acc9e10f7565072805f33d696199adec63e9791577c6e926f00f21c",
+    "modeling/combined_v1/prepare.py": "b81c231fda069a62500d833f319c6b21d57cc5940022815456b671490f360a4b",
+    "modeling/combined_v1/run.py": "3715dfb33c6038c80506cf5de8bb94600409b000aa2bc170608e636bf1d24257",
+    "modeling/combined_v1/combined_statistics.py": "0e2e52a35652bfda7867ccbd350d53538ea359af6da7e44d31b35581dfe1541d"
+  },
+  "implementation_amendments": [
+    {
+      "at_utc": "2026-12-30T23:33:52.424474+00:00",
+      "prior_protocol_sha256": "e1d68f02004cdaf19f045cce69c675b8e853db6dbd4d3d288ae328b25a2b914f",
+      "reason": "Before any combined outputs or metrics: pace prediction records contain game ID/day/target but no team IDs. Validate canonical team identities against the frozen aligned feature panel instead. No model, population, cutoff, metric or protocol choice changed."
+    },
+    {
+      "at_utc": "2026-12-30T23:34:40.160137+00:00",
+      "prior_protocol_sha256": "b4744779724a59cf07e02cdc1313196c1e62a5ea8203b68c9a7e16c76d9ca71f",
+      "reason": "Before any combined outputs or metrics: preserve separate frozen conference definitions (ESPN competition flag for pace, same-conference membership for efficiency/routing). Six differing records are neutral-site games and never routed. No model, cutoff, population or scoring change."
+    }
+  ],
+  "conference_semantics": "Keep pace conference flag and efficiency conference membership separately. Routing and conference-home score slices use the efficiency definition; richer pace still uses its original pregame input."
+}

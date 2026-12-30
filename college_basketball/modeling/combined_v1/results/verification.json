@@ -1,0 +1,27 @@
+{
+  "verified_at_utc": "2026-12-30T23:38:49.259484+00:00",
+  "games": 11516,
+  "models_reproduced": 8,
+  "independent_past_residual_checks": 136,
+  "all_forecast_covariances_positive_definite": true,
+  "conference_definition_differences": {
+    "total": 6,
+    "neutral_unrouted": 5,
+    "home_routed": 1
+  },
+  "unrouted_efficiency_means_and_covariances_exactly_v0": true,
+  "released_score_means_preserved": true,
+  "two_archived_research_distributions_reproduced": true,
+  "original_sources_artifacts_and_protocols_unchanged": true,
+  "default_changed": false,
+  "new_tests": {
+    "passed": 12,
+    "skipped": 0
+  },
+  "simulation_cli": {
+    "exit_code": 0,
+    "draws": 20000,
+    "game_id": "401813272"
+  },
+  "scope": "Verification completed after correcting the protocol annotation; frozen model sources and numerical results unchanged."
+}

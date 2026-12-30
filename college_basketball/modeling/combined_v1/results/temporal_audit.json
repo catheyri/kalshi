@@ -1,0 +1,2113 @@
+{
+  "2025": [
+    {
+      "day": 20031,
+      "latest_training_day": null,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20032,
+      "latest_training_day": null,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20033,
+      "latest_training_day": 20031,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20034,
+      "latest_training_day": 20032,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20035,
+      "latest_training_day": 20033,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20036,
+      "latest_training_day": 20034,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20037,
+      "latest_training_day": 20035,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20038,
+      "latest_training_day": 20036,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20039,
+      "latest_training_day": 20037,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20040,
+      "latest_training_day": 20038,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20041,
+      "latest_training_day": 20039,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20042,
+      "latest_training_day": 20040,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20043,
+      "latest_training_day": 20041,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20044,
+      "latest_training_day": 20042,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20045,
+      "latest_training_day": 20043,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20046,
+      "latest_training_day": 20044,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20047,
+      "latest_training_day": 20045,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20048,
+      "latest_training_day": 20046,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20049,
+      "latest_training_day": 20047,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20050,
+      "latest_training_day": 20048,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20051,
+      "latest_training_day": 20049,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20052,
+      "latest_training_day": 20050,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20053,
+      "latest_training_day": 20051,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20054,
+      "latest_training_day": 20052,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20055,
+      "latest_training_day": 20053,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20056,
+      "latest_training_day": 20054,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20057,
+      "latest_training_day": 20055,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20058,
+      "latest_training_day": 20056,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20059,
+      "latest_training_day": 20057,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20060,
+      "latest_training_day": 20058,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20061,
+      "latest_training_day": 20059,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20062,
+      "latest_training_day": 20060,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20063,
+      "latest_training_day": 20061,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20064,
+      "latest_training_day": 20062,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20065,
+      "latest_training_day": 20063,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 1028,
+      "current_pairs": 0
+    },
+    {
+      "day": 20066,
+      "latest_training_day": 20064,
+      "latest_current_venue_pair_day": 20064,
+      "previous_pairs": 1028,
+      "current_pairs": 1
+    },
+    {
+      "day": 20067,
+      "latest_training_day": 20065,
+      "latest_current_venue_pair_day": 20064,
+      "previous_pairs": 1028,
+      "current_pairs": 1
+    },
+    {
+      "day": 20068,
+      "latest_training_day": 20066,
+      "latest_current_venue_pair_day": 20064,
+      "previous_pairs": 1028,
+      "current_pairs": 1
+    },
+    {
+      "day": 20069,
+      "latest_training_day": 20067,
+      "latest_current_venue_pair_day": 20064,
+      "previous_pairs": 1028,
+      "current_pairs": 1
+    },
+    {
+      "day": 20070,
+      "latest_training_day": 20068,
+      "latest_current_venue_pair_day": 20064,
+      "previous_pairs": 1028,
+      "current_pairs": 1
+    },
+    {
+      "day": 20071,
+      "latest_training_day": 20069,
+      "latest_current_venue_pair_day": 20069,
+      "previous_pairs": 1028,
+      "current_pairs": 2
+    },
+    {
+      "day": 20072,
+      "latest_training_day": 20070,
+      "latest_current_venue_pair_day": 20069,
+      "previous_pairs": 1028,
+      "current_pairs": 2
+    },
+    {
+      "day": 20073,
+      "latest_training_day": 20071,
+      "latest_current_venue_pair_day": 20071,
+      "previous_pairs": 1028,
+      "current_pairs": 3
+    },
+    {
+      "day": 20074,
+      "latest_training_day": 20072,
+      "latest_current_venue_pair_day": 20071,
+      "previous_pairs": 1028,
+      "current_pairs": 3
+    },
+    {
+      "day": 20075,
+      "latest_training_day": 20073,
+      "latest_current_venue_pair_day": 20071,
+      "previous_pairs": 1028,
+      "current_pairs": 3
+    },
+    {
+      "day": 20076,
+      "latest_training_day": 20074,
+      "latest_current_venue_pair_day": 20074,
+      "previous_pairs": 1028,
+      "current_pairs": 4
+    },
+    {
+      "day": 20077,
+      "latest_training_day": 20075,
+      "latest_current_venue_pair_day": 20074,
+      "previous_pairs": 1028,
+      "current_pairs": 4
+    },
+    {
+      "day": 20078,
+      "latest_training_day": 20076,
+      "latest_current_venue_pair_day": 20076,
+      "previous_pairs": 1028,
+      "current_pairs": 5
+    },
+    {
+      "day": 20079,
+      "latest_training_day": 20077,
+      "latest_current_venue_pair_day": 20076,
+      "previous_pairs": 1028,
+      "current_pairs": 5
+    },
+    {
+      "day": 20080,
+      "latest_training_day": 20078,
+      "latest_current_venue_pair_day": 20076,
+      "previous_pairs": 1028,
+      "current_pairs": 5
+    },
+    {
+      "day": 20081,
+      "latest_training_day": 20079,
+      "latest_current_venue_pair_day": 20076,
+      "previous_pairs": 1028,
+      "current_pairs": 5
+    },
+    {
+      "day": 20082,
+      "latest_training_day": 20080,
+      "latest_current_venue_pair_day": 20076,
+      "previous_pairs": 1028,
+      "current_pairs": 5
+    },
+    {
+      "day": 20083,
+      "latest_training_day": 20081,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20085,
+      "latest_training_day": 20083,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20086,
+      "latest_training_day": 20083,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20087,
+      "latest_training_day": 20085,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20088,
+      "latest_training_day": 20086,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20089,
+      "latest_training_day": 20087,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20090,
+      "latest_training_day": 20088,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20091,
+      "latest_training_day": 20089,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20092,
+      "latest_training_day": 20090,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20093,
+      "latest_training_day": 20091,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20094,
+      "latest_training_day": 20092,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20095,
+      "latest_training_day": 20093,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20096,
+      "latest_training_day": 20094,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20097,
+      "latest_training_day": 20095,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20098,
+      "latest_training_day": 20096,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20099,
+      "latest_training_day": 20097,
+      "latest_current_venue_pair_day": 20081,
+      "previous_pairs": 1028,
+      "current_pairs": 6
+    },
+    {
+      "day": 20100,
+      "latest_training_day": 20098,
+      "latest_current_venue_pair_day": 20098,
+      "previous_pairs": 1028,
+      "current_pairs": 7
+    },
+    {
+      "day": 20101,
+      "latest_training_day": 20099,
+      "latest_current_venue_pair_day": 20099,
+      "previous_pairs": 1028,
+      "current_pairs": 8
+    },
+    {
+      "day": 20102,
+      "latest_training_day": 20100,
+      "latest_current_venue_pair_day": 20099,
+      "previous_pairs": 1028,
+      "current_pairs": 8
+    },
+    {
+      "day": 20103,
+      "latest_training_day": 20101,
+      "latest_current_venue_pair_day": 20099,
+      "previous_pairs": 1028,
+      "current_pairs": 8
+    },
+    {
+      "day": 20104,
+      "latest_training_day": 20102,
+      "latest_current_venue_pair_day": 20099,
+      "previous_pairs": 1028,
+      "current_pairs": 8
+    },
+    {
+      "day": 20105,
+      "latest_training_day": 20103,
+      "latest_current_venue_pair_day": 20103,
+      "previous_pairs": 1028,
+      "current_pairs": 10
+    },
+    {
+      "day": 20106,
+      "latest_training_day": 20104,
+      "latest_current_venue_pair_day": 20104,
+      "previous_pairs": 1028,
+      "current_pairs": 14
+    },
+    {
+      "day": 20107,
+      "latest_training_day": 20105,
+      "latest_current_venue_pair_day": 20105,
+      "previous_pairs": 1028,
+      "current_pairs": 16
+    },
+    {
+      "day": 20108,
+      "latest_training_day": 20106,
+      "latest_current_venue_pair_day": 20106,
+      "previous_pairs": 1028,
+      "current_pairs": 26
+    },
+    {
+      "day": 20109,
+      "latest_training_day": 20107,
+      "latest_current_venue_pair_day": 20107,
+      "previous_pairs": 1028,
+      "current_pairs": 29
+    },
+    {
+      "day": 20110,
+      "latest_training_day": 20108,
+      "latest_current_venue_pair_day": 20108,
+      "previous_pairs": 1028,
+      "current_pairs": 30
+    },
+    {
+      "day": 20111,
+      "latest_training_day": 20109,
+      "latest_current_venue_pair_day": 20109,
+      "previous_pairs": 1028,
+      "current_pairs": 32
+    },
+    {
+      "day": 20112,
+      "latest_training_day": 20110,
+      "latest_current_venue_pair_day": 20110,
+      "previous_pairs": 1028,
+      "current_pairs": 33
+    },
+    {
+      "day": 20113,
+      "latest_training_day": 20111,
+      "latest_current_venue_pair_day": 20111,
+      "previous_pairs": 1028,
+      "current_pairs": 40
+    },
+    {
+      "day": 20114,
+      "latest_training_day": 20112,
+      "latest_current_venue_pair_day": 20112,
+      "previous_pairs": 1028,
+      "current_pairs": 45
+    },
+    {
+      "day": 20115,
+      "latest_training_day": 20113,
+      "latest_current_venue_pair_day": 20113,
+      "previous_pairs": 1028,
+      "current_pairs": 60
+    },
+    {
+      "day": 20116,
+      "latest_training_day": 20114,
+      "latest_current_venue_pair_day": 20114,
+      "previous_pairs": 1028,
+      "current_pairs": 68
+    },
+    {
+      "day": 20117,
+      "latest_training_day": 20115,
+      "latest_current_venue_pair_day": 20114,
+      "previous_pairs": 1028,
+      "current_pairs": 68
+    },
+    {
+      "day": 20118,
+      "latest_training_day": 20116,
+      "latest_current_venue_pair_day": 20116,
+      "previous_pairs": 1028,
+      "current_pairs": 70
+    },
+    {
+      "day": 20119,
+      "latest_training_day": 20117,
+      "latest_current_venue_pair_day": 20117,
+      "previous_pairs": 1028,
+      "current_pairs": 77
+    },
+    {
+      "day": 20120,
+      "latest_training_day": 20118,
+      "latest_current_venue_pair_day": 20118,
+      "previous_pairs": 1028,
+      "current_pairs": 89
+    },
+    {
+      "day": 20121,
+      "latest_training_day": 20119,
+      "latest_current_venue_pair_day": 20119,
+      "previous_pairs": 1028,
+      "current_pairs": 101
+    },
+    {
+      "day": 20122,
+      "latest_training_day": 20120,
+      "latest_current_venue_pair_day": 20120,
+      "previous_pairs": 1028,
+      "current_pairs": 140
+    },
+    {
+      "day": 20123,
+      "latest_training_day": 20121,
+      "latest_current_venue_pair_day": 20121,
+      "previous_pairs": 1028,
+      "current_pairs": 152
+    },
+    {
+      "day": 20124,
+      "latest_training_day": 20122,
+      "latest_current_venue_pair_day": 20121,
+      "previous_pairs": 1028,
+      "current_pairs": 152
+    },
+    {
+      "day": 20125,
+      "latest_training_day": 20123,
+      "latest_current_venue_pair_day": 20123,
+      "previous_pairs": 1028,
+      "current_pairs": 156
+    },
+    {
+      "day": 20126,
+      "latest_training_day": 20124,
+      "latest_current_venue_pair_day": 20124,
+      "previous_pairs": 1028,
+      "current_pairs": 168
+    },
+    {
+      "day": 20127,
+      "latest_training_day": 20125,
+      "latest_current_venue_pair_day": 20125,
+      "previous_pairs": 1028,
+      "current_pairs": 195
+    },
+    {
+      "day": 20128,
+      "latest_training_day": 20126,
+      "latest_current_venue_pair_day": 20126,
+      "previous_pairs": 1028,
+      "current_pairs": 227
+    },
+    {
+      "day": 20129,
+      "latest_training_day": 20127,
+      "latest_current_venue_pair_day": 20127,
+      "previous_pairs": 1028,
+      "current_pairs": 278
+    },
+    {
+      "day": 20130,
+      "latest_training_day": 20128,
+      "latest_current_venue_pair_day": 20128,
+      "previous_pairs": 1028,
+      "current_pairs": 299
+    },
+    {
+      "day": 20131,
+      "latest_training_day": 20129,
+      "latest_current_venue_pair_day": 20128,
+      "previous_pairs": 1028,
+      "current_pairs": 299
+    },
+    {
+      "day": 20132,
+      "latest_training_day": 20130,
+      "latest_current_venue_pair_day": 20130,
+      "previous_pairs": 1028,
+      "current_pairs": 305
+    },
+    {
+      "day": 20133,
+      "latest_training_day": 20131,
+      "latest_current_venue_pair_day": 20131,
+      "previous_pairs": 1028,
+      "current_pairs": 320
+    },
+    {
+      "day": 20134,
+      "latest_training_day": 20132,
+      "latest_current_venue_pair_day": 20132,
+      "previous_pairs": 1028,
+      "current_pairs": 338
+    },
+    {
+      "day": 20135,
+      "latest_training_day": 20133,
+      "latest_current_venue_pair_day": 20133,
+      "previous_pairs": 1028,
+      "current_pairs": 368
+    },
+    {
+      "day": 20136,
+      "latest_training_day": 20134,
+      "latest_current_venue_pair_day": 20134,
+      "previous_pairs": 1028,
+      "current_pairs": 433
+    },
+    {
+      "day": 20137,
+      "latest_training_day": 20135,
+      "latest_current_venue_pair_day": 20135,
+      "previous_pairs": 1028,
+      "current_pairs": 464
+    },
+    {
+      "day": 20138,
+      "latest_training_day": 20136,
+      "latest_current_venue_pair_day": 20136,
+      "previous_pairs": 1028,
+      "current_pairs": 466
+    },
+    {
+      "day": 20139,
+      "latest_training_day": 20137,
+      "latest_current_venue_pair_day": 20137,
+      "previous_pairs": 1028,
+      "current_pairs": 478
+    },
+    {
+      "day": 20140,
+      "latest_training_day": 20138,
+      "latest_current_venue_pair_day": 20138,
+      "previous_pairs": 1028,
+      "current_pairs": 497
+    },
+    {
+      "day": 20141,
+      "latest_training_day": 20139,
+      "latest_current_venue_pair_day": 20139,
+      "previous_pairs": 1028,
+      "current_pairs": 528
+    },
+    {
+      "day": 20142,
+      "latest_training_day": 20140,
+      "latest_current_venue_pair_day": 20140,
+      "previous_pairs": 1028,
+      "current_pairs": 551
+    },
+    {
+      "day": 20143,
+      "latest_training_day": 20141,
+      "latest_current_venue_pair_day": 20141,
+      "previous_pairs": 1028,
+      "current_pairs": 622
+    },
+    {
+      "day": 20144,
+      "latest_training_day": 20142,
+      "latest_current_venue_pair_day": 20142,
+      "previous_pairs": 1028,
+      "current_pairs": 661
+    },
+    {
+      "day": 20145,
+      "latest_training_day": 20143,
+      "latest_current_venue_pair_day": 20143,
+      "previous_pairs": 1028,
+      "current_pairs": 662
+    },
+    {
+      "day": 20146,
+      "latest_training_day": 20144,
+      "latest_current_venue_pair_day": 20144,
+      "previous_pairs": 1028,
+      "current_pairs": 678
+    },
+    {
+      "day": 20147,
+      "latest_training_day": 20145,
+      "latest_current_venue_pair_day": 20145,
+      "previous_pairs": 1028,
+      "current_pairs": 699
+    },
+    {
+      "day": 20148,
+      "latest_training_day": 20146,
+      "latest_current_venue_pair_day": 20146,
+      "previous_pairs": 1028,
+      "current_pairs": 731
+    },
+    {
+      "day": 20149,
+      "latest_training_day": 20147,
+      "latest_current_venue_pair_day": 20147,
+      "previous_pairs": 1028,
+      "current_pairs": 770
+    },
+    {
+      "day": 20150,
+      "latest_training_day": 20148,
+      "latest_current_venue_pair_day": 20148,
+      "previous_pairs": 1028,
+      "current_pairs": 840
+    },
+    {
+      "day": 20151,
+      "latest_training_day": 20149,
+      "latest_current_venue_pair_day": 20149,
+      "previous_pairs": 1028,
+      "current_pairs": 866
+    },
+    {
+      "day": 20152,
+      "latest_training_day": 20150,
+      "latest_current_venue_pair_day": 20149,
+      "previous_pairs": 1028,
+      "current_pairs": 866
+    },
+    {
+      "day": 20153,
+      "latest_training_day": 20151,
+      "latest_current_venue_pair_day": 20151,
+      "previous_pairs": 1028,
+      "current_pairs": 883
+    },
+    {
+      "day": 20154,
+      "latest_training_day": 20152,
+      "latest_current_venue_pair_day": 20152,
+      "previous_pairs": 1028,
+      "current_pairs": 902
+    },
+    {
+      "day": 20155,
+      "latest_training_day": 20153,
+      "latest_current_venue_pair_day": 20153,
+      "previous_pairs": 1028,
+      "current_pairs": 911
+    },
+    {
+      "day": 20156,
+      "latest_training_day": 20154,
+      "latest_current_venue_pair_day": 20154,
+      "previous_pairs": 1028,
+      "current_pairs": 929
+    },
+    {
+      "day": 20157,
+      "latest_training_day": 20155,
+      "latest_current_venue_pair_day": 20155,
+      "previous_pairs": 1028,
+      "current_pairs": 966
+    },
+    {
+      "day": 20158,
+      "latest_training_day": 20156,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20159,
+      "latest_training_day": 20157,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20160,
+      "latest_training_day": 20158,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20161,
+      "latest_training_day": 20159,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20162,
+      "latest_training_day": 20160,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20163,
+      "latest_training_day": 20161,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20165,
+      "latest_training_day": 20163,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20166,
+      "latest_training_day": 20163,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20167,
+      "latest_training_day": 20165,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20168,
+      "latest_training_day": 20166,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20169,
+      "latest_training_day": 20167,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20170,
+      "latest_training_day": 20168,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20171,
+      "latest_training_day": 20169,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20172,
+      "latest_training_day": 20170,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20173,
+      "latest_training_day": 20171,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20174,
+      "latest_training_day": 20172,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20175,
+      "latest_training_day": 20173,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20176,
+      "latest_training_day": 20174,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20177,
+      "latest_training_day": 20175,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20178,
+      "latest_training_day": 20176,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20179,
+      "latest_training_day": 20177,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20180,
+      "latest_training_day": 20178,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20181,
+      "latest_training_day": 20179,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20182,
+      "latest_training_day": 20180,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20183,
+      "latest_training_day": 20181,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20184,
+      "latest_training_day": 20182,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    },
+    {
+      "day": 20186,
+      "latest_training_day": 20184,
+      "latest_current_venue_pair_day": 20156,
+      "previous_pairs": 1028,
+      "current_pairs": 983
+    }
+  ],
+  "2026": [
+    {
+      "day": 20395,
+      "latest_training_day": null,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20396,
+      "latest_training_day": null,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20397,
+      "latest_training_day": 20395,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20398,
+      "latest_training_day": 20396,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20399,
+      "latest_training_day": 20397,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20400,
+      "latest_training_day": 20398,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20401,
+      "latest_training_day": 20399,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20402,
+      "latest_training_day": 20400,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20403,
+      "latest_training_day": 20401,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20404,
+      "latest_training_day": 20402,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20405,
+      "latest_training_day": 20403,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20406,
+      "latest_training_day": 20404,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20407,
+      "latest_training_day": 20405,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20408,
+      "latest_training_day": 20406,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20409,
+      "latest_training_day": 20407,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20410,
+      "latest_training_day": 20408,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20411,
+      "latest_training_day": 20409,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20412,
+      "latest_training_day": 20410,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20413,
+      "latest_training_day": 20411,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20414,
+      "latest_training_day": 20412,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20415,
+      "latest_training_day": 20413,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20416,
+      "latest_training_day": 20414,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20417,
+      "latest_training_day": 20415,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20418,
+      "latest_training_day": 20416,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20419,
+      "latest_training_day": 20417,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20420,
+      "latest_training_day": 20418,
+      "latest_current_venue_pair_day": null,
+      "previous_pairs": 983,
+      "current_pairs": 0
+    },
+    {
+      "day": 20421,
+      "latest_training_day": 20419,
+      "latest_current_venue_pair_day": 20419,
+      "previous_pairs": 983,
+      "current_pairs": 1
+    },
+    {
+      "day": 20422,
+      "latest_training_day": 20420,
+      "latest_current_venue_pair_day": 20419,
+      "previous_pairs": 983,
+      "current_pairs": 1
+    },
+    {
+      "day": 20423,
+      "latest_training_day": 20421,
+      "latest_current_venue_pair_day": 20419,
+      "previous_pairs": 983,
+      "current_pairs": 1
+    },
+    {
+      "day": 20424,
+      "latest_training_day": 20422,
+      "latest_current_venue_pair_day": 20419,
+      "previous_pairs": 983,
+      "current_pairs": 1
+    },
+    {
+      "day": 20425,
+      "latest_training_day": 20423,
+      "latest_current_venue_pair_day": 20419,
+      "previous_pairs": 983,
+      "current_pairs": 1
+    },
+    {
+      "day": 20426,
+      "latest_training_day": 20424,
+      "latest_current_venue_pair_day": 20419,
+      "previous_pairs": 983,
+      "current_pairs": 1
+    },
+    {
+      "day": 20427,
+      "latest_training_day": 20425,
+      "latest_current_venue_pair_day": 20419,
+      "previous_pairs": 983,
+      "current_pairs": 1
+    },
+    {
+      "day": 20428,
+      "latest_training_day": 20426,
+      "latest_current_venue_pair_day": 20419,
+      "previous_pairs": 983,
+      "current_pairs": 1
+    },
+    {
+      "day": 20429,
+      "latest_training_day": 20427,
+      "latest_current_venue_pair_day": 20419,
+      "previous_pairs": 983,
+      "current_pairs": 1
+    },
+    {
+      "day": 20430,
+      "latest_training_day": 20428,
+      "latest_current_venue_pair_day": 20428,
+      "previous_pairs": 983,
+      "current_pairs": 3
+    },
+    {
+      "day": 20431,
+      "latest_training_day": 20429,
+      "latest_current_venue_pair_day": 20428,
+      "previous_pairs": 983,
+      "current_pairs": 3
+    },
+    {
+      "day": 20432,
+      "latest_training_day": 20430,
+      "latest_current_venue_pair_day": 20428,
+      "previous_pairs": 983,
+      "current_pairs": 3
+    },
+    {
+      "day": 20433,
+      "latest_training_day": 20431,
+      "latest_current_venue_pair_day": 20431,
+      "previous_pairs": 983,
+      "current_pairs": 4
+    },
+    {
+      "day": 20434,
+      "latest_training_day": 20432,
+      "latest_current_venue_pair_day": 20431,
+      "previous_pairs": 983,
+      "current_pairs": 4
+    },
+    {
+      "day": 20435,
+      "latest_training_day": 20433,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20436,
+      "latest_training_day": 20434,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20437,
+      "latest_training_day": 20435,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20438,
+      "latest_training_day": 20436,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20439,
+      "latest_training_day": 20437,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20440,
+      "latest_training_day": 20438,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20441,
+      "latest_training_day": 20439,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20442,
+      "latest_training_day": 20440,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20443,
+      "latest_training_day": 20441,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20444,
+      "latest_training_day": 20442,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20445,
+      "latest_training_day": 20443,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20446,
+      "latest_training_day": 20444,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20450,
+      "latest_training_day": 20446,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20451,
+      "latest_training_day": 20446,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20452,
+      "latest_training_day": 20450,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20453,
+      "latest_training_day": 20451,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20454,
+      "latest_training_day": 20452,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20455,
+      "latest_training_day": 20453,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20456,
+      "latest_training_day": 20454,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20457,
+      "latest_training_day": 20455,
+      "latest_current_venue_pair_day": 20433,
+      "previous_pairs": 983,
+      "current_pairs": 5
+    },
+    {
+      "day": 20458,
+      "latest_training_day": 20456,
+      "latest_current_venue_pair_day": 20456,
+      "previous_pairs": 983,
+      "current_pairs": 6
+    },
+    {
+      "day": 20459,
+      "latest_training_day": 20457,
+      "latest_current_venue_pair_day": 20456,
+      "previous_pairs": 983,
+      "current_pairs": 6
+    },
+    {
+      "day": 20460,
+      "latest_training_day": 20458,
+      "latest_current_venue_pair_day": 20456,
+      "previous_pairs": 983,
+      "current_pairs": 6
+    },
+    {
+      "day": 20461,
+      "latest_training_day": 20459,
+      "latest_current_venue_pair_day": 20456,
+      "previous_pairs": 983,
+      "current_pairs": 6
+    },
+    {
+      "day": 20462,
+      "latest_training_day": 20460,
+      "latest_current_venue_pair_day": 20456,
+      "previous_pairs": 983,
+      "current_pairs": 6
+    },
+    {
+      "day": 20463,
+      "latest_training_day": 20461,
+      "latest_current_venue_pair_day": 20456,
+      "previous_pairs": 983,
+      "current_pairs": 6
+    },
+    {
+      "day": 20464,
+      "latest_training_day": 20462,
+      "latest_current_venue_pair_day": 20462,
+      "previous_pairs": 983,
+      "current_pairs": 8
+    },
+    {
+      "day": 20465,
+      "latest_training_day": 20463,
+      "latest_current_venue_pair_day": 20463,
+      "previous_pairs": 983,
+      "current_pairs": 15
+    },
+    {
+      "day": 20466,
+      "latest_training_day": 20464,
+      "latest_current_venue_pair_day": 20464,
+      "previous_pairs": 983,
+      "current_pairs": 17
+    },
+    {
+      "day": 20467,
+      "latest_training_day": 20465,
+      "latest_current_venue_pair_day": 20464,
+      "previous_pairs": 983,
+      "current_pairs": 17
+    },
+    {
+      "day": 20468,
+      "latest_training_day": 20466,
+      "latest_current_venue_pair_day": 20464,
+      "previous_pairs": 983,
+      "current_pairs": 17
+    },
+    {
+      "day": 20469,
+      "latest_training_day": 20467,
+      "latest_current_venue_pair_day": 20467,
+      "previous_pairs": 983,
+      "current_pairs": 19
+    },
+    {
+      "day": 20470,
+      "latest_training_day": 20468,
+      "latest_current_venue_pair_day": 20468,
+      "previous_pairs": 983,
+      "current_pairs": 21
+    },
+    {
+      "day": 20471,
+      "latest_training_day": 20469,
+      "latest_current_venue_pair_day": 20469,
+      "previous_pairs": 983,
+      "current_pairs": 25
+    },
+    {
+      "day": 20472,
+      "latest_training_day": 20470,
+      "latest_current_venue_pair_day": 20470,
+      "previous_pairs": 983,
+      "current_pairs": 34
+    },
+    {
+      "day": 20473,
+      "latest_training_day": 20471,
+      "latest_current_venue_pair_day": 20471,
+      "previous_pairs": 983,
+      "current_pairs": 38
+    },
+    {
+      "day": 20474,
+      "latest_training_day": 20472,
+      "latest_current_venue_pair_day": 20472,
+      "previous_pairs": 983,
+      "current_pairs": 39
+    },
+    {
+      "day": 20475,
+      "latest_training_day": 20473,
+      "latest_current_venue_pair_day": 20473,
+      "previous_pairs": 983,
+      "current_pairs": 40
+    },
+    {
+      "day": 20476,
+      "latest_training_day": 20474,
+      "latest_current_venue_pair_day": 20474,
+      "previous_pairs": 983,
+      "current_pairs": 41
+    },
+    {
+      "day": 20477,
+      "latest_training_day": 20475,
+      "latest_current_venue_pair_day": 20475,
+      "previous_pairs": 983,
+      "current_pairs": 51
+    },
+    {
+      "day": 20478,
+      "latest_training_day": 20476,
+      "latest_current_venue_pair_day": 20476,
+      "previous_pairs": 983,
+      "current_pairs": 60
+    },
+    {
+      "day": 20479,
+      "latest_training_day": 20477,
+      "latest_current_venue_pair_day": 20477,
+      "previous_pairs": 983,
+      "current_pairs": 82
+    },
+    {
+      "day": 20480,
+      "latest_training_day": 20478,
+      "latest_current_venue_pair_day": 20478,
+      "previous_pairs": 983,
+      "current_pairs": 87
+    },
+    {
+      "day": 20481,
+      "latest_training_day": 20479,
+      "latest_current_venue_pair_day": 20478,
+      "previous_pairs": 983,
+      "current_pairs": 87
+    },
+    {
+      "day": 20482,
+      "latest_training_day": 20480,
+      "latest_current_venue_pair_day": 20480,
+      "previous_pairs": 983,
+      "current_pairs": 91
+    },
+    {
+      "day": 20483,
+      "latest_training_day": 20481,
+      "latest_current_venue_pair_day": 20481,
+      "previous_pairs": 983,
+      "current_pairs": 97
+    },
+    {
+      "day": 20484,
+      "latest_training_day": 20482,
+      "latest_current_venue_pair_day": 20482,
+      "previous_pairs": 983,
+      "current_pairs": 118
+    },
+    {
+      "day": 20485,
+      "latest_training_day": 20483,
+      "latest_current_venue_pair_day": 20483,
+      "previous_pairs": 983,
+      "current_pairs": 133
+    },
+    {
+      "day": 20486,
+      "latest_training_day": 20484,
+      "latest_current_venue_pair_day": 20484,
+      "previous_pairs": 983,
+      "current_pairs": 176
+    },
+    {
+      "day": 20487,
+      "latest_training_day": 20485,
+      "latest_current_venue_pair_day": 20485,
+      "previous_pairs": 983,
+      "current_pairs": 192
+    },
+    {
+      "day": 20488,
+      "latest_training_day": 20486,
+      "latest_current_venue_pair_day": 20485,
+      "previous_pairs": 983,
+      "current_pairs": 192
+    },
+    {
+      "day": 20489,
+      "latest_training_day": 20487,
+      "latest_current_venue_pair_day": 20487,
+      "previous_pairs": 983,
+      "current_pairs": 200
+    },
+    {
+      "day": 20490,
+      "latest_training_day": 20488,
+      "latest_current_venue_pair_day": 20488,
+      "previous_pairs": 983,
+      "current_pairs": 210
+    },
+    {
+      "day": 20491,
+      "latest_training_day": 20489,
+      "latest_current_venue_pair_day": 20489,
+      "previous_pairs": 983,
+      "current_pairs": 232
+    },
+    {
+      "day": 20492,
+      "latest_training_day": 20490,
+      "latest_current_venue_pair_day": 20490,
+      "previous_pairs": 983,
+      "current_pairs": 258
+    },
+    {
+      "day": 20493,
+      "latest_training_day": 20491,
+      "latest_current_venue_pair_day": 20491,
+      "previous_pairs": 983,
+      "current_pairs": 300
+    },
+    {
+      "day": 20494,
+      "latest_training_day": 20492,
+      "latest_current_venue_pair_day": 20492,
+      "previous_pairs": 983,
+      "current_pairs": 319
+    },
+    {
+      "day": 20495,
+      "latest_training_day": 20493,
+      "latest_current_venue_pair_day": 20493,
+      "previous_pairs": 983,
+      "current_pairs": 322
+    },
+    {
+      "day": 20496,
+      "latest_training_day": 20494,
+      "latest_current_venue_pair_day": 20494,
+      "previous_pairs": 983,
+      "current_pairs": 330
+    },
+    {
+      "day": 20497,
+      "latest_training_day": 20495,
+      "latest_current_venue_pair_day": 20495,
+      "previous_pairs": 983,
+      "current_pairs": 338
+    },
+    {
+      "day": 20498,
+      "latest_training_day": 20496,
+      "latest_current_venue_pair_day": 20496,
+      "previous_pairs": 983,
+      "current_pairs": 363
+    },
+    {
+      "day": 20499,
+      "latest_training_day": 20497,
+      "latest_current_venue_pair_day": 20497,
+      "previous_pairs": 983,
+      "current_pairs": 395
+    },
+    {
+      "day": 20500,
+      "latest_training_day": 20498,
+      "latest_current_venue_pair_day": 20498,
+      "previous_pairs": 983,
+      "current_pairs": 453
+    },
+    {
+      "day": 20501,
+      "latest_training_day": 20499,
+      "latest_current_venue_pair_day": 20499,
+      "previous_pairs": 983,
+      "current_pairs": 486
+    },
+    {
+      "day": 20502,
+      "latest_training_day": 20500,
+      "latest_current_venue_pair_day": 20500,
+      "previous_pairs": 983,
+      "current_pairs": 488
+    },
+    {
+      "day": 20503,
+      "latest_training_day": 20501,
+      "latest_current_venue_pair_day": 20501,
+      "previous_pairs": 983,
+      "current_pairs": 502
+    },
+    {
+      "day": 20504,
+      "latest_training_day": 20502,
+      "latest_current_venue_pair_day": 20502,
+      "previous_pairs": 983,
+      "current_pairs": 516
+    },
+    {
+      "day": 20505,
+      "latest_training_day": 20503,
+      "latest_current_venue_pair_day": 20503,
+      "previous_pairs": 983,
+      "current_pairs": 548
+    },
+    {
+      "day": 20506,
+      "latest_training_day": 20504,
+      "latest_current_venue_pair_day": 20504,
+      "previous_pairs": 983,
+      "current_pairs": 581
+    },
+    {
+      "day": 20508,
+      "latest_training_day": 20506,
+      "latest_current_venue_pair_day": 20506,
+      "previous_pairs": 983,
+      "current_pairs": 688
+    },
+    {
+      "day": 20509,
+      "latest_training_day": 20506,
+      "latest_current_venue_pair_day": 20506,
+      "previous_pairs": 983,
+      "current_pairs": 688
+    },
+    {
+      "day": 20510,
+      "latest_training_day": 20508,
+      "latest_current_venue_pair_day": 20508,
+      "previous_pairs": 983,
+      "current_pairs": 695
+    },
+    {
+      "day": 20511,
+      "latest_training_day": 20509,
+      "latest_current_venue_pair_day": 20509,
+      "previous_pairs": 983,
+      "current_pairs": 711
+    },
+    {
+      "day": 20512,
+      "latest_training_day": 20510,
+      "latest_current_venue_pair_day": 20510,
+      "previous_pairs": 983,
+      "current_pairs": 746
+    },
+    {
+      "day": 20513,
+      "latest_training_day": 20511,
+      "latest_current_venue_pair_day": 20511,
+      "previous_pairs": 983,
+      "current_pairs": 785
+    },
+    {
+      "day": 20514,
+      "latest_training_day": 20512,
+      "latest_current_venue_pair_day": 20512,
+      "previous_pairs": 983,
+      "current_pairs": 871
+    },
+    {
+      "day": 20515,
+      "latest_training_day": 20513,
+      "latest_current_venue_pair_day": 20513,
+      "previous_pairs": 983,
+      "current_pairs": 902
+    },
+    {
+      "day": 20516,
+      "latest_training_day": 20514,
+      "latest_current_venue_pair_day": 20514,
+      "previous_pairs": 983,
+      "current_pairs": 904
+    },
+    {
+      "day": 20517,
+      "latest_training_day": 20515,
+      "latest_current_venue_pair_day": 20515,
+      "previous_pairs": 983,
+      "current_pairs": 919
+    },
+    {
+      "day": 20518,
+      "latest_training_day": 20516,
+      "latest_current_venue_pair_day": 20516,
+      "previous_pairs": 983,
+      "current_pairs": 942
+    },
+    {
+      "day": 20519,
+      "latest_training_day": 20517,
+      "latest_current_venue_pair_day": 20517,
+      "previous_pairs": 983,
+      "current_pairs": 955
+    },
+    {
+      "day": 20520,
+      "latest_training_day": 20518,
+      "latest_current_venue_pair_day": 20518,
+      "previous_pairs": 983,
+      "current_pairs": 975
+    },
+    {
+      "day": 20521,
+      "latest_training_day": 20519,
+      "latest_current_venue_pair_day": 20519,
+      "previous_pairs": 983,
+      "current_pairs": 1007
+    },
+    {
+      "day": 20522,
+      "latest_training_day": 20520,
+      "latest_current_venue_pair_day": 20520,
+      "previous_pairs": 983,
+      "current_pairs": 1021
+    },
+    {
+      "day": 20523,
+      "latest_training_day": 20521,
+      "latest_current_venue_pair_day": 20520,
+      "previous_pairs": 983,
+      "current_pairs": 1021
+    },
+    {
+      "day": 20524,
+      "latest_training_day": 20522,
+      "latest_current_venue_pair_day": 20520,
+      "previous_pairs": 983,
+      "current_pairs": 1021
+    },
+    {
+      "day": 20525,
+      "latest_training_day": 20523,
+      "latest_current_venue_pair_day": 20520,
+      "previous_pairs": 983,
+      "current_pairs": 1021
+    },
+    {
+      "day": 20526,
+      "latest_training_day": 20524,
+      "latest_current_venue_pair_day": 20520,
+      "previous_pairs": 983,
+      "current_pairs": 1021
+    },
+    {
+      "day": 20527,
+      "latest_training_day": 20525,
+      "latest_current_venue_pair_day": 20520,
+      "previous_pairs": 983,
+      "current_pairs": 1021
+    },
+    {
+      "day": 20529,
+      "latest_training_day": 20527,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20530,
+      "latest_training_day": 20527,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20531,
+      "latest_training_day": 20529,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20532,
+      "latest_training_day": 20530,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20533,
+      "latest_training_day": 20531,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20534,
+      "latest_training_day": 20532,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20535,
+      "latest_training_day": 20533,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20536,
+      "latest_training_day": 20534,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20537,
+      "latest_training_day": 20535,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20538,
+      "latest_training_day": 20536,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20539,
+      "latest_training_day": 20537,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20540,
+      "latest_training_day": 20538,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20541,
+      "latest_training_day": 20539,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20545,
+      "latest_training_day": 20541,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20546,
+      "latest_training_day": 20541,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20547,
+      "latest_training_day": 20545,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20548,
+      "latest_training_day": 20546,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20549,
+      "latest_training_day": 20547,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    },
+    {
+      "day": 20550,
+      "latest_training_day": 20548,
+      "latest_current_venue_pair_day": 20526,
+      "previous_pairs": 983,
+      "current_pairs": 1022
+    }
+  ]
+}
