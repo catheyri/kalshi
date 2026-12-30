@@ -1,0 +1,93 @@
+{
+  "locked_at_utc": "2026-12-30T18:27:38.523815+00:00",
+  "selected": {
+    "key": "log_combined_hflat_l8_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.93740016588888,
+    "rmse": 13.721428598337397,
+    "bias": 0.09417660747304511,
+    "additive_floor_uses": 0
+  },
+  "finalists": [
+    {
+      "key": "additive_strict_hflat_l8_r0.5",
+      "config": {
+        "family": "additive",
+        "lane": "strict",
+        "half_life": null,
+        "shrinkage": 8,
+        "carryover": 0.5
+      },
+      "games": 5115,
+      "units": "points per 100 own regulation possessions",
+      "observations": 10230,
+      "mae": 10.966445686079025,
+      "rmse": 13.760343944732996,
+      "bias": 0.13064339690198906,
+      "additive_floor_uses": 0
+    },
+    {
+      "key": "additive_combined_h60_l2_r0.5",
+      "config": {
+        "family": "additive",
+        "lane": "combined",
+        "half_life": 60,
+        "shrinkage": 2,
+        "carryover": 0.5
+      },
+      "games": 5115,
+      "units": "points per 100 own regulation possessions",
+      "observations": 10230,
+      "mae": 10.93927016651127,
+      "rmse": 13.727321158176292,
+      "bias": -0.01296319876459763,
+      "additive_floor_uses": 0
+    },
+    {
+      "key": "log_strict_h120_l8_r0.5",
+      "config": {
+        "family": "log",
+        "lane": "strict",
+        "half_life": 120,
+        "shrinkage": 8,
+        "carryover": 0.5
+      },
+      "games": 5115,
+      "units": "points per 100 own regulation possessions",
+      "observations": 10230,
+      "mae": 10.960878746303164,
+      "rmse": 13.75489855659916,
+      "bias": 0.08602850456781516,
+      "additive_floor_uses": 0
+    },
+    {
+      "key": "log_combined_hflat_l8_r0.5",
+      "config": {
+        "family": "log",
+        "lane": "combined",
+        "half_life": null,
+        "shrinkage": 8,
+        "carryover": 0.5
+      },
+      "games": 5115,
+      "units": "points per 100 own regulation possessions",
+      "observations": 10230,
+      "mae": 10.93740016588888,
+      "rmse": 13.721428598337397,
+      "bias": 0.09417660747304511,
+      "additive_floor_uses": 0
+    }
+  ],
+  "selection_rule": "Lowest 2025 unweighted team-game MAE in points per 100 possessions on the common strict-label population; lock one finalist per family/lane and the overall selection before 2026 replay. Ties prefer flat weights, more shrinkage, less carryover, then additive.",
+  "evaluation_status": "2026 already examined for pace and dataset development. This is a chronological efficiency comparison with settings locked on 2025, not a project-wide untouched holdout.",
+  "configurations_compared": 72
+}

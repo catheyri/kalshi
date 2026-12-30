@@ -1,0 +1,70 @@
+{
+  "source_hashes": {
+    "data.py": "1c153be27dfc6ff79dd20a6a2d5a797c8b67af2c5fd63d39cbbd646aad1fee2e",
+    "model.py": "8b223827b5689c1f8461044ae5c913d65a127167a47b4f6a43ad82a39386b76e",
+    "evaluate.py": "e4410df23cc7aa7b4ea4855c67025ffc3ee4a474b5bc72ad977bec81ddcaee96",
+    "predict.py": "9b4f3445843f1d64b45a4876d4056b3656d91ea6b3f534e43b05339bb86fd58f",
+    "run.py": "0ce1bff3e00c1909759ef94df8566c181367bc497a5ff37cb8f7af0e61a9b99d"
+  },
+  "config_sha256": "426df8a9099f6c935431eb182aa1e6fb1e39190d32b7eee0c6e9cbc36915bb4e",
+  "table_sha256": {
+    "games": "470dcabeb8b3fe3bffe7bcbb8d4f41e3e69913725a667eac3500244eeb22641d",
+    "game_teams": "5ac5be12ee310f4a9b103409c4ae78ba2d30ae107524ae3e66909f64c1d09701",
+    "period_teams": "1e138188052cb5608ed1871da420757286e3008a28e6e03d0f92937224caf3d9"
+  },
+  "config": {
+    "seasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "warmup_season": 2024,
+    "validation_season": 2025,
+    "test_season": 2026,
+    "families": [
+      "additive",
+      "log"
+    ],
+    "training_lanes": [
+      "strict",
+      "combined"
+    ],
+    "half_lives_days": [
+      null,
+      60,
+      120
+    ],
+    "shrinkages": [
+      2,
+      8,
+      24
+    ],
+    "carryovers": [
+      0,
+      0.5
+    ],
+    "baseline_prior_ppp": 1.05,
+    "baseline_penalty": 20,
+    "context_penalty": 20,
+    "exposure_scale": 70,
+    "observation_lag_days": 2,
+    "features": [
+      "venue",
+      "neutral",
+      "conference",
+      "season_progress"
+    ],
+    "selection": "Lowest 2025 unweighted team-game MAE in points per 100 possessions on the common strict-label population; lock one finalist per family/lane and the overall selection before 2026 replay. Ties prefer flat weights, more shrinkage, less carryover, then additive.",
+    "scope": "Both teams have season-specific conference affiliation; inferred Division I, not an independently verified membership census.",
+    "evaluation_status": "2026 already examined for pace and dataset development. This is a chronological efficiency comparison with settings locked on 2025, not a project-wide untouched holdout.",
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20261230
+  },
+  "started_at_utc": "2026-12-30T18:21:49.781107+00:00",
+  "runtime": {
+    "python": "3.13.1",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "duckdb": "2.0.1"
+  }
+}

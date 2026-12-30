@@ -2,6 +2,7 @@
 
 Independent research area for a potential college basketball model. Initial scope assumes men's NCAA Division I; women's coverage is noted in the survey.
 
+- [Efficiency model](modeling/efficiency/README.md) and [findings](modeling/efficiency/findings.md): chronological additive/log-link offense and defense models, estimated-count retention, and integration with the locked pace forecasts.
 - [Data-source survey](research/data_sources.md): API and scraping options, coverage, costs, limitations, and recommended first dataset.
 - [Endpoint checks](research/endpoint_checks.md): small, unauthenticated requests made during the survey, with reproducible URLs and observed results.
 - [Play-by-play deep dive](research/play_by_play_sources.md): verified bulk events, school JSON/HTML/PDF sources, and possession/pace reconstruction requirements.

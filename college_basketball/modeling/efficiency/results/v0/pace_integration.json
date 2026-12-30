@@ -1,0 +1,151 @@
+{
+  "created_at_utc": "2026-12-30T18:28:27.737272+00:00",
+  "input_hashes": {
+    "pace_predictions": "91a996041131b307c7a927429a154650ef4c0e9e9189495e0ed5c018ac58005e",
+    "pace_selection": "7c55910d40513a077e22d43741f83f718cd4efca67fd4ded9901435907d99627",
+    "efficiency_predictions": "0345d23300a380c6a8feca1dc93b97e698488e5cd6ebea36de9af06010d1361a",
+    "efficiency_selection": "baddea472e764e1ba21443f8a2c2129c3ca3c712fa84d316b0b2c98dc0afa09b",
+    "integration_source": "7cf7ed9c977f58d3ada286307d84f99b3ae133a0906a69d5fe10d106983b1c9e"
+  },
+  "pace_model": "combined_rotation_hflat_l5_r0.5",
+  "efficiency_model": "log_combined_hflat_l8_r0.5",
+  "evaluation_status": "2026 already examined for pace and dataset development. This is a chronological efficiency comparison with settings locked on 2025, not a project-wide untouched holdout.",
+  "models": {
+    "log_combined_hflat_l8_r0.5": {
+      "all_reconciled_regulation_scores": {
+        "games": 5752,
+        "team_points": {
+          "observations": 11504,
+          "mae": 8.19676776349708,
+          "rmse": 10.26380372187385,
+          "bias": 0.10235540782873467
+        },
+        "regulation_total": {
+          "observations": 5752,
+          "mae": 13.203377255610532,
+          "rmse": 16.467790731747968,
+          "bias": 0.2047108156574691
+        },
+        "regulation_home_margin": {
+          "observations": 5752,
+          "mae": 9.567645397532862,
+          "rmse": 12.255388030575036,
+          "bias": 1.3129166310691966
+        }
+      },
+      "strict_exposure_games": {
+        "games": 5157,
+        "team_points": {
+          "observations": 10314,
+          "mae": 8.171600963571898,
+          "rmse": 10.23164716421574,
+          "bias": 0.13211452851723943
+        },
+        "regulation_total": {
+          "observations": 5157,
+          "mae": 13.124929118274427,
+          "rmse": 16.391258112689652,
+          "bias": 0.2642290570344786
+        },
+        "regulation_home_margin": {
+          "observations": 5157,
+          "mae": 9.5473013300716,
+          "rmse": 12.250431513020336,
+          "bias": 1.2633726957472584
+        }
+      }
+    },
+    "league": {
+      "all_reconciled_regulation_scores": {
+        "games": 5752,
+        "team_points": {
+          "observations": 11504,
+          "mae": 9.25643965637446,
+          "rmse": 11.657440664936148,
+          "bias": -0.6749680239392405
+        },
+        "regulation_total": {
+          "observations": 5752,
+          "mae": 13.60035969149753,
+          "rmse": 17.02812751751849,
+          "bias": -1.349936047878481
+        },
+        "regulation_home_margin": {
+          "observations": 5752,
+          "mae": 12.178025034770515,
+          "rmse": 15.925657432996516,
+          "bias": -5.31432545201669
+        }
+      },
+      "strict_exposure_games": {
+        "games": 5157,
+        "team_points": {
+          "observations": 10314,
+          "mae": 9.256785637370934,
+          "rmse": 11.660294117894571,
+          "bias": -0.6688181589096256
+        },
+        "regulation_total": {
+          "observations": 5157,
+          "mae": 13.523700108803501,
+          "rmse": 16.93988162284546,
+          "bias": -1.3376363178192512
+        },
+        "regulation_home_margin": {
+          "observations": 5157,
+          "mae": 12.268566996315688,
+          "rmse": 16.0277960514604,
+          "bias": -5.425053325576886
+        }
+      }
+    },
+    "unadjusted_offense_defense": {
+      "all_reconciled_regulation_scores": {
+        "games": 5752,
+        "team_points": {
+          "observations": 11504,
+          "mae": 8.507842007227595,
+          "rmse": 10.680738031842935,
+          "bias": -0.653040163106264
+        },
+        "regulation_total": {
+          "observations": 5752,
+          "mae": 13.320771495361157,
+          "rmse": 16.639439333262352,
+          "bias": -1.3060803262125282
+        },
+        "regulation_home_margin": {
+          "observations": 5752,
+          "mae": 10.332669973766308,
+          "rmse": 13.395585776445394,
+          "bias": -4.00068039785955
+        }
+      },
+      "strict_exposure_games": {
+        "games": 5157,
+        "team_points": {
+          "observations": 10314,
+          "mae": 8.483239640408367,
+          "rmse": 10.661653262479104,
+          "bias": -0.6282814479335014
+        },
+        "regulation_total": {
+          "observations": 5157,
+          "mae": 13.238532493736855,
+          "rmse": 16.55638039514614,
+          "bias": -1.256562895867003
+        },
+        "regulation_home_margin": {
+          "observations": 5157,
+          "mae": 10.344595697314478,
+          "rmse": 13.437621417815953,
+          "bias": -4.023454484687191
+        }
+      }
+    }
+  },
+  "pace_error_vs_combined_ppp_error_correlation_strict": -0.07547766246817607,
+  "score_label_games_without_usable_exposure": 39,
+  "scope": "Historical pregame regulation score means. OT games contribute regulation scores; overtime scoring is not forecast.",
+  "limitation": "Uses E[N] times E[PPP], omitting their covariance; no moneyline, total probabilities or market profitability claim. Estimated counts share denominator error with efficiency."
+}

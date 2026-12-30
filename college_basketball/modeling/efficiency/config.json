@@ -1,0 +1,22 @@
+{
+  "seasons": [2024, 2025, 2026],
+  "warmup_season": 2024,
+  "validation_season": 2025,
+  "test_season": 2026,
+  "families": ["additive", "log"],
+  "training_lanes": ["strict", "combined"],
+  "half_lives_days": [null, 60, 120],
+  "shrinkages": [2, 8, 24],
+  "carryovers": [0, 0.5],
+  "baseline_prior_ppp": 1.05,
+  "baseline_penalty": 20,
+  "context_penalty": 20,
+  "exposure_scale": 70,
+  "observation_lag_days": 2,
+  "features": ["venue", "neutral", "conference", "season_progress"],
+  "selection": "Lowest 2025 unweighted team-game MAE in points per 100 possessions on the common strict-label population; lock one finalist per family/lane and the overall selection before 2026 replay. Ties prefer flat weights, more shrinkage, less carryover, then additive.",
+  "scope": "Both teams have season-specific conference affiliation; inferred Division I, not an independently verified membership census.",
+  "evaluation_status": "2026 already examined for pace and dataset development. This is a chronological efficiency comparison with settings locked on 2025, not a project-wide untouched holdout.",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261230
+}
