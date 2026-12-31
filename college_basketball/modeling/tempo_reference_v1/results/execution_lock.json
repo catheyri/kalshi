@@ -1,0 +1,40 @@
+{
+  "created_at_utc": "2026-12-31T06:22:28.103538+00:00",
+  "files": {
+    "modeling/tempo_reference_v1/prepare_states.py": "9d0ba80a62437ae20a623a7777569d8dca7e069a295d8a2bec55815ee550cb80",
+    "modeling/tempo_reference_v1/lock.py": "e517ac59b898ee6aa53613a50c81ef5498033176d0a356ac4ec886588ce4774b",
+    "modeling/tempo_reference_v1/evaluate.py": "1cda8deed894581dec09c0d37479c16ca871cc8cfd69088e9586a435d4f556dd",
+    "modeling/tempo_reference_v1/verify.py": "adef502c8cec5ff26f642bb0f7d9ef4f967ccf260992127b91beb8c9f15f529d",
+    "modeling/tempo_reference_v1/study.py": "728f928ecd8aa065ed722b74623c6f51369cc853ce381fe1156d97e8e5b55061",
+    "modeling/tempo_reference_v1/protocol.json": "ab227158883a2cfd6f9ef135e4b200d4d8597d6a6542fade0c60f2ba5be55f61",
+    "modeling/tempo_reference_v1/results/selection.json": "0e3e695164779573d4d3ae2ebc2a3d10dcdb44f331057e15c828ffc6481f43b0",
+    "modeling/tempo_reference_v1/results/preparation.json": "20a09438e91cd4d6ab8a5ea0c7740dcbbf8c828a201362c8d18e79c4bf051f55",
+    "modeling/tempo_reference_v1/results/verification.json": "d8bd24c0bac672e850ff3856957ff1113792da838e3e63c33d99e6f309a10352",
+    "data/modeling/tempo_reference_v1/states.json": "5677134982f8ac725f5bef09e2df7aa97004f6f0edfa467b13fb1af276ebf9f9",
+    "modeling/live_volume_ot_v3/results/pace_reference.json": "5b36d5bb4afb3008d9b2c16d2a2ee140281746361d723b3871ffc589e111e08e",
+    "modeling/live_fouls_v2/results/calibration.json": "261514c7d4b79a714b468d67db201afae9208e0952b37a0e035adfd9d183fb54",
+    "data/modeling/efficiency_bias_v1/fresh_predictions.npz": "d571dd2ffd7f980426eccdc24cb6222e1182a0a356f441be57f502e0f107568b",
+    "data/modeling/efficiency_bias_v1/games.json": "37e4b528af96f9f0b6793e89e0a69909746c4eaf2e63de47cb9fb2c516a251e0",
+    "data/modeling/efficiency_bias_v1/schedule.json": "a3cc76246df80415128ab8ed3607ed632cb6dd8cdeaafd84c54f7f5ec5d2c2a5",
+    "modeling/tempo_reference_v1/results/baseline_registry.json": "28f0affa76817e0f383d3fd24877a3dc3c0c52740ebdedaadbd00c3011275736",
+    "modeling/tempo_reference_v1/results/baseline_live_weights.json": "e7eec8ba0c06d1bfc77af62dac3176bee45368986d462aa167877f79b97b3bab"
+  },
+  "evaluated": false,
+  "baseline_snapshot_relocation": {
+    "created_at_utc": "2026-12-31T06:33:31.155903+00:00",
+    "initial_lock_sha256": "e3ef9f05214e301f7bc3a4d8220b06057571021154576c35112c58d81592e6a6",
+    "reason": "Preserve identical baseline metadata/weights independently of later default decisions. Only paths changed; file bytes, evaluation code, states, models and promotion rules are unchanged. Recorded before the evaluation completed.",
+    "files": [
+      {
+        "original_path": "modeling/defaults/registry.json",
+        "snapshot_path": "modeling/tempo_reference_v1/results/baseline_registry.json",
+        "unchanged_sha256": "28f0affa76817e0f383d3fd24877a3dc3c0c52740ebdedaadbd00c3011275736"
+      },
+      {
+        "original_path": "modeling/defaults/weights/live.json",
+        "snapshot_path": "modeling/tempo_reference_v1/results/baseline_live_weights.json",
+        "unchanged_sha256": "e7eec8ba0c06d1bfc77af62dac3176bee45368986d462aa167877f79b97b3bab"
+      }
+    ]
+  }
+}

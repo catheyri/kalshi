@@ -1,0 +1,16 @@
+{
+  "created_at_utc": "2026-12-31T06:35:13.408033+00:00",
+  "files": {
+    "modeling/tail_distribution_v1/audit.py": "77d45cfa2252291d8f035e0fdc127da768474ed9cb1ba36d51338dbdcc7508dd",
+    "modeling/tail_distribution_v1/initial_locked_source.py.txt": "c97a5b4db467299304ce3f8902d8c6d779f3ecf105566d1ff83dcd84c6434057",
+    "modeling/tail_distribution_v1/protocol.json": "adc97f8b4620a24bd290d1bc4ac80b7441c1c43f40d297a0c06b234475dc861e",
+    "modeling/tail_distribution_v1/protocol_amendments.json": "afc9f3b03d70d8463daa4b6f28c1c1c3bc94bf0b5f1813a303d9dc790d5b719c",
+    "modeling/tail_distribution_v1/report.md": "5031c7805736d848d1a09b173ebe1ef4ebc27a372043793629c8dab5b37d6d6c",
+    "modeling/tail_distribution_v1/report.py": "5a5d0fac6c296c8cc7f3f4721eca138df1c946e6191450c47a7d8a44edb85ca9",
+    "modeling/tail_distribution_v1/results/evaluation.json": "b77bd0cb21448a1bc10cae832c7e553639b72e45c5b9ee74bb6980c5b2164e24",
+    "modeling/tail_distribution_v1/results/tail_calibration.pdf": "b88c54e973817d3876a3d6244ea4129446c3d1b5caf8b0c403ee67b9ea298de7",
+    "modeling/tail_distribution_v1/results/tail_calibration.png": "a7b7fb0f042dc71bd9abfc81aa8cb4b9a56c88f95376d9b52d35a60b4e8b1b33",
+    "modeling/tail_distribution_v1/results/verification.json": "0c2b1f5042e369ae0c2b5ae898f8ccc471eea8fe1c274c65d81ff41f0df3c4a4",
+    "modeling/tail_distribution_v1/test_tail_scores.py": "e0d6a1594fb63842b9450385bd1e92100f58a56631e59bcfe138c1ca5cbe0864"
+  }
+}

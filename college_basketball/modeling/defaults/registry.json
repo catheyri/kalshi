@@ -39,7 +39,8 @@
     },
     {
       "model": "observed_tempo_reference_only",
-      "reason": "Smaller promising repair evaluated at halftime only; not validated as a whole-game replacement."
+      "reason": "Fresh whole-game validation improved 2026 total CRPS 6.1152 to 6.0886 and passed late/OT safeguards, but failed the external 2027 halftime-bias gate (+0.076 to -0.460). Later-season priors differ from current combined; no promotion or retuning.",
+      "evidence": "modeling/tempo_reference_v1/report.md"
     },
     {
       "model": "ctx1_p0.5_e2",
@@ -51,7 +52,8 @@
     },
     {
       "model": "skew_normal_student_t_and_empirical_pregame_distributions",
-      "reason": "Parametric marginal fit gains are small; the empirical joint alternative has no comparable promotion evaluation."
+      "reason": "Frozen tail evaluation favors Student-t for margin extremes and skew-normal for high totals, but most paired score intervals include zero; previously inspected seasons and sparse extremes limit promotion evidence. Empirical joint sampler remains untested.",
+      "evidence": "modeling/tail_distribution_v1/report.md"
     }
   ],
   "rejected": [
@@ -85,5 +87,11 @@
     "weights/pregame.json": "d3e599a5f56f0f9f7c12af278bc5d37818e44e6de5be2e4c7484f90419e63f54",
     "weights/pregame.npz": "1f99cdccc918fcf933ce7cede89b3821a229043ad37eb41daaa95dd0217cc780"
   },
-  "prior_experiments_immutable": true
+  "prior_experiments_immutable": true,
+  "latest_research": {
+    "reviewed_at_utc": "2026-12-31T06:38:43.632089+00:00",
+    "tempo_reference_decision": "Retain V2; one locked external bias guardrail failed.",
+    "distribution_decision": "Retain normal pregame marginals; Student-t margin and skew-normal total are separate follow-up candidates.",
+    "defaults_changed": false
+  }
 }

@@ -1,0 +1,51 @@
+{
+  "created_at_utc": "2026-12-31T06:23:32.627988+00:00",
+  "population": "All eligible 2026 strict/estimated-count games with reconciled regulation scores and archived p1e1u1 forecasts",
+  "fitting": "Use the four already frozen 2025 marginal distribution fits; no refitting or threshold selection on evaluation outcomes",
+  "freshness": "New tail-focused analysis of previously inspected 2026 games, not a pristine holdout",
+  "targets": [
+    "total",
+    "home_margin"
+  ],
+  "nominal_one_sided_tail_probabilities": [
+    0.1,
+    0.05,
+    0.025,
+    0.01,
+    0.005,
+    0.001
+  ],
+  "primary": [
+    0.05,
+    0.01
+  ],
+  "thresholds": "Normal baseline mean +/- normal quantile * forecast SD, rounded to nearest half-point using floor(x)+0.5; same thresholds for every family",
+  "point_offset_sensitivity": {
+    "total": [
+      15,
+      25,
+      35
+    ],
+    "margin": [
+      10,
+      20,
+      30
+    ]
+  },
+  "metrics": [
+    "binary Brier and log loss for upper/lower events, averaged across ALL games",
+    "censored log score: central region pooled, extreme integer outcomes retain their individual probability masses",
+    "pinball at 1%,2.5%,5%,95%,97.5%,99% quantiles"
+  ],
+  "bootstrap": "2500 paired resamples of calendar weeks; exploratory 95% intervals, no multiplicity adjustment",
+  "decision": "No automatic distribution promotion; compare to both current normal and fitted-normal scale control. No empirical joint sampler.",
+  "scope": "Pregame regulation total/margin marginals only; these are not final-score/OT or live conditional distribution tests and are not a betting ROI backtest",
+  "seed": 20270108,
+  "files": {
+    "modeling/tail_distribution_v1/audit.py": "c97a5b4db467299304ce3f8902d8c6d779f3ecf105566d1ff83dcd84c6434057",
+    "modeling/game_state_v1/distribution_audit.py": "3ea360b70a18f2307d21ce490e6e02b053cedb79acb75139410b988822168203",
+    "modeling/game_state_v1/results/distribution_shape.json": "1bbe50347451d8845458a4a899c47e59e7d9c277460d635e35f5fcc29d2f0b33",
+    "data/modeling/combined_v1/panel.json": "6c3725fdf68839ad35293c3d67127a91e1219ee4bb2326d97979ff05113e60c4",
+    "data/modeling/combined_v1/predictions.npz": "5fed5777f14508eb25a437f8c49137137072440e43fbc9d7fe67c1fc67a0ed7a"
+  }
+}

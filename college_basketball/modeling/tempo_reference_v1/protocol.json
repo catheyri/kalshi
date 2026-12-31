@@ -1,0 +1,51 @@
+{
+  "created_at_utc": "2026-12-31T06:17:09.086442+00:00",
+  "seed": 20270108,
+  "candidate": "V2 with observed-training tempo reference only; eight V2 calibration parameters unchanged; raw efficiency update off",
+  "primary": "1000 newly selected 2026 games excluding every previous primary live replay selection; diagnostic-only overlaps retained and disclosed to avoid outcome-dependent exclusion. Season previously researched.",
+  "external": "500 randomly selected 2027 games with previously archived as-of pace v0/efficiency v0 priors held fixed across both models. No previous live replay of these games. This tests transfer with a different prior provider, not the current combined pregame pipeline.",
+  "overtime": "Every eligible 2027 OT game with archived priors; fixed FIRST-OT checkpoints, plus OT games in the 2026 primary sample. No retrospective choice among future periods.",
+  "sampling": "Equal game weighting; inverse retention for the earlier outcome-dependent second-sample exclusion in 2026. Never replace unusable games.",
+  "checkpoints": {
+    "first_half": [
+      1200,
+      900,
+      600,
+      300,
+      60
+    ],
+    "halftime": true,
+    "second_half": [
+      900,
+      600,
+      300,
+      120,
+      60,
+      30,
+      15
+    ],
+    "first_overtime": [
+      240,
+      120,
+      60,
+      30,
+      15
+    ]
+  },
+  "states": "Prefix-only state or exact causal clock tick; otherwise first eligible group within 20 seconds (half the target for shortest targets). Preserve other usable states. Pending FT phases are a separately reported available-checkpoint slice.",
+  "draws": 2048,
+  "overtime_draws": 4096,
+  "bootstrap": 2500,
+  "promotion": {
+    "primary_total_crps": "candidate minus default mean <= -0.005 points and paired 95% upper bound < 0 on all primary regulation checkpoints",
+    "primary_margin_crps": "paired 95% upper bound <= +0.03 points",
+    "late_close_total_crps": "paired 95% upper bound <= +0.05 points, at least 200 games",
+    "late_close_margin_crps": "paired 95% upper bound <= +0.03 points",
+    "fresh_2027_overtime": "at least 80 games; total and margin CRPS upper bound <= +0.05 points; total MAE upper bound <= +0.10 points; OT Brier mean increase <= 0.002",
+    "external_2027": "at least 400 games; total CRPS upper bound <= +0.05 points and margin CRPS upper bound <= +0.03 points",
+    "bias": "absolute halftime final-total bias must not increase by more than 0.20 points in either primary or external sample",
+    "rules": "all invariants, exact baseline and candidate-portability checks pass; no retuning or post-result blended routing"
+  },
+  "missing_counts": "No-count games have zero weight.",
+  "defaults_changed": false
+}

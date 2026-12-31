@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-12-31T06:39:02.011734+00:00",
+  "files": {
+    "modeling/tempo_reference_v1/data_audit.py": "26482b5bcdf74f312d6d99ec75889de87b49c04d62a918aaeeb4a65010b765f6",
+    "modeling/tempo_reference_v1/decision.py": "095d6a2fb04e592328969d2723a70556c72d6206cb9912af5aa5ea03695d6f7e",
+    "modeling/tempo_reference_v1/evaluate.py": "1cda8deed894581dec09c0d37479c16ca871cc8cfd69088e9586a435d4f556dd",
+    "modeling/tempo_reference_v1/lock.py": "e517ac59b898ee6aa53613a50c81ef5498033176d0a356ac4ec886588ce4774b",
+    "modeling/tempo_reference_v1/prepare_states.py": "9d0ba80a62437ae20a623a7777569d8dca7e069a295d8a2bec55815ee550cb80",
+    "modeling/tempo_reference_v1/protocol.json": "ab227158883a2cfd6f9ef135e4b200d4d8597d6a6542fade0c60f2ba5be55f61",
+    "modeling/tempo_reference_v1/report.md": "8cb546cf2e2f7c31b7e310dce42631564a20e89b5b389dd1acf55b60cbf27a06",
+    "modeling/tempo_reference_v1/report.py": "1b4efea10ec2cae153c888706fee6cb3d6c6d96824825cb71386adc09d313035",
+    "modeling/tempo_reference_v1/results/baseline_live_weights.json": "e7eec8ba0c06d1bfc77af62dac3176bee45368986d462aa167877f79b97b3bab",
+    "modeling/tempo_reference_v1/results/baseline_registry.json": "28f0affa76817e0f383d3fd24877a3dc3c0c52740ebdedaadbd00c3011275736",
+    "modeling/tempo_reference_v1/results/checkpoint_changes.pdf": "46a6561086b77e0656ff8960526f987a0d249a404df0ee11ac4af7b294918d0c",
+    "modeling/tempo_reference_v1/results/checkpoint_changes.png": "7a568229003a9f0d8d19a7fa3beec05c6e176aa63bb393a4722b94f445d7858e",
+    "modeling/tempo_reference_v1/results/data_audit.json": "b0fd1a9497598f0f8bd959dc66f631a899ba0a467d030ea62e8984b55efaf995",
+    "modeling/tempo_reference_v1/results/decision.json": "091a589ffffa85f45cdde51b5609d99aee273a7f4736f7bf2caad46f5edda579",
+    "modeling/tempo_reference_v1/results/evaluation.json": "2adbd9efa30efba6d123d93654f2eb5f632358ad8f8f3cf9ee8f658db747aa8c",
+    "modeling/tempo_reference_v1/results/execution_lock.json": "4506ffaa897ac13a297049f796586126508d3df90b2d7047446faad39e3b95db",
+    "modeling/tempo_reference_v1/results/execution_lock_initial.json": "e3ef9f05214e301f7bc3a4d8220b06057571021154576c35112c58d81592e6a6",
+    "modeling/tempo_reference_v1/results/final_verification.json": "2b4aa298930e62a9b69f00e4673a0237bbf80c7f1d6012f553605c5b5e9171fd",
+    "modeling/tempo_reference_v1/results/preparation.json": "20a09438e91cd4d6ab8a5ea0c7740dcbbf8c828a201362c8d18e79c4bf051f55",
+    "modeling/tempo_reference_v1/results/selection.json": "0e3e695164779573d4d3ae2ebc2a3d10dcdb44f331057e15c828ffc6481f43b0",
+    "modeling/tempo_reference_v1/results/verification.json": "d8bd24c0bac672e850ff3856957ff1113792da838e3e63c33d99e6f309a10352",
+    "modeling/tempo_reference_v1/study.py": "728f928ecd8aa065ed722b74623c6f51369cc853ce381fe1156d97e8e5b55061",
+    "modeling/tempo_reference_v1/test_decision.py": "0c945c9ed5dd3060632ab69e6b87dd659deb8d2cb51f75e1cdc3ca4ab81a5ce8",
+    "modeling/tempo_reference_v1/verify.py": "adef502c8cec5ff26f642bb0f7d9ef4f967ccf260992127b91beb8c9f15f529d"
+  }
+}

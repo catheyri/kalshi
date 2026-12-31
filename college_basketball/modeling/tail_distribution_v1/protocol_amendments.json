@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-12-31T06:24:11.352682+00:00",
+  "reason": "The first evaluation stopped before producing scores: NumPy forbids unary minus on boolean outcomes. Explicitly cast binary outcomes to float. No family, parameter, threshold, sample or metric definition changed. Original locked source and protocol preserved.",
+  "files": {
+    "modeling/tail_distribution_v1/audit.py": {
+      "original_sha256": "c97a5b4db467299304ce3f8902d8c6d779f3ecf105566d1ff83dcd84c6434057",
+      "corrected_sha256": "77d45cfa2252291d8f035e0fdc127da768474ed9cb1ba36d51338dbdcc7508dd",
+      "original_source": "initial_locked_source.py.txt"
+    }
+  }
+}

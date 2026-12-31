@@ -36,10 +36,10 @@ The new entry point is the default interface. Existing experiment CLIs deliberat
 ## Experimental and not promoted
 
 - **Full V3 shot-volume/OT calibration:** FGA/turnover/OREB matching improves, but late and OT total MAE worsen and FT underprediction remains. Do not promote isolated coefficients as an untested combination.
-- **Observed-tempo-reference-only repair:** promising halftime ablation; not yet a validated whole-game replacement.
+- **Observed-tempo-reference-only repair:** [fresh whole-game validation](../tempo_reference_v1/report.md) improved primary total CRPS 6.1152 → 6.0886; late-close and fresh OT safeguards passed. It remains experimental because the external 2027 halftime bias changed +0.076 → −0.460, failing the locked absolute-bias limit. That transfer sample uses older pregame priors; no post-result routing or retuning was applied.
 - **Fully connected pace uncertainty (`ctx1_p0.5_e2`):** the simpler selected uncertainty variant won validation.
 - **Player/foul-trouble and richer live behavior features:** tested coarse features have small or inconsistent scoring gains. Player-quality-weighted injury/foul-out effects have not been tested.
-- **Skew-normal, Student-t and empirical pregame alternatives:** parametric marginal fit gains are small; the empirical joint bootstrap has no comparable promotion evaluation.
+- **Distribution alternatives:** [frozen tail tests](../tail_distribution_v1/report.md) favor Student-t for extreme margins and skew-normal for high totals. At normal 0.1% margin thresholds, 25 outcomes occurred versus 11.4 expected under normal and 24.8 under Student-t. Most paired score intervals still include zero, and the seasons were already inspected. Keep normal pregame marginals; the empirical joint sampler remains the next requested comparison. These tests concern regulation pregame marginals, not live/OT tails.
 
 **Rejected at the user's request:** weak, shared and phase-centered live efficiency updates. They showed no consistent meaningful advantage over update-off and are no longer active candidates. The original frozen code and results remain historical evidence only; do not restart this line of work without a new request. Raw efficiency updating stays off by default.
 

@@ -1,0 +1,87 @@
+{
+  "created_at_utc": "2026-12-31T06:27:53.088372+00:00",
+  "passed": true,
+  "external_sources_verified": {
+    "data/bulk/sources/ncaa_pbp/958438548/ncaa_mbb_pbp_2027.parquet": "cceb9434e0d438c032934173018a02fced13db2323707a752ee06107348ed358",
+    "data/bulk/sources/ncaa_possessions/958507072/ncaa_mbb_possessions_2027.parquet": "8e4e0ce60fce7602bd050d30e0ffc24f1ddfd751876241d6f8b1c71191edcde8",
+    "data/bulk/sources/ncaa_team_box/958461003/ncaa_mbb_team_box_2027.parquet": "f9df208227f187e2c58cb98fa3d58084170424c40dd89e9a63da4af72f28271e",
+    "data/bulk/sources/espn_pbp/958383955/play_by_play_2027.parquet": "2cefe5a3a7e1d73a8cb0e5059385f72b893e9d68c35e245fdf5833465bcb2a01",
+    "data/bulk/sources/espn_schedule/958189328/mbb_schedule_2027.parquet": "d6791a733642b6509537921611ca685e9341c8c9091e3fb165187976e59f9c84",
+    "data/bulk/sources/espn_team_box/958089000/team_box_2027.parquet": "da79d232229d6517551b61af4d312c9d548515f17afc070120ece8cd3674ac08",
+    "modeling/efficiency/bias_v1/model_v1.py": "be89714d675002a13343239a2878c93988158efd9b9f5f6fd9bade6549f73a53",
+    "modeling/efficiency/model.py": "8b223827b5689c1f8461044ae5c913d65a127167a47b4f6a43ad82a39386b76e",
+    "modeling/efficiency/data.py": "1c153be27dfc6ff79dd20a6a2d5a797c8b67af2c5fd63d39cbbd646aad1fee2e",
+    "modeling/pace.py": "a35a2ff415694e988ba7e4f814e7d184eb1d6964fc1603530524d97762bed717",
+    "modeling/features_asof.py": "04b0b8d35213ce4e8176bae6c22872c6c32ff469f4392e7398be62ac640be6a9",
+    "modeling/configs/pace_v0.json": "b351ec9b2f4867026bff7ed107a7634127f9b8b0f48dffadaad1ae7d83ce143e",
+    "modeling/results/pace_v0/selection.json": "7c55910d40513a077e22d43741f83f718cd4efca67fd4ded9901435907d99627"
+  },
+  "external_prediction_sha256": "d571dd2ffd7f980426eccdc24cb6222e1182a0a356f441be57f502e0f107568b",
+  "external_observation_lag_days": 2,
+  "coverage": {
+    "primary": {
+      "selected": 1000,
+      "usable": 996,
+      "missing": [
+        "401806378",
+        "401817253",
+        "401819837",
+        "401819912"
+      ],
+      "by_checkpoint": {
+        "halftime": 992,
+        "p1_1200": 996,
+        "p1_300": 912,
+        "p1_60": 924,
+        "p1_600": 924,
+        "p1_900": 919,
+        "p2_120": 896,
+        "p2_15": 657,
+        "p2_30": 883,
+        "p2_300": 916,
+        "p2_60": 916,
+        "p2_600": 911,
+        "p2_900": 920
+      }
+    },
+    "external": {
+      "selected": 500,
+      "usable": 499,
+      "missing": [
+        "401918987"
+      ],
+      "by_checkpoint": {
+        "halftime": 499,
+        "p1_1200": 499,
+        "p1_300": 459,
+        "p1_60": 459,
+        "p1_600": 463,
+        "p1_900": 461,
+        "p2_120": 450,
+        "p2_15": 283,
+        "p2_30": 440,
+        "p2_300": 454,
+        "p2_60": 474,
+        "p2_600": 455,
+        "p2_900": 473
+      }
+    },
+    "external_ot": {
+      "selected": 112,
+      "usable": 111,
+      "missing": [
+        "401926143"
+      ],
+      "by_checkpoint": {
+        "ot1_120": 104,
+        "ot1_15": 77,
+        "ot1_240": 104,
+        "ot1_30": 99,
+        "ot1_60": 105
+      }
+    }
+  },
+  "external_prior": "Archived old_ppp and pace v0: not current combined pregame. Identical across live models.",
+  "periods": "All OT checkpoints are in period 3; later OT scores are labels only.",
+  "primitive_scoring": "10 states in the primary sample have raw primitive scoring inconsistencies; independently cross-checked observed score and official outcome labels retained. FGA/FTA counts reconcile in every selected game."
+}
