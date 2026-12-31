@@ -63,6 +63,7 @@ The user subsequently **rejected weak/shared/phase-centered live efficiency upda
 | Integer-score live paths, bonus, shot clock, OT | [Live engine](modeling/live_v1/README.md), [foul repair](modeling/live_fouls_v2/report.md) |
 | Early efficiency and live behavior evidence | [Persistence](modeling/efficiency_persistence_v1/report.md), [follow-up](modeling/live_update_research_v1/report.md) |
 | Market/trade collection and EDA | [Kalshi archive](kalshi/README.md), [EDA](kalshi/analysis/findings.md) |
+| Reusable historical market-data tooling | [Snapshot extraction and audits](kalshi/analysis/market_tools/README.md): timestamp VWAP, exact quantities, source-checked resume, identity/timing/settlement checks; no strategies or model changes |
 
 ## User decisions that must survive handoff
 

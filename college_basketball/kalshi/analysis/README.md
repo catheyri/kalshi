@@ -132,3 +132,12 @@ HTML report are saved beside it.
 Sources: Kalshi public Trade API and the existing SportsDataverse/hoopR ESPN
 archive, CC BY 4.0. Preserve the source names and snapshot limitations in any
 downstream research.
+
+## Reusable data tooling
+
+[market_tools](market_tools/README.md) extracts reusable infrastructure from the
+separate research work: strict past-only timestamp VWAP, input-checked resumable
+batches, team/settlement audits, feed chronology, dated conference metadata and
+descriptive line curves. It uses local archives read-only and writes its own
+catalog and verification artifacts. It imports no trading strategies or model
+experiments and changes no model defaults.

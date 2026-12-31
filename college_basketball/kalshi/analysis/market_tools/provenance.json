@@ -1,0 +1,53 @@
+{
+  "created_utc": "2026-12-31T18:35:57.635610+00:00",
+  "intent": "Infrastructure/tooling extraction only, authorized by user. No trading strategy or model promotion.",
+  "origin": "Other agent uncommitted historical market research; original files left intact.",
+  "adapted_sources": {
+    "kalshi/analysis/edge_research/pregame_extract.py": {
+      "sha256": "bd52c6df06ad789d96a14c0070982aef573d2d4213f2809413234ba8b1c1e5e4",
+      "scope": "Past-only per-contract checkpoints and paired winner observations; excluded evaluation splits/protocol and replaced trade-ID tie breaking with timestamp VWAP."
+    },
+    "kalshi/analysis/edge_research/line_panel.py": {
+      "sha256": "bee08c159f9120b315927ceaa40483c76d9672846389bb2d0878c5fd7115d5da",
+      "scope": "Read-only archive joins, batching and separate settlement audits; excluded selected-line modeling panels and replaced cache handling."
+    },
+    "kalshi/analysis/edge_research/line_timestamp_audit.py": {
+      "sha256": "ea712a3d35d0ac7460b9c04489f799458288165f23abcbb40a3385ce934e7fcb",
+      "scope": "Quantity-weighted simultaneous fills only; excluded all saved-model recalibration and score comparisons."
+    },
+    "kalshi/analysis/edge_research/cohort_timing_audit.py": {
+      "sha256": "f820e9de094df8f626c2f2d7be5010d11c8a09e92694320a92fc62a94fe39419",
+      "scope": "play_evidence SQL and chronology checks only; excluded model prediction sensitivity and cohort performance."
+    },
+    "kalshi/analysis/edge_research/cohorts.py": {
+      "sha256": "8a8cb85021e5fae9947edf8d1d4116d260f0fbc32b6e7073265d828071b61725",
+      "scope": "Game/season conference metadata distinction only; excluded research cohort selection and activity/model comparisons."
+    },
+    "kalshi/analysis/edge_research/cohort_conference_audit.py": {
+      "sha256": "a2e2f3ca01e271eac66745e57580f2689cda79c57a36052e4f79e7c018c076c3",
+      "scope": "Official conference flag versus matching membership IDs; excluded strategy eligibility and flow slices."
+    },
+    "kalshi/analysis/edge_research/live_line_audit.py": {
+      "sha256": "221044bd5deb99983f12227e9bfd561408a428decc51baa797e0ee86bf678a57",
+      "scope": "Team UUID identity and score/settlement reconciliation; excluded model and holdout commentary."
+    },
+    "kalshi/analysis/edge_research/pregame_promoted.py": {
+      "sha256": "cc718fcfcc6485c65d248b5169afad2a9f126cdf4ed03c7070c0c888fa268e40",
+      "scope": "Descriptive synchronized line-center and exact identity helpers only; excluded forecasts, errors, model comparisons and research routing."
+    }
+  },
+  "implementation_changes": [
+    "New standalone package and output schema with no edge_research code imports",
+    "Timestamp VWAP replaces arbitrary same-timestamp trade-ID order",
+    "Strictly-before cutoff and explicit invalid/missing/stale records",
+    "Source/request and cached-row fingerprint checks with transactional resume",
+    "Retain settlement/timing ambiguity as flags rather than delete whole games",
+    "Independent Decimal reconciliation and behavioral tests"
+  ],
+  "excluded": [
+    "Model fits and forecast recalibration",
+    "Trading rules, odds-bucket hypotheses, payoff/fee stress studies and flow strategies",
+    "Study-specific protocols, selected candidates and performance reports",
+    "All golf changes and model default changes"
+  ]
+}
