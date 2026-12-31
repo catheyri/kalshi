@@ -1,0 +1,10 @@
+{
+  "scope": "Development only; stopped before completion after a source-causal constraint audit finding. No final coverage claim and no fresh outcomes inspected.",
+  "status": "incomplete",
+  "exit_code": 143,
+  "last_logged_games": 950,
+  "required_games": 2671,
+  "reason": "fromturnover tag can refer to an earlier turnover-origin possession; same-clock later turnover must not be forced before the shot without independent causal evidence.",
+  "log_path": "data/possession/development_audits/v3_1_known5_incomplete.log",
+  "log_sha256": "3d06e704b46cd730f3ccd7f971ce8662188a146790641fe53112cd55ac4c9b32"
+}

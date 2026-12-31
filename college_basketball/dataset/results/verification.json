@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "selected_games": 18835,
+  "artifacts_verified": 37670,
+  "full_json_parquet_round_trip_tables": [
+    "games",
+    "game_teams",
+    "period_teams",
+    "lineup_team_stints",
+    "lineup_joint_stints",
+    "player_minutes",
+    "lineup_team_quality",
+    "player_identity_links",
+    "event_fragments",
+    "processing_errors",
+    "identity_issues"
+  ],
+  "frozen_inputs_and_engines_verified": true,
+  "table_and_catalog_hashes_verified": true,
+  "canonical_team_sides_verified": true,
+  "unavailable_targets_remain_null": true,
+  "no_possession_state_or_duration_certification": true,
+  "verify_sha256": "4beb5290cb238b7265fa2999acbded416173c815d7905734cb30edb9aac3feff"
+}

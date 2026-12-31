@@ -1,0 +1,912 @@
+{
+  "created_at_utc": "2026-12-31T01:52:11.546639+00:00",
+  "examples": {
+    "leader_ball": {
+      "state": {
+        "period": 2,
+        "remaining": 60.0,
+        "score": [
+          75,
+          70
+        ],
+        "possession": 0,
+        "shot_clock": 25.0,
+        "team_fouls": [
+          8,
+          9
+        ],
+        "phase": "live",
+        "arrow": 1,
+        "timeouts": [
+          1,
+          1
+        ],
+        "clock_running": true,
+        "asof_day": 20818,
+        "pace_prior": 70.0,
+        "ppp_prior": [
+          1.1,
+          1.05
+        ],
+        "team_ft_probability": [
+          0.78,
+          0.72
+        ]
+      },
+      "result": {
+        "model": "live_v1",
+        "training_seasons": [
+          2024,
+          2025
+        ],
+        "draws": 20000,
+        "seed": 20261231,
+        "including_overtime": {
+          "total": {
+            "mean": 154.1339,
+            "sd": 5.3722221463748125,
+            "skew": 2.656970663955544,
+            "quantiles": {
+              "05": 148.0,
+              "25": 151.0,
+              "50": 153.0,
+              "75": 157.0,
+              "95": 162.0
+            }
+          },
+          "home_margin": {
+            "mean": 6.522,
+            "sd": 2.5770168800378475,
+            "skew": -0.7281091609640207,
+            "quantiles": {
+              "05": 2.0,
+              "25": 5.0,
+              "50": 7.0,
+              "75": 9.0,
+              "95": 10.0
+            }
+          },
+          "home_win_probability": 0.9873,
+          "tie_probability": 0.0
+        },
+        "markets": {
+          "total": {
+            "line": 155.5,
+            "over": 0.323,
+            "push": 0.0,
+            "under": 0.677
+          },
+          "spread": {
+            "home_handicap": -5.0,
+            "home_cover": 0.65405,
+            "push": 0.1358,
+            "away_cover": 0.21015
+          }
+        },
+        "expected_remaining_possessions": [
+          3.8462,
+          3.3784
+        ],
+        "expected_remaining_fta": [
+          5.705,
+          1.24465
+        ],
+        "probability_additional_overtime": 0.01725,
+        "state_uncertainty": {
+          "shot_clock_uncertain": false,
+          "arrow_uncertain": false
+        },
+        "defaults_changed": false,
+        "regulation": {
+          "total": {
+            "mean": 153.7318,
+            "sd": 4.158794147346079,
+            "skew": 0.5477799686578807,
+            "quantiles": {
+              "05": 148.0,
+              "25": 150.0,
+              "50": 153.0,
+              "75": 156.0,
+              "95": 161.0
+            }
+          },
+          "home_margin": {
+            "mean": 6.5051,
+            "sd": 2.5351477254787342,
+            "skew": -0.4299218442652662,
+            "quantiles": {
+              "05": 2.0,
+              "25": 5.0,
+              "50": 7.0,
+              "75": 9.0,
+              "95": 10.0
+            }
+          },
+          "home_win_probability": 0.97765,
+          "tie_probability": 0.01725
+        }
+      }
+    },
+    "trailer_ball": {
+      "state": {
+        "period": 2,
+        "remaining": 60.0,
+        "score": [
+          75,
+          70
+        ],
+        "possession": 1,
+        "shot_clock": 25.0,
+        "team_fouls": [
+          8,
+          9
+        ],
+        "phase": "live",
+        "arrow": 1,
+        "timeouts": [
+          1,
+          1
+        ],
+        "clock_running": true,
+        "asof_day": 20818,
+        "pace_prior": 70.0,
+        "ppp_prior": [
+          1.1,
+          1.05
+        ],
+        "team_ft_probability": [
+          0.78,
+          0.72
+        ]
+      },
+      "result": {
+        "model": "live_v1",
+        "training_seasons": [
+          2024,
+          2025
+        ],
+        "draws": 20000,
+        "seed": 20261232,
+        "including_overtime": {
+          "total": {
+            "mean": 154.418,
+            "sd": 6.836620217622155,
+            "skew": 3.3171277496952203,
+            "quantiles": {
+              "05": 148.0,
+              "25": 150.0,
+              "50": 153.0,
+              "75": 156.0,
+              "95": 165.0
+            }
+          },
+          "home_margin": {
+            "mean": 5.3119,
+            "sd": 2.9352714337859798,
+            "skew": -0.9555866900868475,
+            "quantiles": {
+              "05": 1.0,
+              "25": 4.0,
+              "50": 5.0,
+              "75": 7.0,
+              "95": 9.0
+            }
+          },
+          "home_win_probability": 0.9607,
+          "tie_probability": 0.0
+        },
+        "markets": {
+          "total": {
+            "line": 155.5,
+            "over": 0.2926,
+            "push": 0.0,
+            "under": 0.7074
+          },
+          "spread": {
+            "home_handicap": -5.0,
+            "home_cover": 0.4725,
+            "push": 0.1592,
+            "away_cover": 0.3683
+          }
+        },
+        "expected_remaining_possessions": [
+          3.60685,
+          4.0625
+        ],
+        "expected_remaining_fta": [
+          4.846,
+          1.629
+        ],
+        "probability_additional_overtime": 0.0498,
+        "state_uncertainty": {
+          "shot_clock_uncertain": false,
+          "arrow_uncertain": false
+        },
+        "defaults_changed": false,
+        "regulation": {
+          "total": {
+            "mean": 153.2236,
+            "sd": 3.8772029918486344,
+            "skew": 0.6375497078487516,
+            "quantiles": {
+              "05": 148.0,
+              "25": 150.0,
+              "50": 153.0,
+              "75": 156.0,
+              "95": 160.0
+            }
+          },
+          "home_margin": {
+            "mean": 5.2699,
+            "sd": 2.755585961279379,
+            "skew": -0.28155023694371,
+            "quantiles": {
+              "05": 0.0,
+              "25": 4.0,
+              "50": 5.0,
+              "75": 7.0,
+              "95": 9.0
+            }
+          },
+          "home_win_probability": 0.93225,
+          "tie_probability": 0.0498
+        }
+      }
+    },
+    "short_shot_clock": {
+      "state": {
+        "period": 2,
+        "remaining": 60.0,
+        "score": [
+          75,
+          70
+        ],
+        "possession": 0,
+        "shot_clock": 5.0,
+        "team_fouls": [
+          8,
+          9
+        ],
+        "phase": "live",
+        "arrow": 1,
+        "timeouts": [
+          1,
+          1
+        ],
+        "clock_running": true,
+        "asof_day": 20818,
+        "pace_prior": 70.0,
+        "ppp_prior": [
+          1.1,
+          1.05
+        ],
+        "team_ft_probability": [
+          0.78,
+          0.72
+        ]
+      },
+      "result": {
+        "model": "live_v1",
+        "training_seasons": [
+          2024,
+          2025
+        ],
+        "draws": 20000,
+        "seed": 20261233,
+        "including_overtime": {
+          "total": {
+            "mean": 154.30055,
+            "sd": 5.9751836538720715,
+            "skew": 3.063153249681645,
+            "quantiles": {
+              "05": 148.0,
+              "25": 151.0,
+              "50": 153.0,
+              "75": 157.0,
+              "95": 163.0
+            }
+          },
+          "home_margin": {
+            "mean": 6.27095,
+            "sd": 2.8192084168255453,
+            "skew": -0.8209449287465315,
+            "quantiles": {
+              "05": 2.0,
+              "25": 4.0,
+              "50": 6.0,
+              "75": 9.0,
+              "95": 10.0
+            }
+          },
+          "home_win_probability": 0.98,
+          "tie_probability": 0.0
+        },
+        "markets": {
+          "total": {
+            "line": 155.5,
+            "over": 0.32135,
+            "push": 0.0,
+            "under": 0.67865
+          },
+          "spread": {
+            "home_handicap": -5.0,
+            "home_cover": 0.6143,
+            "push": 0.1321,
+            "away_cover": 0.2536
+          }
+        },
+        "expected_remaining_possessions": [
+          4.0851,
+          3.59105
+        ],
+        "expected_remaining_fta": [
+          4.85675,
+          1.3678
+        ],
+        "probability_additional_overtime": 0.0264,
+        "state_uncertainty": {
+          "shot_clock_uncertain": false,
+          "arrow_uncertain": false
+        },
+        "defaults_changed": false,
+        "regulation": {
+          "total": {
+            "mean": 153.6513,
+            "sd": 4.189750387552938,
+            "skew": 0.6521585350180649,
+            "quantiles": {
+              "05": 148.0,
+              "25": 150.0,
+              "50": 153.0,
+              "75": 156.0,
+              "95": 161.0
+            }
+          },
+          "home_margin": {
+            "mean": 6.2521,
+            "sd": 2.731711110275023,
+            "skew": -0.3722997497928865,
+            "quantiles": {
+              "05": 2.0,
+              "25": 4.0,
+              "50": 6.0,
+              "75": 9.0,
+              "95": 10.0
+            }
+          },
+          "home_win_probability": 0.96495,
+          "tie_probability": 0.0264
+        }
+      }
+    },
+    "one_and_one": {
+      "state": {
+        "period": 2,
+        "remaining": 60.0,
+        "score": [
+          72,
+          72
+        ],
+        "possession": 0,
+        "shot_clock": 25.0,
+        "team_fouls": [
+          8,
+          7
+        ],
+        "phase": "free_throw",
+        "arrow": 1,
+        "timeouts": [
+          1,
+          1
+        ],
+        "clock_running": false,
+        "asof_day": 20818,
+        "pace_prior": 70.0,
+        "ppp_prior": [
+          1.1,
+          1.05
+        ],
+        "team_ft_probability": [
+          0.78,
+          0.72
+        ],
+        "pending_ft": {
+          "team": 0,
+          "remaining": 2,
+          "one_and_one": true,
+          "probability": 0.78
+        }
+      },
+      "result": {
+        "model": "live_v1",
+        "training_seasons": [
+          2024,
+          2025
+        ],
+        "draws": 20000,
+        "seed": 20261234,
+        "including_overtime": {
+          "total": {
+            "mean": 156.50625,
+            "sd": 11.052215204993974,
+            "skew": 2.01624043423292,
+            "quantiles": {
+              "05": 146.0,
+              "25": 150.0,
+              "50": 153.0,
+              "75": 159.0,
+              "95": 179.0
+            }
+          },
+          "home_margin": {
+            "mean": 1.31665,
+            "sd": 3.874194468208843,
+            "skew": -0.42895403089585976,
+            "quantiles": {
+              "05": -5.0,
+              "25": -2.0,
+              "50": 2.0,
+              "75": 4.0,
+              "95": 7.0
+            }
+          },
+          "home_win_probability": 0.66275,
+          "tie_probability": 0.0
+        },
+        "markets": {
+          "total": {
+            "line": 155.5,
+            "over": 0.32665,
+            "push": 0.0,
+            "under": 0.67335
+          },
+          "spread": {
+            "home_handicap": -5.0,
+            "home_cover": 0.10515,
+            "push": 0.0764,
+            "away_cover": 0.81845
+          }
+        },
+        "expected_remaining_possessions": [
+          5.69715,
+          5.1408
+        ],
+        "expected_remaining_fta": [
+          5.1339,
+          2.75135
+        ],
+        "probability_additional_overtime": 0.2472,
+        "state_uncertainty": {
+          "shot_clock_uncertain": false,
+          "arrow_uncertain": false
+        },
+        "defaults_changed": false,
+        "regulation": {
+          "total": {
+            "mean": 150.68755,
+            "sd": 3.5636392911600914,
+            "skew": 0.46315867391020055,
+            "quantiles": {
+              "05": 145.0,
+              "25": 148.0,
+              "50": 150.0,
+              "75": 153.0,
+              "95": 157.0
+            }
+          },
+          "home_margin": {
+            "mean": 1.17865,
+            "sd": 2.844087582600086,
+            "skew": -0.10782109955726703,
+            "quantiles": {
+              "05": -4.0,
+              "25": 0.0,
+              "50": 1.0,
+              "75": 3.0,
+              "95": 6.0
+            }
+          },
+          "home_win_probability": 0.5287,
+          "tie_probability": 0.2472
+        }
+      }
+    },
+    "two_guaranteed": {
+      "state": {
+        "period": 2,
+        "remaining": 60.0,
+        "score": [
+          72,
+          72
+        ],
+        "possession": 0,
+        "shot_clock": 25.0,
+        "team_fouls": [
+          8,
+          10
+        ],
+        "phase": "free_throw",
+        "arrow": 1,
+        "timeouts": [
+          1,
+          1
+        ],
+        "clock_running": false,
+        "asof_day": 20818,
+        "pace_prior": 70.0,
+        "ppp_prior": [
+          1.1,
+          1.05
+        ],
+        "team_ft_probability": [
+          0.78,
+          0.72
+        ],
+        "pending_ft": {
+          "team": 0,
+          "remaining": 2,
+          "one_and_one": false,
+          "probability": 0.78
+        }
+      },
+      "result": {
+        "model": "live_v1",
+        "training_seasons": [
+          2024,
+          2025
+        ],
+        "draws": 20000,
+        "seed": 20261235,
+        "including_overtime": {
+          "total": {
+            "mean": 156.4989,
+            "sd": 11.020068002966225,
+            "skew": 2.101270919355071,
+            "quantiles": {
+              "05": 147.0,
+              "25": 150.0,
+              "50": 153.0,
+              "75": 158.0,
+              "95": 179.0
+            }
+          },
+          "home_margin": {
+            "mean": 1.6235,
+            "sd": 3.737813231021582,
+            "skew": -0.5175433743229446,
+            "quantiles": {
+              "05": -5.0,
+              "25": -1.0,
+              "50": 2.0,
+              "75": 4.0,
+              "95": 7.0
+            }
+          },
+          "home_win_probability": 0.69795,
+          "tie_probability": 0.0
+        },
+        "markets": {
+          "total": {
+            "line": 155.5,
+            "over": 0.3184,
+            "push": 0.0,
+            "under": 0.6816
+          },
+          "spread": {
+            "home_handicap": -5.0,
+            "home_cover": 0.1052,
+            "push": 0.09515,
+            "away_cover": 0.79965
+          }
+        },
+        "expected_remaining_possessions": [
+          5.55715,
+          4.98865
+        ],
+        "expected_remaining_fta": [
+          5.6095,
+          2.65215
+        ],
+        "probability_additional_overtime": 0.22465,
+        "state_uncertainty": {
+          "shot_clock_uncertain": false,
+          "arrow_uncertain": false
+        },
+        "defaults_changed": false,
+        "regulation": {
+          "total": {
+            "mean": 151.1705,
+            "sd": 3.3821634718032185,
+            "skew": 0.5773183887918165,
+            "quantiles": {
+              "05": 146.0,
+              "25": 148.0,
+              "50": 151.0,
+              "75": 153.0,
+              "95": 157.0
+            }
+          },
+          "home_margin": {
+            "mean": 1.4878,
+            "sd": 2.810542858595115,
+            "skew": -0.1516960490139272,
+            "quantiles": {
+              "05": -3.0,
+              "25": 0.0,
+              "50": 2.0,
+              "75": 4.0,
+              "95": 6.0
+            }
+          },
+          "home_win_probability": 0.5759,
+          "tie_probability": 0.22465
+        }
+      }
+    },
+    "overtime_start": {
+      "state": {
+        "period": 3,
+        "remaining": 300.0,
+        "score": [
+          75,
+          75
+        ],
+        "possession": 0,
+        "shot_clock": 30.0,
+        "team_fouls": [
+          8,
+          9
+        ],
+        "phase": "live",
+        "arrow": 1,
+        "timeouts": [
+          1,
+          1
+        ],
+        "clock_running": true,
+        "asof_day": 20818,
+        "pace_prior": 70.0,
+        "ppp_prior": [
+          1.1,
+          1.05
+        ],
+        "team_ft_probability": [
+          0.78,
+          0.72
+        ],
+        "regulation_score": [
+          75,
+          75
+        ]
+      },
+      "result": {
+        "model": "live_v1",
+        "training_seasons": [
+          2024,
+          2025
+        ],
+        "draws": 20000,
+        "seed": 20261236,
+        "including_overtime": {
+          "total": {
+            "mean": 173.72895,
+            "sd": 10.336928068701068,
+            "skew": 1.8108667990443623,
+            "quantiles": {
+              "05": 162.0,
+              "25": 167.0,
+              "50": 172.0,
+              "75": 177.0,
+              "95": 194.0
+            }
+          },
+          "home_margin": {
+            "mean": 1.33325,
+            "sd": 5.238873393917817,
+            "skew": -0.16749720191773315,
+            "quantiles": {
+              "05": -7.0,
+              "25": -3.0,
+              "50": 2.0,
+              "75": 5.0,
+              "95": 9.0
+            }
+          },
+          "home_win_probability": 0.6031,
+          "tie_probability": 0.0
+        },
+        "markets": {
+          "total": {
+            "line": 155.5,
+            "over": 0.998,
+            "push": 0.0,
+            "under": 0.002
+          },
+          "spread": {
+            "home_handicap": -5.0,
+            "home_cover": 0.21875,
+            "push": 0.08145,
+            "away_cover": 0.6998
+          }
+        },
+        "expected_remaining_possessions": [
+          10.66315,
+          10.16325
+        ],
+        "expected_remaining_fta": [
+          6.13115,
+          5.22545
+        ],
+        "probability_additional_overtime": 0.13895,
+        "state_uncertainty": {
+          "shot_clock_uncertain": false,
+          "arrow_uncertain": false
+        },
+        "defaults_changed": false,
+        "regulation": {
+          "total": {
+            "mean": 150.0,
+            "sd": 0.0,
+            "skew": 0.0,
+            "quantiles": {
+              "05": 150.0,
+              "25": 150.0,
+              "50": 150.0,
+              "75": 150.0,
+              "95": 150.0
+            }
+          },
+          "home_margin": {
+            "mean": 0.0,
+            "sd": 0.0,
+            "skew": 0.0,
+            "quantiles": {
+              "05": 0.0,
+              "25": 0.0,
+              "50": 0.0,
+              "75": 0.0,
+              "95": 0.0
+            }
+          },
+          "home_win_probability": 0.0,
+          "tie_probability": 1.0
+        }
+      }
+    },
+    "halftime_blowout": {
+      "state": {
+        "period": 2,
+        "remaining": 1200.0,
+        "score": [
+          60,
+          30
+        ],
+        "possession": 0,
+        "shot_clock": 30.0,
+        "team_fouls": [
+          0,
+          0
+        ],
+        "phase": "inbound",
+        "arrow": 1,
+        "timeouts": [
+          1,
+          1
+        ],
+        "clock_running": false,
+        "asof_day": 20818,
+        "pace_prior": 70.0,
+        "ppp_prior": [
+          1.1,
+          1.05
+        ],
+        "team_ft_probability": [
+          0.78,
+          0.72
+        ]
+      },
+      "result": {
+        "model": "live_v1",
+        "training_seasons": [
+          2024,
+          2025
+        ],
+        "draws": 20000,
+        "seed": 20261237,
+        "including_overtime": {
+          "total": {
+            "mean": 167.3035,
+            "sd": 11.58090617136673,
+            "skew": 0.13730906584838834,
+            "quantiles": {
+              "05": 149.0,
+              "25": 159.0,
+              "50": 167.0,
+              "75": 175.0,
+              "95": 187.0
+            }
+          },
+          "home_margin": {
+            "mean": 33.0058,
+            "sd": 10.010927347653663,
+            "skew": 0.014285213969175052,
+            "quantiles": {
+              "05": 17.0,
+              "25": 26.0,
+              "50": 33.0,
+              "75": 40.0,
+              "95": 49.0
+            }
+          },
+          "home_win_probability": 0.9997,
+          "tie_probability": 0.0
+        },
+        "markets": {
+          "total": {
+            "line": 155.5,
+            "over": 0.8463,
+            "push": 0.0,
+            "under": 0.1537
+          },
+          "spread": {
+            "home_handicap": -5.0,
+            "home_cover": 0.9978,
+            "push": 0.0008,
+            "away_cover": 0.0014
+          }
+        },
+        "expected_remaining_possessions": [
+          35.69455,
+          35.44895
+        ],
+        "expected_remaining_fta": [
+          8.3023,
+          9.64255
+        ],
+        "probability_additional_overtime": 0.0003,
+        "state_uncertainty": {
+          "shot_clock_uncertain": false,
+          "arrow_uncertain": false
+        },
+        "defaults_changed": false,
+        "regulation": {
+          "total": {
+            "mean": 167.29565,
+            "sd": 11.571319763860126,
+            "skew": 0.13491177315023917,
+            "quantiles": {
+              "05": 149.0,
+              "25": 159.0,
+              "50": 167.0,
+              "75": 175.0,
+              "95": 187.0
+            }
+          },
+          "home_margin": {
+            "mean": 33.00495,
+            "sd": 10.013102690849625,
+            "skew": 0.012971799347756772,
+            "quantiles": {
+              "05": 17.0,
+              "25": 26.0,
+              "50": 33.0,
+              "75": 40.0,
+              "95": 49.0
+            }
+          },
+          "home_win_probability": 0.99945,
+          "tie_probability": 0.0003
+        }
+      }
+    }
+  },
+  "latency_seconds": {
+    "leader_ball": 7.960281417006627,
+    "trailer_ball": 0.04841054207645357,
+    "short_shot_clock": 0.04516795906238258,
+    "one_and_one": 0.08142745797522366,
+    "two_guaranteed": 0.0758248339407146,
+    "overtime_start": 0.1730090829078108,
+    "halftime_blowout": 0.5747742080129683
+  }
+}

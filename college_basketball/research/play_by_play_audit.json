@@ -1,0 +1,354 @@
+{
+  "audited_at_utc": "2026-12-29T04:18:09.981552+00:00",
+  "source_attribution": "NCAA-derived tables: SportsDataverse ncaa-mbb-hoops-data (repository declares CC BY 4.0). School samples: Duke and Maryland athletics. ESPN sample: ESPN.",
+  "limitations": [
+    "Coverage percentages use the provider's own schedule denominator, not an independently audited full schedule.",
+    "Team scoring mismatches flag unsafe aggregation of possession pts by poss_team; they do not prove possession counts are wrong.",
+    "HTML timed rows and PDF timed lines are not normalized event or possession counts.",
+    "Cached source files can differ from current upstream releases; hashes identify the exact inputs."
+  ],
+  "files": {
+    "pbp_2025.parquet": {
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2025.parquet",
+      "bytes": 75835003,
+      "sha256": "1313d3ce4df82b67362920dfdbb257b0535051f766beaf3bf68b43abc7db6764",
+      "local_file_modified_at_utc": "2026-12-29T04:14:37.410399+00:00"
+    },
+    "possessions_2025.parquet": {
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2025.parquet",
+      "bytes": 14130005,
+      "sha256": "4fcb958183e83b2b6da0f5be425603a5975471ad6445c4e1faa84215ee7bd59c",
+      "local_file_modified_at_utc": "2026-12-29T04:14:33.439340+00:00"
+    },
+    "coverage.parquet": {
+      "url": "https://raw.githubusercontent.com/sportsdataverse/ncaa-mbb-hoops-data/main/mbb/ncaa_mbb_schedule_coverage.parquet",
+      "bytes": 6770,
+      "sha256": "d46360a5d733e7d27e0e8150e1ba2e8347b3703963fb24b84e46e6d826c79f2b",
+      "local_file_modified_at_utc": "2026-12-29T04:14:32.182967+00:00"
+    },
+    "duke_sidearm.json": {
+      "url": "https://goduke.com/api/livestats?game_id=23927&detail=full",
+      "bytes": 163124,
+      "sha256": "229581a95865775c5834322996fe4c50e208e78796aecf63dd2e40f01a1a1504",
+      "local_file_modified_at_utc": "2026-12-29T04:15:28.283775+00:00"
+    },
+    "maryland_ot.html": {
+      "url": "https://static.umterps.com/custompages/stats/mbb/2024-25/011625nu.htm",
+      "bytes": 268433,
+      "sha256": "f6b66d20a24abea3a9f5e0175e4253ebe4b0a820091fc183513f65e5c4b15d8c",
+      "local_file_modified_at_utc": "2026-12-29T04:15:27.253062+00:00"
+    },
+    "espn_sample.json": {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401708421",
+      "bytes": 431764,
+      "sha256": "e74bf5ed0fce1181b571e0d42aa98d91f2d7a7dfd54ac2be6aa7883fab1fa6e5",
+      "local_file_modified_at_utc": "2026-12-29T04:15:27.669032+00:00"
+    },
+    "duke_ncstate_gamebook.pdf": {
+      "url": "https://goduke.com/documents/download/2025/1/28/Duke_MBB_vs._NC_State_Final_Game_Book.PDF",
+      "bytes": 667956,
+      "sha256": "44c17843174fee03f3cd51007f16a8649fa0986a7016edf511e7d82ea19ee029",
+      "local_file_modified_at_utc": "2026-12-29T04:16:28.723282+00:00"
+    }
+  },
+  "provider_coverage": [
+    {
+      "season": 2010,
+      "n_games": 5755,
+      "pct_in_pbp": 0.9920069504778454,
+      "pct_in_possessions": 0.9920069504778454
+    },
+    {
+      "season": 2011,
+      "n_games": 5749,
+      "pct_in_pbp": 0.997564793877196,
+      "pct_in_possessions": 0.997564793877196
+    },
+    {
+      "season": 2012,
+      "n_games": 5775,
+      "pct_in_pbp": 0.9993073593073593,
+      "pct_in_possessions": 0.9993073593073593
+    },
+    {
+      "season": 2013,
+      "n_games": 5814,
+      "pct_in_pbp": 0.999140006879945,
+      "pct_in_possessions": 0.999140006879945
+    },
+    {
+      "season": 2014,
+      "n_games": 5947,
+      "pct_in_pbp": 0.9998318479905834,
+      "pct_in_possessions": 0.9998318479905834
+    },
+    {
+      "season": 2015,
+      "n_games": 5932,
+      "pct_in_pbp": 0.9991571139581928,
+      "pct_in_possessions": 0.9991571139581928
+    },
+    {
+      "season": 2016,
+      "n_games": 5950,
+      "pct_in_pbp": 0.9996638655462184,
+      "pct_in_possessions": 0.9996638655462184
+    },
+    {
+      "season": 2017,
+      "n_games": 5972,
+      "pct_in_pbp": 0.9996651038178165,
+      "pct_in_possessions": 0.9996651038178165
+    },
+    {
+      "season": 2018,
+      "n_games": 6003,
+      "pct_in_pbp": 0.9993336665000833,
+      "pct_in_possessions": 0.9993336665000833
+    },
+    {
+      "season": 2019,
+      "n_games": 6042,
+      "pct_in_pbp": 0.9996689837802052,
+      "pct_in_possessions": 0.9996689837802052
+    },
+    {
+      "season": 2020,
+      "n_games": 5783,
+      "pct_in_pbp": 0.9998270793705689,
+      "pct_in_possessions": 0.9998270793705689
+    },
+    {
+      "season": 2021,
+      "n_games": 4286,
+      "pct_in_pbp": 0.9960335977601493,
+      "pct_in_possessions": 0.9960335977601493
+    },
+    {
+      "season": 2022,
+      "n_games": 5971,
+      "pct_in_pbp": 0.9998325238653492,
+      "pct_in_possessions": 0.9998325238653492
+    },
+    {
+      "season": 2023,
+      "n_games": 6222,
+      "pct_in_pbp": 0.9998392799742848,
+      "pct_in_possessions": 0.9998392799742848
+    },
+    {
+      "season": 2024,
+      "n_games": 6243,
+      "pct_in_pbp": 1.0,
+      "pct_in_possessions": 1.0
+    },
+    {
+      "season": 2025,
+      "n_games": 6293,
+      "pct_in_pbp": 1.0,
+      "pct_in_possessions": 1.0
+    },
+    {
+      "season": 2026,
+      "n_games": 6300,
+      "pct_in_pbp": 0.9995238095238095,
+      "pct_in_possessions": 0.9995238095238095
+    },
+    {
+      "season": 2027,
+      "n_games": 2766,
+      "pct_in_pbp": 0.9992769342010123,
+      "pct_in_possessions": 0.9992769342010123
+    }
+  ],
+  "pbp": {
+    "events": 3019827,
+    "games": 6293,
+    "matched_espn_games": 6292,
+    "missing_clocks": 0,
+    "missing_possession_team": 0,
+    "games_with_lineup_flags": 18,
+    "games_with_order_repairs": 845,
+    "made_events_on_other_team_possession": 1704
+  },
+  "possessions": {
+    "rows": 873405,
+    "unique_possessions": 873405,
+    "games": 6293,
+    "negative_duration": 0,
+    "missing_duration": 0,
+    "duration_seconds_p01_p50_p99": [
+      0.0,
+      17.0,
+      43.0
+    ]
+  },
+  "consistency": {
+    "games": 6293,
+    "team_points_mismatch_games": 877,
+    "total_points_mismatch_games": 14,
+    "possession_count_imbalance_over_two_games": 416,
+    "unvalidated_pace_per_40_p01_p50_p99": [
+      57.5,
+      68.5,
+      84.0
+    ]
+  },
+  "auburn_kentucky_possessions": [
+    {
+      "poss_team": "Auburn",
+      "possessions": 73,
+      "naively_attributed_points": 92
+    },
+    {
+      "poss_team": "Kentucky",
+      "possessions": 75,
+      "naively_attributed_points": 80
+    }
+  ],
+  "auburn_kentucky_flagrant_example": [
+    {
+      "game_play_number": 262,
+      "clock": "01:47",
+      "event_team": "Auburn",
+      "event_description": "Chad Baker-Mazara, freethrow 1of2 fromturnover;  made",
+      "shot_value": 1,
+      "poss_team": "Kentucky",
+      "poss_num": 71,
+      "ft_kind": "flagrant"
+    },
+    {
+      "game_play_number": 263,
+      "clock": "01:47",
+      "event_team": "Auburn",
+      "event_description": "Chad Baker-Mazara, freethrow 2of2 fromturnover;  made",
+      "shot_value": 1,
+      "poss_team": "Kentucky",
+      "poss_num": 71,
+      "ft_kind": "flagrant"
+    }
+  ],
+  "espn_sample": {
+    "events": 506,
+    "box_estimates": [
+      {
+        "team": "Auburn Tigers",
+        "fga": 56,
+        "fta": 31,
+        "orb": 5,
+        "turnovers": 8,
+        "estimated_possessions": 73.725
+      },
+      {
+        "team": "Kentucky Wildcats",
+        "fga": 50,
+        "fta": 38,
+        "orb": 12,
+        "turnovers": 18,
+        "estimated_possessions": 74.05
+      }
+    ],
+    "average_box_possessions": 73.88749999999999,
+    "final_scores": [
+      {
+        "team": "Kentucky Wildcats",
+        "score": "78"
+      },
+      {
+        "team": "Auburn Tigers",
+        "score": "94"
+      }
+    ]
+  },
+  "sidearm_sample": {
+    "events": 316,
+    "actions": {
+      "TURNOVER": 20,
+      "STEAL": 10,
+      "GOOD": 70,
+      "MISS": 68,
+      "REBOUND": 68,
+      "FOUL": 28,
+      "TIMEOUT": 12,
+      "SUBS": 40
+    },
+    "missing_clocks": 0,
+    "periods": [
+      1,
+      2
+    ],
+    "teams": {
+      "HomeTeam": {
+        "Name": "Georgia Tech",
+        "Score": 56
+      },
+      "VisitingTeam": {
+        "Name": "Duke",
+        "Score": 82
+      }
+    }
+  },
+  "maryland_html_sample": {
+    "timed_tables": [
+      {
+        "html_table_index": 8,
+        "timed_rows": 204
+      },
+      {
+        "html_table_index": 10,
+        "timed_rows": 182
+      },
+      {
+        "html_table_index": 12,
+        "timed_rows": 42
+      }
+    ],
+    "timed_rows": 428
+  },
+  "pdf_sample": {
+    "pages": 21,
+    "pbp_pages": [
+      {
+        "page": 2,
+        "timed_lines": 40
+      },
+      {
+        "page": 3,
+        "timed_lines": 48
+      },
+      {
+        "page": 4,
+        "timed_lines": 45
+      },
+      {
+        "page": 5,
+        "timed_lines": 48
+      },
+      {
+        "page": 6,
+        "timed_lines": 38
+      },
+      {
+        "page": 8,
+        "timed_lines": 40
+      },
+      {
+        "page": 9,
+        "timed_lines": 46
+      },
+      {
+        "page": 10,
+        "timed_lines": 47
+      },
+      {
+        "page": 11,
+        "timed_lines": 47
+      },
+      {
+        "page": 12,
+        "timed_lines": 43
+      }
+    ],
+    "timed_lines": 442
+  }
+}

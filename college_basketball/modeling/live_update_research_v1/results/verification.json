@@ -1,0 +1,10 @@
+{
+  "verified_at_utc": "2026-12-31T04:01:40.593087+00:00",
+  "frozen_artifacts_unchanged": true,
+  "pregame_lag_checks": 11421,
+  "variant_state_invariants": 50940,
+  "personnel_truncated_prefix_comparisons": 25,
+  "baseline_exact_replays": 3,
+  "training_season_precedes_evaluation": true,
+  "defaults_changed": false
+}

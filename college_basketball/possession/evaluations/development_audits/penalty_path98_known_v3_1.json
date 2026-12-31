@@ -1,0 +1,402 @@
+{
+  "version": "3.1.0",
+  "purpose": "Known-only planning audit separating implemented repairs, demonstrated read-only candidates, and unresolved source evidence; no promised fresh gains.",
+  "created_at_utc": "2026-12-29T20:50:53.462116+00:00",
+  "status": {
+    "baseline": "completed known1; historical family counts only",
+    "known2": "completed; later fixes and audit guards supersede this engine",
+    "known3": "completed; later certificate audits and repairs supersede this engine",
+    "current_production": "Post-known3 guards and narrow repairs; final frozen evaluation not assessed in this audit",
+    "fresh_v3_1": "not inspected"
+  },
+  "baseline": {
+    "path": "college_basketball/possession/evaluations/development_audits/v3_1_known1_summary.json",
+    "sha256": "96904a8f62fd6c868dc5fa3ab4ce7e3ef80756ca35ffda42f244e296cbf18e89",
+    "created_at_utc": "2026-12-29T20:20:52.630649+00:00",
+    "games": 2671,
+    "eligible": 2386,
+    "excluded": 285,
+    "special_foul_games": 881,
+    "special_foul_eligible": 748,
+    "special_foul_excluded": 133,
+    "penalty_assignment_administration_failures": 30,
+    "ft_grouping_failures": 38,
+    "combined_unique_penalty_or_ft_failures": 64,
+    "combined_special_foul_failures": 40,
+    "penalty_family_only_blockers": 4,
+    "overlap_note": "Historical known1 family counts overlap and are not independently recoverable or current residual counts. Later fixes, withdrawn certificates, and source-supported repairs change membership.",
+    "eligibility_needed_for_98_percent": 2618,
+    "additional_games_needed_from_known1": 232,
+    "scope_limit": "Even recovering all 133 known1 special-foul exclusions would not bridge the 232-game gap to 98%; general control failures and independent source discrepancies also matter."
+  },
+  "families": [
+    {
+      "family": "Compound complete FT groups with unequal possible terminal results",
+      "classification": "Reconstruction capability gap; one complete-graph candidate demonstrated read-only, not implemented",
+      "examples": [
+        {
+          "game_id": "401720809",
+          "event_ids": [
+            461,
+            463,
+            466,
+            467,
+            468,
+            470,
+            471
+          ],
+          "evidence": "Ordinary and technical two-FT awards with the same shooter; actual ordinal sequence 1,1,2,2; final results made/missed; subsequent defensive rebound. Exhaustive four-branch experiment has two feasible complete graphs, both New Hampshire 64 / Binghamton 64. Both ordinary-final-made branches conflict with the actual DREB."
+        },
+        {
+          "game_id": "401820190",
+          "event_ids": [
+            460,
+            468,
+            469,
+            471,
+            472,
+            473,
+            474,
+            476
+          ],
+          "evidence": "Ordinary and technical awards with four actual attempts 1,1,2,2 and unequal final results. All four partition/award variants still fail earlier at actual Loyola Maryland turnover 460; compound enumeration alone demonstrates no recovery."
+        }
+      ],
+      "next_work": "Implement exhaustive source-supported FT partitions and award assignments, preserve every feasible complete-graph count vector and raw attempt, and fail closed on unsupported preparation or search limits. Require invariant complete graph plus all external gates; never select a pairing by its count. Audit the full known cohort before another frozen evaluation.",
+      "evidence_artifact": "college_basketball/possession/evaluations/development_audits/unequal_terminal_ft_variants_v3_1.json",
+      "quantified_candidate": {
+        "known_games_inspected": 2,
+        "candidate_recoveries": 1,
+        "candidate_game_id": "401720809",
+        "branches_per_game": 4,
+        "candidate_feasible_branches": 2,
+        "candidate_counts": {
+          "New Hampshire": 64,
+          "Binghamton": 64
+        },
+        "known2671_gain_upper_bound_percentage_points": 0.037439161362785474,
+        "promised_fresh_recoveries": 0,
+        "production_status": "Deferred until after the next frozen fresh evaluation."
+      }
+    },
+    {
+      "family": "Multiple coach technicals with contradictory one-shot labels",
+      "classification": "Implemented narrow metadata reconciliation; no longer future recovery potential",
+      "examples": [
+        {
+          "game_id": "401831232",
+          "event_ids": [
+            215,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            225,
+            226
+          ],
+          "evidence": "Two same-clock Team coach Class A rows labeled 1 FT, four actual same-shooter technical attempts in complete groups 1-of-1, 1-of-1 and 1-of-2/2-of-2, and a distinct uniquely named ordinary shooter with one complete two-FT award. Production completes the graph at UTEP 68 / North Dakota State 66."
+        }
+      ],
+      "next_work": "No further broadening before fresh validation. Reassess new residuals afterward without counting this implemented case again.",
+      "guards": [
+        "Exactly two same-team, same-clock Team coach Class A charges, each with raw one-FT award; neither retained.",
+        "Exactly one ordinary two-FT award and unique Draw Foul shooter; technical shooter must differ.",
+        "Every actual local FT is accounted for, with no competing live action or foul context.",
+        "Preserve raw ordinals, foul labels, identities and results; record metadata and individual assignment uncertainty.",
+        "Complete invariant graph and external statistics required; direct count-ledger fallback prohibited."
+      ],
+      "paired_development_review": {
+        "artifact": "college_basketball/possession/evaluations/development_audits/multiple_coach_multiset_paired_v3_1.json",
+        "known_games": 6,
+        "gains": 1,
+        "losses": 0,
+        "changed_previously_accepted_counts": 0,
+        "comparison": "Production helper disabled versus enabled, other code and inputs fixed."
+      }
+    },
+    {
+      "family": "Ordinary and flagrant foul rows but only one actual FT trip",
+      "classification": "Source administration unresolved; cannot distinguish amended ruling from duplicate/multiple charges using present evidence",
+      "examples": [
+        {
+          "game_id": "401817651",
+          "event_ids": [
+            369,
+            370,
+            371,
+            372,
+            373,
+            374
+          ],
+          "evidence": "Marcus Hall ordinary one-and-one and flagrant1 at6:27 with one two-FT trip. Refreshed ESPN playerPF=4 agrees with all recorded foul charges; does not establish rescission."
+        },
+        {
+          "game_id": "401589482",
+          "event_ids": [
+            423,
+            424,
+            425,
+            426,
+            427,
+            428
+          ],
+          "evidence": "Armandas Plintauskas flagrant1 plus ordinary2FT at2:42, one two-FT trip. Refreshed ESPN playerPF=3 agrees with all recorded foul charges; does not establish rescission."
+        }
+      ],
+      "next_work": "Obtain an independent official scorer ruling, school report or video identifying the administered penalty. Do not delete the ordinary row by assuming a foul upgrade.",
+      "source_limit": "ESPN and published school feeds can repeat the same underlying scorer data. Player-foul totals alone do not resolve administration."
+    },
+    {
+      "family": "Unadministered or opposing technical/retained penalties across uncertain live phases",
+      "classification": "Conditional control proof or independent source required; no blanket cancellation",
+      "examples": [
+        {
+          "game_id": "401700359",
+          "event_ids": [
+            76,
+            77,
+            78,
+            80,
+            81,
+            82,
+            83,
+            84,
+            87
+          ],
+          "evidence": "Technical/TO pairs overlap a real turnover/steal/foul and later missed shot/rebound; a single no-intervening-live proof is unavailable."
+        },
+        {
+          "game_id": "401602354",
+          "event_ids": [
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378
+          ],
+          "evidence": "Opposing technical/TO markers separated by offensive-rebound/shot evidence."
+        },
+        {
+          "game_id": "401812628",
+          "event_ids": [
+            421,
+            422,
+            423,
+            424,
+            425
+          ],
+          "evidence": "Opposing technical/TO markers at different clocks after Texas defensive rebound; broad live/statistical alternatives do not supply unique proven administration."
+        }
+      ],
+      "next_work": "Retain both supported control interpretations and require invariant graph counts plus external complete FT/score/core statistics. Unpaid retained penalties or uncertain disqualifications require independent administration evidence when those conditions cannot be proved.",
+      "negative_experiments": [
+        {
+          "artifact": "/tmp/technical_prefix_probe.py",
+          "scope": "Four inspected known technical-TO cases",
+          "finding": "Additional full-prefix fouler ownership produced no gains; several markers occur while the opponent is demonstrably owner.",
+          "artifact_sha256": "17c688a5b25b1d349bdaf5db9eb49e3024abe49b1e199482873ace4ab081bfd3"
+        },
+        {
+          "artifact": "/tmp/technical_opponent_owner_probe.json",
+          "known_games": 198,
+          "eligible_before": 162,
+          "eligible_after": 162,
+          "gains": 0,
+          "losses": 0,
+          "changed_accepted_counts": 0,
+          "finding": "Allowing independently known opponent ownership for unadministered markers produced no gains. Competing live evidence or complete-graph ambiguity remained.",
+          "artifact_sha256": "eec0b2150f679f86960871cf5a095c8bb47c76a82896808b1669a69b6e4227fd"
+        }
+      ]
+    },
+    {
+      "family": "Missing or contradictory control facts beyond penalties",
+      "classification": "Independent source reconciliation required for inspected examples",
+      "examples": [
+        {
+          "game_id": "401724923",
+          "evidence": "Late Virginia consecutive made FGs without intervening observed control transfer."
+        },
+        {
+          "game_id": "401706644",
+          "evidence": "Pacific defensive rebound follows Pacific shot and Saint Mary’s defensive rebound without intervening observed transfer."
+        },
+        {
+          "game_id": "401700209",
+          "evidence": "UTEP turnover after Kennesaw defensive rebound/UTEP defensive foul with missing observed transfer."
+        }
+      ],
+      "evidence_artifact": "college_basketball/possession/source_conflict_review.json#latest_espn_pbp_comparison",
+      "refreshed_espn_result": "All three latest API PBP comparisons preserved event inventory, text, types and clocks; no demonstrated recovery. Some running-score fields differed, which does not fill the control gaps.",
+      "next_work": "A source-proven repair requires independent official chronology or video. Refreshing the same API is insufficient in the inspected examples."
+    }
+  ],
+  "effort_estimates": [
+    {
+      "work": "Exhaustive unequal-terminal compound FT/award variants, regression tests and full known-cohort paired audit",
+      "rough_engineer_time": "2–4 working days",
+      "demonstrated_candidates": 1,
+      "promised_recoveries": 0,
+      "uncertainty": "One known candidate is demonstrated read-only; the other inspected game has an unrelated earlier blocker. Production integration can expose additional supported branches, search limits or other exclusions. The multiple-coach repair is already implemented and excluded from this estimate."
+    },
+    {
+      "work": "Reusable official scorer/school PBP source adapter with event identity, provenance and conflict checking",
+      "rough_engineer_time": "1–2 working weeks",
+      "promised_recoveries": 0,
+      "uncertainty": "Access and schema coverage are unverified; a second publisher may share the same erroneous feed."
+    },
+    {
+      "work": "Targeted manual administration/control review",
+      "rough_engineer_time": "20–60 minutes per localized stoppage when independent footage or scorer report exists",
+      "promised_recoveries": 0,
+      "uncertainty": "Unavailable footage or unresolved source disagreement prevents a guaranteed98% outcome."
+    }
+  ],
+  "evaluation_constraints": [
+    "Do not change engine, evaluator, reference cache or source inputs during a frozen evaluation.",
+    "No new v3.1 holdout outcomes were inspected for this artifact.",
+    "Historical known1/known2/known3 totals are not current production coverage; do not project the final fresh result from them.",
+    "After frozen fresh evaluation completes, recount residual families and overlaps before estimating remaining recovery.",
+    "Preserve exclusions and source uncertainty; do not infer missing FT attempts, arbitrary offsets or rescinded fouls from aggregate agreement alone.",
+    "Effort estimates are rough planning ranges, not promised recoveries or a guaranteed 98% outcome."
+  ],
+  "updated_at_utc": "2026-12-29T21:49:25.422763+00:00",
+  "historical_evaluations": [
+    {
+      "label": "known1",
+      "artifact": "college_basketball/possession/evaluations/development_audits/v3_1_known1_summary.json",
+      "artifact_sha256": "96904a8f62fd6c868dc5fa3ab4ce7e3ef80756ca35ffda42f244e296cbf18e89",
+      "created_at_utc": "2026-12-29T20:20:52.630649+00:00",
+      "engine_sha256": "a690f0ed6134fdd2e0f8664f1ea2e433c337d5ea0cc119496777056f0915d173",
+      "games": 2671,
+      "eligible": 2386,
+      "status": "Historical development result; not current production coverage or fresh validation."
+    },
+    {
+      "label": "known2",
+      "artifact": "college_basketball/possession/evaluations/development_audits/v3_1_known2_summary.json",
+      "artifact_sha256": "be112728b93d4c76876f5ad7c59bc5fbd0c090ff55cefe380ed889853f72ad3f",
+      "created_at_utc": "2026-12-29T20:53:02.813443+00:00",
+      "engine_sha256": "c720d8b5bf3aa15bc9f8fecff70752d088e21d06c43fd17eba9ca22f91802b46",
+      "games": 2671,
+      "eligible": 2397,
+      "status": "Historical development result; not current production coverage or fresh validation."
+    },
+    {
+      "label": "known3",
+      "artifact": "college_basketball/possession/evaluations/development_audits/v3_1_known3_summary.json",
+      "artifact_sha256": "7545ecc98669156be68d3d87cbdb7289bfecac8095b17fea3ea75906223e8aa8",
+      "created_at_utc": "2026-12-29T21:09:13.828762+00:00",
+      "engine_sha256": "4027c5bbf7479173a51be1ff577586e997977ae7f2635c0c77fbb9b14393a7ee",
+      "games": 2671,
+      "eligible": 2409,
+      "status": "Historical development result; not current production coverage or fresh validation."
+    }
+  ],
+  "implemented_development_repairs": [
+    {
+      "family": "Complete missed ordinary FT, explicit fastbreak FG, delayed named DREB",
+      "game_id": "401823453",
+      "supporting_event_ids": [
+        207,
+        208,
+        209,
+        210,
+        213,
+        214
+      ],
+      "full_graph_counts": {
+        "Buffalo": 59,
+        "Penn St.-Behrend": 60
+      },
+      "production_status": "Implemented and target game verified under current guards.",
+      "guards": [
+        "Unique immediately previous ordinary complete numbered FT trip ending missed, with exact-clock foul and Draw Foul naming the actual shooter.",
+        "Next live action is the opponent explicit fastbreak FG within 30 seconds, without second-chance annotation.",
+        "Unique named own DREB is recorded after that FG within ten seconds; Team/coach rebounds do not qualify.",
+        "No other prepared live, foul, FT, dead-ball or statistical-turnover phase intervenes.",
+        "Align only FG-to-DREB window, preserve FT/foul timing and all raw clocks/events, and enumerate every local order. Existing invariant-count and external score/stat gates remain."
+      ],
+      "prototype_audit": {
+        "artifact": "/tmp/ft_delayed_dreb_probe.json",
+        "artifact_sha256": "76a33516f7935d175a3d5f1c095f0d59549eb514a8843a4f173105cba2f4aa00",
+        "known_rejected_or_conditional_count_games": 326,
+        "gains": 1,
+        "losses": 0,
+        "scope_note": "Paired read-only prototype, not a claim that all 326 were rerun against final production. The additional FG-only branch had zero gains and was not implemented."
+      },
+      "remaining_recovery_potential": "Already implemented; do not count as a future path-to-98 gain."
+    }
+  ],
+  "certificate_audit_constraints": {
+    "scope": "Known3 accepted 64 count-certified games were assigned for source/phase scrutiny; this penalty audit preserves the first-32 review and independently reviewed Brown–Penn counterexample.",
+    "first32_artifact": "college_basketball/possession/evaluations/development_audits/first32_count_certificate_review_v3_1.json",
+    "brown_penn": {
+      "artifact": "college_basketball/possession/evaluations/development_audits/brown_penn_count_counterexample_v3_1.json",
+      "game_id": "401721744",
+      "period": 1,
+      "old_certificate": {
+        "Brown": 33,
+        "Penn": 33
+      },
+      "source_supported_retained_basket_counterexample": {
+        "Brown": 33,
+        "Penn": 32
+      },
+      "rejected_historical_experiment": {
+        "counts": {
+          "Brown": 34,
+          "Penn": 33
+        },
+        "reason": "Bare post-basket inbound entitlement does not establish another offensive possession. The experimental extra-ending branch is unsupported and is retained only as audit history."
+      },
+      "limitation": "A source-supported counterexample to the old certificate, not a video-ground-truth assertion."
+    },
+    "complete_graph_ambiguity": {
+      "game_id": "401587249",
+      "period": 2,
+      "count_vectors": [
+        [
+          38,
+          39
+        ],
+        [
+          39,
+          40
+        ]
+      ],
+      "team_order": [
+        "Southeast Mo. St.",
+        "Southern Ind."
+      ],
+      "finding": "Both complete vectors survive unique ordinary foul-to-actual-FT dependencies. Aggregate agreement cannot select one."
+    },
+    "production_guards": [
+      "Count-ledger agreement cannot override multiple count vectors from a complete graph.",
+      "Positive same-clock ordinary nonshooting foul/Draw Foul evidence requires retained-basket and ordinary-ending alternatives to be represented.",
+      "Unmodeled basket/foul phases are blocked from ledger fallback; modeled new alternatives require complete graph.",
+      "Canceled opposing retained technicals do not activate the compound live/statistical turnover alternative."
+    ]
+  },
+  "conditional_ft_contract": {
+    "family": "Isolated made ordinary FT labeled 1-of-2",
+    "status": "Implemented conditional scalar-count proof, not clean numbering or an invented attempt.",
+    "requirements": [
+      "Unique ordinary two-FT foul and exact-clock Draw Foul naming the actual shooter.",
+      "No same-shooter 2-of-2 anywhere in the period, competing award, replacement shooter, associated and-one, or other incomplete group.",
+      "Independent prior ownership without pending miss and uniquely observed next opponent FG or turnover with no intervening control/foul phase.",
+      "Complete invariant graph plus exact external core counts, FTA/FTM and scoring.",
+      "Original incomplete_ft_trip evidence and conditional warning retained; engine-only and ledger-only output remain ineligible."
+    ],
+    "does_not_qualify": [
+      "Isolated missed 1-of-2",
+      "Fragments separated by actual live play"
+    ]
+  }
+}

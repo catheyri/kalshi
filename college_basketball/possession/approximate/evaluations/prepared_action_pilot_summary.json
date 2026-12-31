@@ -1,0 +1,34 @@
+{
+  "status": "Superseded by paired raw-feed corruption. Prepared-action defects can retain previously derived control evidence; do not interpret this as raw-parser error validation.",
+  "summary": {
+    "calibration": {
+      "attempts": 320,
+      "available": 320,
+      "unavailable_reasons": {},
+      "mae": 0.007812500000000088,
+      "bias": 0.0078124999999999115,
+      "rmse": 0.0625,
+      "p95_absolute_error": 0.0,
+      "max_absolute_error": 0.5,
+      "padded_interval_coverage": 1,
+      "uncertainty_floor": 1.0
+    },
+    "test": {
+      "attempts": 640,
+      "available": 640,
+      "unavailable_reasons": {},
+      "mae": 0.005425347222222499,
+      "bias": 0.003949652777777502,
+      "rmse": 0.05018532398846465,
+      "p95_absolute_error": 0.0,
+      "max_absolute_error": 0.5,
+      "padded_interval_coverage": 1,
+      "uncertainty_floor": 1.0
+    }
+  },
+  "controls": {
+    "selected_games": 240,
+    "baseline_exact_agreement": 240,
+    "baseline_disagreements": []
+  }
+}

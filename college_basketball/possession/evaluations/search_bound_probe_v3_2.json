@@ -1,0 +1,82 @@
+[
+  {
+    "cap": 12,
+    "eligible": false,
+    "counts": {
+      "New Hampshire": 78,
+      "Columbia": 77
+    },
+    "status": "unresolved",
+    "blockers": [
+      "large_box_estimate_gap",
+      "large_provider_count_gap",
+      "ordering_search_limit"
+    ],
+    "issues": [
+      {
+        "code": "ordering_search_limit",
+        "event_ids": [
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98
+        ],
+        "detail": {
+          "period": 1,
+          "time": 443.0,
+          "actions": 13
+        }
+      }
+    ]
+  },
+  {
+    "cap": 14,
+    "eligible": false,
+    "counts": {
+      "New Hampshire": 78,
+      "Columbia": 77
+    },
+    "status": "unresolved",
+    "blockers": [
+      "large_box_estimate_gap",
+      "large_provider_count_gap",
+      "no_consistent_event_order"
+    ],
+    "issues": [
+      {
+        "code": "no_consistent_event_order",
+        "event_ids": [
+          365
+        ],
+        "detail": {
+          "period": 2,
+          "time": 436.0,
+          "incoming_states": [
+            [
+              1,
+              -1
+            ]
+          ],
+          "actions": [
+            {
+              "kind": "dreb",
+              "team": "Columbia",
+              "event_ids": [
+                365
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,814 @@
+{
+  "team_crosswalk_conflicts": [],
+  "team_season_affiliation_conflicts": [],
+  "duplicate_player_game_identities": [],
+  "missing_player_native_ids": [
+    {
+      "season": 2024,
+      "rows": 32,
+      "games": 29
+    },
+    {
+      "season": 2025,
+      "rows": 1,
+      "games": 1
+    },
+    {
+      "season": 2026,
+      "rows": 11,
+      "games": 9
+    }
+  ],
+  "player_season_multiple_teams": [
+    {
+      "season": 2024,
+      "player_id": "5106268",
+      "source_names": [
+        "Nae'Qwan Tomlin"
+      ],
+      "team_ids": [
+        "2306",
+        "235"
+      ],
+      "games": 30,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2024,
+      "player_id": "4431946",
+      "source_names": [
+        "Damian Dunn"
+      ],
+      "team_ids": [
+        "218",
+        "248"
+      ],
+      "games": 38,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2024,
+      "player_id": "4703180",
+      "source_names": [
+        "Bryce Johnson"
+      ],
+      "team_ids": [
+        "111",
+        "2529"
+      ],
+      "games": 33,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2024,
+      "player_id": "5118330",
+      "source_names": [
+        "Kendan Maddox"
+      ],
+      "team_ids": [
+        "2013",
+        "2064"
+      ],
+      "games": 3,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2024,
+      "player_id": "5118265",
+      "source_names": [
+        "Amari Floyd"
+      ],
+      "team_ids": [
+        "2206",
+        "2679"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2024,
+      "player_id": "4907365",
+      "source_names": [
+        "Kristian Ford"
+      ],
+      "team_ids": [
+        "2206",
+        "2679"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5177701",
+      "source_names": [
+        "KJ Debrick"
+      ],
+      "team_ids": [
+        "190",
+        "325"
+      ],
+      "games": 40,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "4433275",
+      "source_names": [
+        "Will McClendon"
+      ],
+      "team_ids": [
+        "23",
+        "26"
+      ],
+      "games": 40,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5175738",
+      "source_names": [
+        "KJ Satterfield"
+      ],
+      "team_ids": [
+        "2261",
+        "5"
+      ],
+      "games": 36,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5239782",
+      "source_names": [
+        "Cole McCormick"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "4897019",
+      "source_names": [
+        "Elias Cato"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5239775",
+      "source_names": [
+        "Brayden Fagbemi"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5176256",
+      "source_names": [
+        "Diogo Seixas"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5175859",
+      "source_names": [
+        "J.D. Roberts"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5108048",
+      "source_names": [
+        "Ubong-Abasi Etim"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5239781",
+      "source_names": [
+        "Ethan Thomas"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5177167",
+      "source_names": [
+        "Mike Evbagharu"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5116044",
+      "source_names": [
+        "Jayven Jones"
+      ],
+      "team_ids": [
+        "224",
+        "2591"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5189822",
+      "source_names": [
+        "Jack Olis"
+      ],
+      "team_ids": [
+        "2985",
+        "3092"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5183153",
+      "source_names": [
+        "Ryan Pate"
+      ],
+      "team_ids": [
+        "123350",
+        "3218"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5252053",
+      "source_names": [
+        "Demitri Gardner"
+      ],
+      "team_ids": [
+        "151",
+        "2230"
+      ],
+      "games": 31,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5316927",
+      "source_names": [
+        "Jason Danso"
+      ],
+      "team_ids": [
+        "108942",
+        "2227"
+      ],
+      "games": 4,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5247373",
+      "source_names": [
+        "BJ McNeil"
+      ],
+      "team_ids": [
+        "108842",
+        "2175"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5320359",
+      "source_names": [
+        "Demerius Shakur"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5320360",
+      "source_names": [
+        "Able Houston"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5112952",
+      "source_names": [
+        "Ronnie Lopez"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2024,
+      "player_id": "4433578",
+      "source_names": [
+        "Tristan Maxwell"
+      ],
+      "team_ids": [
+        "2261",
+        "59"
+      ],
+      "games": 48,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2024,
+      "player_id": "4431795",
+      "source_names": [
+        "Josh Pierre-Louis"
+      ],
+      "team_ids": [
+        "218",
+        "2540"
+      ],
+      "games": 32,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2024,
+      "player_id": "4908006",
+      "source_names": [
+        "Brandon Taylor"
+      ],
+      "team_ids": [
+        "2652",
+        "538"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2024,
+      "player_id": "5118259",
+      "source_names": [
+        "Joshton Mincey"
+      ],
+      "team_ids": [
+        "2206",
+        "2679"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "4433595",
+      "source_names": [
+        "Dallan Coleman"
+      ],
+      "team_ids": [
+        "2116",
+        "59"
+      ],
+      "games": 57,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5243085",
+      "source_names": [
+        "Ka'leel Stillman"
+      ],
+      "team_ids": [
+        "2649",
+        "77"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5177595",
+      "source_names": [
+        "Malachi McReed"
+      ],
+      "team_ids": [
+        "2504",
+        "2582"
+      ],
+      "games": 33,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "4432403",
+      "source_names": [
+        "Mike Saunders Jr."
+      ],
+      "team_ids": [
+        "2377",
+        "2492"
+      ],
+      "games": 35,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5239776",
+      "source_names": [
+        "Nehemiah Turner"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5175861",
+      "source_names": [
+        "Ben Fox"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5239774",
+      "source_names": [
+        "Jabari West Jr."
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5239783",
+      "source_names": [
+        "Layne Taylor"
+      ],
+      "team_ids": [
+        "2110",
+        "2546"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2025,
+      "player_id": "5116992",
+      "source_names": [
+        "Isaiah Williams"
+      ],
+      "team_ids": [
+        "123350",
+        "2465"
+      ],
+      "games": 3,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5189257",
+      "source_names": [
+        "Anthony Johnson"
+      ],
+      "team_ids": [
+        "511",
+        "9"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5240665",
+      "source_names": [
+        "Brewer Carruth"
+      ],
+      "team_ids": [
+        "2026",
+        "2572"
+      ],
+      "games": 51,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5240668",
+      "source_names": [
+        "Dalyn Brandon"
+      ],
+      "team_ids": [
+        "2026",
+        "2572"
+      ],
+      "games": 51,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5152658",
+      "source_names": [
+        "Pape N'Diaye"
+      ],
+      "team_ids": [
+        "2752",
+        "502"
+      ],
+      "games": 34,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5319615",
+      "source_names": [
+        "Arik Dagan"
+      ],
+      "team_ids": [
+        "111948",
+        "7933"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5257653",
+      "source_names": [
+        "Tyray Cooper"
+      ],
+      "team_ids": [
+        "130196",
+        "3164"
+      ],
+      "games": 3,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5116505",
+      "source_names": [
+        "Ikechi Ajukwa"
+      ],
+      "team_ids": [
+        "126824",
+        "494"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5177522",
+      "source_names": [
+        "Clance Crosby"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5247983",
+      "source_names": [
+        "Clay Baldwin"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5247619",
+      "source_names": [
+        "Zander Baker"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5247615",
+      "source_names": [
+        "Shannon Strickland"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5320358",
+      "source_names": [
+        "Corey Skillman"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5320357",
+      "source_names": [
+        "James Locke"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5112945",
+      "source_names": [
+        "Jabez Williamson"
+      ],
+      "team_ids": [
+        "108806",
+        "3126"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    },
+    {
+      "season": 2026,
+      "player_id": "5325549",
+      "source_names": [
+        "Jeremiah White"
+      ],
+      "team_ids": [
+        "2488",
+        "495"
+      ],
+      "games": 2,
+      "multiple_teams_observed": true,
+      "name_variants_observed": false
+    }
+  ],
+  "team_season_status_counts": [
+    {
+      "season": 2024,
+      "division_status": "division_i_inferred_from_conference",
+      "team_seasons": 362
+    },
+    {
+      "season": 2024,
+      "division_status": "unknown_division",
+      "team_seasons": 355
+    },
+    {
+      "season": 2025,
+      "division_status": "division_i_inferred_from_conference",
+      "team_seasons": 364
+    },
+    {
+      "season": 2025,
+      "division_status": "unknown_division",
+      "team_seasons": 336
+    },
+    {
+      "season": 2026,
+      "division_status": "division_i_inferred_from_conference",
+      "team_seasons": 365
+    },
+    {
+      "season": 2026,
+      "division_status": "unknown_division",
+      "team_seasons": 362
+    }
+  ],
+  "unmatched_source_game_groups": 4,
+  "policy": "Native ESPN IDs remain canonical. No cross-player merging by name. Multiple teams and name variants are review flags, not proof of identity errors. Division is inferred only from observed conference affiliation; absence of affiliation stays unknown, not non-D-I. Official membership and schedules have not been independently reconciled."
+}

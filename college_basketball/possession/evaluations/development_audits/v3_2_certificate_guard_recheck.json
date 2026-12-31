@@ -1,0 +1,2084 @@
+{
+  "scope": "Exploratory current-preparation recheck of arithmetic-only periods and reference certificates accepted in completed v3.1 known6/holdout. These games are already inspected. No new holdout outcomes loaded.",
+  "start_engine_sha256": "7547f97fdf4cb66eab15c25835e142b4a3e2dde4ab2be39c9351642063e0cbe8",
+  "end_engine_sha256": "7547f97fdf4cb66eab15c25835e142b4a3e2dde4ab2be39c9351642063e0cbe8",
+  "bundle_unchanged": true,
+  "reports": [
+    {
+      "path": "data/possession/development_audits/v3_1_known6_results.json",
+      "sha256": "7bcbef83cd6c13973155d25570260e96bb267b706cfbeb26d9d607d6d9575899"
+    },
+    {
+      "path": "possession/v3_1_holdout_results.json",
+      "sha256": "f57caecc7d2a37184c2f981c33a13606747170058d8208bee3f6c18722789c44"
+    }
+  ],
+  "summary": {
+    "games": 83,
+    "periods": 101,
+    "retained": 89,
+    "rejected": 12,
+    "count_changes": []
+  },
+  "periods": [
+    {
+      "game_id": "401574087",
+      "period": 1,
+      "counts": [
+        36,
+        37
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          36,
+          37
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401581334",
+      "period": 1,
+      "counts": [
+        29,
+        30
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          29,
+          30
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401581646",
+      "period": 1,
+      "counts": [
+        38,
+        37
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          38,
+          37
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401582120",
+      "period": 1,
+      "counts": [
+        37,
+        38
+      ],
+      "source": "reference_override",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 189,
+          "drawn_event_ids": [
+            191
+          ],
+          "ft_event_ids": [
+            192,
+            201
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              182,
+              183,
+              188,
+              185
+            ]
+          }
+        },
+        {
+          "foul_event_id": 254,
+          "drawn_event_ids": [
+            252
+          ],
+          "ft_event_ids": [
+            260,
+            261
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              251
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401582120",
+      "period": 2,
+      "counts": [
+        35,
+        35
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401588682",
+      "period": 2,
+      "counts": [
+        38,
+        37
+      ],
+      "source": "conditional_period",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 436,
+          "drawn_event_ids": [
+            437
+          ],
+          "ft_event_ids": [
+            427,
+            428,
+            441,
+            440
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              426,
+              427,
+              428
+            ]
+          }
+        },
+        {
+          "foul_event_id": 455,
+          "drawn_event_ids": [
+            454
+          ],
+          "ft_event_ids": [
+            453,
+            456,
+            467,
+            465
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              451
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401589713",
+      "period": 1,
+      "counts": [
+        34,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401589750",
+      "period": 1,
+      "counts": [
+        32,
+        32
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          32,
+          32
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401594212",
+      "period": 2,
+      "counts": [
+        31,
+        31
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          31,
+          31
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401594330",
+      "period": 1,
+      "counts": [
+        34,
+        35
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401594330",
+      "period": 2,
+      "counts": [
+        32,
+        32
+      ],
+      "source": "reference_override",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 395,
+          "drawn_event_ids": [
+            396
+          ],
+          "ft_event_ids": [
+            398
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              389,
+              393
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401594583",
+      "period": 1,
+      "counts": [
+        32,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          32,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401596826",
+      "period": 1,
+      "counts": [
+        42,
+        43
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          42,
+          43
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401597115",
+      "period": 1,
+      "counts": [
+        30,
+        30
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          30,
+          30
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401597115",
+      "period": 2,
+      "counts": [
+        33,
+        33
+      ],
+      "source": "reference_override",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 462,
+          "drawn_event_ids": [
+            461
+          ],
+          "ft_event_ids": [
+            464,
+            467
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              459
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401597138",
+      "period": 2,
+      "counts": [
+        35,
+        35
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401597167",
+      "period": 2,
+      "counts": [
+        31,
+        30
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          31,
+          30
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401597186",
+      "period": 1,
+      "counts": [
+        38,
+        38
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          38,
+          38
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401598016",
+      "period": 2,
+      "counts": [
+        39,
+        38
+      ],
+      "source": "conditional_period",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 563,
+          "drawn_event_ids": [
+            562
+          ],
+          "ft_event_ids": [
+            566,
+            567
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              555,
+              557,
+              559
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401598903",
+      "period": 1,
+      "counts": [
+        29,
+        29
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          29,
+          29
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401599442",
+      "period": 1,
+      "counts": [
+        36,
+        36
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          36,
+          36
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401599558",
+      "period": 1,
+      "counts": [
+        35,
+        35
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401600118",
+      "period": 2,
+      "counts": [
+        32,
+        32
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          32,
+          32
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401600248",
+      "period": 2,
+      "counts": [
+        43,
+        42
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          43,
+          42
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401600623",
+      "period": 1,
+      "counts": [
+        35,
+        34
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          34
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401600623",
+      "period": 2,
+      "counts": [
+        33,
+        34
+      ],
+      "source": "reference_override",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 491,
+          "drawn_event_ids": [
+            489
+          ],
+          "ft_event_ids": [
+            488,
+            492
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              483
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401600689",
+      "period": 2,
+      "counts": [
+        34,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401601135",
+      "period": 1,
+      "counts": [
+        35,
+        35
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401601258",
+      "period": 2,
+      "counts": [
+        38,
+        38
+      ],
+      "source": "conditional_period",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 414,
+          "drawn_event_ids": [
+            410
+          ],
+          "ft_event_ids": [
+            411
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              406
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401601494",
+      "period": 1,
+      "counts": [
+        42,
+        42
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          42,
+          42
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401602996",
+      "period": 1,
+      "counts": [
+        31,
+        31
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          31,
+          31
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401602996",
+      "period": 2,
+      "counts": [
+        33,
+        33
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          33,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401603134",
+      "period": 2,
+      "counts": [
+        29,
+        28
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          29,
+          28
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401603545",
+      "period": 2,
+      "counts": [
+        36,
+        36
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          36,
+          36
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401604757",
+      "period": 2,
+      "counts": [
+        40,
+        39
+      ],
+      "source": "conditional_period",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 288,
+          "drawn_event_ids": [
+            286
+          ],
+          "ft_event_ids": [
+            290,
+            291
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              285
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401625415",
+      "period": 1,
+      "counts": [
+        34,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401634064",
+      "period": 2,
+      "counts": [
+        36,
+        36
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          36,
+          36
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401638613",
+      "period": 1,
+      "counts": [
+        36,
+        36
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          36,
+          36
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401706166",
+      "period": 1,
+      "counts": [
+        31,
+        31
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          31,
+          31
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401706166",
+      "period": 2,
+      "counts": [
+        32,
+        31
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          32,
+          31
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401706718",
+      "period": 2,
+      "counts": [
+        30,
+        30
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          30,
+          30
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401714214",
+      "period": 1,
+      "counts": [
+        29,
+        29
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          29,
+          29
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401714328",
+      "period": 1,
+      "counts": [
+        33,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          33,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401714411",
+      "period": 1,
+      "counts": [
+        38,
+        37
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          38,
+          37
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401714411",
+      "period": 2,
+      "counts": [
+        36,
+        36
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          36,
+          36
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401714411",
+      "period": 3,
+      "counts": [
+        10,
+        9
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          10,
+          9
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401714411",
+      "period": 4,
+      "counts": [
+        7,
+        6
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          7,
+          6
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401714411",
+      "period": 5,
+      "counts": [
+        9,
+        9
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          9,
+          9
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401714539",
+      "period": 1,
+      "counts": [
+        36,
+        36
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          36,
+          36
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401714581",
+      "period": 2,
+      "counts": [
+        37,
+        37
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          37,
+          37
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401715422",
+      "period": 1,
+      "counts": [
+        34,
+        34
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          34
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401715422",
+      "period": 2,
+      "counts": [
+        35,
+        35
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401719378",
+      "period": 2,
+      "counts": [
+        36,
+        35
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          36,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401720784",
+      "period": 1,
+      "counts": [
+        35,
+        36
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          36
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401720859",
+      "period": 2,
+      "counts": [
+        30,
+        31
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          30,
+          31
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401720899",
+      "period": 1,
+      "counts": [
+        32,
+        31
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          32,
+          31
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401720899",
+      "period": 2,
+      "counts": [
+        34,
+        34
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          34
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401720933",
+      "period": 1,
+      "counts": [
+        32,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          32,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401721678",
+      "period": 2,
+      "counts": [
+        39,
+        38
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          39,
+          38
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401722043",
+      "period": 2,
+      "counts": [
+        36,
+        35
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          36,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401722070",
+      "period": 1,
+      "counts": [
+        34,
+        35
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401722070",
+      "period": 2,
+      "counts": [
+        39,
+        40
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          39,
+          40
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401722203",
+      "period": 2,
+      "counts": [
+        42,
+        41
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          42,
+          41
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401722387",
+      "period": 1,
+      "counts": [
+        33,
+        33
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          33,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401722387",
+      "period": 2,
+      "counts": [
+        32,
+        33
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          32,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401722410",
+      "period": 2,
+      "counts": [
+        35,
+        35
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401724804",
+      "period": 1,
+      "counts": [
+        40,
+        41
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          40,
+          41
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401724804",
+      "period": 2,
+      "counts": [
+        37,
+        38
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          37,
+          38
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401725375",
+      "period": 2,
+      "counts": [
+        33,
+        32
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          33,
+          32
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401725695",
+      "period": 2,
+      "counts": [
+        36,
+        35
+      ],
+      "source": "conditional_period",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 349,
+          "drawn_event_ids": [
+            346
+          ],
+          "ft_event_ids": [
+            357,
+            356
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              345
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401726017",
+      "period": 2,
+      "counts": [
+        39,
+        38
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          39,
+          38
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401726018",
+      "period": 2,
+      "counts": [
+        34,
+        34
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          34
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401726408",
+      "period": 1,
+      "counts": [
+        31,
+        31
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          31,
+          31
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401726430",
+      "period": 1,
+      "counts": [
+        40,
+        40
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          40,
+          40
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401726459",
+      "period": 1,
+      "counts": [
+        31,
+        32
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          31,
+          32
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401726459",
+      "period": 2,
+      "counts": [
+        34,
+        34
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          34
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401726459",
+      "period": 3,
+      "counts": [
+        9,
+        8
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          9,
+          8
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401727079",
+      "period": 1,
+      "counts": [
+        33,
+        32
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          33,
+          32
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401730557",
+      "period": 1,
+      "counts": [
+        33,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          33,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401731990",
+      "period": 1,
+      "counts": [
+        39,
+        39
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          39,
+          39
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401732290",
+      "period": 1,
+      "counts": [
+        37,
+        37
+      ],
+      "source": "conditional_period",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 192,
+          "drawn_event_ids": [
+            191
+          ],
+          "ft_event_ids": [
+            202,
+            203
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              188
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401806376",
+      "period": 2,
+      "counts": [
+        38,
+        37
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          38,
+          37
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401807669",
+      "period": 1,
+      "counts": [
+        35,
+        36
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          36
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401807669",
+      "period": 2,
+      "counts": [
+        32,
+        32
+      ],
+      "source": "reference_override",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          32,
+          32
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401809226",
+      "period": 2,
+      "counts": [
+        35,
+        35
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          35,
+          35
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401812158",
+      "period": 2,
+      "counts": [
+        30,
+        31
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          30,
+          31
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401812363",
+      "period": 1,
+      "counts": [
+        39,
+        40
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          39,
+          40
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401813386",
+      "period": 1,
+      "counts": [
+        29,
+        29
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          29,
+          29
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401813762",
+      "period": 2,
+      "counts": [
+        34,
+        34
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          34
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401817483",
+      "period": 2,
+      "counts": [
+        28,
+        29
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          28,
+          29
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401818406",
+      "period": 2,
+      "counts": [
+        37,
+        38
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          37,
+          38
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401820597",
+      "period": 2,
+      "counts": [
+        43,
+        44
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          43,
+          44
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401823533",
+      "period": 1,
+      "counts": [
+        41,
+        41
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          41,
+          41
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401823906",
+      "period": 1,
+      "counts": [
+        36,
+        36
+      ],
+      "source": "conditional_period",
+      "current_eligible": false,
+      "current_reason": "unmodeled_ordinary_foul_award_phase",
+      "current_counts": null,
+      "evidence": [
+        {
+          "foul_event_id": 176,
+          "drawn_event_ids": [
+            177
+          ],
+          "ft_event_ids": [
+            181,
+            180
+          ],
+          "incoming_control_proof": {
+            "states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "event_ids": [
+              175
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401824937",
+      "period": 2,
+      "counts": [
+        38,
+        37
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          38,
+          37
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401826056",
+      "period": 2,
+      "counts": [
+        34,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401828211",
+      "period": 2,
+      "counts": [
+        32,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          32,
+          33
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401828282",
+      "period": 2,
+      "counts": [
+        34,
+        34
+      ],
+      "source": "conditional_period",
+      "current_eligible": false,
+      "current_reason": "replay_rebound_control_requires_graph",
+      "current_counts": null,
+      "evidence": [
+        {
+          "challenge_event_id": 440,
+          "rebound_event_ids": [
+            441
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401828371",
+      "period": 2,
+      "counts": [
+        34,
+        34
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          34
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401828716",
+      "period": 1,
+      "counts": [
+        34,
+        34
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          34,
+          34
+        ]
+      ],
+      "evidence": null
+    },
+    {
+      "game_id": "401858190",
+      "period": 2,
+      "counts": [
+        33,
+        33
+      ],
+      "source": "conditional_period",
+      "current_eligible": true,
+      "current_reason": null,
+      "current_counts": [
+        [
+          33,
+          33
+        ]
+      ],
+      "evidence": null
+    }
+  ]
+}

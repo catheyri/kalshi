@@ -1,0 +1,14 @@
+{
+  "finished_at_utc": "2026-12-30T18:28:07.614673+00:00",
+  "source_hashes": {
+    "data.py": "1c153be27dfc6ff79dd20a6a2d5a797c8b67af2c5fd63d39cbbd646aad1fee2e",
+    "model.py": "8b223827b5689c1f8461044ae5c913d65a127167a47b4f6a43ad82a39386b76e",
+    "evaluate.py": "e4410df23cc7aa7b4ea4855c67025ffc3ee4a474b5bc72ad977bec81ddcaee96",
+    "predict.py": "9b4f3445843f1d64b45a4876d4056b3656d91ea6b3f534e43b05339bb86fd58f",
+    "run.py": "0ce1bff3e00c1909759ef94df8566c181367bc497a5ff37cb8f7af0e61a9b99d"
+  },
+  "predictions_path": "data/modeling/efficiency_v0/test_predictions.npz",
+  "predictions_sha256": "0345d23300a380c6a8feca1dc93b97e698488e5cd6ebea36de9af06010d1361a",
+  "games_path": "data/modeling/efficiency_v0/games.json",
+  "games_sha256": "ed8424c94bebae882c847c6671eb3bae939a351ce03aec4d52028e59edeeeccc"
+}

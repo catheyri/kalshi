@@ -1,0 +1,17 @@
+{
+  "warmup_season": 2024,
+  "validation_season": 2025,
+  "comparison_season": 2026,
+  "observation_lag_days": 2,
+  "pace_multipliers": [0, 0.5, 1, 2],
+  "efficiency_multipliers": [0, 0.5, 1, 2],
+  "efficiency_curvature_scale": 0.02,
+  "prior_games": 100,
+  "context_prior_games": 100,
+  "prior_variances": [16, 0.0196, 0.0196],
+  "standardized_eigenvalue_floor": 0.000001,
+  "bootstrap_replicates": 2000,
+  "seed": 20261230,
+  "selection": "Lowest 2025 average total and margin negative log density; exact ties prefer fewer active features and smaller multipliers.",
+  "evaluation_status": "2025 selection and already-inspected 2026 development comparison; no fresh confirmation."
+}

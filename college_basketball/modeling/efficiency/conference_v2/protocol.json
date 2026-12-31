@@ -1,0 +1,86 @@
+{
+  "locked_at_utc": "2026-12-30T18:54:24.607309+00:00",
+  "version": "efficiency_conference_v2",
+  "routing": "Correct both team PPP forecasts only when conference IDs match and neutral=false. All other forecasts pass through unchanged from independently trained v0.",
+  "conference_definition": "Same season-specific conference IDs, matching the studied bias_v1 slice; not independently verified official league-game classification.",
+  "baseline_config": {
+    "family": "log",
+    "lane": "combined",
+    "half_life": null,
+    "shrinkage": 8,
+    "carryover": 0.5
+  },
+  "corrected_mode": "paired_plus_nonconference",
+  "observation_lag_days": 2,
+  "fresh_start_utc": "2026-12-28",
+  "confirmation_end_utc": "2027-02-07",
+  "season": 2027,
+  "minimum_corrected_games": 300,
+  "minimum_corrected_weeks": 6,
+  "primary_population": "All in-scope completed games in the fixed UTC-date window with reconciled regulation scores; no possession-label or lineup filter on score evaluation.",
+  "primary_metrics": [
+    "corrected-game regulation margin MAE",
+    "corrected-game absolute mean margin bias"
+  ],
+  "promotion_rule": "Complete fixed six-week period, at least 300 routed score games across six UTC weeks, reduced absolute routed margin bias, no increase in routed MAE, and paired week-bootstrap 95% upper bound on routed MAE change below zero. Independently verify exact equality to v0 outside routed games and no increase in aggregate MAE. Pilot snapshots never authorize promotion. No automatic default mutation.",
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 20261230,
+    "unit": "paired UTC calendar weeks"
+  },
+  "pilot_policy": "Available later games may be scored as a locked pilot; do not retune from pilot results, stop early for success, change the fixed period, or present overlap with bias_v1 as fresh.",
+  "freshness_boundary": "All games through 2026-12-27 and their model comparisons were already inspected. They are training/development only.",
+  "known_availability_before_outcome_inspection": {
+    "new_in_scope_games": 66,
+    "routed_games": 14,
+    "dates": [
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+    ]
+  },
+  "history": {
+    "efficiency_v0_games": "data/modeling/efficiency_v0/games.json",
+    "efficiency_2027_games": "data/modeling/efficiency_bias_v1/games.json",
+    "pace_2024_2026_features": "data/modeling/pace_v0/features.json",
+    "pace_2027_labels": "data/modeling/efficiency_bias_v1/pace_labels.json"
+  },
+  "history_sha256": {
+    "efficiency_v0_games": "ed8424c94bebae882c847c6671eb3bae939a351ce03aec4d52028e59edeeeccc",
+    "efficiency_2027_games": "37e4b528af96f9f0b6793e89e0a69909746c4eaf2e63de47cb9fb2c516a251e0",
+    "pace_2024_2026_features": "6c5901c860e8a7af6ebbccb78fb12f85ca32830be50f8e8504faca97ad32bbc2",
+    "pace_2027_labels": "9ac6f84c0f6fe19272b95c2b4cca1d6691773c7a34c19a6098ac59ff64cf9555"
+  },
+  "historical_player_source": {
+    "season": 2027,
+    "dataset": "player_boxes",
+    "asset_id": 971340611,
+    "name": "player_box_2027.parquet",
+    "expected_bytes": 1725425,
+    "expected_digest": "sha256:5614b956faf6d90f403fba5c4d41cad6df03bb90b959ad8365b31817e538ad39",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_player_boxscores/player_box_2027.parquet",
+    "upstream_updated_at": "2026-12-30T11:41:45Z",
+    "metadata_observed_at": "2026-12-30T18:35:47.558003+00:00",
+    "path": "data/modeling/efficiency_bias_v1/inputs/971340611/player_box_2027.parquet",
+    "sha256": "5614b956faf6d90f403fba5c4d41cad6df03bb90b959ad8365b31817e538ad39",
+    "action": "downloaded"
+  },
+  "source_hashes": {
+    "modeling/efficiency/conference_v2/routing.py": "040ab82b1a94ea1e138be261883874c3eeced1eb940eb8bae15a77c82b0bbe43",
+    "modeling/efficiency/conference_v2/validation.py": "043894a1162c83f54d1a613bc260677ee57cd2e86f575d68b027ea5bf2dfbe10",
+    "modeling/efficiency/bias_v1/model_v1.py": "be89714d675002a13343239a2878c93988158efd9b9f5f6fd9bade6549f73a53",
+    "modeling/efficiency/bias_v1/predict_v1.py": "8de61d7a77fa48578ddbc3bab9f3fac02844c774c46831b4159504a60f6eee31",
+    "modeling/efficiency/bias_v1/build_fresh.py": "7511ece83ecebc94a60fd7ce0a0e09d7aa8ea8c738a26a17181670c161c6a7a9",
+    "modeling/efficiency/bias_v1/evaluate_fresh.py": "8ef03972363cb1ed0a785e4cd4cf4043f9fc3b8b818fb31d36df4a04fa877e75",
+    "modeling/efficiency/model.py": "8b223827b5689c1f8461044ae5c913d65a127167a47b4f6a43ad82a39386b76e",
+    "modeling/efficiency/predict.py": "9b4f3445843f1d64b45a4876d4056b3656d91ea6b3f534e43b05339bb86fd58f",
+    "modeling/pace.py": "a35a2ff415694e988ba7e4f814e7d184eb1d6964fc1603530524d97762bed717",
+    "modeling/features_asof.py": "04b0b8d35213ce4e8176bae6c22872c6c32ff469f4392e7398be62ac640be6a9",
+    "modeling/results/pace_v0/selection.json": "7c55910d40513a077e22d43741f83f718cd4efca67fd4ded9901435907d99627",
+    "modeling/configs/pace_v0.json": "b351ec9b2f4867026bff7ed107a7634127f9b8b0f48dffadaad1ae7d83ce143e"
+  },
+  "reconstruction_freeze_sha256": "092374114416cf59f7393767e788d65cf2d6b1c0b2e408aef30f66b875d1b0b0",
+  "prior_protocol_sha256": "6142c90e4ebc9ff4e9b73541f40c3a62b7b7a41c595356220b03efd47b5aa4e7",
+  "default_model": "v0",
+  "default_changed": false
+}

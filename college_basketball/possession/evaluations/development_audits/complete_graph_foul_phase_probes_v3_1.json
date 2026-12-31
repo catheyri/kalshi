@@ -1,0 +1,2805 @@
+{
+  "scope": "Read-only source-phase probes for36 known complete-graph candidates. Alternative semantics are hypotheses for audit, not asserted corrections; no production fields/events/statistics changed.",
+  "games": [
+    {
+      "game_id": "401573622",
+      "base_counts": [
+        [
+          37,
+          36
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 150,
+          "foul_event_id": 149,
+          "drawn_event_ids": [
+            147
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              37,
+              36
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              37,
+              36
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              37,
+              36
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401581513",
+      "base_counts": [
+        [
+          31,
+          30
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 336,
+          "foul_event_id": 337,
+          "drawn_event_ids": [
+            338
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              31,
+              30
+            ],
+            [
+              33,
+              33
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              30
+            ],
+            [
+              33,
+              33
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              30
+            ],
+            [
+              33,
+              33
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401586907",
+      "base_counts": [
+        [
+          31,
+          32
+        ],
+        [
+          33,
+          34
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 475,
+          "foul_event_id": 471,
+          "drawn_event_ids": [
+            472
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              31,
+              32
+            ],
+            [
+              33,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              32
+            ],
+            [
+              33,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              32
+            ],
+            [
+              33,
+              34
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401587131",
+      "base_counts": [
+        [
+          31,
+          31
+        ],
+        [
+          39,
+          39
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 236,
+          "foul_event_id": 231,
+          "drawn_event_ids": [
+            233
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              31,
+              31
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              31
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              31
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401587207",
+      "base_counts": [
+        [
+          32,
+          33
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 152,
+          "foul_event_id": 151,
+          "drawn_event_ids": [
+            150
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              32,
+              33
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              32,
+              33
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              32,
+              33
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401588631",
+      "base_counts": [
+        [
+          33,
+          32
+        ],
+        [
+          33,
+          34
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 40,
+          "foul_event_id": 37,
+          "drawn_event_ids": [
+            38
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              33,
+              32
+            ],
+            [
+              33,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              32
+            ],
+            [
+              33,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              32
+            ],
+            [
+              33,
+              34
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401593972",
+      "base_counts": [
+        [
+          37,
+          38
+        ],
+        [
+          37,
+          37
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 372,
+          "foul_event_id": 368,
+          "drawn_event_ids": [
+            369,
+            371
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 372,
+          "foul_event_id": 370,
+          "drawn_event_ids": [
+            369,
+            371
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              37,
+              38
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              37,
+              38
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              37,
+              38
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401594373",
+      "base_counts": [
+        [
+          39,
+          39
+        ],
+        [
+          40,
+          39
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 82,
+          "foul_event_id": 87,
+          "drawn_event_ids": [
+            85
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              39,
+              39
+            ],
+            [
+              40,
+              39
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              39,
+              39
+            ],
+            [
+              40,
+              39
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              39,
+              39
+            ],
+            [
+              40,
+              39
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401597832",
+      "base_counts": [
+        [
+          31,
+          30
+        ],
+        [
+          33,
+          33
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 266,
+          "foul_event_id": 265,
+          "drawn_event_ids": [
+            264
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              31,
+              30
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              30
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              30
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401597848",
+      "base_counts": [
+        [
+          31,
+          30
+        ],
+        [
+          31,
+          30
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 133,
+          "foul_event_id": 129,
+          "drawn_event_ids": [
+            130
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              31,
+              30
+            ],
+            [
+              31,
+              30
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              30
+            ],
+            [
+              31,
+              30
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              31,
+              30
+            ],
+            [
+              31,
+              30
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401599986",
+      "base_counts": [
+        [
+          41,
+          40
+        ],
+        [
+          50,
+          50
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 489,
+          "foul_event_id": 483,
+          "drawn_event_ids": [
+            482
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              41,
+              40
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              41,
+              40
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              41,
+              40
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401600084",
+      "base_counts": [
+        [
+          35,
+          36
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 33,
+          "foul_event_id": 27,
+          "drawn_event_ids": [
+            29,
+            30
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 33,
+          "foul_event_id": 28,
+          "drawn_event_ids": [
+            29,
+            30
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              35,
+              36
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              36
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              36
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401600346",
+      "base_counts": [
+        [
+          35,
+          36
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 227,
+          "foul_event_id": 222,
+          "drawn_event_ids": [
+            223
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              35,
+              36
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              36
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              36
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401601904",
+      "base_counts": [
+        [
+          35,
+          35
+        ],
+        [
+          34,
+          33
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 370,
+          "foul_event_id": 375,
+          "drawn_event_ids": [
+            374
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              35,
+              35
+            ],
+            [
+              34,
+              33
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              35
+            ],
+            [
+              34,
+              33
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              35
+            ],
+            [
+              34,
+              33
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401603431",
+      "base_counts": [
+        [
+          34,
+          34
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 366,
+          "foul_event_id": 360,
+          "drawn_event_ids": [
+            361
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 369,
+          "foul_event_id": 360,
+          "drawn_event_ids": [
+            361
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              34,
+              34
+            ],
+            [
+              34,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              34,
+              34
+            ],
+            [
+              34,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              34,
+              34
+            ],
+            [
+              34,
+              35
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401607419",
+      "base_counts": [
+        [
+          36,
+          36
+        ],
+        [
+          39,
+          40
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 378,
+          "foul_event_id": 379,
+          "drawn_event_ids": [
+            380
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              36,
+              36
+            ],
+            [
+              39,
+              40
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              36,
+              36
+            ],
+            [
+              39,
+              40
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              36,
+              36
+            ],
+            [
+              39,
+              40
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401625670",
+      "base_counts": [
+        [
+          35,
+          35
+        ],
+        [
+          36,
+          36
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 137,
+          "foul_event_id": 133,
+          "drawn_event_ids": [
+            134
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401700351",
+      "base_counts": [
+        [
+          29,
+          30
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 397,
+          "foul_event_id": 390,
+          "drawn_event_ids": [
+            389
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              29,
+              30
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              29,
+              30
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              29,
+              30
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401700363",
+      "base_counts": [
+        [
+          34,
+          34
+        ],
+        [
+          34,
+          33
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 320,
+          "foul_event_id": 315,
+          "drawn_event_ids": [
+            316
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              34,
+              34
+            ],
+            [
+              34,
+              33
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              34,
+              34
+            ],
+            [
+              34,
+              33
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              34,
+              34
+            ],
+            [
+              34,
+              33
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401714548",
+      "base_counts": [
+        [
+          37,
+          37
+        ],
+        [
+          32,
+          32
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 181,
+          "foul_event_id": 183,
+          "drawn_event_ids": [
+            182
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              37,
+              37
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              37,
+              37
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              37,
+              37
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401720937",
+      "base_counts": [
+        [
+          32,
+          32
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 265,
+          "foul_event_id": 257,
+          "drawn_event_ids": [
+            258
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              32,
+              32
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              32,
+              32
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              32,
+              32
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401720945",
+      "base_counts": [
+        [
+          30,
+          31
+        ],
+        [
+          37,
+          36
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 256,
+          "foul_event_id": 248,
+          "drawn_event_ids": [
+            249,
+            251
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 256,
+          "foul_event_id": 250,
+          "drawn_event_ids": [
+            249,
+            251
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": null,
+          "issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "detail": {
+                "period": 1,
+                "possible_counts": [
+                  [
+                    30,
+                    30
+                  ],
+                  [
+                    30,
+                    31
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": null,
+          "issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "detail": {
+                "period": 1,
+                "possible_counts": [
+                  [
+                    30,
+                    31
+                  ],
+                  [
+                    31,
+                    31
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": null,
+          "issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "detail": {
+                "period": 1,
+                "possible_counts": [
+                  [
+                    30,
+                    30
+                  ],
+                  [
+                    30,
+                    31
+                  ],
+                  [
+                    31,
+                    31
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401721844",
+      "base_counts": [
+        [
+          33,
+          33
+        ],
+        [
+          35,
+          36
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 260,
+          "foul_event_id": 256,
+          "drawn_event_ids": [
+            257
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              35,
+              36
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              35,
+              36
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              35,
+              36
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401722527",
+      "base_counts": [
+        [
+          33,
+          33
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 19,
+          "foul_event_id": 17,
+          "drawn_event_ids": [
+            18
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401725203",
+      "base_counts": [
+        [
+          40,
+          40
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 174,
+          "foul_event_id": 170,
+          "drawn_event_ids": [
+            171
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              40,
+              40
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              40,
+              40
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              40,
+              40
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401727823",
+      "base_counts": [
+        [
+          32,
+          32
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 219,
+          "foul_event_id": 217,
+          "drawn_event_ids": [
+            218
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              32,
+              32
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              32,
+              32
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              32,
+              32
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401808497",
+      "base_counts": [
+        [
+          33,
+          32
+        ],
+        [
+          35,
+          34
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 239,
+          "foul_event_id": 237,
+          "drawn_event_ids": [
+            236
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              33,
+              32
+            ],
+            [
+              35,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              32
+            ],
+            [
+              35,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              32
+            ],
+            [
+              35,
+              34
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401809331",
+      "base_counts": [
+        [
+          33,
+          33
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 358,
+          "foul_event_id": 356,
+          "drawn_event_ids": [
+            357
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401809381",
+      "base_counts": [
+        [
+          33,
+          33
+        ],
+        [
+          32,
+          31
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 282,
+          "foul_event_id": 274,
+          "drawn_event_ids": [
+            275,
+            283
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 282,
+          "foul_event_id": 284,
+          "drawn_event_ids": [
+            275,
+            283
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": null,
+          "issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "detail": {
+                "period": 2,
+                "possible_counts": [
+                  [
+                    31,
+                    30
+                  ],
+                  [
+                    32,
+                    31
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              33,
+              33
+            ],
+            [
+              32,
+              31
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": null,
+          "issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "detail": {
+                "period": 2,
+                "possible_counts": [
+                  [
+                    31,
+                    30
+                  ],
+                  [
+                    32,
+                    31
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401811110",
+      "base_counts": [
+        [
+          39,
+          40
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 503,
+          "foul_event_id": 491,
+          "drawn_event_ids": [
+            492
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              39,
+              40
+            ],
+            [
+              31,
+              30
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              39,
+              40
+            ],
+            [
+              31,
+              30
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              39,
+              40
+            ],
+            [
+              31,
+              30
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401812583",
+      "base_counts": [
+        [
+          35,
+          34
+        ],
+        [
+          35,
+          34
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 340,
+          "foul_event_id": 336,
+          "drawn_event_ids": [
+            334
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              35,
+              34
+            ],
+            [
+              35,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              34
+            ],
+            [
+              35,
+              34
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              34
+            ],
+            [
+              35,
+              34
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401813768",
+      "base_counts": [
+        [
+          36,
+          36
+        ],
+        [
+          31,
+          32
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 464,
+          "foul_event_id": 456,
+          "drawn_event_ids": [
+            455
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              36,
+              36
+            ],
+            [
+              31,
+              32
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              36,
+              36
+            ],
+            [
+              31,
+              32
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              36,
+              36
+            ],
+            [
+              31,
+              32
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401825456",
+      "base_counts": [
+        [
+          34,
+          35
+        ],
+        [
+          37,
+          37
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 87,
+          "foul_event_id": 84,
+          "drawn_event_ids": [
+            83
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              34,
+              35
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              34,
+              35
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              34,
+              35
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401827621",
+      "base_counts": [
+        [
+          34,
+          34
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 370,
+          "foul_event_id": 364,
+          "drawn_event_ids": [
+            365
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              34,
+              34
+            ],
+            [
+              38,
+              38
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": null,
+          "issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "detail": {
+                "period": 2,
+                "possible_counts": [
+                  [
+                    38,
+                    38
+                  ],
+                  [
+                    39,
+                    39
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": null,
+          "issues": [
+            {
+              "code": "ambiguous_possession_count",
+              "detail": {
+                "period": 2,
+                "possible_counts": [
+                  [
+                    38,
+                    38
+                  ],
+                  [
+                    39,
+                    39
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401830206",
+      "base_counts": [
+        [
+          32,
+          33
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 517,
+          "foul_event_id": 519,
+          "drawn_event_ids": [
+            520
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              32,
+              33
+            ],
+            [
+              38,
+              38
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              32,
+              33
+            ],
+            [
+              38,
+              38
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              32,
+              33
+            ],
+            [
+              38,
+              38
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    },
+    {
+      "game_id": "401851579",
+      "base_counts": [
+        [
+          35,
+          34
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "source_evidence": [
+        {
+          "made_fg_event_id": 41,
+          "foul_event_id": 40,
+          "drawn_event_ids": [
+            39
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "retention": true,
+          "post_basket_foul_award": false,
+          "counts": [
+            [
+              35,
+              34
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": false,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              34
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "issues": []
+        },
+        {
+          "retention": true,
+          "post_basket_foul_award": true,
+          "counts": [
+            [
+              35,
+              34
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "issues": []
+        }
+      ]
+    }
+  ],
+  "qualification": "Exploratory retention-only alternatives establish gaps in401720945 and401809381. Post-basket extra-ending hypotheses are not independently supported and are not used by production.401827621 is a broader incoming-held/foul hypothesis, not a confirmed basket-phase counterexample."
+}

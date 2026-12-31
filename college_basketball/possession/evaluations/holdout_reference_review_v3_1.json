@@ -1,0 +1,326 @@
+{
+  "scope": "Read-only review of two frozen accepted reference overrides and four reference-only exclusions, plus current-development recheck. This does not change frozen v3.1 approval or assert video ground truth.",
+  "games": [
+    {
+      "game_id": "401722070",
+      "frozen_v3_1_eligible": true,
+      "frozen_comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 76.5,
+          "difference_per_40": -2.5
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 77.0,
+          "difference_per_40": -3.0
+        },
+        "box_estimate": {
+          "reference_per_40": 77.5875,
+          "difference_per_40": -3.5875000000000057
+        }
+      },
+      "current_counts": {
+        "California Baptist": 73,
+        "Jackson St.": 75
+      },
+      "current_status": "count_invariant",
+      "current_eligible": true,
+      "current_blockers": [],
+      "all_core_score_and_rebound_gates_pass": true,
+      "period_counts": [
+        [
+          34,
+          35
+        ],
+        [
+          39,
+          40
+        ]
+      ],
+      "current_override": true,
+      "special_repairs": [
+        {
+          "code": "technical_penalty_assigned",
+          "event_ids": [
+            335,
+            334,
+            330
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        },
+        {
+          "code": "technical_penalty_assigned",
+          "event_ids": [
+            357,
+            362,
+            355
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        }
+      ]
+    },
+    {
+      "game_id": "401722387",
+      "frozen_v3_1_eligible": true,
+      "frozen_comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 68.0,
+          "difference_per_40": -2.5
+        },
+        "box_estimate": {
+          "reference_per_40": 65.8875,
+          "difference_per_40": -0.38750000000000284
+        }
+      },
+      "current_counts": {
+        "UNLV": 65,
+        "New Mexico St.": 66
+      },
+      "current_status": "count_invariant",
+      "current_eligible": true,
+      "current_blockers": [],
+      "all_core_score_and_rebound_gates_pass": true,
+      "period_counts": [
+        [
+          33,
+          33
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "current_override": true,
+      "special_repairs": [
+        {
+          "code": "technical_penalty_assigned",
+          "event_ids": [
+            414,
+            413,
+            411
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        }
+      ]
+    },
+    {
+      "game_id": "401581223",
+      "frozen_v3_1_eligible": false,
+      "frozen_comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 72.5,
+          "difference_per_40": -2.5
+        },
+        "box_estimate": {
+          "reference_per_40": 71.0125,
+          "difference_per_40": -1.0125000000000028
+        }
+      },
+      "current_counts": {
+        "NJIT": 70,
+        "UMass Lowell": 70
+      },
+      "current_status": "count_invariant",
+      "current_eligible": false,
+      "current_blockers": [
+        "large_provider_count_gap"
+      ],
+      "all_core_score_and_rebound_gates_pass": true,
+      "period_counts": [
+        [
+          35,
+          36
+        ],
+        [
+          35,
+          34
+        ]
+      ],
+      "current_override": false,
+      "special_repairs": [
+        {
+          "code": "technical_penalty_assigned",
+          "event_ids": [
+            137,
+            138,
+            132
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        },
+        {
+          "code": "technical_penalty_assigned",
+          "event_ids": [
+            269,
+            274,
+            273
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        }
+      ]
+    },
+    {
+      "game_id": "401577590",
+      "frozen_v3_1_eligible": false,
+      "frozen_comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 68.0,
+          "difference_per_40": -2.5
+        },
+        "box_estimate": {
+          "reference_per_40": 67.525,
+          "difference_per_40": -2.0250000000000057
+        }
+      },
+      "current_counts": {
+        "Kansas St.": 65,
+        "Wichita St.": 66
+      },
+      "current_status": "count_invariant",
+      "current_eligible": false,
+      "current_blockers": [
+        "large_provider_count_gap"
+      ],
+      "all_core_score_and_rebound_gates_pass": true,
+      "period_counts": [
+        [
+          34,
+          35
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "current_override": false,
+      "special_repairs": [
+        {
+          "code": "retained_penalty_assigned",
+          "event_ids": [
+            101,
+            100,
+            99
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        },
+        {
+          "code": "technical_penalty_assigned",
+          "event_ids": [
+            284,
+            285,
+            283
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        }
+      ]
+    },
+    {
+      "game_id": "401713726",
+      "frozen_v3_1_eligible": false,
+      "frozen_comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 78.5,
+          "difference_per_40": -2.5
+        },
+        "box_estimate": {
+          "reference_per_40": 77.225,
+          "difference_per_40": -1.2249999999999943
+        }
+      },
+      "current_counts": {
+        "Col. of Charleston": 76,
+        "Hampton": 76
+      },
+      "current_status": "count_invariant",
+      "current_eligible": false,
+      "current_blockers": [
+        "large_provider_count_gap"
+      ],
+      "all_core_score_and_rebound_gates_pass": true,
+      "period_counts": [
+        [
+          38,
+          37
+        ],
+        [
+          38,
+          39
+        ]
+      ],
+      "current_override": false,
+      "special_repairs": [
+        {
+          "code": "technical_penalty_assigned",
+          "event_ids": [
+            141,
+            142,
+            134
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        },
+        {
+          "code": "technical_penalty_assigned",
+          "event_ids": [
+            341,
+            342,
+            340
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        },
+        {
+          "code": "technical_penalty_assigned",
+          "event_ids": [
+            520,
+            528,
+            516
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        }
+      ]
+    },
+    {
+      "game_id": "401721656",
+      "frozen_v3_1_eligible": false,
+      "frozen_comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 80.5,
+          "difference_per_40": -2.5
+        },
+        "box_estimate": {
+          "reference_per_40": 79.875,
+          "difference_per_40": -1.875
+        }
+      },
+      "current_counts": {
+        "Southern California": 78,
+        "UT Arlington": 78
+      },
+      "current_status": "count_invariant",
+      "current_eligible": false,
+      "current_blockers": [
+        "large_provider_count_gap"
+      ],
+      "all_core_score_and_rebound_gates_pass": true,
+      "period_counts": [
+        [
+          37,
+          37
+        ],
+        [
+          41,
+          41
+        ]
+      ],
+      "current_override": false,
+      "special_repairs": [
+        {
+          "code": "retained_penalty_assigned",
+          "event_ids": [
+            219,
+            220,
+            217
+          ],
+          "detail": "Complete penalty matching uses awarded attempts and personal/contact-foul shooter evidence; retain original events and points."
+        }
+      ]
+    }
+  ]
+}

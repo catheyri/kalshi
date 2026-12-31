@@ -1,0 +1,255 @@
+{
+  "summary": {
+    "candidates": 10,
+    "gains": [
+      "401573616",
+      "401587308"
+    ],
+    "losses": [],
+    "accepted_count_changes": []
+  },
+  "results": [
+    {
+      "game_id": "401573616",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Louisiana Tech": 72,
+          "Western Ky.": 71
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Louisiana Tech": 71,
+          "Western Ky.": 70
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401581086",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Massachusetts": 84,
+          "UMass Lowell": 84
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Massachusetts": 84,
+          "UMass Lowell": 84
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401587308",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Morehead St.": 70,
+          "SIUE": 69
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Morehead St.": 68,
+          "SIUE": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401587327",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Tennessee St.": 68,
+          "Eastern Ill.": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Tennessee St.": 68,
+          "Eastern Ill.": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401594612",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Arkansas St.": 70,
+          "Jackson St.": 69
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Arkansas St.": 70,
+          "Jackson St.": 69
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401600812",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "San Jose St.": 69,
+          "Fresno St.": 69
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "San Jose St.": 69,
+          "Fresno St.": 69
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401601275",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Radford": 72,
+          "Longwood": 71
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Radford": 72,
+          "Longwood": 71
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401716163",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Army West Point": 80,
+          "UTSA": 79
+        },
+        "blockers": [
+          "ambiguous_possession_count"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Army West Point": 80,
+          "UTSA": 79
+        },
+        "blockers": [
+          "ambiguous_possession_count"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401809094",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "UC San Diego": 68,
+          "UC Santa Barbara": 68
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "UC San Diego": 68,
+          "UC Santa Barbara": 68
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401827604",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Arizona": 80,
+          "Kansas St.": 80
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Arizona": 80,
+          "Kansas St.": 80
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    }
+  ]
+}

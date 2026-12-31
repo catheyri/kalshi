@@ -1,0 +1,87 @@
+{
+  "created_at_utc": "2026-12-31T00:49:54.017544+00:00",
+  "full_in_scope_games": 17242,
+  "audit": {
+    "in_scope_ncaa_games": 17240,
+    "candidate_windows": 634420,
+    "games_with_windows": 16588,
+    "windows_kept": 632258,
+    "period_score_failure": 450,
+    "invalid_espn_scoring_actor": 1548,
+    "invalid_primitive_period": 1895,
+    "events_at_start_clock": 113,
+    "missing_espn_game": 206,
+    "boundary_score_disagreement": 2049,
+    "own_basket_requires_review": 23,
+    "missing_period_scores": 1,
+    "invalid_ncaa_clock": 2,
+    "invalid_espn_clock": 1
+  },
+  "window_coverage": 0.9965921629204628,
+  "examples": [
+    {
+      "game_id": "401573353",
+      "season": 2024,
+      "windows": 40
+    },
+    {
+      "game_id": "401573354",
+      "season": 2024,
+      "windows": 40
+    },
+    {
+      "game_id": "401573355",
+      "season": 2024,
+      "windows": 20
+    },
+    {
+      "game_id": "401573356",
+      "season": 2024,
+      "windows": 40
+    },
+    {
+      "game_id": "401573357",
+      "season": 2024,
+      "windows": 40
+    },
+    {
+      "game_id": "401573358",
+      "season": 2024,
+      "windows": 40
+    },
+    {
+      "game_id": "401573385",
+      "season": 2024,
+      "windows": 40
+    },
+    {
+      "game_id": "401573386",
+      "season": 2024,
+      "windows": 20
+    },
+    {
+      "game_id": "401573387",
+      "season": 2024,
+      "windows": 20
+    },
+    {
+      "game_id": "401573388",
+      "season": 2024,
+      "windows": 40
+    },
+    {
+      "game_id": "401573389",
+      "season": 2024,
+      "windows": 40
+    },
+    {
+      "game_id": "401573390",
+      "season": 2024,
+      "windows": 20
+    }
+  ],
+  "certificate": "Independent NCAA/ESPN event-score sums agree with schedule period scores and both window boundaries. Same-clock group treated atomically; no ownership, duration, bonus-state or live availability certificate. Fouls are observed foul events, not inferred intentional intent.",
+  "source_manifest_sha256": "09937d069e66b046fd5433b9e9be89bf99ae76b26462dd40870209e6a354f30c",
+  "windows_sha256": "7644b46a3db87cc1eea9235ea23fdfd95b195304f97d94807a70a64b8d771161",
+  "default_changed": false
+}

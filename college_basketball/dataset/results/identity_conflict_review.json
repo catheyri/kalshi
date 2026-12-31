@@ -1,0 +1,156 @@
+{
+  "candidate_groups": [
+    {
+      "season": 2025,
+      "ncaa_player_id": "9029961",
+      "espn_player_id": "5175369",
+      "team_id": "62",
+      "ncaa_names": [
+        "Gytis Nemeiksa"
+      ],
+      "game_ids": [
+        "401700437",
+        "401709977",
+        "401709992",
+        "401714311",
+        "401714317",
+        "401714321",
+        "401714325",
+        "401714329",
+        "401714331",
+        "401714345",
+        "401714348",
+        "401714361",
+        "401714364",
+        "401714369",
+        "401714372",
+        "401714376",
+        "401714379",
+        "401714385",
+        "401714391",
+        "401714394",
+        "401715991",
+        "401720754",
+        "401722339",
+        "401722340",
+        "401722341",
+        "401722345",
+        "401729809",
+        "401729813"
+      ]
+    },
+    {
+      "season": 2025,
+      "ncaa_player_id": "9029961",
+      "espn_player_id": "5250656",
+      "team_id": "62",
+      "ncaa_names": [
+        "Gytis Nemeiksa"
+      ],
+      "game_ids": [
+        "401722338"
+      ]
+    },
+    {
+      "season": 2025,
+      "ncaa_player_id": "9046304",
+      "espn_player_id": "4897877",
+      "team_id": "2837",
+      "ncaa_names": [
+        "Yusef Salih"
+      ],
+      "game_ids": [
+        "401715356",
+        "401715378",
+        "401715610",
+        "401715946",
+        "401715961",
+        "401715981",
+        "401716078",
+        "401716133",
+        "401720676",
+        "401720681",
+        "401720715",
+        "401720723",
+        "401720738",
+        "401720743",
+        "401720761",
+        "401721213",
+        "401722282",
+        "401725380",
+        "401726448",
+        "401726450",
+        "401726458",
+        "401726461",
+        "401727071",
+        "401727255",
+        "401727256",
+        "401727257",
+        "401727259"
+      ]
+    },
+    {
+      "season": 2025,
+      "ncaa_player_id": "9046304",
+      "espn_player_id": "5243122",
+      "team_id": "2837",
+      "ncaa_names": [
+        "Yusef Salih"
+      ],
+      "game_ids": [
+        "401726022"
+      ]
+    }
+  ],
+  "single_game_link_reviews": [
+    {
+      "season": 2025,
+      "ncaa_player_id": "9029961",
+      "espn_player_id": "5250656",
+      "team_id": "62",
+      "ncaa_names": [
+        "Gytis Nemeiksa"
+      ],
+      "game_ids": [
+        "401722338"
+      ],
+      "game_id": "401722338",
+      "team": "Hawaii",
+      "minute_validation_status": "incomplete_reference",
+      "joint_reliable_seconds": 918.0,
+      "eligible_seconds_by_contested_id": {
+        "5175369": 0,
+        "5250656": 0
+      },
+      "unmapped_names": [
+        "Gytis Nemeiksa"
+      ],
+      "action": "Review only; no identity merge or reconstruction change. Existing ambiguity gates prevent these disputed identities from receiving eligible exposure in this game."
+    },
+    {
+      "season": 2025,
+      "ncaa_player_id": "9046304",
+      "espn_player_id": "5243122",
+      "team_id": "2837",
+      "ncaa_names": [
+        "Yusef Salih"
+      ],
+      "game_ids": [
+        "401726022"
+      ],
+      "game_id": "401726022",
+      "team": "East Texas A&M",
+      "minute_validation_status": "incomplete_reference",
+      "joint_reliable_seconds": 1383.0,
+      "eligible_seconds_by_contested_id": {
+        "4897877": 0,
+        "5243122": 0
+      },
+      "unmapped_names": [
+        "Yusef Salih"
+      ],
+      "action": "Review only; no identity merge or reconstruction change. Existing ambiguity gates prevent these disputed identities from receiving eligible exposure in this game."
+    }
+  ],
+  "no_automatic_majority_mapping": true
+}

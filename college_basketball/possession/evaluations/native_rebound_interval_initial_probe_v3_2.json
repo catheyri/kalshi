@@ -1,0 +1,1491 @@
+{
+  "summary": {
+    "affected_games": 25,
+    "gains": [
+      "401828406",
+      "401818399",
+      "401818307",
+      "401820193",
+      "401808209"
+    ],
+    "losses": [],
+    "accepted_count_changes": []
+  },
+  "results": [
+    {
+      "game_id": "401721910",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 71,
+          "Lafayette": 72
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 71,
+          "Lafayette": 72
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            122,
+            124,
+            123
+          ],
+          "period": 1,
+          "original_rebound_clock": "07:42",
+          "canonical_rebound_clock": "07:43",
+          "interval_remaining_seconds": [
+            463.0,
+            466.0
+          ],
+          "reference_events": [
+            {
+              "id": 401721910112162352,
+              "sequence_number": 112162352,
+              "clock": "7:46",
+              "text": "Jaiden Feroah missed Jumper."
+            },
+            {
+              "id": 401721910112162353,
+              "sequence_number": 112162353,
+              "clock": "7:42",
+              "text": "Jaiden Feroah Offensive Rebound."
+            },
+            {
+              "id": 401721910112162365,
+              "sequence_number": 112162365,
+              "clock": "7:43",
+              "text": "Jaiden Feroah made Layup."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401725597",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Tulane": 69,
+          "East Carolina": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Tulane": 69,
+          "East Carolina": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            331,
+            340,
+            332
+          ],
+          "period": 2,
+          "original_rebound_clock": "11:56",
+          "canonical_rebound_clock": "11:57",
+          "interval_remaining_seconds": [
+            717.0,
+            719.0
+          ],
+          "reference_events": [
+            {
+              "id": 401725597112217778,
+              "sequence_number": 112217778,
+              "clock": "11:59",
+              "text": "Mari Jordan missed Layup."
+            },
+            {
+              "id": 401725597112217781,
+              "sequence_number": 112217781,
+              "clock": "11:56",
+              "text": "Rowan Brumbaugh Offensive Rebound."
+            },
+            {
+              "id": 401725597112217785,
+              "sequence_number": 112217785,
+              "clock": "11:57",
+              "text": "Rowan Brumbaugh made Layup."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401719154",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Villanova": 61,
+          "Marquette": 59
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Villanova": 61,
+          "Marquette": 59
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            177,
+            180,
+            178
+          ],
+          "period": 1,
+          "original_rebound_clock": "00:00",
+          "canonical_rebound_clock": "00:01",
+          "interval_remaining_seconds": [
+            1.0,
+            2.0
+          ],
+          "reference_events": [
+            {
+              "id": 401719154112324466,
+              "sequence_number": 112324466,
+              "clock": "0:02",
+              "text": "Jhamir Brickus missed Layup."
+            },
+            {
+              "id": 401719154112324470,
+              "sequence_number": 112324470,
+              "clock": "0:00",
+              "text": "Eric Dixon Offensive Rebound."
+            },
+            {
+              "id": 401719154112324471,
+              "sequence_number": 112324471,
+              "clock": "0:01",
+              "text": "Eric Dixon missed Two Point Tip Shot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401721471",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Michigan": 71,
+          "Maryland": 71
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Michigan": 71,
+          "Maryland": 71
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            406,
+            413,
+            407
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:52",
+          "canonical_rebound_clock": "00:53",
+          "interval_remaining_seconds": [
+            53.0,
+            53.0
+          ],
+          "reference_events": [
+            {
+              "id": 401721471112953372,
+              "sequence_number": 112953372,
+              "clock": "0:53",
+              "text": "Nimari Burnett missed Three Point Jumper."
+            },
+            {
+              "id": 401721471112953374,
+              "sequence_number": 112953374,
+              "clock": "0:52",
+              "text": "Danny Wolf Offensive Rebound."
+            },
+            {
+              "id": 401721471112953375,
+              "sequence_number": 112953375,
+              "clock": "0:53",
+              "text": "Danny Wolf made Layup."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401817196",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "St. Bonaventure": 70,
+          "Youngstown St.": 70
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "St. Bonaventure": 70,
+          "Youngstown St.": 70
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            70,
+            77,
+            71
+          ],
+          "period": 1,
+          "original_rebound_clock": "12:20",
+          "canonical_rebound_clock": "12:21",
+          "interval_remaining_seconds": [
+            741.0,
+            743.0
+          ],
+          "reference_events": [
+            {
+              "id": 401817196114377177,
+              "sequence_number": 114377177,
+              "clock": "12:23",
+              "text": "Cayden Charles missed Jumper."
+            },
+            {
+              "id": 401817196114377218,
+              "sequence_number": 114377218,
+              "clock": "12:20",
+              "text": "Frank Mitchell Offensive Rebound."
+            },
+            {
+              "id": 401817196114377220,
+              "sequence_number": 114377220,
+              "clock": "12:21",
+              "text": "Frank Mitchell missed Two Point Tip Shot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401828406",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Duquesne": 69,
+          "Rhode Island": 68
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Duquesne": 66,
+          "Rhode Island": 65
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            408,
+            413,
+            409
+          ],
+          "period": 2,
+          "original_rebound_clock": "05:03",
+          "canonical_rebound_clock": "05:05",
+          "interval_remaining_seconds": [
+            305.0,
+            307.0
+          ],
+          "reference_events": [
+            {
+              "id": 401828406118299247,
+              "sequence_number": 118299247,
+              "clock": "5:07",
+              "text": "Jimmie Williams misses layup"
+            },
+            {
+              "id": 401828406118299248,
+              "sequence_number": 118299248,
+              "clock": "5:03",
+              "text": "Jimmie Williams Offensive Rebound."
+            },
+            {
+              "id": 401828406118299249,
+              "sequence_number": 118299249,
+              "clock": "5:05",
+              "text": "Jimmie Williams misses tip in layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401824038",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "LMU (CA)": 70,
+          "Ark.-Pine Bluff": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "LMU (CA)": 70,
+          "Ark.-Pine Bluff": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            431,
+            433,
+            432
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:53",
+          "canonical_rebound_clock": "00:55",
+          "interval_remaining_seconds": [
+            55.0,
+            55.0
+          ],
+          "reference_events": [
+            {
+              "id": 401824038114008491,
+              "sequence_number": 114008491,
+              "clock": "0:55",
+              "text": "Milhan Charles missed Layup."
+            },
+            {
+              "id": 401824038114008494,
+              "sequence_number": 114008494,
+              "clock": "0:53",
+              "text": "Jaquan Scott Offensive Rebound."
+            },
+            {
+              "id": 401824038114008495,
+              "sequence_number": 114008495,
+              "clock": "0:55",
+              "text": "Jaquan Scott missed Two Point Tip Shot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401814539",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Ball St.": 59,
+          "NIU": 60
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Ball St.": 59,
+          "NIU": 60
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            428,
+            431,
+            429
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:50",
+          "canonical_rebound_clock": "00:53",
+          "interval_remaining_seconds": [
+            53.0,
+            55.0
+          ],
+          "reference_events": [
+            {
+              "id": 401814539117898770,
+              "sequence_number": 117898770,
+              "clock": "0:55",
+              "text": "Makhai Valentine misses 24-foot three point jumper"
+            },
+            {
+              "id": 401814539117898771,
+              "sequence_number": 117898771,
+              "clock": "0:50",
+              "text": "Daemar Kelly Offensive Rebound."
+            },
+            {
+              "id": 401814539117898772,
+              "sequence_number": 117898772,
+              "clock": "0:53",
+              "text": "Daemar Kelly makes layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401808626",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Troy": 67,
+          "Arkansas St.": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Troy": 67,
+          "Arkansas St.": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            398,
+            404,
+            399
+          ],
+          "period": 2,
+          "original_rebound_clock": "05:11",
+          "canonical_rebound_clock": "05:12",
+          "interval_remaining_seconds": [
+            312.0,
+            312.0
+          ],
+          "reference_events": [
+            {
+              "id": 401808626117545177,
+              "sequence_number": 117545177,
+              "clock": "5:12",
+              "text": "Jalen Hampton misses layup"
+            },
+            {
+              "id": 401808626117545179,
+              "sequence_number": 117545179,
+              "clock": "5:11",
+              "text": "Jalen Hampton Offensive Rebound."
+            },
+            {
+              "id": 401808626117545182,
+              "sequence_number": 117545182,
+              "clock": "5:12",
+              "text": "Jalen Hampton makes 0-foot tip in layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401830218",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Bradley": 69,
+          "Evansville": 68
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Bradley": 69,
+          "Evansville": 68
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            324,
+            329,
+            325
+          ],
+          "period": 2,
+          "original_rebound_clock": "14:01",
+          "canonical_rebound_clock": "14:03",
+          "interval_remaining_seconds": [
+            843.0,
+            845.0
+          ],
+          "reference_events": [
+            {
+              "id": 401830218116477766,
+              "sequence_number": 116477766,
+              "clock": "14:05",
+              "text": "Leif Moeller misses 25-foot three point jumper"
+            },
+            {
+              "id": 401830218116477808,
+              "sequence_number": 116477808,
+              "clock": "14:01",
+              "text": "AJ Casey Offensive Rebound."
+            },
+            {
+              "id": 401830218116477809,
+              "sequence_number": 116477809,
+              "clock": "14:03",
+              "text": "AJ Casey makes layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401818399",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Kansas City": 77,
+          "Omaha": 78
+        },
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Kansas City": 73,
+          "Omaha": 74
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            505,
+            507,
+            506
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:24",
+          "canonical_rebound_clock": "00:26",
+          "interval_remaining_seconds": [
+            26.0,
+            33.0
+          ],
+          "reference_events": [
+            {
+              "id": 401818399117951883,
+              "sequence_number": 117951883,
+              "clock": "0:33",
+              "text": "Khamani Cooper misses 27-foot three point jumper"
+            },
+            {
+              "id": 401818399117951896,
+              "sequence_number": 117951896,
+              "clock": "0:24",
+              "text": "Ja'Sean Glover Offensive Rebound."
+            },
+            {
+              "id": 401818399117951897,
+              "sequence_number": 117951897,
+              "clock": "0:26",
+              "text": "Aidan Skradis makes 25-foot three point jumper (Ja'Sean Glover assists)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401825529",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Maryland": 55,
+          "Washington": 56
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Maryland": 55,
+          "Washington": 56
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            136,
+            139,
+            137
+          ],
+          "period": 1,
+          "original_rebound_clock": "03:13",
+          "canonical_rebound_clock": "03:15",
+          "interval_remaining_seconds": [
+            195.0,
+            197.0
+          ],
+          "reference_events": [
+            {
+              "id": 401825529119303172,
+              "sequence_number": 119303172,
+              "clock": "3:17",
+              "text": "Andre Mills misses 5-foot jumper"
+            },
+            {
+              "id": 401825529119303173,
+              "sequence_number": 119303173,
+              "clock": "3:13",
+              "text": "Solomon Washington Offensive Rebound."
+            },
+            {
+              "id": 401825529119303174,
+              "sequence_number": 119303174,
+              "clock": "3:15",
+              "text": "Guillermo Del Pino makes 26-foot three point jumper (Solomon Washington assists)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401808187",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Texas A&M": 73,
+          "Mississippi St.": 71
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Texas A&M": 73,
+          "Mississippi St.": 71
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            543,
+            550,
+            544
+          ],
+          "period": 2,
+          "original_rebound_clock": "02:16",
+          "canonical_rebound_clock": "02:17",
+          "interval_remaining_seconds": [
+            137.0,
+            139.0
+          ],
+          "reference_events": [
+            {
+              "id": 401808187117716204,
+              "sequence_number": 117716204,
+              "clock": "2:19",
+              "text": "Brandon Walker misses layup"
+            },
+            {
+              "id": 401808187117716205,
+              "sequence_number": 117716205,
+              "clock": "2:16",
+              "text": "Brandon Walker Offensive Rebound."
+            },
+            {
+              "id": 401808187117716206,
+              "sequence_number": 117716206,
+              "clock": "2:17",
+              "text": "Brandon Walker makes 0-foot tip in layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401823419",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Bowling Green": 78,
+          "William & Mary": 78
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Bowling Green": 78,
+          "William & Mary": 78
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            507,
+            510,
+            508
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:55",
+          "canonical_rebound_clock": "00:56",
+          "interval_remaining_seconds": [
+            56.0,
+            57.0
+          ],
+          "reference_events": [
+            {
+              "id": 401823419114629093,
+              "sequence_number": 114629093,
+              "clock": "0:57",
+              "text": "Josiah Shackelford missed Layup."
+            },
+            {
+              "id": 401823419114629137,
+              "sequence_number": 114629137,
+              "clock": "0:55",
+              "text": "Javontae Campbell Offensive Rebound."
+            },
+            {
+              "id": 401823419114629138,
+              "sequence_number": 114629138,
+              "clock": "0:56",
+              "text": "Javontae Campbell made Two Point Tip Shot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401818307",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Brown": 73,
+          "Yale": 73
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Brown": 71,
+          "Yale": 70
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            95,
+            97,
+            96
+          ],
+          "period": 1,
+          "original_rebound_clock": "09:42",
+          "canonical_rebound_clock": "09:46",
+          "interval_remaining_seconds": [
+            586.0,
+            589.0
+          ],
+          "reference_events": [
+            {
+              "id": 401818307116878862,
+              "sequence_number": 116878862,
+              "clock": "9:49",
+              "text": "Riley Fox misses driving layup"
+            },
+            {
+              "id": 401818307116878906,
+              "sequence_number": 116878906,
+              "clock": "9:42",
+              "text": "Samson Aletan Offensive Rebound."
+            },
+            {
+              "id": 401818307116878908,
+              "sequence_number": 116878908,
+              "clock": "9:46",
+              "text": "Samson Aletan makes 0-foot tip in dunk"
+            }
+          ]
+        },
+        {
+          "event_ids": [
+            469,
+            473,
+            470
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:04",
+          "canonical_rebound_clock": "00:40",
+          "interval_remaining_seconds": [
+            40.0,
+            49.0
+          ],
+          "reference_events": [
+            {
+              "id": 401818307116885968,
+              "sequence_number": 116885968,
+              "clock": "0:49",
+              "text": "Samson Aletan misses alley oop dunk"
+            },
+            {
+              "id": 401818307116885970,
+              "sequence_number": 116885970,
+              "clock": "0:04",
+              "text": "Nick Townsend Offensive Rebound."
+            },
+            {
+              "id": 401818307116885973,
+              "sequence_number": 116885973,
+              "clock": "0:40",
+              "text": "Samson Aletan makes 2-foot alley oop dunk (Trevor Mullin assists)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401806444",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Tennessee Tech": 62,
+          "Morehead St.": 62
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Tennessee Tech": 62,
+          "Morehead St.": 62
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            10,
+            15,
+            11
+          ],
+          "period": 1,
+          "original_rebound_clock": "18:43",
+          "canonical_rebound_clock": "18:45",
+          "interval_remaining_seconds": [
+            1125.0,
+            1126.0
+          ],
+          "reference_events": [
+            {
+              "id": 401806444117518041,
+              "sequence_number": 117518041,
+              "clock": "18:46",
+              "text": "Jon Carroll misses 7-foot hook shot"
+            },
+            {
+              "id": 401806444117518042,
+              "sequence_number": 117518042,
+              "clock": "18:43",
+              "text": "Jon Carroll Offensive Rebound."
+            },
+            {
+              "id": 401806444117518120,
+              "sequence_number": 117518120,
+              "clock": "18:45",
+              "text": "Jon Carroll misses layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401823784",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "San Diego St.": 69,
+          "Utah St.": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "San Diego St.": 69,
+          "Utah St.": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            327,
+            336,
+            328
+          ],
+          "period": 2,
+          "original_rebound_clock": "15:01",
+          "canonical_rebound_clock": "15:03",
+          "interval_remaining_seconds": [
+            903.0,
+            905.0
+          ],
+          "reference_events": [
+            {
+              "id": 401823784119517895,
+              "sequence_number": 119517895,
+              "clock": "15:05",
+              "text": "Mason Falslev misses layup"
+            },
+            {
+              "id": 401823784119517897,
+              "sequence_number": 119517897,
+              "clock": "15:01",
+              "text": "Tucker Anderson Offensive Rebound."
+            },
+            {
+              "id": 401823784119517898,
+              "sequence_number": 119517898,
+              "clock": "15:03",
+              "text": "Tucker Anderson makes layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401809226",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "UNC Greensboro": 67,
+          "Chattanooga": 67
+        },
+        "blockers": [],
+        "status": "count_certified"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "UNC Greensboro": 67,
+          "Chattanooga": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            444,
+            454,
+            445
+          ],
+          "period": 2,
+          "original_rebound_clock": "03:23",
+          "canonical_rebound_clock": "03:26",
+          "interval_remaining_seconds": [
+            206.0,
+            208.0
+          ],
+          "reference_events": [
+            {
+              "id": 401809226116622525,
+              "sequence_number": 116622525,
+              "clock": "3:28",
+              "text": "Brennan Watkins misses 28-foot three point jumper"
+            },
+            {
+              "id": 401809226116622526,
+              "sequence_number": 116622526,
+              "clock": "3:23",
+              "text": "Jikari Johnson Offensive Rebound."
+            },
+            {
+              "id": 401809226116622528,
+              "sequence_number": 116622528,
+              "clock": "3:26",
+              "text": "Jikari Johnson misses tip in dunk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401822837",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Vermont": 70,
+          "Siena": 70
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Vermont": 70,
+          "Siena": 70
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            164,
+            166,
+            165
+          ],
+          "period": 1,
+          "original_rebound_clock": "03:11",
+          "canonical_rebound_clock": "03:14",
+          "interval_remaining_seconds": [
+            194.0,
+            210.0
+          ],
+          "reference_events": [
+            {
+              "id": 401822837116020908,
+              "sequence_number": 116020908,
+              "clock": "3:30",
+              "text": "TJ Hurley misses 27-foot three point jumper"
+            },
+            {
+              "id": 401822837116020958,
+              "sequence_number": 116020958,
+              "clock": "3:11",
+              "text": "Brendan Coyle Defensive Rebound."
+            },
+            {
+              "id": 401822837116021058,
+              "sequence_number": 116021058,
+              "clock": "3:14",
+              "text": "Gavin Doty makes 9-foot jumper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401820193",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "American": 68,
+          "Loyola Maryland": 68
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "American": 68,
+          "Loyola Maryland": 68
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            504,
+            523,
+            505
+          ],
+          "period": 2,
+          "original_rebound_clock": "01:06",
+          "canonical_rebound_clock": "01:08",
+          "interval_remaining_seconds": [
+            68.0,
+            71.0
+          ],
+          "reference_events": [
+            {
+              "id": 401820193116554726,
+              "sequence_number": 116554726,
+              "clock": "1:11",
+              "text": "Carter Berg-McLean misses driving layup"
+            },
+            {
+              "id": 401820193116554733,
+              "sequence_number": 116554733,
+              "clock": "1:06",
+              "text": "Braeden Speed Offensive Rebound."
+            },
+            {
+              "id": 401820193116554734,
+              "sequence_number": 116554734,
+              "clock": "1:08",
+              "text": "Braeden Speed misses tip in layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401820591",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Fairfield": 69,
+          "Quinnipiac": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Fairfield": 69,
+          "Quinnipiac": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            426,
+            429,
+            427
+          ],
+          "period": 2,
+          "original_rebound_clock": "00:20",
+          "canonical_rebound_clock": "00:23",
+          "interval_remaining_seconds": [
+            23.0,
+            24.0
+          ],
+          "reference_events": [
+            {
+              "id": 401820591118318654,
+              "sequence_number": 118318654,
+              "clock": "0:24",
+              "text": "Grant Randall misses 25-foot three point jumper"
+            },
+            {
+              "id": 401820591118318655,
+              "sequence_number": 118318655,
+              "clock": "0:20",
+              "text": "Amarri Monroe Offensive Rebound."
+            },
+            {
+              "id": 401820591118318656,
+              "sequence_number": 118318656,
+              "clock": "0:23",
+              "text": "Amarri Monroe makes 0-foot tip in layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401828313",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Georgia St.": 64,
+          "Jacksonville St.": 65
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Georgia St.": 64,
+          "Jacksonville St.": 65
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            230,
+            233,
+            231
+          ],
+          "period": 1,
+          "original_rebound_clock": "00:00",
+          "canonical_rebound_clock": "00:01",
+          "interval_remaining_seconds": [
+            1.0,
+            4.0
+          ],
+          "reference_events": [
+            {
+              "id": 401828313115809795,
+              "sequence_number": 115809795,
+              "clock": "0:04",
+              "text": "Micah Tucker missed Layup."
+            },
+            {
+              "id": 401828313115809796,
+              "sequence_number": 115809796,
+              "clock": "0:00",
+              "text": "James Cooper Offensive Rebound."
+            },
+            {
+              "id": 401828313115809797,
+              "sequence_number": 115809797,
+              "clock": "0:01",
+              "text": "James Cooper missed Two Point Tip Shot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401812158",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "NJIT": 60,
+          "UAlbany": 61
+        },
+        "blockers": [],
+        "status": "count_certified"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "NJIT": 60,
+          "UAlbany": 61
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            250,
+            258,
+            251
+          ],
+          "period": 2,
+          "original_rebound_clock": "12:00",
+          "canonical_rebound_clock": "12:07",
+          "interval_remaining_seconds": [
+            727.0,
+            730.0
+          ],
+          "reference_events": [
+            {
+              "id": 401812158119196513,
+              "sequence_number": 119196513,
+              "clock": "12:10",
+              "text": "Amir Lindsey misses 9-foot floating jump shot"
+            },
+            {
+              "id": 401812158119196591,
+              "sequence_number": 119196591,
+              "clock": "12:00",
+              "text": "Okechukwu Okeke Offensive Rebound."
+            },
+            {
+              "id": 401812158119196593,
+              "sequence_number": 119196593,
+              "clock": "12:07",
+              "text": "Okechukwu Okeke misses tip in layup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401823754",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Sacred Heart": 64,
+          "Saint Peter's": 63
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Sacred Heart": 64,
+          "Saint Peter's": 63
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            153,
+            155,
+            154
+          ],
+          "period": 1,
+          "original_rebound_clock": "05:00",
+          "canonical_rebound_clock": "05:02",
+          "interval_remaining_seconds": [
+            302.0,
+            303.0
+          ],
+          "reference_events": [
+            {
+              "id": 401823754118872212,
+              "sequence_number": 118872212,
+              "clock": "5:03",
+              "text": "Brent Bland misses layup"
+            },
+            {
+              "id": 401823754118872215,
+              "sequence_number": 118872215,
+              "clock": "5:00",
+              "text": "Elijah Perkins Offensive Rebound."
+            },
+            {
+              "id": 401823754118872217,
+              "sequence_number": 118872217,
+              "clock": "5:02",
+              "text": "Jahki Gupton makes 2-foot dunk (Elijah Perkins assists)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401808209",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Georgia": 79,
+          "Texas A&M": 78
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Georgia": 76,
+          "Texas A&M": 75
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      },
+      "proofs": [
+        {
+          "event_ids": [
+            487,
+            495,
+            488
+          ],
+          "period": 2,
+          "original_rebound_clock": "06:59",
+          "canonical_rebound_clock": "07:01",
+          "interval_remaining_seconds": [
+            421.0,
+            422.0
+          ],
+          "reference_events": [
+            {
+              "id": 401808209118190290,
+              "sequence_number": 118190290,
+              "clock": "7:02",
+              "text": "Blue Cain misses driving layup"
+            },
+            {
+              "id": 401808209118190292,
+              "sequence_number": 118190292,
+              "clock": "6:59",
+              "text": "Dylan James Offensive Rebound."
+            },
+            {
+              "id": 401808209118190294,
+              "sequence_number": 118190294,
+              "clock": "7:01",
+              "text": "Dylan James misses tip in layup"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "qualification": "Development evidence from completed failed v3.1 holdout. No new holdout sampled. This probe is not final validation."
+}

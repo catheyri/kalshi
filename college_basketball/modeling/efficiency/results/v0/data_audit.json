@@ -1,0 +1,107 @@
+{
+  "table_sha256": {
+    "games": "470dcabeb8b3fe3bffe7bcbb8d4f41e3e69913725a667eac3500244eeb22641d",
+    "game_teams": "5ac5be12ee310f4a9b103409c4ae78ba2d30ae107524ae3e66909f64c1d09701",
+    "period_teams": "1e138188052cb5608ed1871da420757286e3008a28e6e03d0f92937224caf3d9"
+  },
+  "coverage": {
+    "all_schedule": {
+      "scheduled_games": 18835,
+      "usable_games": 18500,
+      "usable_fraction": 0.9822139633660738,
+      "usable_by_tier": {
+        "strict": 16573,
+        "estimated": 1927
+      },
+      "exclusion_reasons": {
+        "unavailable_possession_count": 334,
+        "home_regulation_exposure": 334,
+        "away_regulation_exposure": 334,
+        "home_box_identity_or_score": 11,
+        "away_box_identity_or_score": 11,
+        "home_regulation_score": 1,
+        "away_regulation_score": 1
+      },
+      "usable_without_reliable_lineups": 1869,
+      "usable_overtime_games": 983
+    },
+    "inferred_di": {
+      "scheduled_games": 17242,
+      "usable_games": 16986,
+      "usable_fraction": 0.9851525345087577,
+      "usable_by_tier": {
+        "strict": 15239,
+        "estimated": 1747
+      },
+      "exclusion_reasons": {
+        "unavailable_possession_count": 255,
+        "home_regulation_exposure": 255,
+        "away_regulation_exposure": 255,
+        "home_box_identity_or_score": 8,
+        "away_box_identity_or_score": 8,
+        "home_regulation_score": 1,
+        "away_regulation_score": 1
+      },
+      "usable_without_reliable_lineups": 1567,
+      "usable_overtime_games": 979
+    },
+    "by_season": {
+      "2024": {
+        "scheduled_games": 5726,
+        "usable_games": 5565,
+        "usable_fraction": 0.9718826405867971,
+        "usable_by_tier": {
+          "strict": 4967,
+          "estimated": 598
+        },
+        "exclusion_reasons": {
+          "unavailable_possession_count": 160,
+          "home_regulation_exposure": 160,
+          "away_regulation_exposure": 160,
+          "home_box_identity_or_score": 3,
+          "away_box_identity_or_score": 3,
+          "home_regulation_score": 1,
+          "away_regulation_score": 1
+        },
+        "usable_without_reliable_lineups": 339,
+        "usable_overtime_games": 333
+      },
+      "2025": {
+        "scheduled_games": 5764,
+        "usable_games": 5708,
+        "usable_fraction": 0.9902845246356696,
+        "usable_by_tier": {
+          "strict": 5115,
+          "estimated": 593
+        },
+        "exclusion_reasons": {
+          "unavailable_possession_count": 56,
+          "home_regulation_exposure": 56,
+          "away_regulation_exposure": 56,
+          "home_box_identity_or_score": 5,
+          "away_box_identity_or_score": 5
+        },
+        "usable_without_reliable_lineups": 575,
+        "usable_overtime_games": 324
+      },
+      "2026": {
+        "scheduled_games": 5752,
+        "usable_games": 5713,
+        "usable_fraction": 0.9932197496522949,
+        "usable_by_tier": {
+          "strict": 5157,
+          "estimated": 556
+        },
+        "exclusion_reasons": {
+          "unavailable_possession_count": 39,
+          "home_regulation_exposure": 39,
+          "away_regulation_exposure": 39
+        },
+        "usable_without_reliable_lineups": 653,
+        "usable_overtime_games": 322
+      }
+    },
+    "outside_inferred_di": 1593,
+    "membership_caveat": "Conference affiliation is a proxy; unknown membership is not labeled non-DI."
+  }
+}

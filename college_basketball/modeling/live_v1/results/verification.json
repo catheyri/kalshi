@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-31T01:54:58.645545+00:00",
+  "unit_tests": 30,
+  "unit_output": "..............................\n----------------------------------------------------------------------\nRan 30 tests in 0.285s\n\nOK",
+  "evaluation_freeze_unchanged": true,
+  "chronological_training": true,
+  "integer_scores": true,
+  "no_score_decreases": true,
+  "seed_reproducible": true,
+  "future_labels_ignored": true,
+  "ot_only_after_regulation_ties": true,
+  "no_final_ties": true,
+  "full_game_path_verified": true,
+  "market_probability_mass_conserved": true,
+  "old_models_unchanged": true,
+  "defaults_changed": false,
+  "cli_smoke_passed": true,
+  "jsonl_stream_passed": true,
+  "raw_prefix_adapter_passed": true,
+  "stale_revision_rejected": true
+}

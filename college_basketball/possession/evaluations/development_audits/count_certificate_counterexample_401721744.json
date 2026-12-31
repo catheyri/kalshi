@@ -1,0 +1,151 @@
+{
+  "game_id": "401721744",
+  "teams": [
+    "Brown",
+    "Penn"
+  ],
+  "period": 1,
+  "known3_engine_sha256": "4027c5bbf7479173a51be1ff577586e997977ae7f2635c0c77fbb9b14393a7ee",
+  "status": "Old33/33 certificate disproved; broader optional basket-retention phase now yields a complete graph at Brown66/Penn64. This corrected count must be disclosed in regression comparison.",
+  "current_ledger_period_counts": [
+    33,
+    33
+  ],
+  "current_graph_status": "no_consistent_event_order at Penn FGA60",
+  "read_only_counterexamples": [
+    {
+      "interpretation": "Basket57 retains Penn control during the explicit same-clock nonshooting loose-ball foul58 on drawn scorer59.",
+      "complete_graph_period_counts": [
+        33,
+        32
+      ],
+      "source_status": "Supported retained-basket control interpretation; sufficient counterexample to the old33/33 certificate."
+    },
+    {
+      "interpretation": "Basket57 ends Penn control, then Brown entitlement ends on its observed ordinary foul58.",
+      "complete_graph_period_counts": [
+        34,
+        33
+      ],
+      "source_status": "Rejected as a production alternative: the modified transition kernel permits it, but the source does not independently establish a new post-basket opponent possession."
+    }
+  ],
+  "horn_dependency_check": "Requiring Brown from-turnover FGA242 to follow Penn TO244 does not change these outcomes.",
+  "qualification": "The complete33/32 retained-basket witness disproves the old33/33 certificate. The34/33 post-basket kernel hypothesis is not independently supported and is not used by production. Every raw event/statistic remains unchanged.",
+  "source_events": [
+    {
+      "id": 56,
+      "period": 1,
+      "clock": "14:09",
+      "team": "Brown",
+      "text": "N'famara Dabo, 2pt drivinglayup pointsinthepaint;  made"
+    },
+    {
+      "id": 57,
+      "period": 1,
+      "clock": "13:42",
+      "team": "Penn",
+      "text": "Ethan Roberts, 3pt jumpshot   made - AJ Levine, assist"
+    },
+    {
+      "id": 58,
+      "period": 1,
+      "clock": "13:42",
+      "team": "Brown",
+      "text": "N'famara Dabo, foul personal looseball;"
+    },
+    {
+      "id": 59,
+      "period": 1,
+      "clock": "13:42",
+      "team": "Penn",
+      "text": "Ethan Roberts, foulon"
+    },
+    {
+      "id": 60,
+      "period": 1,
+      "clock": "13:34",
+      "team": "Penn",
+      "text": "Ethan Roberts, 2pt jumpshot   missed"
+    },
+    {
+      "id": 240,
+      "period": 1,
+      "clock": "00:04",
+      "team": "Brown",
+      "text": "Landon Lewis, 2pt floatingjumpshot pointsinthepaint;  missed"
+    },
+    {
+      "id": 241,
+      "period": 1,
+      "clock": "00:01",
+      "team": "Penn",
+      "text": "Nick Spinoso, rebound defensive"
+    },
+    {
+      "id": 242,
+      "period": 1,
+      "clock": "00:00",
+      "team": "Brown",
+      "text": "Malcolm Wrisby-Jefferson, 3pt jumpshot fromturnover;  missed"
+    },
+    {
+      "id": 243,
+      "period": 1,
+      "clock": "00:00",
+      "team": "Penn",
+      "text": "Sam Brown, rebound defensive"
+    },
+    {
+      "id": 244,
+      "period": 1,
+      "clock": "00:00",
+      "team": "Penn",
+      "text": "Nick Spinoso, turnover badpass"
+    },
+    {
+      "id": 245,
+      "period": 1,
+      "clock": "00:00",
+      "team": "Brown",
+      "text": "Malcolm Wrisby-Jefferson, steal"
+    }
+  ],
+  "corrected_current_graph": {
+    "status": "count_invariant",
+    "eligible_for_pace": true,
+    "counts": {
+      "Brown": 66,
+      "Penn": 64
+    },
+    "period_counts_from_complete_graph_rows": {
+      "1": {
+        "Brown": 33,
+        "Penn": 32
+      },
+      "2": {
+        "Brown": 33,
+        "Penn": 32
+      }
+    },
+    "blockers": [],
+    "phase_repairs": [
+      {
+        "code": "made_basket_ordinary_foul_phase_alternatives",
+        "event_ids": [
+          57,
+          58,
+          59
+        ],
+        "detail": "Observed nonshooting foul and opposing Draw Foul leave retained-basket and ordinary basket-ending phases possible. The complete graph must agree across these alternatives; bare post-basket entitlement does not create an extra foul ending."
+      },
+      {
+        "code": "off_ball_foul_basket_retention",
+        "event_ids": [
+          57
+        ],
+        "detail": "Ordinary nonshooting foul during made basket; this complete path retains offense and every surviving path has identical counts. Evidence IDs: [58, 59]"
+      }
+    ]
+  }
+}

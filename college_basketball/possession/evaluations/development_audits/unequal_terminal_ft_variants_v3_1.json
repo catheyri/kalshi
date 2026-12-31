@@ -1,0 +1,377 @@
+{
+  "created_at_utc": "2026-12-29T21:38:50.217077+00:00",
+  "cohort": "Two previously inspected known games only; no fresh outcomes.",
+  "method": "Enumerate both complete numbered1,1,2,2 pairings and both ordinary-versus-technical award assignments (four branches per game). Preserve every actual FT/result/shooter and actual foul. Assignment metadata is an audit branch variable, not asserted source fact. Evaluate complete graph for every branch; no provider possession count selects a branch.",
+  "production_change": false,
+  "variants": [
+    {
+      "game_id": "401720809",
+      "pairing": 0,
+      "ordinary_first_firstnumber_row": false,
+      "eligible": true,
+      "counts": {
+        "New Hampshire": 64,
+        "Binghamton": 64
+      },
+      "ordering_status": "count_invariant",
+      "blockers": [],
+      "issues": []
+    },
+    {
+      "game_id": "401720809",
+      "pairing": 0,
+      "ordinary_first_firstnumber_row": true,
+      "eligible": false,
+      "counts": {
+        "New Hampshire": 65,
+        "Binghamton": 65
+      },
+      "ordering_status": "unresolved",
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "issues": [
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            463,
+            466,
+            468,
+            467,
+            470,
+            469,
+            471
+          ],
+          "detail": {
+            "period": 2,
+            "time": 1115.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "foul",
+                "team": "Binghamton",
+                "event_ids": [
+                  463
+                ]
+              },
+              {
+                "kind": "ft_trip",
+                "team": "New Hampshire",
+                "event_ids": [
+                  466,
+                  468
+                ]
+              },
+              {
+                "kind": "technical_ft",
+                "team": "New Hampshire",
+                "event_ids": [
+                  467,
+                  470
+                ]
+              },
+              {
+                "kind": "deadball",
+                "team": "New Hampshire",
+                "event_ids": [
+                  469
+                ]
+              },
+              {
+                "kind": "dreb",
+                "team": "Binghamton",
+                "event_ids": [
+                  471
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401720809",
+      "pairing": 1,
+      "ordinary_first_firstnumber_row": false,
+      "eligible": false,
+      "counts": {
+        "New Hampshire": 65,
+        "Binghamton": 65
+      },
+      "ordering_status": "unresolved",
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "issues": [
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            463,
+            466,
+            470,
+            467,
+            468,
+            469,
+            471
+          ],
+          "detail": {
+            "period": 2,
+            "time": 1115.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "foul",
+                "team": "Binghamton",
+                "event_ids": [
+                  463
+                ]
+              },
+              {
+                "kind": "technical_ft",
+                "team": "New Hampshire",
+                "event_ids": [
+                  466,
+                  470
+                ]
+              },
+              {
+                "kind": "ft_trip",
+                "team": "New Hampshire",
+                "event_ids": [
+                  467,
+                  468
+                ]
+              },
+              {
+                "kind": "deadball",
+                "team": "New Hampshire",
+                "event_ids": [
+                  469
+                ]
+              },
+              {
+                "kind": "dreb",
+                "team": "Binghamton",
+                "event_ids": [
+                  471
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401720809",
+      "pairing": 1,
+      "ordinary_first_firstnumber_row": true,
+      "eligible": true,
+      "counts": {
+        "New Hampshire": 64,
+        "Binghamton": 64
+      },
+      "ordering_status": "count_invariant",
+      "blockers": [],
+      "issues": []
+    },
+    {
+      "game_id": "401820190",
+      "pairing": 0,
+      "ordinary_first_firstnumber_row": false,
+      "eligible": false,
+      "counts": {
+        "Hampton": 75,
+        "Loyola Maryland": 74
+      },
+      "ordering_status": "unresolved",
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "issues": [
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            460
+          ],
+          "detail": {
+            "period": 2,
+            "time": 715.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "to",
+                "team": "Loyola Maryland",
+                "event_ids": [
+                  460
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401820190",
+      "pairing": 0,
+      "ordinary_first_firstnumber_row": true,
+      "eligible": false,
+      "counts": {
+        "Hampton": 75,
+        "Loyola Maryland": 74
+      },
+      "ordering_status": "unresolved",
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "issues": [
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            460
+          ],
+          "detail": {
+            "period": 2,
+            "time": 715.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "to",
+                "team": "Loyola Maryland",
+                "event_ids": [
+                  460
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401820190",
+      "pairing": 1,
+      "ordinary_first_firstnumber_row": false,
+      "eligible": false,
+      "counts": {
+        "Hampton": 75,
+        "Loyola Maryland": 74
+      },
+      "ordering_status": "unresolved",
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "issues": [
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            460
+          ],
+          "detail": {
+            "period": 2,
+            "time": 715.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "to",
+                "team": "Loyola Maryland",
+                "event_ids": [
+                  460
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "401820190",
+      "pairing": 1,
+      "ordinary_first_firstnumber_row": true,
+      "eligible": false,
+      "counts": {
+        "Hampton": 75,
+        "Loyola Maryland": 74
+      },
+      "ordering_status": "unresolved",
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "issues": [
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            460
+          ],
+          "detail": {
+            "period": 2,
+            "time": 715.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "to",
+                "team": "Loyola Maryland",
+                "event_ids": [
+                  460
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "findings": {
+    "401720809": "Two feasible complete graph branches agree on64/64. Both ordinary-final-made alternatives are inconsistent with the actual subsequent defensive rebound. This is one demonstrated candidate for an exhaustive FT/award variant mechanism, not permission to select one arbitrary grouping.",
+    "401820190": "All four branches still fail earlier at actual LoyolaMaryland TO460, before this FT cluster. Compound enumeration alone does not recover this game."
+  },
+  "implementation_requirements": [
+    "Enumerate every supported pairing and foul role; preserve all feasible complete graph count vectors.",
+    "Unknown search-limit or unsupported preparation results must fail closed.",
+    "Require complete invariant graph plus existing external score/core-stat gates; no count-ledger fallback.",
+    "Preserve original FT ordinals and explicit assignment-identity uncertainty."
+  ],
+  "quantified_path98_candidate": {
+    "game_id": "401720809",
+    "known_games_inspected": 2,
+    "candidate_recoveries_observed_in_read_only_complete_graphs": 1,
+    "branches_tested": 4,
+    "feasible_branches": 2,
+    "feasible_counts": {
+      "New Hampshire": 64,
+      "Binghamton": 64
+    },
+    "known2671_coverage_gain_upper_bound_percentage_points": 0.037439161362785474,
+    "promised_fresh_sample_gain": null,
+    "status": "Deferred path98 candidate. No production variant expansion before next fresh run.",
+    "remaining_work": "Implement exhaustive source-supported partition/award variants, preserve every feasible count vector and metadata uncertainty, fail closed on limits or unsupported preparation, then paired-audit the full known cohort before a new frozen validation."
+  }
+}

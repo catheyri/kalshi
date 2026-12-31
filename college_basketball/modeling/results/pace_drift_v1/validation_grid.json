@@ -1,0 +1,3602 @@
+[
+  {
+    "key": "strict_calendar_s0_l1_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2310131133276583,
+    "rmse": 4.052810548008175,
+    "bias": -0.09574839261596965
+  },
+  {
+    "key": "strict_calendar_s0_l1_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.207614978946329,
+    "rmse": 4.017252226027069,
+    "bias": -0.09415807815693986
+  },
+  {
+    "key": "strict_calendar_s0_l1_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2210896029527643,
+    "rmse": 4.034343989399025,
+    "bias": -0.09256776369790798
+  },
+  {
+    "key": "strict_calendar_s0_l5_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2119413585101753,
+    "rmse": 4.04661621438584,
+    "bias": -0.10389574798400517
+  },
+  {
+    "key": "strict_calendar_s0_l5_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.166714508541882,
+    "rmse": 3.975325496652818,
+    "bias": -0.10324569288320598
+  },
+  {
+    "key": "strict_calendar_s0_l5_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.195841699777971,
+    "rmse": 4.001191836440512,
+    "bias": -0.10259563778240924
+  },
+  {
+    "key": "strict_calendar_s0_l15_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3401813733245582,
+    "rmse": 4.216571059334069,
+    "bias": -0.11375877218064188
+  },
+  {
+    "key": "strict_calendar_s0_l15_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2550702924037505,
+    "rmse": 4.096952758433164,
+    "bias": -0.11444825307176014
+  },
+  {
+    "key": "strict_calendar_s0_l15_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.254238540145941,
+    "rmse": 4.084812801706213,
+    "bias": -0.11513773396289467
+  },
+  {
+    "key": "strict_calendar_s0_l40_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.5328470955491205,
+    "rmse": 4.459960609444442,
+    "bias": -0.1228928427448596
+  },
+  {
+    "key": "strict_calendar_s0_l40_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.429288754634184,
+    "rmse": 4.327210680597576,
+    "bias": -0.12340093498164326
+  },
+  {
+    "key": "strict_calendar_s0_l40_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3786472386885196,
+    "rmse": 4.258390774701149,
+    "bias": -0.12390902721843601
+  },
+  {
+    "key": "strict_calendar_s0.25_l1_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2271252680827254,
+    "rmse": 4.048956280771537,
+    "bias": -0.09476156307278677
+  },
+  {
+    "key": "strict_calendar_s0.25_l1_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2036094677488878,
+    "rmse": 4.013268911212982,
+    "bias": -0.0931888759157177
+  },
+  {
+    "key": "strict_calendar_s0.25_l1_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.216859630903548,
+    "rmse": 4.030155150408642,
+    "bias": -0.09161618875864015
+  },
+  {
+    "key": "strict_calendar_s0.25_l5_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2069258462953134,
+    "rmse": 4.040667652369625,
+    "bias": -0.10249307035030177
+  },
+  {
+    "key": "strict_calendar_s0.25_l5_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.161960999466281,
+    "rmse": 3.9700349637084327,
+    "bias": -0.10188512557057626
+  },
+  {
+    "key": "strict_calendar_s0.25_l5_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.189870136525047,
+    "rmse": 3.9947557612624127,
+    "bias": -0.10127718079084856
+  },
+  {
+    "key": "strict_calendar_s0.25_l15_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3219228922550337,
+    "rmse": 4.194443067353486,
+    "bias": -0.11145101811192946
+  },
+  {
+    "key": "strict_calendar_s0.25_l15_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2412646143934807,
+    "rmse": 4.079264002633774,
+    "bias": -0.11224039672437484
+  },
+  {
+    "key": "strict_calendar_s0.25_l15_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2396602905072194,
+    "rmse": 4.066531368281484,
+    "bias": -0.11302977533682239
+  },
+  {
+    "key": "strict_calendar_s0.25_l40_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.4841779808899553,
+    "rmse": 4.401539075961082,
+    "bias": -0.11929608027250711
+  },
+  {
+    "key": "strict_calendar_s0.25_l40_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3901953630598025,
+    "rmse": 4.277756896753435,
+    "bias": -0.12000844766186196
+  },
+  {
+    "key": "strict_calendar_s0.25_l40_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3433926581560667,
+    "rmse": 4.212939822032761,
+    "bias": -0.12072081505121411
+  },
+  {
+    "key": "strict_calendar_s0.5_l1_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2188541789324434,
+    "rmse": 4.040623806477336,
+    "bias": -0.09163276253055642
+  },
+  {
+    "key": "strict_calendar_s0.5_l1_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.194725931667321,
+    "rmse": 4.00463635083101,
+    "bias": -0.09010176655238451
+  },
+  {
+    "key": "strict_calendar_s0.5_l1_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2072838151307783,
+    "rmse": 4.020996733709586,
+    "bias": -0.08857077057421495
+  },
+  {
+    "key": "strict_calendar_s0.5_l5_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1961503446336152,
+    "rmse": 4.028136161530679,
+    "bias": -0.09830033823943105
+  },
+  {
+    "key": "strict_calendar_s0.5_l5_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1518797003967745,
+    "rmse": 3.9592493034974607,
+    "bias": -0.09776309290144358
+  },
+  {
+    "key": "strict_calendar_s0.5_l5_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1770745591998204,
+    "rmse": 3.9812177520210024,
+    "bias": -0.09722584756346449
+  },
+  {
+    "key": "strict_calendar_s0.5_l15_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2861805175106813,
+    "rmse": 4.148666713515106,
+    "bias": -0.10527317394411193
+  },
+  {
+    "key": "strict_calendar_s0.5_l15_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2141067554917053,
+    "rmse": 4.04357018786578,
+    "bias": -0.10618833095132804
+  },
+  {
+    "key": "strict_calendar_s0.5_l15_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.209433319114231,
+    "rmse": 4.029712668212665,
+    "bias": -0.10710348795853172
+  },
+  {
+    "key": "strict_calendar_s0.5_l40_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.393329612802671,
+    "rmse": 4.291246238810748,
+    "bias": -0.1107846779969142
+  },
+  {
+    "key": "strict_calendar_s0.5_l40_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3169611128037277,
+    "rmse": 4.185575291465757,
+    "bias": -0.11174478245802628
+  },
+  {
+    "key": "strict_calendar_s0.5_l40_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2774965264902955,
+    "rmse": 4.129068697269892,
+    "bias": -0.11270488691914038
+  },
+  {
+    "key": "strict_calendar_s1_l1_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2077300400753646,
+    "rmse": 4.031339458360245,
+    "bias": -0.07898208521214145
+  },
+  {
+    "key": "strict_calendar_s1_l1_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.182903773670292,
+    "rmse": 3.994835754612324,
+    "bias": -0.07755175812914694
+  },
+  {
+    "key": "strict_calendar_s1_l1_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1937197584559187,
+    "rmse": 4.0098559837761485,
+    "bias": -0.0761214310461759
+  },
+  {
+    "key": "strict_calendar_s1_l5_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1838122815461585,
+    "rmse": 4.0131795096807625,
+    "bias": -0.08293600471445058
+  },
+  {
+    "key": "strict_calendar_s1_l5_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.142264137437284,
+    "rmse": 3.949358381314563,
+    "bias": -0.08242426219877111
+  },
+  {
+    "key": "strict_calendar_s1_l5_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.161706973409044,
+    "rmse": 3.9653540039191206,
+    "bias": -0.08191251968309358
+  },
+  {
+    "key": "strict_calendar_s1_l15_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2346387428358616,
+    "rmse": 4.08047094741151,
+    "bias": -0.08616015739836025
+  },
+  {
+    "key": "strict_calendar_s1_l15_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1760636571874024,
+    "rmse": 3.9959711087823835,
+    "bias": -0.08695328194636791
+  },
+  {
+    "key": "strict_calendar_s1_l15_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1703935644104817,
+    "rmse": 3.9810829710091733,
+    "bias": -0.08774640649437039
+  },
+  {
+    "key": "strict_calendar_s1_l40_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2808047824652635,
+    "rmse": 4.143465848003195,
+    "bias": -0.0883672002164358
+  },
+  {
+    "key": "strict_calendar_s1_l40_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2290217195015094,
+    "rmse": 4.067741305843711,
+    "bias": -0.08927041854342559
+  },
+  {
+    "key": "strict_calendar_s1_l40_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2000807100983795,
+    "rmse": 4.025688462621022,
+    "bias": -0.09017363687041062
+  },
+  {
+    "key": "strict_calendar_s2_l1_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2357871809348566,
+    "rmse": 4.068506020027366,
+    "bias": -0.042944670947922675
+  },
+  {
+    "key": "strict_calendar_s2_l1_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2103882032821813,
+    "rmse": 4.032298886074936,
+    "bias": -0.04168840331250275
+  },
+  {
+    "key": "strict_calendar_s2_l1_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.219926432618709,
+    "rmse": 4.045246941670142,
+    "bias": -0.040432135677081676
+  },
+  {
+    "key": "strict_calendar_s2_l5_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2130020998287625,
+    "rmse": 4.046794404825016,
+    "bias": -0.04272275544719052
+  },
+  {
+    "key": "strict_calendar_s2_l5_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1779860696735995,
+    "rmse": 3.993324293795634,
+    "bias": -0.04200125375402481
+  },
+  {
+    "key": "strict_calendar_s2_l5_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1897308537053646,
+    "rmse": 4.002655008876007,
+    "bias": -0.0412797520608775
+  },
+  {
+    "key": "strict_calendar_s2_l15_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.230474300348604,
+    "rmse": 4.070544267487752,
+    "bias": -0.04222038493087774
+  },
+  {
+    "key": "strict_calendar_s2_l15_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.190806364854767,
+    "rmse": 4.011168673397373,
+    "bias": -0.04234303652098356
+  },
+  {
+    "key": "strict_calendar_s2_l15_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1861119266430435,
+    "rmse": 3.99799289850753,
+    "bias": -0.04246568811108324
+  },
+  {
+    "key": "strict_calendar_s2_l40_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2449368476894667,
+    "rmse": 4.088626164031384,
+    "bias": -0.04198025834385476
+  },
+  {
+    "key": "strict_calendar_s2_l40_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2115572024517207,
+    "rmse": 4.04091816752134,
+    "bias": -0.04228266245586112
+  },
+  {
+    "key": "strict_calendar_s2_l40_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.194202835392082,
+    "rmse": 4.013482671077796,
+    "bias": -0.04258506656786743
+  },
+  {
+    "key": "strict_rotation_s0_l1_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2207850937869877,
+    "rmse": 4.03737766291889,
+    "bias": -0.04869493655270163
+  },
+  {
+    "key": "strict_rotation_s0_l1_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.198360014526722,
+    "rmse": 4.001583211663757,
+    "bias": -0.04839881546408622
+  },
+  {
+    "key": "strict_rotation_s0_l1_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.211793068453321,
+    "rmse": 4.018704264986729,
+    "bias": -0.04810269437547289
+  },
+  {
+    "key": "strict_rotation_s0_l5_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2000550884282504,
+    "rmse": 4.031063205390004,
+    "bias": -0.053307711890379465
+  },
+  {
+    "key": "strict_rotation_s0_l5_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.158191353680531,
+    "rmse": 3.959148970069047,
+    "bias": -0.053930131341161716
+  },
+  {
+    "key": "strict_rotation_s0_l5_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.187346067724072,
+    "rmse": 3.9848448940388947,
+    "bias": -0.05455255079192764
+  },
+  {
+    "key": "strict_rotation_s0_l15_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.331767639749585,
+    "rmse": 4.20219773352154,
+    "bias": -0.060538384720624706
+  },
+  {
+    "key": "strict_rotation_s0_l15_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2467824103796095,
+    "rmse": 4.081609671634242,
+    "bias": -0.06182931346427696
+  },
+  {
+    "key": "strict_rotation_s0_l15_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.245266960090671,
+    "rmse": 4.068922236834669,
+    "bias": -0.06312024220793183
+  },
+  {
+    "key": "strict_rotation_s0_l40_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.52387161451119,
+    "rmse": 4.44693958500261,
+    "bias": -0.06900330966778377
+  },
+  {
+    "key": "strict_rotation_s0_l40_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.4204045861813754,
+    "rmse": 4.313261902351257,
+    "bias": -0.06949949864853074
+  },
+  {
+    "key": "strict_rotation_s0_l40_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.368806444852223,
+    "rmse": 4.243701430830205,
+    "bias": -0.06999568762927681
+  },
+  {
+    "key": "strict_rotation_s0.25_l1_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2169432297909957,
+    "rmse": 4.033656866008087,
+    "bias": -0.04886857878640903
+  },
+  {
+    "key": "strict_rotation_s0.25_l1_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.194410062734299,
+    "rmse": 3.9977321305734765,
+    "bias": -0.048577114507120156
+  },
+  {
+    "key": "strict_rotation_s0.25_l1_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2077115144934782,
+    "rmse": 4.014644570315828,
+    "bias": -0.048285650227823024
+  },
+  {
+    "key": "strict_rotation_s0.25_l5_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1949498736695334,
+    "rmse": 4.025231228216691,
+    "bias": -0.05311652966619708
+  },
+  {
+    "key": "strict_rotation_s0.25_l5_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.153291217138951,
+    "rmse": 3.953978317553393,
+    "bias": -0.0537435971468524
+  },
+  {
+    "key": "strict_rotation_s0.25_l5_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.181368820769392,
+    "rmse": 3.978522319421007,
+    "bias": -0.05437066462750148
+  },
+  {
+    "key": "strict_rotation_s0.25_l15_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3133644487839873,
+    "rmse": 4.180108494987648,
+    "bias": -0.059457026623540805
+  },
+  {
+    "key": "strict_rotation_s0.25_l15_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2329976199916213,
+    "rmse": 4.063985521246458,
+    "bias": -0.06081812955059647
+  },
+  {
+    "key": "strict_rotation_s0.25_l15_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.230798988579972,
+    "rmse": 4.05071512016138,
+    "bias": -0.062179232477649636
+  },
+  {
+    "key": "strict_rotation_s0.25_l40_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.4751606543432696,
+    "rmse": 4.388441117557505,
+    "bias": -0.06658264314216858
+  },
+  {
+    "key": "strict_rotation_s0.25_l40_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.381571461931358,
+    "rmse": 4.2637732000881075,
+    "bias": -0.0672816263530511
+  },
+  {
+    "key": "strict_rotation_s0.25_l40_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3338764342298624,
+    "rmse": 4.198249278547234,
+    "bias": -0.06798060956393116
+  },
+  {
+    "key": "strict_rotation_s0.5_l1_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.208443380221651,
+    "rmse": 4.025731749810907,
+    "bias": -0.0490193402027706
+  },
+  {
+    "key": "strict_rotation_s0.5_l1_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.185624406434047,
+    "rmse": 3.989504384361735,
+    "bias": -0.04873640032752225
+  },
+  {
+    "key": "strict_rotation_s0.5_l1_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.198315552861745,
+    "rmse": 4.005882560883339,
+    "bias": -0.048453460452263564
+  },
+  {
+    "key": "strict_rotation_s0.5_l5_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1843407262668846,
+    "rmse": 4.013071653983893,
+    "bias": -0.05236247580537812
+  },
+  {
+    "key": "strict_rotation_s0.5_l5_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1429972166612425,
+    "rmse": 3.9435760996566227,
+    "bias": -0.0529723010507821
+  },
+  {
+    "key": "strict_rotation_s0.5_l5_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1678037824699468,
+    "rmse": 3.9653529046144085,
+    "bias": -0.05358212629619112
+  },
+  {
+    "key": "strict_rotation_s0.5_l15_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2768716047106263,
+    "rmse": 4.134525645621555,
+    "bias": -0.056783206121086394
+  },
+  {
+    "key": "strict_rotation_s0.5_l15_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.205359610012717,
+    "rmse": 4.0285529318597675,
+    "bias": -0.05821822142132542
+  },
+  {
+    "key": "strict_rotation_s0.5_l15_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2018035250241006,
+    "rmse": 4.01418565614944,
+    "bias": -0.05965323672156876
+  },
+  {
+    "key": "strict_rotation_s0.5_l40_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.384820881194911,
+    "rmse": 4.278085681854577,
+    "bias": -0.06145420802816336
+  },
+  {
+    "key": "strict_rotation_s0.5_l40_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3085198533966467,
+    "rmse": 4.171627841801512,
+    "bias": -0.06242181608203609
+  },
+  {
+    "key": "strict_rotation_s0.5_l40_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.268983341064234,
+    "rmse": 4.114494151860888,
+    "bias": -0.06338942413590154
+  },
+  {
+    "key": "strict_rotation_s1_l1_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1988948983321595,
+    "rmse": 4.01796538302423,
+    "bias": -0.04712539478848963
+  },
+  {
+    "key": "strict_rotation_s1_l1_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.174811580945033,
+    "rmse": 3.981222845261739,
+    "bias": -0.046867732946437174
+  },
+  {
+    "key": "strict_rotation_s1_l1_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1859037452581753,
+    "rmse": 3.996238856423686,
+    "bias": -0.04661007110438449
+  },
+  {
+    "key": "strict_rotation_s1_l5_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1725893409507457,
+    "rmse": 3.9995652362089333,
+    "bias": -0.04840294814672391
+  },
+  {
+    "key": "strict_rotation_s1_l5_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.133586393334737,
+    "rmse": 3.935191607500153,
+    "bias": -0.04887954027242855
+  },
+  {
+    "key": "strict_rotation_s1_l5_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.152424333467098,
+    "rmse": 3.950974742298031,
+    "bias": -0.049356132398118695
+  },
+  {
+    "key": "strict_rotation_s1_l15_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.225352017084953,
+    "rmse": 4.067400736447962,
+    "bias": -0.04948917676629385
+  },
+  {
+    "key": "strict_rotation_s1_l15_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.167849130410456,
+    "rmse": 3.9822082352262997,
+    "bias": -0.05078466913323447
+  },
+  {
+    "key": "strict_rotation_s1_l15_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.160964430480715,
+    "rmse": 3.9669000122971703,
+    "bias": -0.05208016150016073
+  },
+  {
+    "key": "strict_rotation_s1_l40_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2716192655355587,
+    "rmse": 4.130907164908903,
+    "bias": -0.050819987771425414
+  },
+  {
+    "key": "strict_rotation_s1_l40_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2199012952601094,
+    "rmse": 4.054612513271377,
+    "bias": -0.051849708469078326
+  },
+  {
+    "key": "strict_rotation_s1_l40_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1913071336766046,
+    "rmse": 4.012106783802981,
+    "bias": -0.052879429166726055
+  },
+  {
+    "key": "strict_rotation_s2_l1_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2294980311013513,
+    "rmse": 4.058912996269056,
+    "bias": -0.034838676060034775
+  },
+  {
+    "key": "strict_rotation_s2_l1_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2044619995835353,
+    "rmse": 4.022513571857424,
+    "bias": -0.03473645440836964
+  },
+  {
+    "key": "strict_rotation_s2_l1_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2133304828510876,
+    "rmse": 4.035444495460982,
+    "bias": -0.034634232756697574
+  },
+  {
+    "key": "strict_rotation_s2_l5_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.204531098353335,
+    "rmse": 4.036848864580032,
+    "bias": -0.033856504439519756
+  },
+  {
+    "key": "strict_rotation_s2_l5_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1715456270914926,
+    "rmse": 3.983009772288826,
+    "bias": -0.034098665373591325
+  },
+  {
+    "key": "strict_rotation_s2_l5_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1832629036177935,
+    "rmse": 3.992174998684012,
+    "bias": -0.034340826307663455
+  },
+  {
+    "key": "strict_rotation_s2_l15_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2225586927555683,
+    "rmse": 4.0606832539918365,
+    "bias": -0.032643355300784736
+  },
+  {
+    "key": "strict_rotation_s2_l15_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.183173018306027,
+    "rmse": 4.000926572152632,
+    "bias": -0.0334094831113383
+  },
+  {
+    "key": "strict_rotation_s2_l15_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.179114223225928,
+    "rmse": 3.9875148184193696,
+    "bias": -0.03417561092188579
+  },
+  {
+    "key": "strict_rotation_s2_l40_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.236734039357054,
+    "rmse": 4.078860164396156,
+    "bias": -0.032241274052698214
+  },
+  {
+    "key": "strict_rotation_s2_l40_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2041763083501595,
+    "rmse": 4.030865861142476,
+    "bias": -0.03287373100018316
+  },
+  {
+    "key": "strict_rotation_s2_l40_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.187336168642747,
+    "rmse": 4.003205750201228,
+    "bias": -0.03350618794767134
+  },
+  {
+    "key": "combined_calendar_s0_l1_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.218695158381373,
+    "rmse": 4.038086886318022,
+    "bias": -0.046241938195374664
+  },
+  {
+    "key": "combined_calendar_s0_l1_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.198476053894295,
+    "rmse": 4.00514930283384,
+    "bias": -0.04630516133174344
+  },
+  {
+    "key": "combined_calendar_s0_l1_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.211709180801782,
+    "rmse": 4.021859392549169,
+    "bias": -0.04636838446810876
+  },
+  {
+    "key": "combined_calendar_s0_l5_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2048375172248833,
+    "rmse": 4.035142303791687,
+    "bias": -0.060713988403640604
+  },
+  {
+    "key": "combined_calendar_s0_l5_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.161588990426776,
+    "rmse": 3.966457255450626,
+    "bias": -0.06096064188660165
+  },
+  {
+    "key": "combined_calendar_s0_l5_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1895816188066086,
+    "rmse": 3.9922374497070945,
+    "bias": -0.061207295369561245
+  },
+  {
+    "key": "combined_calendar_s0_l15_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.331326531172357,
+    "rmse": 4.204137113085742,
+    "bias": -0.07170320105675689
+  },
+  {
+    "key": "combined_calendar_s0_l15_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.248706800080322,
+    "rmse": 4.086289580082166,
+    "bias": -0.07295294699808796
+  },
+  {
+    "key": "combined_calendar_s0_l15_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.248559259679861,
+    "rmse": 4.075708935702256,
+    "bias": -0.07420269293940493
+  },
+  {
+    "key": "combined_calendar_s0_l40_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.5249976265114413,
+    "rmse": 4.4491669032997,
+    "bias": -0.08035433513388505
+  },
+  {
+    "key": "combined_calendar_s0_l40_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.421950146396505,
+    "rmse": 4.316011449198003,
+    "bias": -0.08126638895807851
+  },
+  {
+    "key": "combined_calendar_s0_l40_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.372394410418692,
+    "rmse": 4.248137052368478,
+    "bias": -0.08217844278226805
+  },
+  {
+    "key": "combined_calendar_s0.25_l1_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2148383774106515,
+    "rmse": 4.034122161236955,
+    "bias": -0.045209359506618384
+  },
+  {
+    "key": "combined_calendar_s0.25_l1_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1945153655023466,
+    "rmse": 4.00105470665082,
+    "bias": -0.045285684995767926
+  },
+  {
+    "key": "combined_calendar_s0.25_l1_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.207489780907012,
+    "rmse": 4.017559525807848,
+    "bias": -0.0453620104849221
+  },
+  {
+    "key": "combined_calendar_s0.25_l5_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.199844943529634,
+    "rmse": 4.0291725543869,
+    "bias": -0.05929199316622823
+  },
+  {
+    "key": "combined_calendar_s0.25_l5_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1569654299464243,
+    "rmse": 3.9611145997701684,
+    "bias": -0.05956461641300545
+  },
+  {
+    "key": "combined_calendar_s0.25_l5_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1835898859425686,
+    "rmse": 3.985741533788187,
+    "bias": -0.059837239659795316
+  },
+  {
+    "key": "combined_calendar_s0.25_l15_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.313116335941974,
+    "rmse": 4.182082139292143,
+    "bias": -0.0694835070137327
+  },
+  {
+    "key": "combined_calendar_s0.25_l15_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.23496889261599,
+    "rmse": 4.06864857445845,
+    "bias": -0.07080187995774187
+  },
+  {
+    "key": "combined_calendar_s0.25_l15_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.233961497610153,
+    "rmse": 4.057388247039571,
+    "bias": -0.0721202529017581
+  },
+  {
+    "key": "combined_calendar_s0.25_l40_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.476037152332072,
+    "rmse": 4.390214207675512,
+    "bias": -0.07704476300217675
+  },
+  {
+    "key": "combined_calendar_s0.25_l40_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3824172576394815,
+    "rmse": 4.266186965482822,
+    "bias": -0.07812230676315274
+  },
+  {
+    "key": "combined_calendar_s0.25_l40_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.336919244766487,
+    "rmse": 4.202290997840319,
+    "bias": -0.07919985052412239
+  },
+  {
+    "key": "combined_calendar_s0.5_l1_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2066047707801575,
+    "rmse": 4.025545417826237,
+    "bias": -0.04190379929562043
+  },
+  {
+    "key": "combined_calendar_s0.5_l1_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1859337919896675,
+    "rmse": 3.992173595163493,
+    "bias": -0.042011018174829204
+  },
+  {
+    "key": "combined_calendar_s0.5_l1_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1983158232153666,
+    "rmse": 4.00815263011791,
+    "bias": -0.04211823705401962
+  },
+  {
+    "key": "combined_calendar_s0.5_l5_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1890759475710824,
+    "rmse": 4.016630206772154,
+    "bias": -0.05497163654424773
+  },
+  {
+    "key": "combined_calendar_s0.5_l5_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1470587047667506,
+    "rmse": 3.9502246375466292,
+    "bias": -0.055278346175794316
+  },
+  {
+    "key": "combined_calendar_s0.5_l5_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1706434250819826,
+    "rmse": 3.9720783890280846,
+    "bias": -0.05558505580733783
+  },
+  {
+    "key": "combined_calendar_s0.5_l15_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.278190832745503,
+    "rmse": 4.136669481364941,
+    "bias": -0.06338801987504013
+  },
+  {
+    "key": "combined_calendar_s0.5_l15_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2078866580363874,
+    "rmse": 4.033203905085024,
+    "bias": -0.06476244571637399
+  },
+  {
+    "key": "combined_calendar_s0.5_l15_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.204188997800853,
+    "rmse": 4.020609349498843,
+    "bias": -0.06613687155770509
+  },
+  {
+    "key": "combined_calendar_s0.5_l40_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.385225364734519,
+    "rmse": 4.279660877774624,
+    "bias": -0.06896830757434917
+  },
+  {
+    "key": "combined_calendar_s0.5_l40_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3093959041527055,
+    "rmse": 4.173960457958257,
+    "bias": -0.07020883913036208
+  },
+  {
+    "key": "combined_calendar_s0.5_l40_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2710261934350284,
+    "rmse": 4.118272483765831,
+    "bias": -0.0714493706863728
+  },
+  {
+    "key": "combined_calendar_s1_l1_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1960157621272454,
+    "rmse": 4.015620139978703,
+    "bias": -0.028368140023739243
+  },
+  {
+    "key": "combined_calendar_s1_l1_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1747907576873886,
+    "rmse": 3.981705324089908,
+    "bias": -0.028555479176016703
+  },
+  {
+    "key": "combined_calendar_s1_l1_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1854006439676485,
+    "rmse": 3.996342242589742,
+    "bias": -0.028742818328284094
+  },
+  {
+    "key": "combined_calendar_s1_l5_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1764611012330652,
+    "rmse": 4.0014677591863075,
+    "bias": -0.03872352572435774
+  },
+  {
+    "key": "combined_calendar_s1_l5_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.136757359370613,
+    "rmse": 3.9398412267087766,
+    "bias": -0.03899903258623968
+  },
+  {
+    "key": "combined_calendar_s1_l5_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.155264282115068,
+    "rmse": 3.9556753384520222,
+    "bias": -0.03927453944811761
+  },
+  {
+    "key": "combined_calendar_s1_l15_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.227074295385029,
+    "rmse": 4.069194122329834,
+    "bias": -0.04362764089914172
+  },
+  {
+    "key": "combined_calendar_s1_l15_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.169702391389679,
+    "rmse": 3.9859517743931754,
+    "bias": -0.04477426079210337
+  },
+  {
+    "key": "combined_calendar_s1_l15_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1650580537179285,
+    "rmse": 3.971902713287589,
+    "bias": -0.045920880685055405
+  },
+  {
+    "key": "combined_calendar_s1_l40_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2740227998833094,
+    "rmse": 4.13255800178791,
+    "bias": -0.04625028793572947
+  },
+  {
+    "key": "combined_calendar_s1_l40_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2223731259822914,
+    "rmse": 4.0569060410952416,
+    "bias": -0.04731003770672032
+  },
+  {
+    "key": "combined_calendar_s1_l40_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.193649480509168,
+    "rmse": 4.0153881909005165,
+    "bias": -0.04836978747772399
+  },
+  {
+    "key": "combined_calendar_s2_l1_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2224627886682957,
+    "rmse": 4.0498532686109066,
+    "bias": 0.010766936579690942
+  },
+  {
+    "key": "combined_calendar_s2_l1_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.200396971403979,
+    "rmse": 4.016131795890409,
+    "bias": 0.01040054137355654
+  },
+  {
+    "key": "combined_calendar_s2_l1_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2091992331726837,
+    "rmse": 4.0286885806653965,
+    "bias": 0.010034146167418717
+  },
+  {
+    "key": "combined_calendar_s2_l5_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.203514136262838,
+    "rmse": 4.032031940562849,
+    "bias": 0.004975878980451521
+  },
+  {
+    "key": "combined_calendar_s2_l5_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.17012520547993,
+    "rmse": 3.9803442429700753,
+    "bias": 0.00486014134128541
+  },
+  {
+    "key": "combined_calendar_s2_l5_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.181054991832956,
+    "rmse": 3.9894954025459506,
+    "bias": 0.004744403702107719
+  },
+  {
+    "key": "combined_calendar_s2_l15_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2210084628079354,
+    "rmse": 4.056669874331363,
+    "bias": 0.0038702389254626477
+  },
+  {
+    "key": "combined_calendar_s2_l15_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.182676330667916,
+    "rmse": 3.9982158679403743,
+    "bias": 0.0033591800457905573
+  },
+  {
+    "key": "combined_calendar_s2_l15_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1780883826561803,
+    "rmse": 3.985539393242385,
+    "bias": 0.0028481211661140434
+  },
+  {
+    "key": "combined_calendar_s2_l40_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2355544171865933,
+    "rmse": 4.075130062593582,
+    "bias": 0.0036616482936696533
+  },
+  {
+    "key": "combined_calendar_s2_l40_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2023897713796248,
+    "rmse": 4.027583247878292,
+    "bias": 0.0032010330317580166
+  },
+  {
+    "key": "combined_calendar_s2_l40_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1861457318364756,
+    "rmse": 4.000494819159551,
+    "bias": 0.0027404177698502246
+  },
+  {
+    "key": "combined_rotation_s0_l1_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2088685175561404,
+    "rmse": 4.022680191758444,
+    "bias": -0.001962410524167328
+  },
+  {
+    "key": "combined_rotation_s0_l1_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1890582858000482,
+    "rmse": 3.989485404492936,
+    "bias": -0.0031780263806876776
+  },
+  {
+    "key": "combined_rotation_s0_l1_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.202252115423142,
+    "rmse": 4.006173390695248,
+    "bias": -0.004393642237211517
+  },
+  {
+    "key": "combined_rotation_s0_l5_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1934231424651838,
+    "rmse": 4.0200493643820785,
+    "bias": -0.013132389548344694
+  },
+  {
+    "key": "combined_rotation_s0_l5_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1532786932794417,
+    "rmse": 3.9507386958120736,
+    "bias": -0.014740316453046473
+  },
+  {
+    "key": "combined_rotation_s0_l5_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1806660253198147,
+    "rmse": 3.9763095425641914,
+    "bias": -0.01634824335774871
+  },
+  {
+    "key": "combined_rotation_s0_l15_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3228326232817933,
+    "rmse": 4.190445128434749,
+    "bias": -0.021706345246897525
+  },
+  {
+    "key": "combined_rotation_s0_l15_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.240637029622328,
+    "rmse": 4.071641657193378,
+    "bias": -0.02380576990314353
+  },
+  {
+    "key": "combined_rotation_s0_l15_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2399260423916743,
+    "rmse": 4.060503582636292,
+    "bias": -0.025905194559398232
+  },
+  {
+    "key": "combined_rotation_s0_l40_r0",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.516535675345682,
+    "rmse": 4.436933486137236,
+    "bias": -0.029733924028030014
+  },
+  {
+    "key": "combined_rotation_s0_l40_r0.5",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.413407337882632,
+    "rmse": 4.302861459718602,
+    "bias": -0.030873968451096395
+  },
+  {
+    "key": "combined_rotation_s0_l40_r1",
+    "config": {
+      "monthly_std": 0,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.362936697612281,
+    "rmse": 4.234250694619301,
+    "bias": -0.032014012874157456
+  },
+  {
+    "key": "combined_rotation_s0.25_l1_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.205163736043905,
+    "rmse": 4.018849776668026,
+    "bias": -0.002118030531509933
+  },
+  {
+    "key": "combined_rotation_s0.25_l1_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.185240262129542,
+    "rmse": 3.9855243090207746,
+    "bias": -0.0033342136841144386
+  },
+  {
+    "key": "combined_rotation_s0.25_l1_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1982526992714493,
+    "rmse": 4.002004438108023,
+    "bias": -0.0045503968367173325
+  },
+  {
+    "key": "combined_rotation_s0.25_l5_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.188284252787539,
+    "rmse": 4.014193312045832,
+    "bias": -0.012933961845398224
+  },
+  {
+    "key": "combined_rotation_s0.25_l5_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1483558012617183,
+    "rmse": 3.9455137492439363,
+    "bias": -0.014529921830823238
+  },
+  {
+    "key": "combined_rotation_s0.25_l5_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.174590706186183,
+    "rmse": 3.9699261929515797,
+    "bias": -0.01612588181624466
+  },
+  {
+    "key": "combined_rotation_s0.25_l15_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3047888793345632,
+    "rmse": 4.168418274910038,
+    "bias": -0.020708735212191923
+  },
+  {
+    "key": "combined_rotation_s0.25_l15_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2268268198613392,
+    "rmse": 4.0540537965359125,
+    "bias": -0.0228424040437068
+  },
+  {
+    "key": "combined_rotation_s0.25_l15_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.225451727523195,
+    "rmse": 4.042245834760591,
+    "bias": -0.024976072875207964
+  },
+  {
+    "key": "combined_rotation_s0.25_l40_r0",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.4673841685878064,
+    "rmse": 4.377883924164187,
+    "bias": -0.02759252802153137
+  },
+  {
+    "key": "combined_rotation_s0.25_l40_r0.5",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3744605376249592,
+    "rmse": 4.252980054639667,
+    "bias": -0.02888936628432332
+  },
+  {
+    "key": "combined_rotation_s0.25_l40_r1",
+    "config": {
+      "monthly_std": 0.25,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.3278174122552553,
+    "rmse": 4.18837992963449,
+    "bias": -0.03018620454709806
+  },
+  {
+    "key": "combined_rotation_s0.5_l1_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.196978521628024,
+    "rmse": 4.0106813624193185,
+    "bias": -0.002169683573675541
+  },
+  {
+    "key": "combined_rotation_s0.5_l1_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1768588301433587,
+    "rmse": 3.9770500428619204,
+    "bias": -0.0033846228975021567
+  },
+  {
+    "key": "combined_rotation_s0.5_l1_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1893060837494853,
+    "rmse": 3.9929973184824106,
+    "bias": -0.004599562221327228
+  },
+  {
+    "key": "combined_rotation_s0.5_l5_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1777032092117077,
+    "rmse": 4.002013919278044,
+    "bias": -0.012089748898315524
+  },
+  {
+    "key": "combined_rotation_s0.5_l5_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1380218521435057,
+    "rmse": 3.934999615025868,
+    "bias": -0.01362932991250409
+  },
+  {
+    "key": "combined_rotation_s0.5_l5_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1613465146686837,
+    "rmse": 3.9566268721252076,
+    "bias": -0.015168910926684376
+  },
+  {
+    "key": "combined_rotation_s0.5_l15_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.269019702445559,
+    "rmse": 4.123173674006513,
+    "bias": -0.018117697381589668
+  },
+  {
+    "key": "combined_rotation_s0.5_l15_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.199439524727638,
+    "rmse": 4.018842289005135,
+    "bias": -0.020241185744920988
+  },
+  {
+    "key": "combined_rotation_s0.5_l15_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1967297964117174,
+    "rmse": 4.005727639409281,
+    "bias": -0.022364674108260055
+  },
+  {
+    "key": "combined_rotation_s0.5_l40_r0",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.377435225599657,
+    "rmse": 4.267225545288331,
+    "bias": -0.0228913650218566
+  },
+  {
+    "key": "combined_rotation_s0.5_l40_r0.5",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.301548444200263,
+    "rmse": 4.160742998998116,
+    "bias": -0.024352754415591808
+  },
+  {
+    "key": "combined_rotation_s0.5_l40_r1",
+    "config": {
+      "monthly_std": 0.5,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.263279310782007,
+    "rmse": 4.104427284425812,
+    "bias": -0.025814143809341862
+  },
+  {
+    "key": "combined_rotation_s1_l1_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.187636727481802,
+    "rmse": 4.002268245144105,
+    "bias": 0.00035840899654184557
+  },
+  {
+    "key": "combined_rotation_s1_l1_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1664535882026614,
+    "rmse": 3.968097364326859,
+    "bias": -0.0008621467609751613
+  },
+  {
+    "key": "combined_rotation_s1_l1_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1775210035448005,
+    "rmse": 3.9826842050110556,
+    "bias": -0.002082702518483011
+  },
+  {
+    "key": "combined_rotation_s1_l5_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1661766144741104,
+    "rmse": 3.9882664710434677,
+    "bias": -0.007386958261310367
+  },
+  {
+    "key": "combined_rotation_s1_l5_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.128311551578737,
+    "rmse": 3.926087780908676,
+    "bias": -0.008718701554998457
+  },
+  {
+    "key": "combined_rotation_s1_l5_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1461982632034906,
+    "rmse": 3.941679591823312,
+    "bias": -0.010050444848692127
+  },
+  {
+    "key": "combined_rotation_s1_l15_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2180446774593134,
+    "rmse": 4.056704067861423,
+    "bias": -0.010229569670040477
+  },
+  {
+    "key": "combined_rotation_s1_l15_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.162138944423296,
+    "rmse": 3.972770345187244,
+    "bias": -0.012056176691850095
+  },
+  {
+    "key": "combined_rotation_s1_l15_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1558667971259466,
+    "rmse": 3.95828622487081,
+    "bias": -0.013882783713642675
+  },
+  {
+    "key": "combined_rotation_s1_l40_r0",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.264960813578017,
+    "rmse": 4.120637882987996,
+    "bias": -0.011972937470432621
+  },
+  {
+    "key": "combined_rotation_s1_l40_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.213449614964848,
+    "rmse": 4.04441110720393,
+    "bias": -0.013318354311041208
+  },
+  {
+    "key": "combined_rotation_s1_l40_r1",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.185247764424033,
+    "rmse": 4.002431478916799,
+    "bias": -0.014663771151656473
+  },
+  {
+    "key": "combined_rotation_s2_l1_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.216492412166005,
+    "rmse": 4.040231571830766,
+    "bias": 0.015275965953591838
+  },
+  {
+    "key": "combined_rotation_s2_l1_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.194613696202502,
+    "rmse": 4.006300977835727,
+    "bias": 0.01391214912672485
+  },
+  {
+    "key": "combined_rotation_s2_l1_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.203012661588921,
+    "rmse": 4.018799364336587,
+    "bias": 0.012548332299847935
+  },
+  {
+    "key": "combined_rotation_s2_l5_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1949026032319714,
+    "rmse": 4.022368403905298,
+    "bias": 0.010432547151650293
+  },
+  {
+    "key": "combined_rotation_s2_l5_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.163458976773796,
+    "rmse": 3.970304967120555,
+    "bias": 0.00936111674259929
+  },
+  {
+    "key": "combined_rotation_s2_l5_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1747770016808117,
+    "rmse": 3.979262412399759,
+    "bias": 0.008289686333553276
+  },
+  {
+    "key": "combined_rotation_s2_l15_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.212925191203167,
+    "rmse": 4.047206075609232,
+    "bias": 0.01014008075670298
+  },
+  {
+    "key": "combined_rotation_s2_l15_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1749961692752744,
+    "rmse": 3.9883584158184897,
+    "bias": 0.008926588967798407
+  },
+  {
+    "key": "combined_rotation_s2_l15_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1717720481205585,
+    "rmse": 3.9754222133703343,
+    "bias": 0.007713097178904569
+  },
+  {
+    "key": "combined_rotation_s2_l40_r0",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.2269794941592127,
+    "rmse": 4.065792243202523,
+    "bias": 0.010194952978675505
+  },
+  {
+    "key": "combined_rotation_s2_l40_r0.5",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1947126559806422,
+    "rmse": 4.017944739271325,
+    "bias": 0.009343502034558155
+  },
+  {
+    "key": "combined_rotation_s2_l40_r1",
+    "config": {
+      "monthly_std": 2,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.1790303233822548,
+    "rmse": 3.9906139040054933,
+    "bias": 0.008492051090433217
+  }
+]

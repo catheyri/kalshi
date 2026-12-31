@@ -1,0 +1,12 @@
+{
+  "purpose": "Repair foul-event training selection and jointly recalibrate ordinary-game foul, bonus, pace and scoring generation with raw efficiency updating disabled. Historical research only; defaults unchanged.",
+  "seed": 20270103,
+  "development": "Event engine trained on 2024; calibration uses the previously selected 2025 games only.",
+  "evaluation": "Event engine trained on 2024-2025; freeze all calibration parameters before any 2026 candidate evaluation. Compare the previous 2026 sample plus 500 randomly selected games outside that sample and the tied-late supplement. The season has been researched before; these are fresh replay games, not an untouched season.",
+  "extraction": "Keep original episodes and censoring. Add narrowly identified offensive-foul/turnover pairs and otherwise unambiguous terminal decisions after uncertain shot-clock anchors. Allocate one episode's weight equally among legal clock alternatives consistent with its elapsed duration, never multiply sample weight. Reject unresolved actor/terminal/period/score errors locally.",
+  "calibration": "Fit separate first-half and ordinary second-half common-foul, shooting-foul, event-speed and shot-logit controls to development mean remaining foul counts, FTA, FGA and points. This is joint structural moment calibration, not a final-score shift. All controls taper to identity by two minutes left; existing late clock/margin hazards and legal overtime rules remain active. No efficiency update or added latent scoring variance.",
+  "metrics": ["halftime total bias and CRPS", "margin bias and CRPS", "FTA and foul generation", "FGA", "90% coverage", "late-close totals and spreads", "overtime calibration"],
+  "uncertainty": "Equal game weighting within slices and paired bootstrap by game. Synthetic betting thresholds are not market odds or a profitability test.",
+  "evaluation_draws": 2048,
+  "defaults_changed": false
+}

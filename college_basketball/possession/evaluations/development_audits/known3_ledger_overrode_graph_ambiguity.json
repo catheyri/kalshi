@@ -1,0 +1,164 @@
+[
+  {
+    "game_id": "401587249",
+    "period": 2,
+    "selected_counts": [
+      38,
+      39
+    ],
+    "graph_issues": [
+      {
+        "code": "ambiguous_possession_count",
+        "event_ids": [],
+        "detail": {
+          "period": 2,
+          "possible_counts": [
+            [
+              38,
+              39
+            ],
+            [
+              39,
+              40
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game_id": "401706468",
+    "period": 2,
+    "selected_counts": [
+      34,
+      34
+    ],
+    "graph_issues": [
+      {
+        "code": "ambiguous_possession_count",
+        "event_ids": [],
+        "detail": {
+          "period": 2,
+          "possible_counts": [
+            [
+              33,
+              34
+            ],
+            [
+              34,
+              34
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game_id": "401600131",
+    "period": 1,
+    "selected_counts": [
+      33,
+      33
+    ],
+    "graph_issues": [
+      {
+        "code": "ambiguous_possession_count",
+        "event_ids": [],
+        "detail": {
+          "period": 1,
+          "possible_counts": [
+            [
+              32,
+              33
+            ],
+            [
+              33,
+              33
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game_id": "401599510",
+    "period": 2,
+    "selected_counts": [
+      39,
+      38
+    ],
+    "graph_issues": [
+      {
+        "code": "ambiguous_possession_count",
+        "event_ids": [],
+        "detail": {
+          "period": 2,
+          "possible_counts": [
+            [
+              38,
+              38
+            ],
+            [
+              39,
+              38
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game_id": "401715388",
+    "period": 2,
+    "selected_counts": [
+      30,
+      30
+    ],
+    "graph_issues": [
+      {
+        "code": "ambiguous_possession_count",
+        "event_ids": [],
+        "detail": {
+          "period": 2,
+          "possible_counts": [
+            [
+              30,
+              30
+            ],
+            [
+              30,
+              31
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game_id": "401806471",
+    "period": 2,
+    "selected_counts": [
+      34,
+      34
+    ],
+    "graph_issues": [
+      {
+        "code": "ambiguous_possession_count",
+        "event_ids": [],
+        "detail": {
+          "period": 2,
+          "possible_counts": [
+            [
+              33,
+              34
+            ],
+            [
+              34,
+              34
+            ]
+          ]
+        }
+      }
+    ]
+  }
+]

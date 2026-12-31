@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-12-30T19:07:29.898625+00:00",
+  "candidates": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "selection": "2025 full-game strict MAE; whole-game baseline allowed",
+  "half_model": "Separate two-half filters, baseline35, observationSD3, precision5, carryover.5; same pregame features and lag.",
+  "games_sha256": "c90d4c9d1cf388bf094ff333495d20b14144c58f419d94b39e50b11ded45807f",
+  "code_hashes": {
+    "study06_timing.py": "7acab1264211eeb05f4523dca56b2ee46700f35862e040c6e0443a5d5b42ad78",
+    "common.py": "79778749d707a39cab0dcd49813e92b3e5f4ae3b3b704c242e5621b5d7aa8d66"
+  }
+}

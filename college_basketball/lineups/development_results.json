@@ -1,0 +1,1098 @@
+{
+  "summary": {
+    "version": "lineups-1.0.0",
+    "cohort": "development",
+    "engine_sha256": "53be73c1938946e6b34c9e623e3ee635cd5b86b7234b0e7ce2fa7ba4d7a0a0fa",
+    "selection_sha256": "a546edd129bc7f490edef6766e327d823ebfe061fcb26bfe154dd081a520a1e4",
+    "player_box_manifest_sha256": "199ab02b61a21fa2bf0c5ea828dda2c519d62b73701ffa281a732318a41ae00b",
+    "source_files": [
+      {
+        "path": "data/bulk/sources/ncaa_pbp/947485381/ncaa_mbb_pbp_2026.parquet",
+        "sha256": "0e45b3661f13aaf6122872d5e40ba8110d19a528c78f12fd94bc122e7391672a"
+      },
+      {
+        "path": "data/bulk/sources/ncaa_pbp/950835255/ncaa_mbb_pbp_2025.parquet",
+        "sha256": "1313d3ce4df82b67362920dfdbb257b0535051f766beaf3bf68b43abc7db6764"
+      },
+      {
+        "path": "data/bulk/sources/ncaa_pbp/950835384/ncaa_mbb_pbp_2024.parquet",
+        "sha256": "fcb584226999b36aa66cc64d45daedba983085cc57a6e5a10d9c749f2fb73b60"
+      },
+      {
+        "path": "data/bulk/sources/espn_pbp/959609636/play_by_play_2026.parquet",
+        "sha256": "c73e48aa08790148d83127a06ab60560b158b1a09ff92ca8ec30ba8adef712c8"
+      },
+      {
+        "path": "data/bulk/sources/espn_pbp/956222681/play_by_play_2025.parquet",
+        "sha256": "b4f2aa6a82b02fada375d453489f65667d433a65e8b86733427ccbf86766a9b7"
+      },
+      {
+        "path": "data/bulk/sources/espn_pbp/956188223/play_by_play_2024.parquet",
+        "sha256": "488ba5268b0df59a9f14b35c3c5e940ffd0cc6d68f67da30a59d8959604639c6"
+      },
+      {
+        "path": "data/bulk/sources/espn_schedule/540063494/mbb_schedule_2026.parquet",
+        "sha256": "480896940f9502e537513386efa1ece6ed9cac0bcd8bd30f3493aa6254912aec"
+      },
+      {
+        "path": "data/bulk/sources/espn_schedule/476258610/mbb_schedule_2025.parquet",
+        "sha256": "e01bf54b51c8d71b00cd8144e9a022ed170af2c2e57787b1cef672340891c45b"
+      },
+      {
+        "path": "data/bulk/sources/espn_schedule/203075540/mbb_schedule_2024.parquet",
+        "sha256": "27889ecf392a9a6281e7898dc39d51a2f4a4576f689533dda0d67c4d57d52602"
+      }
+    ],
+    "games": 30,
+    "games_with_reliable_stretches": 29,
+    "all_game_seconds": 73200,
+    "joint_identified_seconds": 70199.0,
+    "joint_reliable_seconds": 70199.0,
+    "joint_reliable_time_coverage": 0.9590027322404372,
+    "team_minute_statuses": {
+      "compatible": 59,
+      "conflict": 1
+    },
+    "played_players": 585,
+    "fully_identified_played_players": 564,
+    "minute_error_mae_seconds": 16.074468085106382,
+    "minute_error_median_seconds": 14.0,
+    "fully_identified_players_within_display_tolerance": 564,
+    "player_interval_compatible": 582,
+    "player_interval_conflicts": 4,
+    "notes": [
+      "Integer source minutes use \u00b160s display tolerance, fractional minutes \u00b11s, plus2s per identified stint for clock quantization.",
+      "Minute values and provider lineup columns never select a lineup.",
+      "Only unique identity-complete stretches with compatible player minutes and no team minute conflict are feature-eligible.",
+      "Whole-game box agreement does not prove every substitution time; unreliable stretches remain exported."
+    ],
+    "output_directory": "data/lineups/v1/development/53be73c19389"
+  },
+  "games": [
+    {
+      "game_id": "401602352",
+      "season": 2024,
+      "date": "2024-02-10",
+      "home": "Arkansas-Pine Bluff Golden Lions",
+      "away": "Alcorn State Braves",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Ark.-Pine Bluff",
+          "team_id": "2029",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Alcorn",
+          "team_id": "2016",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401581700",
+      "season": 2024,
+      "date": "2024-01-18",
+      "home": "Old Dominion Monarchs",
+      "away": "Marshall Thundering Herd",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Old Dominion",
+          "team_id": "295",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Marshall",
+          "team_id": "276",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401625479",
+      "season": 2024,
+      "date": "2024-03-14",
+      "home": "Washington State Cougars",
+      "away": "Stanford Cardinal",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Washington St.",
+          "team_id": "265",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Stanford",
+          "team_id": "24",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401625591",
+      "season": 2024,
+      "date": "2024-03-07",
+      "home": "South Alabama Jaguars",
+      "away": "Georgia Southern Eagles",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "South Alabama",
+          "team_id": "6",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Ga. Southern",
+          "team_id": "290",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401575447",
+      "season": 2024,
+      "date": "2023-12-07",
+      "home": "Iowa State Cyclones",
+      "away": "Iowa Hawkeyes",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Iowa St.",
+          "team_id": "66",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Iowa",
+          "team_id": "2294",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401574564",
+      "season": 2024,
+      "date": "2023-12-01",
+      "home": "West Virginia Mountaineers",
+      "away": "St. John's Red Storm",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "West Virginia",
+          "team_id": "277",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "St. John's (NY)",
+          "team_id": "2599",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401580922",
+      "season": 2024,
+      "date": "2023-11-22",
+      "home": "North Carolina Tar Heels",
+      "away": "Northern Iowa Panthers",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "North Carolina",
+          "team_id": "153",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "UNI",
+          "team_id": "2460",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401599559",
+      "season": 2024,
+      "date": "2024-03-05",
+      "home": "Georgetown Hoyas",
+      "away": "Providence Friars",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Georgetown",
+          "team_id": "46",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Providence",
+          "team_id": "2507",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401581340",
+      "season": 2024,
+      "date": "2023-12-21",
+      "home": "Hawai'i Rainbow Warriors",
+      "away": "Portland Pilots",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Hawaii",
+          "team_id": "62",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Portland",
+          "team_id": "2501",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401573439",
+      "season": 2024,
+      "date": "2024-02-10",
+      "home": "Idaho State Bengals",
+      "away": "Portland State Vikings",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Idaho St.",
+          "team_id": "304",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Portland St.",
+          "team_id": "2502",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401722556",
+      "season": 2025,
+      "date": "2025-03-02",
+      "home": "UIC Flames",
+      "away": "Valparaiso Beacons",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "UIC",
+          "team_id": "82",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Valparaiso",
+          "team_id": "2674",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401743805",
+      "season": 2025,
+      "date": "2025-03-09",
+      "home": "Lipscomb Bisons",
+      "away": "North Alabama Lions",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Lipscomb",
+          "team_id": "288",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "North Ala.",
+          "team_id": "2453",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401725718",
+      "season": 2025,
+      "date": "2025-02-08",
+      "home": "Cincinnati Bearcats",
+      "away": "BYU Cougars",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Cincinnati",
+          "team_id": "2132",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "BYU",
+          "team_id": "252",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401720826",
+      "season": 2025,
+      "date": "2025-01-25",
+      "home": "UMass Lowell River Hawks",
+      "away": "New Hampshire Wildcats",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "UMass Lowell",
+          "team_id": "2349",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "New Hampshire",
+          "team_id": "160",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401715391",
+      "season": 2025,
+      "date": "2024-11-19",
+      "home": "Minnesota Golden Gophers",
+      "away": "Cleveland State Vikings",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Minnesota",
+          "team_id": "135",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Cleveland St.",
+          "team_id": "325",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401700380",
+      "season": 2025,
+      "date": "2025-02-27",
+      "home": "UT Martin Skyhawks",
+      "away": "Southern Indiana Screaming Eagles",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "UT Martin",
+          "team_id": "2630",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Southern Ind.",
+          "team_id": "88",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401722029",
+      "season": 2025,
+      "date": "2024-12-21",
+      "home": "Wagner Seahawks",
+      "away": "Penn State-Fayette Nittany Lions",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Wagner",
+          "team_id": "2681",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Penn St.-Fayette",
+          "team_id": "130197",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401708321",
+      "season": 2025,
+      "date": "2025-01-11",
+      "home": "South Carolina Gamecocks",
+      "away": "Auburn Tigers",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "South Carolina",
+          "team_id": "2579",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Auburn",
+          "team_id": "2",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401709995",
+      "season": 2025,
+      "date": "2025-02-27",
+      "home": "Long Beach State Beach",
+      "away": "Cal State Bakersfield Roadrunners",
+      "periods": 3.0,
+      "game_seconds": 2700,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Long Beach St.",
+          "team_id": "299",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2700.0,
+          "reliable_seconds": 2700.0
+        },
+        {
+          "team": "CSU Bakersfield",
+          "team_id": "2934",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401727322",
+      "season": 2025,
+      "date": "2024-11-14",
+      "home": "Chattanooga Mocs",
+      "away": "Morehead State Eagles",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Chattanooga",
+          "team_id": "236",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Morehead St.",
+          "team_id": "2413",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401813400",
+      "season": 2026,
+      "date": "2025-11-23",
+      "home": "Western Michigan Broncos",
+      "away": "Mount St. Mary's Mountaineers",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Western Mich.",
+          "team_id": "2711",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Mount St. Mary's",
+          "team_id": "116",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401826939",
+      "season": 2026,
+      "date": "2025-11-12",
+      "home": "South Carolina Gamecocks",
+      "away": "Presbyterian Blue Hose",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "South Carolina",
+          "team_id": "2579",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Presbyterian",
+          "team_id": "2506",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401827115",
+      "season": 2026,
+      "date": "2026-01-17",
+      "home": "Mississippi Valley State Delta Devils",
+      "away": "Bethune-Cookman Wildcats",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Mississippi Val.",
+          "team_id": "2400",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Bethune-Cookman",
+          "team_id": "2065",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401823954",
+      "season": 2026,
+      "date": "2026-02-21",
+      "home": "Charleston Southern Buccaneers",
+      "away": "Longwood Lancers",
+      "periods": 4.0,
+      "game_seconds": 3000,
+      "joint_identified_seconds": 2699.0,
+      "joint_reliable_seconds": 2699.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Charleston So.",
+          "team_id": "2127",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2700.0,
+          "reliable_seconds": 2700.0
+        },
+        {
+          "team": "Longwood",
+          "team_id": "2344",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2999.0,
+          "reliable_seconds": 2999.0
+        }
+      ]
+    },
+    {
+      "game_id": "401817651",
+      "season": 2026,
+      "date": "2026-02-04",
+      "home": "Northern Kentucky Norse",
+      "away": "Green Bay Phoenix",
+      "periods": 3.0,
+      "game_seconds": 2700,
+      "joint_identified_seconds": 2700.0,
+      "joint_reliable_seconds": 2700.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Northern Ky.",
+          "team_id": "94",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2700.0,
+          "reliable_seconds": 2700.0
+        },
+        {
+          "team": "Green Bay",
+          "team_id": "2739",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2700.0,
+          "reliable_seconds": 2700.0
+        }
+      ]
+    },
+    {
+      "game_id": "401829408",
+      "season": 2026,
+      "date": "2026-01-10",
+      "home": "Colgate Raiders",
+      "away": "Lehigh Mountain Hawks",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Colgate",
+          "team_id": "2142",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Lehigh",
+          "team_id": "2329",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401829051",
+      "season": 2026,
+      "date": "2025-12-22",
+      "home": "Ohio Bobcats",
+      "away": "Miami (OH) Hamilton Harriers",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 0,
+      "joint_reliable_seconds": 0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Ohio",
+          "team_id": "195",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Miami-Hamilton",
+          "team_id": "124809",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "conflict",
+          "minute_conflict_players": [
+            "5325370",
+            "5325372",
+            "5325373",
+            "5325374"
+          ],
+          "identified_seconds": 0,
+          "reliable_seconds": 0
+        }
+      ]
+    },
+    {
+      "game_id": "401827096",
+      "season": 2026,
+      "date": "2026-01-10",
+      "home": "Bethune-Cookman Wildcats",
+      "away": "Grambling Tigers",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Bethune-Cookman",
+          "team_id": "2065",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Grambling",
+          "team_id": "2755",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401812645",
+      "season": 2026,
+      "date": "2025-11-16",
+      "home": "Massachusetts Minutemen",
+      "away": "Central Connecticut Blue Devils",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Massachusetts",
+          "team_id": "113",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Central Conn. St.",
+          "team_id": "2115",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    },
+    {
+      "game_id": "401813305",
+      "season": 2026,
+      "date": "2026-02-05",
+      "home": "Manhattan Jaspers",
+      "away": "Saint Peter's Peacocks",
+      "periods": 2.0,
+      "game_seconds": 2400,
+      "joint_identified_seconds": 2400.0,
+      "joint_reliable_seconds": 2400.0,
+      "issues": [],
+      "team_statuses": [
+        {
+          "team": "Manhattan",
+          "team_id": "2363",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        },
+        {
+          "team": "Saint Peter's",
+          "team_id": "2612",
+          "available": true,
+          "reason": null,
+          "minute_validation_status": "compatible",
+          "minute_conflict_players": [],
+          "identified_seconds": 2400.0,
+          "reliable_seconds": 2400.0
+        }
+      ]
+    }
+  ]
+}

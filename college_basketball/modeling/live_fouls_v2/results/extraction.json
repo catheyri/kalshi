@@ -1,0 +1,25 @@
+{
+  "created_at_utc": "2026-12-31T04:24:50.868820+00:00",
+  "audit": {
+    "2024_action_2_weighted": 22445.99999999759,
+    "2024_action_0_weighted": 89978.99999995372,
+    "2024_action_3_weighted": 10621.000000000262,
+    "2024_action_4_weighted": 11350.000000000768,
+    "2024_action_1_weighted": 50644.00000002472,
+    "2024_games": 5566,
+    "2024_action_6_weighted": 10993.000000000051,
+    "2024_action_5_weighted": 535.9999999999976,
+    "2025_action_0_weighted": 90102.999999947,
+    "2025_action_2_weighted": 23284.999999996824,
+    "2025_action_3_weighted": 11512.000000000644,
+    "2025_action_4_weighted": 11993.000000001164,
+    "2025_action_1_weighted": 54872.00000003152,
+    "2025_action_6_weighted": 10037.000000000035,
+    "2025_games": 5708,
+    "2025_action_5_weighted": 604.9999999999999
+  },
+  "weighted_episodes": 398976.0,
+  "rows": 849926,
+  "source_sha256": "fc5b1f62d84455dbee2ccf96ab2c92058798b9b5c0ffc6e989d65338865d4443",
+  "defaults_changed": false
+}

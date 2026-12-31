@@ -1,0 +1,24 @@
+{
+  "cycle": "research_cycle_v1",
+  "status": "completed",
+  "studies": {
+    "01_priors": "completed",
+    "02_context": "completed",
+    "03_matchups": "completed",
+    "04_personnel": "completed",
+    "05_noise": "completed",
+    "06_timing": "completed_with_duration_data_gate",
+    "07_joint_scores": "completed"
+  },
+  "evaluation": "2025 selection; 2026 already-inspected development comparison; future Jan-Mar 2027 confirmation reserved but not yet observable",
+  "original_models_modified": false,
+  "completed_at_utc": "2026-12-30T19:16:43.360821+00:00",
+  "additional_completed_followup": "01_missingness_followup: most apparent roster gain is explained by history availability",
+  "remaining_external_prerequisites": [
+    "Future January\u2013March 2027 outcomes and prospectively archived forecasts",
+    "Duration/state and as-of lineup certification",
+    "Complete dated coach tenures and true preseason roster projections",
+    "Independent label adjudication and timestamped market/settlement data"
+  ],
+  "verification": "37 tests passed; original data and release source contracts unchanged"
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "core_tests": 14,
+  "bias_and_adapter_tests": 11,
+  "source_assets_verified": 7,
+  "reconstruction_artifacts_verified": 2761,
+  "forecast_game_identities_verified": 2234,
+  "frozen_model_code_unchanged": true,
+  "historical_efficiency_games_unchanged": true,
+  "historical_pace_features_unchanged": true,
+  "prediction_sha256": "d571dd2ffd7f980426eccdc24cb6222e1182a0a356f441be57f502e0f107568b",
+  "artifact_inventory_sha256": "f74f158f33857538889ca06a6b5e12df2740897ac26af695a11a5cee5e384136",
+  "data_scope": "All 2761 completed source-snapshot games verified; 2234 inferred-DI games forecast",
+  "default_model": "v0; candidate not promoted"
+}

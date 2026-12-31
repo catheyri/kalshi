@@ -1,0 +1,20 @@
+{
+  "question": "Does early team efficiency improve predictions of disjoint future efficiency beyond pregame team-matchup forecasts?",
+  "training_season": 2025,
+  "evaluation_season": 2026,
+  "historical_research_only": true,
+  "evaluation_season_previously_examined_in_other_research": true,
+  "tasks": ["first_half_to_second_half", "half1_first5_to_rest", "half1_first10_to_rest", "half2_first5_to_rest", "half2_first10_to_rest"],
+  "primary_halftime_denominator": "Previously reconstructed team possessions in each half; regulation only.",
+  "within_half_denominator": "FGA + 0.44*FTA - OREB + TO, an approximate exposure, not certified possession counts. Source score boundaries crosschecked NCAA/ESPN.",
+  "minimum_exposure": {"halves": 15, "short_early": 5, "short_future": 10},
+  "baseline": "Linear calibration of archived pregame own/opponent PPP, pace, venue, and season progress. Second-half 5/10-minute baselines also include the already-known first-half own/opponent efficiency surprises.",
+  "updates": ["own and opponent early PPP surprises", "score margin, observed pace and foul-count controls", "early shooting, free throws, turnover and rebounding components"],
+  "comparison": "Fixed-strength 100-possession update with separately fitted baseline calibration; this is a PPP forecast diagnostic, not a rerun of the nonlinear live event simulator.",
+  "estimation": "OLS on 2025, all coefficients frozen for 2026 prediction. Report raw correlations and descriptive 2026 partial slopes separately. Game-cluster robust coefficient intervals. Paired game and calendar-week cluster bootstrap intervals for squared-error changes.",
+  "sensitivity": ["strict-count games only", "within-half FT coefficients 0.40 and 0.475", "future scoring excludes final two minutes of the half"],
+  "components_exploratory": true,
+  "bootstrap_repetitions": 2000,
+  "seed": 20261231,
+  "defaults_changed": false
+}

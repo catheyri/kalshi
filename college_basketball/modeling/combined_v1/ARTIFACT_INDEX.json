@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-12-30T23:39:40.737031+00:00",
+  "root": "college_basketball",
+  "scope": "Combined experiment only; original inputs pinned by protocol. This index and bytecode excluded.",
+  "files": {
+    "modeling/combined_v1/README.md": {
+      "bytes": 6712,
+      "sha256": "a14d7d6e81441365e4bae91b3fe2b9ce50515f05a132c8850a2531a6fb4d725d"
+    },
+    "modeling/combined_v1/combined_statistics.py": {
+      "bytes": 1399,
+      "sha256": "0e2e52a35652bfda7867ccbd350d53538ea359af6da7e44d31b35581dfe1541d"
+    },
+    "modeling/combined_v1/core.py": {
+      "bytes": 2712,
+      "sha256": "082c02443acc9e10f7565072805f33d696199adec63e9791577c6e926f00f21c"
+    },
+    "modeling/combined_v1/dependencies.py": {
+      "bytes": 2160,
+      "sha256": "c92028e10f0d7a2b3c175049fce7842643a58bc3798808c86c217f7768d840c6"
+    },
+    "modeling/combined_v1/freeze.py": {
+      "bytes": 5529,
+      "sha256": "aee6ecd1aa4562f29c4e6c42897d20916dce5745d28ebd77d0989b40da384bba"
+    },
+    "modeling/combined_v1/inspect_prediction.py": {
+      "bytes": 2476,
+      "sha256": "13997080572f0e0c3c16036a053d8aa4adb7256eda5353b927854667ee79f7b6"
+    },
+    "modeling/combined_v1/prepare.py": {
+      "bytes": 6862,
+      "sha256": "b81c231fda069a62500d833f319c6b21d57cc5940022815456b671490f360a4b"
+    },
+    "modeling/combined_v1/protocol.json": {
+      "bytes": 8070,
+      "sha256": "1f3f975b005c032fe2a57f071d73d5801c2f14b7c3c5e9e060b882410ea89042"
+    },
+    "modeling/combined_v1/protocol_after_identity_fix.json": {
+      "bytes": 7377,
+      "sha256": "b4744779724a59cf07e02cdc1313196c1e62a5ea8203b68c9a7e16c76d9ca71f"
+    },
+    "modeling/combined_v1/protocol_initial.json": {
+      "bytes": 6900,
+      "sha256": "e1d68f02004cdaf19f045cce69c675b8e853db6dbd4d3d288ae328b25a2b914f"
+    },
+    "modeling/combined_v1/protocol_notes.md": {
+      "bytes": 1368,
+      "sha256": "8f97e5bd07225a17f7855af79fc9f21ff2dbb45c21292beea3022f7f24ec18c1"
+    },
+    "modeling/combined_v1/report.md": {
+      "bytes": 8255,
+      "sha256": "594182d91630926724c60b01b1ae7f21a1848096328197faf78043d218cd01a2"
+    },
+    "modeling/combined_v1/results/comparison.json": {
+      "bytes": 952978,
+      "sha256": "e698344b618d1aef4e516f761c63bdd91136ee360d988d738688f014d7bccff1"
+    },
+    "modeling/combined_v1/results/decision.json": {
+      "bytes": 655,
+      "sha256": "04019ea56511ebbfa4dd6874cec48d4f7efd72a3f3da345e6762b19120fe98d8"
+    },
+    "modeling/combined_v1/results/preparation.json": {
+      "bytes": 1793,
+      "sha256": "6831ab1a6fa0d9bdf7c91f89d961704c76e40adfd1e7662ce4a4e1f07904f410"
+    },
+    "modeling/combined_v1/results/run_manifest.json": {
+      "bytes": 240,
+      "sha256": "bfcd23181220037b5dadd59f9a2d5359ad4dedd1d48f922fb88248591304f2f7"
+    },
+    "modeling/combined_v1/results/simulation_example.json": {
+      "bytes": 1135,
+      "sha256": "a8105a8b8bb6ba205c18ab6d596f5d02f3f897c10c811539a2f01fe466cf0bf3"
+    },
+    "modeling/combined_v1/results/temporal_audit.json": {
+      "bytes": 51305,
+      "sha256": "29f82b0db6601708ff5172bfab7f0e758d75b2d2f1b9dc9d38603d58632afb43"
+    },
+    "modeling/combined_v1/results/verification.json": {
+      "bytes": 849,
+      "sha256": "4f7f89db8bdbbaa9293e49a0a4fb91ef89f714319608f6726dde76b7f9ab78ab"
+    },
+    "modeling/combined_v1/run.py": {
+      "bytes": 9997,
+      "sha256": "3715dfb33c6038c80506cf5de8bb94600409b000aa2bc170608e636bf1d24257"
+    },
+    "modeling/combined_v1/test_combined.py": {
+      "bytes": 8374,
+      "sha256": "8ee0ce65d798886d8ef3af07130072d06d5b7d4e664c533e44c79938632b4e39"
+    },
+    "modeling/combined_v1/uncertainty.py": {
+      "bytes": 2426,
+      "sha256": "ee9a4a008a488f69e963a409f5f04a0172f36563b9a544708b902ab46d5ed14f"
+    },
+    "modeling/combined_v1/verify.py": {
+      "bytes": 6293,
+      "sha256": "06c2f9bcf3fe0010f14b71520bc6e9c4eee4066ea70b9c7ffe9b761c95e8e26f"
+    },
+    "modeling/combined_v1/write_report.py": {
+      "bytes": 11166,
+      "sha256": "aaf4ad538f67196c8bf04fd99ff6d39912006a5eb54e927ab0db6a802dbeec4b"
+    },
+    "data/modeling/combined_v1/calibration_p0e0.npz": {
+      "bytes": 803034,
+      "sha256": "8a0786aa95d1ad953dabdd1b339bcaf8818f0d4b2b8999703886fe2ffce4f169"
+    },
+    "data/modeling/combined_v1/calibration_p0e1.npz": {
+      "bytes": 802455,
+      "sha256": "4d0709657ab9adac2bf5ceb52cf875045252587b44018258d3627178a181f1a1"
+    },
+    "data/modeling/combined_v1/calibration_p1e0.npz": {
+      "bytes": 803191,
+      "sha256": "785db6614bd3101c62efe10469538c88d2c841d6adab20f77cb6ad4f4751237d"
+    },
+    "data/modeling/combined_v1/calibration_p1e1.npz": {
+      "bytes": 802620,
+      "sha256": "232863fc5d716552ac415f882647a4e2fa8eed9432e4d56a11c660c13d2baf16"
+    },
+    "data/modeling/combined_v1/inputs.npz": {
+      "bytes": 1545392,
+      "sha256": "2c607d52bc89ae3a584c2c2727a22ee0c6a85b1841004fd4d3ecbfebfa23c6ad"
+    },
+    "data/modeling/combined_v1/panel.json": {
+      "bytes": 35786191,
+      "sha256": "6c3725fdf68839ad35293c3d67127a91e1219ee4bb2326d97979ff05113e60c4"
+    },
+    "data/modeling/combined_v1/predictions.npz": {
+      "bytes": 4461386,
+      "sha256": "5fed5777f14508eb25a437f8c49137137072440e43fbc9d7fe67c1fc67a0ed7a"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "prepared_at_utc": "2026-12-30T18:56:15.182863+00:00",
+  "snapshot_manifest_sha256": "e3472ccb507e9c92fedd0bb40dc810121dd5ea39e68c29a8cadbf85f64c56edf",
+  "all_completed": 112,
+  "inferred_di": 66,
+  "eligible_efficiency": 57,
+  "tiers": {
+    "strict": 51,
+    "estimated": 6,
+    "unavailable": 9
+  },
+  "conference_home": 14,
+  "uncompleted_in_scope": [
+    {
+      "game_id": "401925736",
+      "date": "2026-12-30T17:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401911837",
+      "date": "2026-12-30T18:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401918097",
+      "date": "2026-12-30T19:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401921271",
+      "date": "2026-12-30T19:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401921291",
+      "date": "2026-12-30T19:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401926066",
+      "date": "2026-12-30T19:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401927750",
+      "date": "2026-12-30T19:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401918096",
+      "date": "2026-12-30T21:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401920580",
+      "date": "2026-12-30T21:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401921248",
+      "date": "2026-12-30T21:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401921891",
+      "date": "2026-12-30T21:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401924926",
+      "date": "2026-12-30T21:30Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401911067",
+      "date": "2026-12-30T23:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401911835",
+      "date": "2026-12-30T23:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401911836",
+      "date": "2026-12-30T23:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401911838",
+      "date": "2026-12-30T23:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401919216",
+      "date": "2026-12-30T23:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401920581",
+      "date": "2026-12-30T23:00Z",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "game_id": "401921892",
+      "date": "2026-12-30T23:00Z",
+      "status": "STATUS_SCHEDULED"
+    }
+  ],
+  "processing_errors": [],
+  "games_sha256": "1a0719040535f2d3de0c5c620a2d06f2f6b442eeea13e11cf72ba2c1c1db89ee",
+  "pace_labels_sha256": "974922936ef310697c4bb44610104c8cd7a2134af871d2396a44e1a2a064981f",
+  "history_overlap": 0
+}

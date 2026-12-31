@@ -1,0 +1,108 @@
+{
+  "created_at_utc": "2026-12-30T03:41:34.023113+00:00",
+  "config": {
+    "version": "pace_v0",
+    "seasons": [
+      2024,
+      2025,
+      2026
+    ],
+    "warmup_season": 2024,
+    "validation_season": 2025,
+    "test_season": 2026,
+    "half_lives_days": [
+      null,
+      14,
+      30,
+      60,
+      120
+    ],
+    "shrinkages": [
+      1,
+      5,
+      15,
+      40
+    ],
+    "carryovers": [
+      0,
+      0.5,
+      1
+    ],
+    "variants": [
+      "team",
+      "calendar",
+      "rotation"
+    ],
+    "training_lanes": [
+      "strict",
+      "combined"
+    ],
+    "target": "mean per-team regulation possession count",
+    "scope": "completed schedule games with both season-specific ESPN conference IDs present",
+    "validation_metric": "unweighted MAE on common strict labels",
+    "baseline_prior": 70.0,
+    "baseline_penalty": 20.0,
+    "context_penalty": 20.0,
+    "previous_season_fit": "flat weights; same shrinkage; carryover applied once to previous-season team effects",
+    "cutoff": "00:00 UTC of game date; use start dates at least two UTC calendar dates earlier, leaving a full-day gap for overnight completion",
+    "quality_weights": "1 for strict; existing heuristic reliability_weight for estimates; zero for unavailable",
+    "uncertainty": "paired calendar-week block bootstrap; 2000 replicates; seed 20261230",
+    "selection": "minimum validation MAE within each lane/variant/flat-or-decay family; prefer flat if its paired validation MAE difference from best decay has a 95% interval containing zero",
+    "test_policy": "lock all finalists before evaluating 2026; online rating updates allowed; no hyperparameter retuning",
+    "notes": [
+      "First retrospective predictive experiment; reconstruction researchers inspected samples across all seasons.",
+      "Calendar variant adds conference matchup, season progress, neutral venue and prior-score mismatch proxy.",
+      "Rotation variant adds only lagged player-minute distribution changes and their missingness.",
+      "No current-game minutes, final margin, future results or market lines are pregame features."
+    ]
+  },
+  "config_sha256": "b351ec9b2f4867026bff7ed107a7634127f9b8b0f48dffadaad1ae7d83ce143e",
+  "dataset_summary": {
+    "created_at_utc": "2026-12-30T03:41:13.252415+00:00",
+    "complete": true,
+    "scheduled_games": 18835,
+    "processed_games": 18835,
+    "tiers": {
+      "strict": 16573,
+      "unavailable": 334,
+      "estimated": 1928
+    },
+    "by_season": {
+      "2024": {
+        "strict": 5396,
+        "unavailable": 193,
+        "estimated": 654
+      },
+      "2025": {
+        "strict": 5551,
+        "estimated": 656,
+        "unavailable": 85
+      },
+      "2026": {
+        "strict": 5626,
+        "estimated": 618,
+        "unavailable": 56
+      }
+    },
+    "label_sha256": "84f4e704a97f1a315860aa602b0b429d0dde111e1fb6d4b404199ac2d3c0faa8",
+    "contract_sha256": "661f5fe3417a3d5083d674f956722a6ea4f4ff5ffc8af371bc9c591ddc6998a0"
+  },
+  "source_hashes": {
+    "audit_dataset.py": "8b5a16cb3d4b6c3e09c610c1cf4e47805c44120b3b1a2076cb29d1728e028e1a",
+    "build_game_dataset.py": "69975c7b1ef461e9a04410e700f7eea3157ad51c23b03c9fafe1517a22b65adb",
+    "features_asof.py": "04b0b8d35213ce4e8176bae6c22872c6c32ff469f4392e7398be62ac640be6a9",
+    "pace.py": "a35a2ff415694e988ba7e4f814e7d184eb1d6964fc1603530524d97762bed717",
+    "predict_pace.py": "63719277fb17f3b915b4abdef740fcd202a26aaded6997a147caaa827f47b1f1",
+    "run_pace_experiment.py": "f6901e432993a5d1bddbb6d9e768315cdcb3a00c0ca1a58b8e5687ac6fc64656",
+    "test_pace.py": "096905dfb8bb0f010aaa6110a68419a046cce6156cb266fcbf7e9cc42497f574",
+    "write_report.py": "a6e250ddb76e6f42cc56393ee671bea269f56436b9e8b0bd247f39dbd4117caa"
+  },
+  "runtime": {
+    "python": "3.13.1",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "duckdb": "2.0.1"
+  },
+  "features_sha256": "6c5901c860e8a7af6ebbccb78fb12f85ca32830be50f8e8504faca97ad32bbc2",
+  "player_feature_audit_sha256": "3cebe8f1f1dee01c86c56f743e11062ce2e204d087a79a439a9eb94b9757f106"
+}

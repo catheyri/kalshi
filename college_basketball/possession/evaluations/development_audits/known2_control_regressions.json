@@ -1,0 +1,1305 @@
+{
+  "created_at_utc": "2026-12-29T21:02:48.448955+00:00",
+  "known1_engine": "a690f0ed6134",
+  "known2_engine": "c720d8b5bf3aa15bc9f8fecff70752d088e21d06c43fd17eba9ca22f91802b46",
+  "scope": "Completed known development games only; no untouched holdout outcomes inspected.",
+  "games": [
+    {
+      "game_id": "401829500",
+      "known1": {
+        "eligible_for_pace": true,
+        "counts": {
+          "Texas Southern": 69,
+          "Mississippi Val.": 68
+        },
+        "ordering_status": "count_certified",
+        "blockers": [],
+        "period_counts": [
+          [
+            33,
+            32
+          ],
+          [
+            36,
+            36
+          ]
+        ],
+        "issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              187,
+              188,
+              189
+            ],
+            "detail": {
+              "period": 2,
+              "time": 63.0,
+              "incoming_states": [
+                [
+                  1,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "foul",
+                  "team": "Mississippi Val.",
+                  "event_ids": [
+                    187
+                  ]
+                },
+                {
+                  "kind": "ft_trip",
+                  "team": "Texas Southern",
+                  "event_ids": [
+                    188,
+                    189
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": null
+      },
+      "known2": {
+        "eligible_for_pace": false,
+        "counts": {
+          "Texas Southern": 71,
+          "Mississippi Val.": 70
+        },
+        "ordering_status": "unresolved",
+        "blockers": [
+          "ambiguous_possession_count"
+        ],
+        "period_counts": null,
+        "issues": [
+          {
+            "code": "ambiguous_possession_count",
+            "event_ids": [],
+            "detail": {
+              "period": 2,
+              "possible_counts": [
+                [
+                  36,
+                  36
+                ],
+                [
+                  37,
+                  37
+                ]
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "ledger_count_ambiguity",
+          "period": 2,
+          "possible_counts": [
+            [
+              36,
+              36
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "accounting_diagnostics": [
+            {
+              "attempt_base": [
+                36,
+                36
+              ],
+              "endpoint_base": [
+                36,
+                36
+              ],
+              "retained_fg_event_ids": [],
+              "first_owners": [
+                0
+              ],
+              "boundary_options": [
+                [
+                  1,
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                ]
+              ],
+              "adjustment_deltas": [
+                {
+                  "attempt": [
+                    0,
+                    0
+                  ],
+                  "endpoint": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "attempt": [
+                    0,
+                    -1
+                  ],
+                  "endpoint": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "attempt_base": [
+                36,
+                35
+              ],
+              "endpoint_base": [
+                36,
+                35
+              ],
+              "retained_fg_event_ids": [],
+              "first_owners": [
+                0
+              ],
+              "boundary_options": [
+                [
+                  1,
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                ]
+              ],
+              "adjustment_deltas": [
+                {
+                  "attempt": [
+                    0,
+                    0
+                  ],
+                  "endpoint": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "attempt": [
+                    0,
+                    -1
+                  ],
+                  "endpoint": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "attempt_base": [
+                37,
+                36
+              ],
+              "endpoint_base": [
+                37,
+                36
+              ],
+              "retained_fg_event_ids": [],
+              "first_owners": [
+                0
+              ],
+              "boundary_options": [
+                [
+                  1,
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                ]
+              ],
+              "adjustment_deltas": [
+                {
+                  "attempt": [
+                    0,
+                    0
+                  ],
+                  "endpoint": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "attempt": [
+                    0,
+                    -1
+                  ],
+                  "endpoint": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "raw_evidence": [
+        {
+          "game_play_number": 181,
+          "period": 2,
+          "clock": "19:34",
+          "event_team": "Texas Southern",
+          "event_type": "Three Point Jumper",
+          "event_description": "Bryce Roberts, 3pt jumpshot   made - Zaire Hayes, assist"
+        },
+        {
+          "game_play_number": 182,
+          "period": 2,
+          "clock": "19:26",
+          "event_team": "Texas Southern",
+          "event_type": "Enters Game",
+          "event_description": "Zytarious Mortle, substitution in"
+        },
+        {
+          "game_play_number": 183,
+          "period": 2,
+          "clock": "19:26",
+          "event_team": "Texas Southern",
+          "event_type": "Enters Game",
+          "event_description": "Troy Hupstead, substitution in"
+        },
+        {
+          "game_play_number": 184,
+          "period": 2,
+          "clock": "19:26",
+          "event_team": "Texas Southern",
+          "event_type": "Leaves Game",
+          "event_description": "Anthony Andrews, substitution out"
+        },
+        {
+          "game_play_number": 185,
+          "period": 2,
+          "clock": "19:26",
+          "event_team": "Texas Southern",
+          "event_type": "Leaves Game",
+          "event_description": "Jaylen Wysinger, substitution out"
+        },
+        {
+          "game_play_number": 186,
+          "period": 2,
+          "clock": "18:57",
+          "event_team": "Texas Southern",
+          "event_type": "Draw Foul",
+          "event_description": "Troy Hupstead, foulon"
+        },
+        {
+          "game_play_number": 187,
+          "period": 2,
+          "clock": "18:57",
+          "event_team": "Mississippi Val.",
+          "event_type": "Commits Foul",
+          "event_description": "Mussa Mzein, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 188,
+          "period": 2,
+          "clock": "18:57",
+          "event_team": "Texas Southern",
+          "event_type": "Free Throw",
+          "event_description": "Troy Hupstead, freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 189,
+          "period": 2,
+          "clock": "18:57",
+          "event_team": "Texas Southern",
+          "event_type": "Free Throw",
+          "event_description": "Troy Hupstead, freethrow 2of2   made"
+        },
+        {
+          "game_play_number": 190,
+          "period": 2,
+          "clock": "18:45",
+          "event_team": "Mississippi Val.",
+          "event_type": "Turnover",
+          "event_description": "Patrick Punch, turnover lostball"
+        },
+        {
+          "game_play_number": 313,
+          "period": 2,
+          "clock": "06:05",
+          "event_team": "Mississippi Val.",
+          "event_type": "Layup",
+          "event_description": "Mussa Mzein, 2pt layup pointsinthepaint;  made - X\u2019Zaevion Barnett, assist"
+        },
+        {
+          "game_play_number": 314,
+          "period": 2,
+          "clock": "05:39",
+          "event_team": "Texas Southern",
+          "event_type": "Three Point Jumper",
+          "event_description": "Ahmed Nedal Abdelrahman, 3pt jumpshot   made - Zytarious Mortle, assist"
+        },
+        {
+          "game_play_number": 315,
+          "period": 2,
+          "clock": "05:31",
+          "event_team": "Mississippi Val.",
+          "event_type": "Turnover",
+          "event_description": "Mussa Mzein, turnover badpass"
+        },
+        {
+          "game_play_number": 316,
+          "period": 2,
+          "clock": "05:31",
+          "event_team": "Texas Southern",
+          "event_type": "Steal",
+          "event_description": "Jordan Gorecki, steal"
+        },
+        {
+          "game_play_number": 317,
+          "period": 2,
+          "clock": "05:26",
+          "event_team": "Texas Southern",
+          "event_type": "Layup",
+          "event_description": "Zytarious Mortle, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made - Jordan Gorecki, assist"
+        },
+        {
+          "game_play_number": 318,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Mississippi Val.",
+          "event_type": "Draw Foul",
+          "event_description": "Tyrone Iroghama, foulon"
+        },
+        {
+          "game_play_number": 319,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Texas Southern",
+          "event_type": "Commits Foul",
+          "event_description": "Jordan Gorecki, foul personal flagrant1;2freethrow;"
+        },
+        {
+          "game_play_number": 320,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Texas Southern",
+          "event_type": "Deadball Rebound",
+          "event_description": "Team, rebound defensivedeadball"
+        },
+        {
+          "game_play_number": 321,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Mississippi Val.",
+          "event_type": "Commits Foul",
+          "event_description": "Tyrone Iroghama, foul personal flagrant1;2freethrow;"
+        },
+        {
+          "game_play_number": 322,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Texas Southern",
+          "event_type": "Draw Foul",
+          "event_description": "Jordan Gorecki, foulon"
+        },
+        {
+          "game_play_number": 323,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Mississippi Val.",
+          "event_type": "Free Throw",
+          "event_description": "Tyrone Iroghama, freethrow 2of2 fastbreak;  missed"
+        },
+        {
+          "game_play_number": 324,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Mississippi Val.",
+          "event_type": "Free Throw",
+          "event_description": "Tyrone Iroghama, freethrow 1of2 fastbreak;  made"
+        },
+        {
+          "game_play_number": 325,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Texas Southern",
+          "event_type": "Free Throw",
+          "event_description": "Jaylen Wysinger, freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 326,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Texas Southern",
+          "event_type": "Three Point Jumper",
+          "event_description": "Ahmed Nedal Abdelrahman, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 327,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Mississippi Val.",
+          "event_type": "Two Point Jumper",
+          "event_description": "Patrick Punch, 2pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 328,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Texas Southern",
+          "event_type": "Free Throw",
+          "event_description": "Jaylen Wysinger, freethrow 2of2   made"
+        },
+        {
+          "game_play_number": 329,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Texas Southern",
+          "event_type": "Defensive Rebound",
+          "event_description": "Team, rebound defensive team;"
+        },
+        {
+          "game_play_number": 330,
+          "period": 2,
+          "clock": "05:20",
+          "event_team": "Mississippi Val.",
+          "event_type": "Defensive Rebound",
+          "event_description": "Mussa Mzein, rebound defensive"
+        }
+      ],
+      "finding": "The completed ordinary award at187-189 precedes the distinct later turnover190. Enabling that valid phase reaches a later unresolved cluster; it does not itself create the count fork.",
+      "count_fork": {
+        "period": 2,
+        "possible_counts": [
+          [
+            36,
+            36
+          ],
+          [
+            37,
+            37
+          ]
+        ],
+        "changed_ending_event_ids": [
+          319,
+          321
+        ],
+        "lower_count_path": [
+          319,
+          320,
+          324,
+          327,
+          329,
+          321,
+          325,
+          326
+        ],
+        "higher_count_path": [
+          320,
+          321,
+          319,
+          324,
+          327,
+          329,
+          325,
+          326
+        ],
+        "description": "Opposing flagrant awards319/321 can each retain existing control after intervening live phases, or can both be processed before those phases and each transfer control. All surviving constrained paths were traced; exact counts are not invariant."
+      },
+      "decision": "Keep excluded. Do not suppress the earlier separator or select a count to match the prior certificate."
+    },
+    {
+      "game_id": "401819890",
+      "known1": {
+        "eligible_for_pace": true,
+        "counts": {
+          "Kansas St.": 74,
+          "Tulsa": 74
+        },
+        "ordering_status": "count_certified",
+        "blockers": [],
+        "period_counts": [
+          [
+            37,
+            36
+          ],
+          [
+            37,
+            38
+          ]
+        ],
+        "issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              341
+            ],
+            "detail": {
+              "period": 2,
+              "time": 408.0,
+              "incoming_states": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Kansas St.",
+                  "event_ids": [
+                    341
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": null
+      },
+      "known2": {
+        "eligible_for_pace": false,
+        "counts": {
+          "Kansas St.": 77,
+          "Tulsa": 77
+        },
+        "ordering_status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "period_counts": null,
+        "issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              341
+            ],
+            "detail": {
+              "period": 2,
+              "time": 408.0,
+              "incoming_states": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Kansas St.",
+                  "event_ids": [
+                    341
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "ledger_no_agreement",
+          "period": 2,
+          "possible_counts": [],
+          "accounting_diagnostics": []
+        }
+      },
+      "raw_evidence": [
+        {
+          "game_play_number": 339,
+          "period": 2,
+          "clock": "13:48",
+          "event_team": "Kansas St.",
+          "event_type": "Turnover",
+          "event_description": "David Castillo, turnover lostball"
+        },
+        {
+          "game_play_number": 340,
+          "period": 2,
+          "clock": "13:19",
+          "event_team": "Tulsa",
+          "event_type": "Three Point Jumper",
+          "event_description": "Jaylen Lawal, 3pt jumpshot fromturnover;  missed"
+        },
+        {
+          "game_play_number": 341,
+          "period": 2,
+          "clock": "13:12",
+          "event_team": "Kansas St.",
+          "event_type": "Layup",
+          "event_description": "Nate Johnson, 2pt layup pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 342,
+          "period": 2,
+          "clock": "13:10",
+          "event_team": "Tulsa",
+          "event_type": "Defensive Rebound",
+          "event_description": "Miles Barnstable, rebound defensive"
+        },
+        {
+          "game_play_number": 343,
+          "period": 2,
+          "clock": "13:07",
+          "event_team": "Kansas St.",
+          "event_type": "Defensive Rebound",
+          "event_description": "Khamari McGriff, rebound defensive"
+        },
+        {
+          "game_play_number": 344,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Kansas St.",
+          "event_type": "Commits Foul",
+          "event_description": "Khamari McGriff, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 345,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Tulsa",
+          "event_type": "Draw Foul",
+          "event_description": "Myles Rigsby, foulon"
+        },
+        {
+          "game_play_number": 346,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Tulsa",
+          "event_type": "Free Throw",
+          "event_description": "Myles Rigsby, freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 347,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Kansas St.",
+          "event_type": "Leaves Game",
+          "event_description": "Nate Johnson, substitution out"
+        },
+        {
+          "game_play_number": 348,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Kansas St.",
+          "event_type": "Enters Game",
+          "event_description": "Abdi Bashir Jr., substitution in"
+        },
+        {
+          "game_play_number": 349,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Kansas St.",
+          "event_type": "Enters Game",
+          "event_description": "Dorin Buca, substitution in"
+        },
+        {
+          "game_play_number": 350,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Kansas St.",
+          "event_type": "Enters Game",
+          "event_description": "Andrej Kostic, substitution in"
+        },
+        {
+          "game_play_number": 351,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Tulsa",
+          "event_type": "Leaves Game",
+          "event_description": "Jaylen Lawal, substitution out"
+        },
+        {
+          "game_play_number": 352,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Tulsa",
+          "event_type": "Leaves Game",
+          "event_description": "Romad Dean, substitution out"
+        },
+        {
+          "game_play_number": 353,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Tulsa",
+          "event_type": "Enters Game",
+          "event_description": "Tylen Riley, substitution in"
+        },
+        {
+          "game_play_number": 354,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Tulsa",
+          "event_type": "Enters Game",
+          "event_description": "David Green, substitution in"
+        },
+        {
+          "game_play_number": 355,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Kansas St.",
+          "event_type": "Leaves Game",
+          "event_description": "Taj Manning, substitution out"
+        },
+        {
+          "game_play_number": 356,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Kansas St.",
+          "event_type": "Leaves Game",
+          "event_description": "Khamari McGriff, substitution out"
+        },
+        {
+          "game_play_number": 357,
+          "period": 2,
+          "clock": "13:05",
+          "event_team": "Tulsa",
+          "event_type": "Free Throw",
+          "event_description": "Myles Rigsby, freethrow 2of2   made"
+        },
+        {
+          "game_play_number": 358,
+          "period": 2,
+          "clock": "12:53",
+          "event_team": "Kansas St.",
+          "event_type": "Turnover",
+          "event_description": "PJ Haggerty, turnover badpass"
+        },
+        {
+          "game_play_number": 359,
+          "period": 2,
+          "clock": "12:53",
+          "event_team": "Tulsa",
+          "event_type": "Steal",
+          "event_description": "Myles Rigsby, steal"
+        },
+        {
+          "game_play_number": 509,
+          "period": 2,
+          "clock": "00:51",
+          "event_team": "Kansas St.",
+          "event_type": "Three Point Jumper",
+          "event_description": "David Castillo, 3pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 510,
+          "period": 2,
+          "clock": "00:49",
+          "event_team": "Kansas St.",
+          "event_type": "Commits Foul",
+          "event_description": "Nate Johnson, foul personal 2freethrow;"
+        },
+        {
+          "game_play_number": 511,
+          "period": 2,
+          "clock": "00:49",
+          "event_team": "Tulsa",
+          "event_type": "Draw Foul",
+          "event_description": "Myles Rigsby, foulon"
+        },
+        {
+          "game_play_number": 512,
+          "period": 2,
+          "clock": "00:49",
+          "event_team": "Tulsa",
+          "event_type": "Free Throw",
+          "event_description": "Myles Rigsby, freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 513,
+          "period": 2,
+          "clock": "00:49",
+          "event_team": "Kansas St.",
+          "event_type": "Leaves Game",
+          "event_description": "CJ Jones, substitution out"
+        },
+        {
+          "game_play_number": 514,
+          "period": 2,
+          "clock": "00:49",
+          "event_team": "Tulsa",
+          "event_type": "Enters Game",
+          "event_description": "Romad Dean, substitution in"
+        },
+        {
+          "game_play_number": 515,
+          "period": 2,
+          "clock": "00:49",
+          "event_team": "Tulsa",
+          "event_type": "Leaves Game",
+          "event_description": "David Green, substitution out"
+        },
+        {
+          "game_play_number": 516,
+          "period": 2,
+          "clock": "00:49",
+          "event_team": "Kansas St.",
+          "event_type": "Enters Game",
+          "event_description": "Abdi Bashir Jr., substitution in"
+        },
+        {
+          "game_play_number": 517,
+          "period": 2,
+          "clock": "00:49",
+          "event_team": "Tulsa",
+          "event_type": "Free Throw",
+          "event_description": "Myles Rigsby, freethrow 2of2   made"
+        },
+        {
+          "game_play_number": 518,
+          "period": 2,
+          "clock": "00:48",
+          "event_team": "Tulsa",
+          "event_type": "Defensive Rebound",
+          "event_description": "Myles Rigsby, rebound defensive"
+        },
+        {
+          "game_play_number": 519,
+          "period": 2,
+          "clock": "00:46",
+          "event_team": "Kansas St.",
+          "event_type": "Draw Foul",
+          "event_description": "PJ Haggerty, foulon"
+        },
+        {
+          "game_play_number": 520,
+          "period": 2,
+          "clock": "00:46",
+          "event_team": "Tulsa",
+          "event_type": "Commits Foul",
+          "event_description": "Ian Smikle, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 521,
+          "period": 2,
+          "clock": "00:46",
+          "event_team": "Kansas St.",
+          "event_type": "Free Throw",
+          "event_description": "PJ Haggerty, freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 522,
+          "period": 2,
+          "clock": "00:46",
+          "event_team": "Tulsa",
+          "event_type": "Enters Game",
+          "event_description": "David Green, substitution in"
+        },
+        {
+          "game_play_number": 523,
+          "period": 2,
+          "clock": "00:46",
+          "event_team": "Tulsa",
+          "event_type": "Leaves Game",
+          "event_description": "Romad Dean, substitution out"
+        },
+        {
+          "game_play_number": 524,
+          "period": 2,
+          "clock": "00:46",
+          "event_team": "Kansas St.",
+          "event_type": "Leaves Game",
+          "event_description": "Abdi Bashir Jr., substitution out"
+        },
+        {
+          "game_play_number": 525,
+          "period": 2,
+          "clock": "00:46",
+          "event_team": "Kansas St.",
+          "event_type": "Enters Game",
+          "event_description": "CJ Jones, substitution in"
+        },
+        {
+          "game_play_number": 526,
+          "period": 2,
+          "clock": "00:46",
+          "event_team": "Kansas St.",
+          "event_type": "Free Throw",
+          "event_description": "PJ Haggerty, freethrow 2of2   made"
+        },
+        {
+          "game_play_number": 527,
+          "period": 2,
+          "clock": "00:37",
+          "event_team": "Kansas St.",
+          "event_type": "Challenge (Out of Bounds)",
+          "event_description": "Team, headcoachchallenge outofbounds accepted;"
+        },
+        {
+          "game_play_number": 528,
+          "period": 2,
+          "clock": "00:37",
+          "event_team": "Tulsa",
+          "event_type": "Turnover",
+          "event_description": "Tylen Riley, turnover badpass"
+        }
+      ],
+      "finding": "Opposing missed FGs340/341 are followed by both named DREBs342/343. The KState DREB343 belongs before its ensuing missed FG341; Tulsa DREB342 resolves341. The old window rejected the second rebound as an intervening live action.",
+      "development_resolution": {
+        "repair": "opposing_misses_delayed_defensive_rebounds",
+        "window_seconds": [
+          408,
+          413
+        ],
+        "earlier_miss_event_id": 340,
+        "window_event_ids": [
+          341,
+          342,
+          343
+        ],
+        "physical_order": [
+          343,
+          341,
+          342
+        ],
+        "counts": {
+          "Kansas St.": 74,
+          "Tulsa": 74
+        },
+        "proof": "All-order full game graph; no independent-ledger fallback. All actual events and raw clocks remain; local window is at most5s with no competing live or foul/FT/deadball phase."
+      },
+      "decision": "Supported reconstruction gap; narrow window implemented with positive/negative tests and paired regression in progress."
+    },
+    {
+      "game_id": "401823453",
+      "known1": {
+        "eligible_for_pace": true,
+        "counts": {
+          "Buffalo": 59,
+          "Penn St.-Behrend": 60
+        },
+        "ordering_status": "count_certified",
+        "blockers": [],
+        "period_counts": [
+          [
+            31,
+            32
+          ],
+          [
+            28,
+            28
+          ]
+        ],
+        "issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              213
+            ],
+            "detail": {
+              "period": 2,
+              "time": 154.0,
+              "incoming_states": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Buffalo",
+                  "event_ids": [
+                    213
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": null
+      },
+      "known2": {
+        "eligible_for_pace": false,
+        "counts": {
+          "Buffalo": 61,
+          "Penn St.-Behrend": 62
+        },
+        "ordering_status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "period_counts": null,
+        "issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              213
+            ],
+            "detail": {
+              "period": 2,
+              "time": 154.0,
+              "incoming_states": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Buffalo",
+                  "event_ids": [
+                    213
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "ledger_no_agreement",
+          "period": 2,
+          "possible_counts": [],
+          "accounting_diagnostics": [
+            {
+              "attempt_base": [
+                27,
+                29
+              ],
+              "endpoint_base": [
+                27,
+                28
+              ],
+              "retained_fg_event_ids": [],
+              "first_owners": [
+                1
+              ],
+              "boundary_options": [
+                [
+                  0,
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    [
+                      1,
+                      0
+                    ]
+                  ]
+                ]
+              ],
+              "adjustment_deltas": [
+                {
+                  "attempt": [
+                    0,
+                    0
+                  ],
+                  "endpoint": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "raw_evidence": [
+        {
+          "game_play_number": 208,
+          "period": 2,
+          "clock": "17:43",
+          "event_team": "Buffalo",
+          "event_type": "Commits Foul",
+          "event_description": "Tim Oboh, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 209,
+          "period": 2,
+          "clock": "17:43",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Free Throw",
+          "event_description": "Dolan Waldo, freethrow 1of2   made"
+        },
+        {
+          "game_play_number": 210,
+          "period": 2,
+          "clock": "17:43",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Free Throw",
+          "event_description": "Dolan Waldo, freethrow 2of2   missed"
+        },
+        {
+          "game_play_number": 211,
+          "period": 2,
+          "clock": "17:43",
+          "event_team": "Buffalo",
+          "event_type": "Leaves Game",
+          "event_description": "Tim Oboh, substitution out"
+        },
+        {
+          "game_play_number": 212,
+          "period": 2,
+          "clock": "17:43",
+          "event_team": "Buffalo",
+          "event_type": "Enters Game",
+          "event_description": "Ezra McKenna, substitution in"
+        },
+        {
+          "game_play_number": 213,
+          "period": 2,
+          "clock": "17:26",
+          "event_team": "Buffalo",
+          "event_type": "Two Point Jumper",
+          "event_description": "Angelo Brizzi, 2pt jumpshot fastbreak;  made - Ezra McKenna, assist"
+        },
+        {
+          "game_play_number": 214,
+          "period": 2,
+          "clock": "17:19",
+          "event_team": "Buffalo",
+          "event_type": "Defensive Rebound",
+          "event_description": "Noah Batchelor, rebound defensive"
+        },
+        {
+          "game_play_number": 215,
+          "period": 2,
+          "clock": "17:05",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Two Point Jumper",
+          "event_description": "Nate Edwards, 2pt jumpshot pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 216,
+          "period": 2,
+          "clock": "16:45",
+          "event_team": "Buffalo",
+          "event_type": "Layup",
+          "event_description": "Noah Batchelor, 2pt layup pointsinthepaint;  made - Ezra McKenna, assist"
+        },
+        {
+          "game_play_number": 335,
+          "period": 2,
+          "clock": "05:45",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Two Point Jumper",
+          "event_description": "Matthew McDonough, 2pt jumpshot   missed"
+        },
+        {
+          "game_play_number": 336,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Buffalo",
+          "event_type": "Defensive Rebound",
+          "event_description": "Daniel Freitag, rebound defensive"
+        },
+        {
+          "game_play_number": 337,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Deadball Rebound",
+          "event_description": "Team, rebound offensivedeadball"
+        },
+        {
+          "game_play_number": 338,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Free Throw",
+          "event_description": "Jake Ziegler, freethrow 2of2 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 339,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Free Throw",
+          "event_description": "Jake Ziegler, freethrow 1of2 2ndchance;  missed"
+        },
+        {
+          "game_play_number": 340,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Draw Foul",
+          "event_description": "Jake Ziegler, foulon"
+        },
+        {
+          "game_play_number": 341,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Buffalo",
+          "event_type": "Commits Foul",
+          "event_description": "Noah Batchelor, foul personal 2freethrow;"
+        },
+        {
+          "game_play_number": 342,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Deadball Rebound",
+          "event_description": "Team, rebound offensivedeadball"
+        },
+        {
+          "game_play_number": 343,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Enters Game",
+          "event_description": "Charlie Breindel, substitution in"
+        },
+        {
+          "game_play_number": 344,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Buffalo",
+          "event_type": "Enters Game",
+          "event_description": "Mikhail Pocknett, substitution in"
+        },
+        {
+          "game_play_number": 345,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Buffalo",
+          "event_type": "Leaves Game",
+          "event_description": "Noah Batchelor, substitution out"
+        },
+        {
+          "game_play_number": 346,
+          "period": 2,
+          "clock": "05:44",
+          "event_team": "Penn St.-Behrend",
+          "event_type": "Leaves Game",
+          "event_description": "Matthew McDonough, substitution out"
+        },
+        {
+          "game_play_number": 347,
+          "period": 2,
+          "clock": "05:25",
+          "event_team": "Buffalo",
+          "event_type": "Dunk",
+          "event_description": "Ezra McKenna, 2pt dunk pointsinthepaint;fastbreak;  made - Daniel Freitag, assist"
+        }
+      ],
+      "finding": "Both Behrend FTs338/339 explicitly say second-chance and both miss. The same-clock Buffalo DREB336 can resolve the terminal FT; it does not prove Buffalo controlled the ball before foul341. The prior named-rebound-control flag could create an unsupported Buffalo possession.",
+      "decision": "Keep the second-chance veto and exclusion. These records do not by themselves establish a missing source event; the current independent attempt/endpoint certificates do not agree.",
+      "remaining_certificate_gap": "The prior certificate used a pending-miss adjustment at FT339 while foul341 itself ended nothing. A future independent second-chance-FT region proof could be investigated without restoring the unsupported rebound-control premise."
+    }
+  ]
+}

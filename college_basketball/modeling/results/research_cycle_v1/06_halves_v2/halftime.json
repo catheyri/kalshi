@@ -1,0 +1,37 @@
+{
+  "half_model": "half_s0.5",
+  "selection_objective": "2025 average half MAE among separate-half candidates",
+  "results": {
+    "2025": {
+      "games": 5115,
+      "pregame_second_half": {
+        "games": 5115,
+        "mae": 2.1601876954550026,
+        "rmse": 2.727442486853179,
+        "bias": 0.009196574653876686
+      },
+      "halftime_second_half": {
+        "games": 5115,
+        "mae": 2.0968840794230323,
+        "rmse": 2.664009878443337,
+        "bias": -0.04543105042034736
+      }
+    },
+    "2026": {
+      "games": 5157,
+      "pregame_second_half": {
+        "games": 5157,
+        "mae": 2.1971151943060234,
+        "rmse": 2.7871969204164455,
+        "bias": 0.015619572197208583
+      },
+      "halftime_second_half": {
+        "games": 5157,
+        "mae": 2.1475190341737944,
+        "rmse": 2.729928128405782,
+        "bias": -0.013414040300025444
+      }
+    }
+  },
+  "availability": "Retrospective forecast after first-half counts and scores are known; not a pregame predictor or certified live feed. No second-half information in its inputs."
+}

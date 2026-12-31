@@ -1,0 +1,27 @@
+{
+  "protocol_sha256": "6142c90e4ebc9ff4e9b73541f40c3a62b7b7a41c595356220b03efd47b5aa4e7",
+  "completed_at_utc": "2026-12-30T18:43:38.755426+00:00",
+  "all_completed": 2761,
+  "inferred_di": 2234,
+  "usable_efficiency": 2157,
+  "tiers": {
+    "estimated": 261,
+    "strict": 1896,
+    "unavailable": 77
+  },
+  "unusable_reasons": {
+    "game_repair_budget": 6,
+    "home_regulation_exposure": 77,
+    "away_regulation_exposure": 77,
+    "hard_source_or_unmodeled_failure": 63,
+    "local_repair_budget_or_no_path": 3,
+    "uncertainty_too_wide_or_not_local": 5,
+    "home_box_identity_or_score": 1,
+    "away_box_identity_or_score": 1
+  },
+  "processing_errors": [],
+  "source_reversals": 38,
+  "games_sha256": "37e4b528af96f9f0b6793e89e0a69909746c4eaf2e63de47cb9fb2c516a251e0",
+  "pace_labels_sha256": "9ac6f84c0f6fe19272b95c2b4cca1d6691773c7a34c19a6098ac59ff64cf9555",
+  "build_contract_sha256": "fa335804a623d10ed255cf86f94352a778742425996982c0b890f994ed1ebd67"
+}

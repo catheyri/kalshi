@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "games": 1000,
+    "strict": 885,
+    "estimated": 108,
+    "usable": 993,
+    "unavailable": 7
+  },
+  "checks": {
+    "all1000_unique_ids": 1,
+    "frozen_inputs_unchanged": 1,
+    "strict_result_sha": 1,
+    "raw_source_file_hash": 6,
+    "disjoint_synthetic_splits": 1,
+    "strict_eligibility_unchanged": 1000,
+    "strict_pace_unchanged": 1000,
+    "no_possession_feature_promotion": 1000,
+    "weight_domain": 1000,
+    "stable_team_columns": 993,
+    "period_counts_reconcile": 993,
+    "regulation_label": 993,
+    "overtime_normalization": 993,
+    "strict_output_unchanged": 885,
+    "estimated_weight": 108,
+    "interval_contains_estimate": 108,
+    "source_score_core_gates": 108,
+    "uncertainty_label": 108,
+    "source_points_conserved": 110,
+    "all_events_once": 110,
+    "fragment_points_conserved": 110,
+    "fragments_not_duration_labels": 110,
+    "unavailable_not_training": 7,
+    "game_labels_parquet_row_count": 1,
+    "event_fragments_parquet_row_count": 1,
+    "parquet_label_values": 1
+  },
+  "violations": [],
+  "fragment_raw_events": 53966,
+  "fragment_event_allocations": 53966,
+  "fragment_points": 16254,
+  "limitations": "No video-ground-truth count or timing certification. Synthetic corruption is separate from real-world source accuracy."
+}

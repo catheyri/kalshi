@@ -1,0 +1,14 @@
+{
+  "selected_at_utc": "2026-12-31T02:28:09.868630+00:00",
+  "selection_seed": 3063098923,
+  "population": "All 2026 primary games with strict or estimated usable counts and archived priors",
+  "population_games": 5713,
+  "game_ids": [
+    "401822960",
+    "401856571",
+    "401812065"
+  ],
+  "selection_before_replay": true,
+  "draws_per_snapshot": 10000,
+  "update_rule": "Completed event-clock groups at least 30 game-clock seconds apart, every available completed group in the final two minutes, plus period boundaries. No resampling of poorly covered games."
+}

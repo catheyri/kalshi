@@ -1,0 +1,44 @@
+{
+  "source_engine": "5a5fbebccb21d1b5e3f96ad56e710365126f3da4ea22fef111a72a16715d2a69",
+  "reviewed_engine": "0f292816d4e0413b627860efda6935052d41995aa2d55cca7d8bab31ee75b204",
+  "known_games": 1671,
+  "gained": 35,
+  "withdrawn": 24,
+  "common_case": {
+    "games": 19,
+    "finding": "Forcing nonshooting foul after same-clock miss and defensive rebound removed a legitimate foul-before-inbound-before-shot phase. Parent review corroborated the earlier foul phase with ESPN source ordering. Both phases must remain available; complete-path count uniqueness decides eligibility."
+  },
+  "remaining_cases": [
+    {
+      "game_id": "401581678",
+      "classification": "reconstruction_window_gap",
+      "evidence": "Louisiana miss437 and foul440 at00:41; Texas Dontae Horne drawn439, made FT441/442 at00:40, named DREB443 at00:36. The late-rebound window omitted the causing foul by one second.",
+      "status": "sent_to_control_for_repair"
+    },
+    {
+      "game_id": "401817594",
+      "classification": "inference_dependency_gap",
+      "evidence": "Robert Morris named OREB23718:03, held23818:02 proven retained, own-team foul23917:53 with opposing DrawFoul240, opposing FG24317:45. Ordinary foul evidence was evaluated before held retention became known.",
+      "status": "sent_to_control_for_repair"
+    },
+    {
+      "game_id": "401714453",
+      "classification": "terminal_deadball_association_gap",
+      "evidence": "Wright State miss270, Green Bay FT271 and Green Bay defensive deadball272 share00:02. Defensive credit cannot correspond to Green Bay own FT; needs a positive opponent-FG association.",
+      "status": "source_rule_proposal_sent_to_parent"
+    },
+    {
+      "game_id": "401827434",
+      "classification": "terminal_deadball_association_gap",
+      "evidence": "American miss256, Rutgers FT257 and Rutgers defensive deadball258 share00:01. Defensive credit cannot correspond to Rutgers own FT; needs a positive opponent-FG association.",
+      "status": "source_rule_proposal_sent_to_parent"
+    },
+    {
+      "game_id": "401581513",
+      "classification": "withdrawn_compensating_accounting_error_and_source_gap",
+      "evidence": "Old certificate canceled Yale final FT miss276/278 using Yale offensive deadball281, despite explicit Weber defensive deadball282. The offensive credit can be for the intermediate miss. Correct terminal credit exposes a separate later source-control gap: Weber defensive deadball3277:30 followed Yale basket3367:22 with no Weber ending.",
+      "status": "keep_excluded; regression includes intermediate-offensive and terminal-defensive FT credits"
+    }
+  ],
+  "scope": "Previously inspected games only. Candidate repairs require current full-gate validation; this review does not alter data or eligibility."
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "frozen_at_utc": "2026-12-29T09:26:17.521679+00:00",
+  "engine_sha256": "950615b0abe2210b369901ed7ec6ae40ee8a26dfcec802f5c3a2a0fa795ca1e5",
+  "validator_sha256": "59e8c10e1766aeb7d39f10b37d5d53f7ac7449b72742c5abc4701df0219e078b",
+  "selection_sha256": "17e5a80abbfd653f14500300949c8fd0b85548e083e725004621b9521f43456d",
+  "holdout_games": 300,
+  "statement": "Engine and gating thresholds frozen after synthetic, diagnostic, and 60-game development checks. Holdout outcomes have not been inspected. No tuning on the held-out cohort."
+}

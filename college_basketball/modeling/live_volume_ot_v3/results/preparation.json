@@ -1,0 +1,30 @@
+{
+  "created_at_utc": "2026-12-31T05:26:19.408553+00:00",
+  "audit": {
+    "2025_games": 1464,
+    "2025_fga_verified": 1464,
+    "2025_fta_verified": 1464,
+    "primitive_final_scoring_mismatch_states": 11,
+    "2026_games": 2112,
+    "2026_fga_verified": 2112,
+    "2026_fta_verified": 2112
+  },
+  "states_by_scope": {
+    "train": 2034,
+    "ot_holdout": 393,
+    "ot_train": 846,
+    "diagnostic": 1312,
+    "ot_diagnostic": 1360,
+    "fresh": 6380
+  },
+  "games_by_scope": {
+    "diagnostic": 1312,
+    "fresh": 798,
+    "ot_diagnostic": 314,
+    "ot_holdout": 90,
+    "ot_train": 190,
+    "train": 1077
+  },
+  "states_sha256": "d620d1eb9c02192a9206efc843da86a8e45069421ec6c599e4080c145a1019fa",
+  "defaults_changed": false
+}

@@ -1,0 +1,39 @@
+{
+  "state": {
+    "period": 3,
+    "remaining": 300.0,
+    "score": [
+      75,
+      75
+    ],
+    "possession": 0,
+    "shot_clock": 30.0,
+    "team_fouls": [
+      8,
+      9
+    ],
+    "phase": "live",
+    "arrow": 1,
+    "timeouts": [
+      1,
+      1
+    ],
+    "clock_running": true,
+    "asof_day": 20818,
+    "pace_prior": 70.0,
+    "ppp_prior": [
+      1.1,
+      1.05
+    ],
+    "team_ft_probability": [
+      0.78,
+      0.72
+    ],
+    "regulation_score": [
+      75,
+      75
+    ]
+  },
+  "total_line": 155.5,
+  "home_handicap": -5
+}

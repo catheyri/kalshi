@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "completed_at": "2026-12-30T21:33:56.450209+00:00",
+  "selected": "ctx0_p0_e2",
+  "fully_connected": "ctx1_p0.5_e2",
+  "validation_candidates": 32,
+  "comparison_finalists": 6,
+  "tests_passed": 16,
+  "original_models_and_research_cycle_unchanged": true,
+  "default_model_changed": false,
+  "evaluation_status": "2025 selection and already-inspected 2026 development comparison; no fresh confirmation."
+}

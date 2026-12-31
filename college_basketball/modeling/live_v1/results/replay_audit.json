@@ -1,0 +1,52 @@
+{
+  "created_at_utc": "2026-12-31T01:46:51.087362+00:00",
+  "counts": {
+    "2024_games": 5566,
+    "unusable_transition_duration": 594197,
+    "ft_without_causal_award": 155956,
+    "2024_candidate_states": 812424,
+    "2024_selected_states": 28325,
+    "2024_games_with_states": 4475,
+    "bad_scoring_periods": 42,
+    "cross_source_snapshot_disagreement": 351012,
+    "compound_ft_sequence": 2997,
+    "unknown_ft_award": 978,
+    "unknown_technical_resumption": 990,
+    "2025_games": 5708,
+    "2025_candidate_states": 914571,
+    "2025_selected_states": 31746,
+    "2025_games_with_states": 4988,
+    "2026_games": 5713,
+    "2026_candidate_states": 1062604,
+    "2026_selected_states": 36688,
+    "2026_games_with_states": 5691
+  },
+  "episode_fields": [
+    "season",
+    "period",
+    "remaining",
+    "lead",
+    "shot_clock",
+    "duration",
+    "action",
+    "ppp",
+    "pace",
+    "made",
+    "and_one",
+    "inbound_running"
+  ],
+  "shot_fields": [
+    "season",
+    "period",
+    "remaining",
+    "lead",
+    "value",
+    "made",
+    "ppp",
+    "and_one"
+  ],
+  "snapshots_sha256": "1c44bffb64ec566dc6c3ecaf33250f14dffb5ff522ed9f621b3f0f6904de7582",
+  "training_rows_sha256": "e87b85256689f785fd8c7f817eb062c70a62b5623b9f11afe2d6577f31f19c8a",
+  "causal_scope": "NCAA raw primitive prefixes, same-clock atomic anchors; pending FT prefixes use only earlier numbered attempts and explicit observed awards. Archived timestamps are not a latency certificate.",
+  "source_manifest_sha256": "09937d069e66b046fd5433b9e9be89bf99ae76b26462dd40870209e6a354f30c"
+}

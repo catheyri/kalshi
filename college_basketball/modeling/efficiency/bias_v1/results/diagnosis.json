@@ -1,0 +1,273 @@
+{
+  "scope": "Development diagnosis only: seasons 2024-2026. No 2027 outcomes examined.",
+  "paired_venue_by_season": {
+    "2024": {
+      "n": 1028,
+      "mean": 0.019247982547985803,
+      "se": 0.0017540207727508503
+    },
+    "2025": {
+      "n": 983,
+      "mean": 0.020041819722520473,
+      "se": 0.0017238033918574255
+    },
+    "2026": {
+      "n": 1022,
+      "mean": 0.015781248541912346,
+      "se": 0.0016725453586276951
+    }
+  },
+  "end_of_season_venue_by_penalty": {
+    "2024": {
+      "0.01": 0.019506327988701666,
+      "0.1": 0.019672450640309147,
+      "2": 0.022536498561785672,
+      "8": 0.027379875923328724,
+      "24": 0.031811117952172126
+    },
+    "2025": {
+      "0.01": 0.020302445283073386,
+      "0.1": 0.02039890871696962,
+      "2": 0.022312477043216653,
+      "8": 0.02664563759321735,
+      "24": 0.03185431167352117
+    },
+    "2026": {
+      "0.01": 0.017499010075673796,
+      "0.1": 0.017599554711479833,
+      "2": 0.01951321548346331,
+      "8": 0.023805212496314142,
+      "24": 0.029309955528585403
+    }
+  },
+  "2025": {
+    "decomposition": {
+      "conditional_efficiency": 1.0834148263239989,
+      "pace_conversion": -0.012820754657694099,
+      "equal_possession_assumption": -0.09025200280120328
+    },
+    "slices": {
+      "all": {
+        "games": 5764,
+        "margin_bias": 0.9777733644400046,
+        "venue_beta": 0.040701176651430755,
+        "venue_points": 5.090008646083545,
+        "observed_margin": 5.320263705759889,
+        "predicted_team_margin_without_venue": 1.2080284241163488
+      },
+      "home": {
+        "games": 5025,
+        "margin_bias": 1.3405098134468654,
+        "venue_beta": 0.04041669595833288,
+        "venue_points": 5.838569121597124,
+        "observed_margin": 5.633034825870647,
+        "predicted_team_margin_without_venue": 1.1349755177203875
+      },
+      "neutral": {
+        "games": 739,
+        "margin_bias": -1.4887363192669996,
+        "venue_beta": 0.04263556837378096,
+        "venue_points": 0.0,
+        "observed_margin": 3.1935047361299054,
+        "predicted_team_margin_without_venue": 1.7047684168629058
+      },
+      "conference_home": {
+        "games": 3380,
+        "margin_bias": 1.8750046373961782,
+        "venue_beta": 0.03268754413167065,
+        "venue_points": 4.690066219003096,
+        "observed_margin": 2.955621301775148,
+        "predicted_team_margin_without_venue": 0.1405597201682291
+      },
+      "nonconference_home": {
+        "games": 1645,
+        "margin_bias": 0.24227728764219844,
+        "venue_beta": 0.05629787114016773,
+        "venue_points": 8.198410951851114,
+        "observed_margin": 11.13434650455927,
+        "predicted_team_margin_without_venue": 3.178212840350355
+      },
+      "verified_home_arena": {
+        "games": 4917,
+        "margin_bias": 1.2980243045941415,
+        "venue_beta": 0.04038874446287027,
+        "venue_points": 5.834328483398309,
+        "observed_margin": 5.680089485458613,
+        "predicted_team_margin_without_venue": 1.143785306654446
+      },
+      "strict": {
+        "games": 5115,
+        "margin_bias": 0.824132701336531,
+        "venue_beta": 0.04054305096980174,
+        "venue_points": 5.07610838404958,
+        "observed_margin": 5.583186705767351,
+        "predicted_team_margin_without_venue": 1.3312110230543013
+      }
+    },
+    "monthly": {
+      "11": {
+        "games": 1212,
+        "margin_bias": -0.1815843471172115,
+        "venue_beta": 0.06269404039067014,
+        "venue_points": 7.008272023531862,
+        "observed_margin": 9.444719471947195,
+        "predicted_team_margin_without_venue": 2.2548631012981213
+      },
+      "12": {
+        "games": 944,
+        "margin_bias": 0.9690240756113794,
+        "venue_beta": 0.04835869975167914,
+        "venue_points": 6.364613923274111,
+        "observed_margin": 8.01271186440678,
+        "predicted_team_margin_without_venue": 2.617122016744048
+      },
+      "01": {
+        "games": 1438,
+        "margin_bias": 2.9059958989453887,
+        "venue_beta": 0.036769683201586585,
+        "venue_points": 5.275229718197236,
+        "observed_margin": 2.379694019471488,
+        "predicted_team_margin_without_venue": 0.010460200219640978
+      },
+      "02": {
+        "games": 1368,
+        "margin_bias": 1.1091284131994485,
+        "venue_beta": 0.02818143917665828,
+        "venue_points": 4.03844941428998,
+        "observed_margin": 3.1008771929824563,
+        "predicted_team_margin_without_venue": 0.17155619189192486
+      },
+      "03": {
+        "games": 783,
+        "margin_bias": -0.9949790974810889,
+        "venue_beta": 0.026861395014522532,
+        "venue_points": 2.20460979108283,
+        "observed_margin": 5.111111111111111,
+        "predicted_team_margin_without_venue": 1.9115222225471917
+      },
+      "04": {
+        "games": 19,
+        "margin_bias": 1.2718965972885048,
+        "venue_beta": 0.02664774557096613,
+        "venue_points": 0.0,
+        "observed_margin": -0.5789473684210527,
+        "predicted_team_margin_without_venue": 0.692949228867452
+      }
+    }
+  },
+  "2026": {
+    "decomposition": {
+      "conditional_efficiency": 1.417633415114072,
+      "pace_conversion": -0.012354438220563374,
+      "equal_possession_assumption": -0.09986346801605624
+    },
+    "slices": {
+      "all": {
+        "games": 5752,
+        "margin_bias": 1.3129166310691966,
+        "venue_beta": 0.0390794084111322,
+        "venue_points": 5.088757411249281,
+        "observed_margin": 5.31432545201669,
+        "predicted_team_margin_without_venue": 1.5384846718366054
+      },
+      "home": {
+        "games": 5052,
+        "margin_bias": 1.5172642772337315,
+        "venue_beta": 0.03901469451417179,
+        "venue_points": 5.793850480899814,
+        "observed_margin": 5.690221694378464,
+        "predicted_team_margin_without_venue": 1.4136354907123807
+      },
+      "neutral": {
+        "games": 700,
+        "margin_bias": -0.16188952382112984,
+        "venue_beta": 0.0395464578503378,
+        "venue_points": 0.0,
+        "observed_margin": 2.6014285714285714,
+        "predicted_team_margin_without_venue": 2.4395390476074414
+      },
+      "conference_home": {
+        "games": 3390,
+        "margin_bias": 2.0215310582177657,
+        "venue_beta": 0.030253190553168056,
+        "venue_points": 4.468227465698782,
+        "observed_margin": 2.5477876106194692,
+        "predicted_team_margin_without_venue": 0.10109120313845261
+      },
+      "nonconference_home": {
+        "games": 1662,
+        "margin_bias": 0.4887056806417486,
+        "venue_beta": 0.05688563219636355,
+        "venue_points": 8.49773858049759,
+        "observed_margin": 12.099879663056559,
+        "predicted_team_margin_without_venue": 4.090846763200718
+      },
+      "verified_home_arena": {
+        "games": 4979,
+        "margin_bias": 1.5324447133988273,
+        "venue_beta": 0.03895402227889566,
+        "venue_points": 5.785551415277475,
+        "observed_margin": 5.647720425788311,
+        "predicted_team_margin_without_venue": 1.3946137239096628
+      },
+      "strict": {
+        "games": 5157,
+        "margin_bias": 1.2633726957472584,
+        "venue_beta": 0.03900780123851875,
+        "venue_points": 5.074236580290805,
+        "observed_margin": 5.425053325576886,
+        "predicted_team_margin_without_venue": 1.6141894410333393
+      }
+    },
+    "monthly": {
+      "11": {
+        "games": 1245,
+        "margin_bias": 0.4845217603641053,
+        "venue_beta": 0.06347438022297558,
+        "venue_points": 7.576891743082878,
+        "observed_margin": 10.037751004016064,
+        "predicted_team_margin_without_venue": 2.945381021297292
+      },
+      "12": {
+        "games": 961,
+        "margin_bias": 1.096323577002083,
+        "venue_beta": 0.04609809764350331,
+        "venue_points": 6.341696864763743,
+        "observed_margin": 8.599375650364204,
+        "predicted_team_margin_without_venue": 3.3540023626025435
+      },
+      "01": {
+        "games": 1524,
+        "margin_bias": 2.8010722821663547,
+        "venue_beta": 0.0334882367155756,
+        "venue_points": 4.954526118088233,
+        "observed_margin": 2.3293963254593177,
+        "predicted_team_margin_without_venue": 0.1759424895374395
+      },
+      "02": {
+        "games": 1372,
+        "margin_bias": 1.0213885647297787,
+        "venue_beta": 0.025358347320155253,
+        "venue_points": 3.7224923052747187,
+        "observed_margin": 2.7193877551020407,
+        "predicted_team_margin_without_venue": 0.018284014557101096
+      },
+      "03": {
+        "games": 637,
+        "margin_bias": 0.30389543893930804,
+        "venue_beta": 0.024052781603118745,
+        "venue_points": 1.7032566334793453,
+        "observed_margin": 4.0,
+        "predicted_team_margin_without_venue": 2.6006388054599627
+      },
+      "04": {
+        "games": 13,
+        "margin_bias": 2.4107114863528056,
+        "venue_beta": 0.023810369911094628,
+        "venue_points": 0.0,
+        "observed_margin": -1.6923076923076923,
+        "predicted_team_margin_without_venue": 0.7184037940451135
+      }
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "Tied 72\u201372": {
+    "state": {
+      "period": 2,
+      "remaining": 60,
+      "home_observed_fouls": 8,
+      "away_observed_fouls": 9,
+      "home_observed_fta": 9,
+      "away_observed_fta": 7,
+      "pregame_pace": 70,
+      "pregame_ppp": [
+        1.1,
+        1.05
+      ],
+      "first_half_pace": 34,
+      "clock_group_complete": true,
+      "pending_free_throws": 0,
+      "asof_day": 20818,
+      "home_score": 72,
+      "away_score": 72
+    },
+    "forecast": {
+      "method": "historical conditional continuation, 2025 library",
+      "scope": "research benchmark at completed clock checkpoints; not certified live betting prices",
+      "draws": 50000,
+      "seed": 20261231,
+      "training_season": 2025,
+      "neighbor_games": 200,
+      "effective_neighbor_games": 189.0220147409365,
+      "nearest_standardized_distance": 0.6222514546368694,
+      "remaining_mean_points": [
+        2.8233647048829993,
+        2.7456682105606074
+      ],
+      "remaining_mean_fta": [
+        1.890824450906778,
+        1.6990679590735105
+      ],
+      "remaining_mean_foul_events": [
+        1.0029469209901276,
+        1.0745838236495455
+      ],
+      "remaining_possession_count": null,
+      "possession_count_reason": "Fine-clock count/ownership not certified; shot attempts are not labeled possessions.",
+      "regulation": {
+        "total": {
+          "mean": 149.5713,
+          "sd": 3.257636614172919,
+          "skew": 0.3952434269779287,
+          "q05_q50_q95": [
+            144.0,
+            149.0,
+            155.0
+          ]
+        },
+        "home_margin": {
+          "mean": 0.0801,
+          "sd": 2.9835488918400515,
+          "skew": 0.06402003756203416,
+          "q05_q50_q95": [
+            -5.0,
+            0.0,
+            5.0
+          ]
+        },
+        "home_win_probability": 0.4122,
+        "tie_probability": 0.19386
+      },
+      "default_changed": false,
+      "including_overtime": {
+        "total": {
+          "mean": 154.42286,
+          "sd": 10.785054910402634,
+          "skew": 2.5996034284255516,
+          "q05_q50_q95": [
+            146.0,
+            151.0,
+            177.0
+          ]
+        },
+        "home_margin": {
+          "mean": 0.35054,
+          "sd": 3.710954285409617,
+          "skew": 0.10538103363675733,
+          "q05_q50_q95": [
+            -5.0,
+            1.0,
+            6.0
+          ]
+        },
+        "home_win_probability": 0.5339,
+        "tie_probability": 0.0
+      },
+      "overtime_method": "2025 empirical complete-OT outcomes conditional on pregame pace/PPP; no player or period-specific OT policy"
+    }
+  },
+  "Leading 75\u201370": {
+    "state": {
+      "period": 2,
+      "remaining": 60,
+      "home_observed_fouls": 8,
+      "away_observed_fouls": 9,
+      "home_observed_fta": 9,
+      "away_observed_fta": 7,
+      "pregame_pace": 70,
+      "pregame_ppp": [
+        1.1,
+        1.05
+      ],
+      "first_half_pace": 34,
+      "clock_group_complete": true,
+      "pending_free_throws": 0,
+      "asof_day": 20818,
+      "home_score": 75,
+      "away_score": 70
+    },
+    "forecast": {
+      "method": "historical conditional continuation, 2025 library",
+      "scope": "research benchmark at completed clock checkpoints; not certified live betting prices",
+      "draws": 50000,
+      "seed": 20261231,
+      "training_season": 2025,
+      "neighbor_games": 200,
+      "effective_neighbor_games": 185.93034575910764,
+      "nearest_standardized_distance": 0.5607264290944706,
+      "remaining_mean_points": [
+        4.544330877083025,
+        4.154323974586371
+      ],
+      "remaining_mean_fta": [
+        4.725543529024266,
+        1.2545430223871425
+      ],
+      "remaining_mean_foul_events": [
+        0.7979700112647141,
+        2.558569320847274
+      ],
+      "remaining_possession_count": null,
+      "possession_count_reason": "Fine-clock count/ownership not certified; shot attempts are not labeled possessions.",
+      "regulation": {
+        "total": {
+          "mean": 153.67974,
+          "sd": 4.097893792230345,
+          "skew": 0.9040537160148133,
+          "q05_q50_q95": [
+            149.0,
+            153.0,
+            161.0
+          ]
+        },
+        "home_margin": {
+          "mean": 5.38162,
+          "sd": 2.822570845098489,
+          "skew": -0.3211285870042543,
+          "q05_q50_q95": [
+            0.0,
+            5.0,
+            10.0
+          ]
+        },
+        "home_win_probability": 0.93676,
+        "tie_probability": 0.0408
+      },
+      "default_changed": false,
+      "including_overtime": {
+        "total": {
+          "mean": 154.71316,
+          "sd": 6.832551705944127,
+          "skew": 3.7136945686104283,
+          "q05_q50_q95": [
+            149.0,
+            153.0,
+            166.0
+          ]
+        },
+        "home_margin": {
+          "mean": 5.44604,
+          "sd": 2.883395276128474,
+          "skew": -0.6805788706258326,
+          "q05_q50_q95": [
+            1.0,
+            5.0,
+            10.0
+          ]
+        },
+        "home_win_probability": 0.963,
+        "tie_probability": 0.0
+      },
+      "overtime_method": "2025 empirical complete-OT outcomes conditional on pregame pace/PPP; no player or period-specific OT policy"
+    }
+  },
+  "Leading 90\u201360": {
+    "state": {
+      "period": 2,
+      "remaining": 60,
+      "home_observed_fouls": 8,
+      "away_observed_fouls": 9,
+      "home_observed_fta": 9,
+      "away_observed_fta": 7,
+      "pregame_pace": 70,
+      "pregame_ppp": [
+        1.1,
+        1.05
+      ],
+      "first_half_pace": 34,
+      "clock_group_complete": true,
+      "pending_free_throws": 0,
+      "asof_day": 20818,
+      "home_score": 90,
+      "away_score": 60
+    },
+    "forecast": {
+      "method": "historical conditional continuation, 2025 library",
+      "scope": "research benchmark at completed clock checkpoints; not certified live betting prices",
+      "draws": 50000,
+      "seed": 20261231,
+      "training_season": 2025,
+      "neighbor_games": 200,
+      "effective_neighbor_games": 111.97177913635912,
+      "nearest_standardized_distance": 0.7202574934395098,
+      "remaining_mean_points": [
+        1.3480347546358262,
+        2.1045335242921075
+      ],
+      "remaining_mean_fta": [
+        0.19702330082960592,
+        0.8638257596884265
+      ],
+      "remaining_mean_foul_events": [
+        0.4929898545162352,
+        0.11453102187658411
+      ],
+      "remaining_possession_count": null,
+      "possession_count_reason": "Fine-clock count/ownership not certified; shot attempts are not labeled possessions.",
+      "regulation": {
+        "total": {
+          "mean": 153.4506,
+          "sd": 2.5618274024609855,
+          "skew": 0.5023407988672711,
+          "q05_q50_q95": [
+            150.0,
+            153.0,
+            157.0
+          ]
+        },
+        "home_margin": {
+          "mean": 29.2634,
+          "sd": 2.1342868691907375,
+          "skew": 0.435152740981073,
+          "q05_q50_q95": [
+            25.0,
+            29.0,
+            33.0
+          ]
+        },
+        "home_win_probability": 1.0,
+        "tie_probability": 0.0
+      },
+      "default_changed": false,
+      "including_overtime": {
+        "total": {
+          "mean": 153.4506,
+          "sd": 2.5618274024609855,
+          "skew": 0.5023407988672711,
+          "q05_q50_q95": [
+            150.0,
+            153.0,
+            157.0
+          ]
+        },
+        "home_margin": {
+          "mean": 29.2634,
+          "sd": 2.1342868691907375,
+          "skew": 0.435152740981073,
+          "q05_q50_q95": [
+            25.0,
+            29.0,
+            33.0
+          ]
+        },
+        "home_win_probability": 1.0,
+        "tie_probability": 0.0
+      },
+      "overtime_method": "2025 empirical complete-OT outcomes conditional on pregame pace/PPP; no player or period-specific OT policy"
+    }
+  }
+}

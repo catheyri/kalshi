@@ -1,0 +1,1762 @@
+{
+  "game_id": "401812065",
+  "team_order": [
+    "North Carolina A&T Aggies",
+    "Hampton Pirates"
+  ],
+  "draws_per_counterfactual": 50000,
+  "seed": 902104,
+  "sections": {
+    "first_half": [
+      {
+        "points": 26,
+        "fga": 28,
+        "fgm": 9,
+        "three_pa": 4,
+        "three_pm": 1,
+        "fta": 12,
+        "ftm": 7
+      },
+      {
+        "points": 30,
+        "fga": 28,
+        "fgm": 10,
+        "three_pa": 11,
+        "three_pm": 2,
+        "fta": 11,
+        "ftm": 8
+      }
+    ],
+    "second_half": [
+      {
+        "points": 45,
+        "fga": 23,
+        "fgm": 14,
+        "three_pa": 5,
+        "three_pm": 3,
+        "fta": 18,
+        "ftm": 14
+      },
+      {
+        "points": 40,
+        "fga": 22,
+        "fgm": 13,
+        "three_pa": 6,
+        "three_pm": 3,
+        "fta": 17,
+        "ftm": 11
+      }
+    ],
+    "last_two_minutes": [
+      {
+        "points": 11,
+        "fga": 5,
+        "fgm": 3,
+        "three_pa": 1,
+        "three_pm": 0,
+        "fta": 5,
+        "ftm": 5
+      },
+      {
+        "points": 6,
+        "fga": 2,
+        "fgm": 1,
+        "three_pa": 1,
+        "three_pm": 1,
+        "fta": 4,
+        "ftm": 3
+      }
+    ]
+  },
+  "half_possession_counts": [
+    [
+      32,
+      33
+    ],
+    [
+      32,
+      33
+    ]
+  ],
+  "pace_prior": 65.88498834276628,
+  "archived_pregame_mean": [
+    70.4665062359037,
+    71.23649471281519
+  ],
+  "saved_pregame_forecast": 143.1367,
+  "snapshots": [
+    {
+      "elapsed_seconds": 1200.0,
+      "remaining": 0.0,
+      "period": 1,
+      "score": [
+        26,
+        30
+      ],
+      "saved_mean": 124.943,
+      "pace_prior": 65.88498834276628,
+      "ppp_prior": [
+        1.0695381149542305,
+        1.08122497255684
+      ],
+      "ppp_updated": [
+        1.0127499352180305,
+        1.0319971402845485
+      ],
+      "observed_box": [
+        [
+          28,
+          12,
+          5,
+          3,
+          7,
+          26
+        ],
+        [
+          28,
+          11,
+          4,
+          5,
+          8,
+          30
+        ]
+      ],
+      "team_fouls": [
+        10,
+        11
+      ],
+      "actual_model": {
+        "mean": 125.0903,
+        "mcse": 0.055295584545544,
+        "expected_remaining_points": 69.0903,
+        "regulation_mean": 123.78362,
+        "expected_overtime_points": 1.30668,
+        "probability_overtime": 0.06258,
+        "remaining_possessions": [
+          34.7946,
+          34.22236
+        ],
+        "remaining_fta": [
+          8.84764,
+          9.19772
+        ],
+        "quantiles": {
+          "0.05": 106.0,
+          "0.5": 124.0,
+          "0.95": 146.0
+        },
+        "percentile_actual": 0.9044599999999999
+      },
+      "no_efficiency_update": {
+        "mean": 128.5109,
+        "mcse": 0.05610014410251873,
+        "expected_remaining_points": 72.51089999999999,
+        "regulation_mean": 127.13572,
+        "expected_overtime_points": 1.37518,
+        "probability_overtime": 0.06376,
+        "remaining_possessions": [
+          35.00702,
+          34.44238
+        ],
+        "remaining_fta": [
+          8.9207,
+          9.3064
+        ],
+        "quantiles": {
+          "0.05": 109.0,
+          "0.5": 128.0,
+          "0.95": 150.0
+        },
+        "percentile_actual": 0.85231
+      },
+      "pooled_behavior": {
+        "mean": 123.4302,
+        "mcse": 0.05158557725406989,
+        "expected_remaining_points": 67.4302,
+        "regulation_mean": 122.79734,
+        "expected_overtime_points": 0.63286,
+        "probability_overtime": 0.03476,
+        "remaining_possessions": [
+          34.38496,
+          33.88398
+        ],
+        "remaining_fta": [
+          7.40026,
+          7.60118
+        ],
+        "quantiles": {
+          "0.05": 105.0,
+          "0.5": 123.0,
+          "0.95": 143.0
+        },
+        "percentile_actual": 0.93303
+      },
+      "pooled_behavior_no_efficiency_update": {
+        "mean": 126.93208,
+        "mcse": 0.052778308503294895,
+        "expected_remaining_points": 70.93208,
+        "regulation_mean": 126.23186,
+        "expected_overtime_points": 0.70022,
+        "probability_overtime": 0.03632,
+        "remaining_possessions": [
+          34.61322,
+          34.11754
+        ],
+        "remaining_fta": [
+          7.4979,
+          7.66248
+        ],
+        "quantiles": {
+          "0.05": 109.0,
+          "0.5": 126.0,
+          "0.95": 147.0
+        },
+        "percentile_actual": 0.88607
+      }
+    },
+    {
+      "elapsed_seconds": 1721.0,
+      "remaining": 679.0,
+      "period": 2,
+      "score": [
+        40,
+        42
+      ],
+      "saved_mean": 124.0647,
+      "pace_prior": 65.88498834276628,
+      "ppp_prior": [
+        1.0695381149542305,
+        1.08122497255684
+      ],
+      "ppp_updated": [
+        1.0354693594660587,
+        1.0373306886103095
+      ],
+      "observed_box": [
+        [
+          36,
+          18,
+          7,
+          5,
+          11,
+          40
+        ],
+        [
+          38,
+          13,
+          8,
+          9,
+          9,
+          42
+        ]
+      ],
+      "team_fouls": [
+        4,
+        4
+      ],
+      "actual_model": {
+        "mean": 124.36144,
+        "mcse": 0.048297249145406826,
+        "expected_remaining_points": 42.36144,
+        "regulation_mean": 122.23644,
+        "expected_overtime_points": 2.125,
+        "probability_overtime": 0.09794,
+        "remaining_possessions": [
+          19.89038,
+          20.36104
+        ],
+        "remaining_fta": [
+          7.26526,
+          7.94452
+        ],
+        "quantiles": {
+          "0.05": 109.0,
+          "0.5": 123.0,
+          "0.95": 143.0
+        },
+        "percentile_actual": 0.9355600000000001
+      },
+      "no_efficiency_update": {
+        "mean": 125.6871,
+        "mcse": 0.04854226816740207,
+        "expected_remaining_points": 43.6871,
+        "regulation_mean": 123.57094,
+        "expected_overtime_points": 2.11616,
+        "probability_overtime": 0.09544,
+        "remaining_possessions": [
+          19.9668,
+          20.43118
+        ],
+        "remaining_fta": [
+          7.28152,
+          8.0033
+        ],
+        "quantiles": {
+          "0.05": 110.0,
+          "0.5": 125.0,
+          "0.95": 145.0
+        },
+        "percentile_actual": 0.92131
+      },
+      "pooled_behavior": {
+        "mean": 121.99044,
+        "mcse": 0.04186023910252251,
+        "expected_remaining_points": 39.99044000000001,
+        "regulation_mean": 121.03246,
+        "expected_overtime_points": 0.95798,
+        "probability_overtime": 0.05068,
+        "remaining_possessions": [
+          19.30902,
+          19.8139
+        ],
+        "remaining_fta": [
+          5.14676,
+          5.28524
+        ],
+        "quantiles": {
+          "0.05": 108.0,
+          "0.5": 121.0,
+          "0.95": 138.0
+        },
+        "percentile_actual": 0.96911
+      },
+      "pooled_behavior_no_efficiency_update": {
+        "mean": 123.40228,
+        "mcse": 0.042683671982961816,
+        "expected_remaining_points": 41.402280000000005,
+        "regulation_mean": 122.4,
+        "expected_overtime_points": 1.00228,
+        "probability_overtime": 0.05186,
+        "remaining_possessions": [
+          19.40238,
+          19.90738
+        ],
+        "remaining_fta": [
+          5.16514,
+          5.31002
+        ],
+        "quantiles": {
+          "0.05": 109.0,
+          "0.5": 123.0,
+          "0.95": 140.0
+        },
+        "percentile_actual": 0.9578899999999999
+      }
+    },
+    {
+      "elapsed_seconds": 2085.0,
+      "remaining": 315.0,
+      "period": 2,
+      "score": [
+        52,
+        60
+      ],
+      "saved_mean": 134.4504,
+      "pace_prior": 65.88498834276628,
+      "ppp_prior": [
+        1.0695381149542305,
+        1.08122497255684
+      ],
+      "ppp_updated": [
+        1.0611068858172432,
+        1.0891584429624512
+      ],
+      "observed_box": [
+        [
+          42,
+          20,
+          7,
+          6,
+          12,
+          52
+        ],
+        [
+          46,
+          19,
+          9,
+          9,
+          12,
+          60
+        ]
+      ],
+      "team_fouls": [
+        8,
+        7
+      ],
+      "actual_model": {
+        "mean": 134.5257,
+        "mcse": 0.0358220330880464,
+        "expected_remaining_points": 22.5257,
+        "regulation_mean": 133.43922,
+        "expected_overtime_points": 1.08648,
+        "probability_overtime": 0.0476,
+        "remaining_possessions": [
+          10.38758,
+          9.7963
+        ],
+        "remaining_fta": [
+          4.24098,
+          6.71406
+        ],
+        "quantiles": {
+          "0.05": 124.0,
+          "0.5": 134.0,
+          "0.95": 148.0
+        },
+        "percentile_actual": 0.84199
+      },
+      "no_efficiency_update": {
+        "mean": 134.57212,
+        "mcse": 0.03629136419830904,
+        "expected_remaining_points": 22.572120000000012,
+        "regulation_mean": 133.42388,
+        "expected_overtime_points": 1.14824,
+        "probability_overtime": 0.05018,
+        "remaining_possessions": [
+          10.41558,
+          9.8241
+        ],
+        "remaining_fta": [
+          4.23672,
+          6.71518
+        ],
+        "quantiles": {
+          "0.05": 124.0,
+          "0.5": 134.0,
+          "0.95": 148.0
+        },
+        "percentile_actual": 0.8441
+      }
+    },
+    {
+      "elapsed_seconds": 2288.0,
+      "remaining": 112.0,
+      "period": 2,
+      "score": [
+        60,
+        67
+      ],
+      "saved_mean": 138.1967,
+      "pace_prior": 65.88498834276628,
+      "ppp_prior": [
+        1.0695381149542305,
+        1.08122497255684
+      ],
+      "ppp_updated": [
+        1.0634000732192552,
+        1.0839471233949243
+      ],
+      "observed_box": [
+        [
+          46,
+          25,
+          7,
+          7,
+          16,
+          60
+        ],
+        [
+          49,
+          24,
+          9,
+          11,
+          16,
+          67
+        ]
+      ],
+      "team_fouls": [
+        10,
+        10
+      ],
+      "actual_model": {
+        "mean": 138.19156,
+        "mcse": 0.02795738413433118,
+        "expected_remaining_points": 11.19156000000001,
+        "regulation_mean": 137.55698,
+        "expected_overtime_points": 0.63458,
+        "probability_overtime": 0.02752,
+        "remaining_possessions": [
+          5.0463,
+          4.49274
+        ],
+        "remaining_fta": [
+          2.04818,
+          5.42084
+        ],
+        "quantiles": {
+          "0.05": 131.0,
+          "0.5": 137.0,
+          "0.95": 147.0
+        },
+        "percentile_actual": 0.76141
+      },
+      "no_efficiency_update": {
+        "mean": 138.229,
+        "mcse": 0.027902020544308417,
+        "expected_remaining_points": 11.229000000000013,
+        "regulation_mean": 137.60336,
+        "expected_overtime_points": 0.62564,
+        "probability_overtime": 0.02704,
+        "remaining_possessions": [
+          5.04548,
+          4.49262
+        ],
+        "remaining_fta": [
+          2.05822,
+          5.42542
+        ],
+        "quantiles": {
+          "0.05": 131.0,
+          "0.5": 137.0,
+          "0.95": 147.0
+        },
+        "percentile_actual": 0.75848
+      },
+      "pooled_behavior": {
+        "mean": 133.52212,
+        "mcse": 0.017726175516957095,
+        "expected_remaining_points": 6.522120000000001,
+        "regulation_mean": 133.33752,
+        "expected_overtime_points": 0.1846,
+        "probability_overtime": 0.00966,
+        "remaining_possessions": [
+          3.27198,
+          2.77126
+        ],
+        "remaining_fta": [
+          1.15222,
+          0.98452
+        ],
+        "quantiles": {
+          "0.05": 129.0,
+          "0.5": 133.0,
+          "0.95": 140.0
+        },
+        "percentile_actual": 0.97229
+      },
+      "pooled_behavior_no_efficiency_update": {
+        "mean": 133.53144,
+        "mcse": 0.017885889092482166,
+        "expected_remaining_points": 6.5314400000000035,
+        "regulation_mean": 133.33898,
+        "expected_overtime_points": 0.19246,
+        "probability_overtime": 0.01004,
+        "remaining_possessions": [
+          3.27264,
+          2.77482
+        ],
+        "remaining_fta": [
+          1.15186,
+          0.98206
+        ],
+        "quantiles": {
+          "0.05": 129.0,
+          "0.5": 133.0,
+          "0.95": 140.0
+        },
+        "percentile_actual": 0.97172
+      }
+    },
+    {
+      "elapsed_seconds": 2341.0,
+      "remaining": 59.0,
+      "period": 2,
+      "score": [
+        62,
+        68
+      ],
+      "saved_mean": 138.5679,
+      "pace_prior": 65.88498834276628,
+      "ppp_prior": [
+        1.0695381149542305,
+        1.08122497255684
+      ],
+      "ppp_updated": [
+        1.0626025880215286,
+        1.0775972666157856
+      ],
+      "observed_box": [
+        [
+          49,
+          25,
+          8,
+          7,
+          16,
+          62
+        ],
+        [
+          49,
+          26,
+          9,
+          12,
+          17,
+          68
+        ]
+      ],
+      "team_fouls": [
+        11,
+        10
+      ],
+      "actual_model": {
+        "mean": 138.62706,
+        "mcse": 0.025430164155840207,
+        "expected_remaining_points": 8.62706,
+        "regulation_mean": 138.04118,
+        "expected_overtime_points": 0.58588,
+        "probability_overtime": 0.02606,
+        "remaining_possessions": [
+          3.812,
+          3.30344
+        ],
+        "remaining_fta": [
+          1.48696,
+          4.98048
+        ],
+        "quantiles": {
+          "0.05": 133.0,
+          "0.5": 138.0,
+          "0.95": 146.0
+        },
+        "percentile_actual": 0.76725
+      },
+      "no_efficiency_update": {
+        "mean": 138.64524,
+        "mcse": 0.02533670353102227,
+        "expected_remaining_points": 8.645240000000001,
+        "regulation_mean": 138.06044,
+        "expected_overtime_points": 0.5848,
+        "probability_overtime": 0.02596,
+        "remaining_possessions": [
+          3.8161,
+          3.30586
+        ],
+        "remaining_fta": [
+          1.48168,
+          4.98194
+        ],
+        "quantiles": {
+          "0.05": 133.0,
+          "0.5": 138.0,
+          "0.95": 146.0
+        },
+        "percentile_actual": 0.76591
+      }
+    },
+    {
+      "elapsed_seconds": 2365.0,
+      "remaining": 35.0,
+      "period": 2,
+      "score": [
+        68,
+        68
+      ],
+      "saved_mean": 149.8712,
+      "pace_prior": 65.88498834276628,
+      "ppp_prior": [
+        1.0695381149542305,
+        1.08122497255684
+      ],
+      "ppp_updated": [
+        1.081564116564188,
+        1.0645702203559235
+      ],
+      "observed_box": [
+        [
+          50,
+          29,
+          8,
+          7,
+          20,
+          68
+        ],
+        [
+          49,
+          26,
+          9,
+          14,
+          17,
+          68
+        ]
+      ],
+      "team_fouls": [
+        11,
+        12
+      ],
+      "actual_model": {
+        "mean": 149.87928,
+        "mcse": 0.05523756654132356,
+        "expected_remaining_points": 13.879279999999994,
+        "regulation_mean": 138.25086,
+        "expected_overtime_points": 11.62842,
+        "probability_overtime": 0.51218,
+        "remaining_possessions": [
+          6.13018,
+          6.67904
+        ],
+        "remaining_fta": [
+          3.27086,
+          3.6937
+        ],
+        "quantiles": {
+          "0.05": 138.0,
+          "0.5": 147.0,
+          "0.95": 172.0
+        },
+        "percentile_actual": 0.36765000000000003
+      },
+      "no_efficiency_update": {
+        "mean": 149.80658,
+        "mcse": 0.054921599591727426,
+        "expected_remaining_points": 13.806579999999997,
+        "regulation_mean": 138.26414,
+        "expected_overtime_points": 11.54244,
+        "probability_overtime": 0.50886,
+        "remaining_possessions": [
+          6.08594,
+          6.634
+        ],
+        "remaining_fta": [
+          3.23654,
+          3.67926
+        ],
+        "quantiles": {
+          "0.05": 138.0,
+          "0.5": 146.0,
+          "0.95": 172.0
+        },
+        "percentile_actual": 0.36968
+      },
+      "pooled_behavior": {
+        "mean": 146.48092,
+        "mcse": 0.0460080411870477,
+        "expected_remaining_points": 10.480919999999998,
+        "regulation_mean": 137.8484,
+        "expected_overtime_points": 8.63252,
+        "probability_overtime": 0.4389,
+        "remaining_possessions": [
+          4.70892,
+          5.22596
+        ],
+        "remaining_fta": [
+          1.64132,
+          1.81832
+        ],
+        "quantiles": {
+          "0.05": 137.0,
+          "0.5": 141.0,
+          "0.95": 165.0
+        },
+        "percentile_actual": 0.50588
+      },
+      "pooled_behavior_no_efficiency_update": {
+        "mean": 146.42548,
+        "mcse": 0.04631393564581508,
+        "expected_remaining_points": 10.425479999999993,
+        "regulation_mean": 137.87288,
+        "expected_overtime_points": 8.5526,
+        "probability_overtime": 0.4331,
+        "remaining_possessions": [
+          4.66302,
+          5.18032
+        ],
+        "remaining_fta": [
+          1.63122,
+          1.79896
+        ],
+        "quantiles": {
+          "0.05": 137.0,
+          "0.5": 141.0,
+          "0.95": 165.0
+        },
+        "percentile_actual": 0.51127
+      }
+    },
+    {
+      "elapsed_seconds": 2375.0,
+      "remaining": 25.0,
+      "period": 2,
+      "score": [
+        68,
+        70
+      ],
+      "saved_mean": 146.6439,
+      "pace_prior": 65.88498834276628,
+      "ppp_prior": [
+        1.0695381149542305,
+        1.08122497255684
+      ],
+      "ppp_updated": [
+        1.081564116564188,
+        1.0709625857123857
+      ],
+      "observed_box": [
+        [
+          50,
+          29,
+          8,
+          7,
+          20,
+          68
+        ],
+        [
+          49,
+          28,
+          9,
+          14,
+          19,
+          70
+        ]
+      ],
+      "team_fouls": [
+        12,
+        12
+      ],
+      "actual_model": {
+        "mean": 146.67132,
+        "mcse": 0.049923874419126775,
+        "expected_remaining_points": 8.671320000000009,
+        "regulation_mean": 140.99186,
+        "expected_overtime_points": 5.67946,
+        "probability_overtime": 0.24884,
+        "remaining_possessions": [
+          4.04672,
+          3.67808
+        ],
+        "remaining_fta": [
+          2.1602,
+          2.91796
+        ],
+        "quantiles": {
+          "0.05": 138.0,
+          "0.5": 142.0,
+          "0.95": 169.0
+        },
+        "percentile_actual": 0.40628
+      },
+      "no_efficiency_update": {
+        "mean": 146.61516,
+        "mcse": 0.04948230121417828,
+        "expected_remaining_points": 8.615160000000003,
+        "regulation_mean": 140.99488,
+        "expected_overtime_points": 5.62028,
+        "probability_overtime": 0.24728,
+        "remaining_possessions": [
+          4.02034,
+          3.65548
+        ],
+        "remaining_fta": [
+          2.14792,
+          2.92458
+        ],
+        "quantiles": {
+          "0.05": 138.0,
+          "0.5": 142.0,
+          "0.95": 169.0
+        },
+        "percentile_actual": 0.40707000000000004
+      }
+    },
+    {
+      "elapsed_seconds": 2383.0,
+      "remaining": 17.0,
+      "period": 2,
+      "score": [
+        68,
+        70
+      ],
+      "saved_mean": 146.0633,
+      "pace_prior": 65.88498834276628,
+      "ppp_prior": [
+        1.0695381149542305,
+        1.08122497255684
+      ],
+      "ppp_updated": [
+        1.081564116564188,
+        1.0709625857123857
+      ],
+      "observed_box": [
+        [
+          50,
+          29,
+          8,
+          7,
+          20,
+          68
+        ],
+        [
+          49,
+          28,
+          9,
+          14,
+          19,
+          70
+        ]
+      ],
+      "team_fouls": [
+        12,
+        12
+      ],
+      "actual_model": {
+        "mean": 146.08618,
+        "mcse": 0.049169626937737326,
+        "expected_remaining_points": 8.086180000000013,
+        "regulation_mean": 140.65168,
+        "expected_overtime_points": 5.4345,
+        "probability_overtime": 0.23954,
+        "remaining_possessions": [
+          3.79206,
+          3.43764
+        ],
+        "remaining_fta": [
+          1.94664,
+          2.69356
+        ],
+        "quantiles": {
+          "0.05": 138.0,
+          "0.5": 141.0,
+          "0.95": 168.0
+        },
+        "percentile_actual": 0.46909
+      },
+      "no_efficiency_update": {
+        "mean": 146.00736,
+        "mcse": 0.04897109024681398,
+        "expected_remaining_points": 8.007360000000006,
+        "regulation_mean": 140.63722,
+        "expected_overtime_points": 5.37014,
+        "probability_overtime": 0.2362,
+        "remaining_possessions": [
+          3.75798,
+          3.40618
+        ],
+        "remaining_fta": [
+          1.9181,
+          2.69246
+        ],
+        "quantiles": {
+          "0.05": 138.0,
+          "0.5": 141.0,
+          "0.95": 168.0
+        },
+        "percentile_actual": 0.47312
+      }
+    },
+    {
+      "elapsed_seconds": 2396.0,
+      "remaining": 4.0,
+      "period": 2,
+      "score": [
+        71,
+        70
+      ],
+      "saved_mean": 142.7622,
+      "pace_prior": 65.88498834276628,
+      "ppp_prior": [
+        1.0695381149542305,
+        1.08122497255684
+      ],
+      "ppp_updated": [
+        1.090403256712151,
+        1.0709625857123857
+      ],
+      "observed_box": [
+        [
+          51,
+          30,
+          8,
+          7,
+          21,
+          71
+        ],
+        [
+          49,
+          28,
+          9,
+          14,
+          19,
+          70
+        ]
+      ],
+      "team_fouls": [
+        12,
+        13
+      ],
+      "actual_model": {
+        "mean": 142.7625,
+        "mcse": 0.02688622569983834,
+        "expected_remaining_points": 1.7624999999999886,
+        "regulation_mean": 141.4902,
+        "expected_overtime_points": 1.2723,
+        "probability_overtime": 0.05548,
+        "remaining_possessions": [
+          0.65036,
+          0.86472
+        ],
+        "remaining_fta": [
+          0.4235,
+          0.59606
+        ],
+        "quantiles": {
+          "0.05": 141.0,
+          "0.5": 141.0,
+          "0.95": 155.0
+        },
+        "percentile_actual": 0.3811
+      },
+      "no_efficiency_update": {
+        "mean": 142.75984,
+        "mcse": 0.026686429262794523,
+        "expected_remaining_points": 1.759839999999997,
+        "regulation_mean": 141.49176,
+        "expected_overtime_points": 1.26808,
+        "probability_overtime": 0.05548,
+        "remaining_possessions": [
+          0.6487,
+          0.86398
+        ],
+        "remaining_fta": [
+          0.4203,
+          0.59676
+        ],
+        "quantiles": {
+          "0.05": 141.0,
+          "0.5": 141.0,
+          "0.95": 155.0
+        },
+        "percentile_actual": 0.38078
+      }
+    }
+  ],
+  "late_events": [
+    {
+      "id": 431,
+      "period": 2,
+      "remaining": 112.0,
+      "kind": "Three Point Jumper",
+      "side": 1,
+      "text": "Elijah Kennedy, 3pt jumpshot   made - Etienne Strothers, assist",
+      "result": "made",
+      "value": 3,
+      "points": 3,
+      "attempt": null,
+      "attempts": null,
+      "player": "9336252",
+      "foul": null
+    },
+    {
+      "id": 432,
+      "period": 2,
+      "remaining": 93.0,
+      "kind": "Two Point Jumper",
+      "side": 0,
+      "text": "Lewis Walker, 2pt floatingjumpshot pointsinthepaint;  missed",
+      "result": "missed",
+      "value": 2,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809762",
+      "foul": null
+    },
+    {
+      "id": 433,
+      "period": 2,
+      "remaining": 92.0,
+      "kind": "Offensive Rebound",
+      "side": 0,
+      "text": "Will Felton, rebound offensive",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "9336440",
+      "foul": null
+    },
+    {
+      "id": 434,
+      "period": 2,
+      "remaining": 92.0,
+      "kind": "Layup",
+      "side": 0,
+      "text": "Will Felton, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",
+      "result": "made",
+      "value": 2,
+      "points": 2,
+      "attempt": null,
+      "attempts": null,
+      "player": "9336440",
+      "foul": null
+    },
+    {
+      "id": 435,
+      "period": 2,
+      "remaining": 92.0,
+      "kind": "Timeout",
+      "side": 0,
+      "text": "Team, timeout full",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "0:team",
+      "foul": null
+    },
+    {
+      "id": 436,
+      "period": 2,
+      "remaining": 82.0,
+      "kind": "Draw Foul",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, foulon",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 437,
+      "period": 2,
+      "remaining": 82.0,
+      "kind": "Free Throw",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, freethrow 1of2   missed",
+      "result": "missed",
+      "value": 1,
+      "points": 0,
+      "attempt": 1,
+      "attempts": 2,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 438,
+      "period": 2,
+      "remaining": 82.0,
+      "kind": "Commits Foul",
+      "side": 0,
+      "text": "Zamoku Weluche-Ume, foul personal 2freethrow;",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809755",
+      "foul": {
+        "kind": "common",
+        "attempts": 2,
+        "one": false,
+        "counts": true,
+        "special": false
+      }
+    },
+    {
+      "id": 439,
+      "period": 2,
+      "remaining": 82.0,
+      "kind": "Deadball Rebound",
+      "side": 1,
+      "text": "Team, rebound offensivedeadball",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "1:team",
+      "foul": null
+    },
+    {
+      "id": 440,
+      "period": 2,
+      "remaining": 82.0,
+      "kind": "Free Throw",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, freethrow 2of2   made",
+      "result": "made",
+      "value": 1,
+      "points": 1,
+      "attempt": 2,
+      "attempts": 2,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 441,
+      "period": 2,
+      "remaining": 68.0,
+      "kind": "Three Point Jumper",
+      "side": 0,
+      "text": "Zamoku Weluche-Ume, 3pt jumpshot   missed",
+      "result": "missed",
+      "value": 3,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809755",
+      "foul": null
+    },
+    {
+      "id": 442,
+      "period": 2,
+      "remaining": 66.0,
+      "kind": "Defensive Rebound",
+      "side": 1,
+      "text": "Team, rebound defensive team;",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "1:team",
+      "foul": null
+    },
+    {
+      "id": 443,
+      "period": 2,
+      "remaining": 66.0,
+      "kind": "Leaves Game",
+      "side": 0,
+      "text": "Zamoku Weluche-Ume, substitution out",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809755",
+      "foul": null
+    },
+    {
+      "id": 444,
+      "period": 2,
+      "remaining": 66.0,
+      "kind": "Enters Game",
+      "side": 0,
+      "text": "Bryson Ogletree, substitution in",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "9336448",
+      "foul": null
+    },
+    {
+      "id": 445,
+      "period": 2,
+      "remaining": 59.0,
+      "kind": "Turnover",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, turnover lostball",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 446,
+      "period": 2,
+      "remaining": 59.0,
+      "kind": "Steal",
+      "side": 0,
+      "text": "Trent Middleton Jr., steal",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809758",
+      "foul": null
+    },
+    {
+      "id": 447,
+      "period": 2,
+      "remaining": 57.0,
+      "kind": "Layup",
+      "side": 0,
+      "text": "Bryson Ogletree, 2pt layup fromturnover;pointsinthepaint;  made - Mujahiid Burton, assist",
+      "result": "made",
+      "value": 2,
+      "points": 2,
+      "attempt": null,
+      "attempts": null,
+      "player": "9336448",
+      "foul": null
+    },
+    {
+      "id": 448,
+      "period": 2,
+      "remaining": 47.0,
+      "kind": "Turnover",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, turnover lostball",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 449,
+      "period": 2,
+      "remaining": 47.0,
+      "kind": "Steal",
+      "side": 0,
+      "text": "Trent Middleton Jr., steal",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809758",
+      "foul": null
+    },
+    {
+      "id": 450,
+      "period": 2,
+      "remaining": 43.0,
+      "kind": "Draw Foul",
+      "side": 0,
+      "text": "Lewis Walker, foulon",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809762",
+      "foul": null
+    },
+    {
+      "id": 451,
+      "period": 2,
+      "remaining": 43.0,
+      "kind": "Commits Foul",
+      "side": 1,
+      "text": "Etienne Strothers, foul personal shooting;2freethrow;",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "9336247",
+      "foul": {
+        "kind": "shooting",
+        "attempts": 2,
+        "one": false,
+        "counts": true,
+        "special": false
+      }
+    },
+    {
+      "id": 452,
+      "period": 2,
+      "remaining": 43.0,
+      "kind": "Timeout",
+      "side": 1,
+      "text": "Team, timeout short",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "1:team",
+      "foul": null
+    },
+    {
+      "id": 453,
+      "period": 2,
+      "remaining": 43.0,
+      "kind": "Free Throw",
+      "side": 0,
+      "text": "Lewis Walker, freethrow 1of2 fromturnover;  made",
+      "result": "made",
+      "value": 1,
+      "points": 1,
+      "attempt": 1,
+      "attempts": 2,
+      "player": "10809762",
+      "foul": null
+    },
+    {
+      "id": 454,
+      "period": 2,
+      "remaining": 43.0,
+      "kind": "Free Throw",
+      "side": 0,
+      "text": "Lewis Walker, freethrow 2of2 fromturnover;  made",
+      "result": "made",
+      "value": 1,
+      "points": 1,
+      "attempt": 2,
+      "attempts": 2,
+      "player": "10809762",
+      "foul": null
+    },
+    {
+      "id": 455,
+      "period": 2,
+      "remaining": 35.0,
+      "kind": "Turnover",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, turnover badpass",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 456,
+      "period": 2,
+      "remaining": 35.0,
+      "kind": "Commits Foul",
+      "side": 1,
+      "text": "Xzavier Long, foul personal 2freethrow;",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "9336257",
+      "foul": {
+        "kind": "common",
+        "attempts": 2,
+        "one": false,
+        "counts": true,
+        "special": false
+      }
+    },
+    {
+      "id": 457,
+      "period": 2,
+      "remaining": 35.0,
+      "kind": "Draw Foul",
+      "side": 0,
+      "text": "Lewis Walker, foulon",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809762",
+      "foul": null
+    },
+    {
+      "id": 458,
+      "period": 2,
+      "remaining": 35.0,
+      "kind": "Steal",
+      "side": 0,
+      "text": "Lewis Walker, steal",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809762",
+      "foul": null
+    },
+    {
+      "id": 459,
+      "period": 2,
+      "remaining": 35.0,
+      "kind": "Enters Game",
+      "side": 1,
+      "text": "Daniel Johnson, substitution in",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "9336253",
+      "foul": null
+    },
+    {
+      "id": 460,
+      "period": 2,
+      "remaining": 35.0,
+      "kind": "Leaves Game",
+      "side": 1,
+      "text": "Xzavier Long, substitution out",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "9336257",
+      "foul": null
+    },
+    {
+      "id": 461,
+      "period": 2,
+      "remaining": 35.0,
+      "kind": "Free Throw",
+      "side": 0,
+      "text": "Lewis Walker, freethrow 1of2 fromturnover;  made",
+      "result": "made",
+      "value": 1,
+      "points": 1,
+      "attempt": 1,
+      "attempts": 2,
+      "player": "10809762",
+      "foul": null
+    },
+    {
+      "id": 462,
+      "period": 2,
+      "remaining": 35.0,
+      "kind": "Free Throw",
+      "side": 0,
+      "text": "Lewis Walker, freethrow 2of2 fromturnover;  made",
+      "result": "made",
+      "value": 1,
+      "points": 1,
+      "attempt": 2,
+      "attempts": 2,
+      "player": "10809762",
+      "foul": null
+    },
+    {
+      "id": 463,
+      "period": 2,
+      "remaining": 25.0,
+      "kind": "Commits Foul",
+      "side": 0,
+      "text": "Trent Middleton Jr., foul personal 2freethrow;",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809758",
+      "foul": {
+        "kind": "common",
+        "attempts": 2,
+        "one": false,
+        "counts": true,
+        "special": false
+      }
+    },
+    {
+      "id": 464,
+      "period": 2,
+      "remaining": 25.0,
+      "kind": "Draw Foul",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, foulon",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 465,
+      "period": 2,
+      "remaining": 25.0,
+      "kind": "Free Throw",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, freethrow 1of2   made",
+      "result": "made",
+      "value": 1,
+      "points": 1,
+      "attempt": 1,
+      "attempts": 2,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 466,
+      "period": 2,
+      "remaining": 25.0,
+      "kind": "Free Throw",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, freethrow 2of2   made",
+      "result": "made",
+      "value": 1,
+      "points": 1,
+      "attempt": 2,
+      "attempts": 2,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 467,
+      "period": 2,
+      "remaining": 17.0,
+      "kind": "Timeout",
+      "side": 0,
+      "text": "Team, timeout short",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "0:team",
+      "foul": null
+    },
+    {
+      "id": 468,
+      "period": 2,
+      "remaining": 4.0,
+      "kind": "Layup",
+      "side": 0,
+      "text": "Trent Middleton Jr., 2pt drivinglayup pointsinthepaint;  made",
+      "result": "made",
+      "value": 2,
+      "points": 2,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809758",
+      "foul": null
+    },
+    {
+      "id": 469,
+      "period": 2,
+      "remaining": 4.0,
+      "kind": "Timeout",
+      "side": 1,
+      "text": "Team, timeout short",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "1:team",
+      "foul": null
+    },
+    {
+      "id": 470,
+      "period": 2,
+      "remaining": 4.0,
+      "kind": "Draw Foul",
+      "side": 0,
+      "text": "Trent Middleton Jr., foulon",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10809758",
+      "foul": null
+    },
+    {
+      "id": 471,
+      "period": 2,
+      "remaining": 4.0,
+      "kind": "Commits Foul",
+      "side": 1,
+      "text": "Josh Ogundele, foul personal shooting;1freethrow;",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10804049",
+      "foul": {
+        "kind": "shooting",
+        "attempts": 1,
+        "one": false,
+        "counts": true,
+        "special": false
+      }
+    },
+    {
+      "id": 472,
+      "period": 2,
+      "remaining": 4.0,
+      "kind": "Leaves Game",
+      "side": 1,
+      "text": "Josh Ogundele, substitution out",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10804049",
+      "foul": null
+    },
+    {
+      "id": 473,
+      "period": 2,
+      "remaining": 4.0,
+      "kind": "Enters Game",
+      "side": 1,
+      "text": "Kody Williams, substitution in",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10804039",
+      "foul": null
+    },
+    {
+      "id": 474,
+      "period": 2,
+      "remaining": 4.0,
+      "kind": "Free Throw",
+      "side": 0,
+      "text": "Trent Middleton Jr., freethrow 1of1   made",
+      "result": "made",
+      "value": 1,
+      "points": 1,
+      "attempt": 1,
+      "attempts": 1,
+      "player": "10809758",
+      "foul": null
+    },
+    {
+      "id": 475,
+      "period": 2,
+      "remaining": 0.0,
+      "kind": "Two Point Jumper",
+      "side": 1,
+      "text": "Jalyke Gaines-Wyatt, 2pt floatingjumpshot pointsinthepaint;  missed",
+      "result": "missed",
+      "value": 2,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "10804046",
+      "foul": null
+    },
+    {
+      "id": 476,
+      "period": 2,
+      "remaining": 0.0,
+      "kind": "Deadball Rebound",
+      "side": 1,
+      "text": "Team, rebound offensivedeadball",
+      "result": null,
+      "value": null,
+      "points": 0,
+      "attempt": null,
+      "attempts": null,
+      "player": "1:team",
+      "foul": null
+    }
+  ],
+  "replay_sha256": "40f53151b71adf1d283def41b9ffe8b0d37aef28b3cf65d1125e1a922a627bb6",
+  "freeze_sha256": "19d6d48d3fdf177741d0d5112cdcca408f0e1fc58b646b9e68c76c92baec6d08",
+  "script_sha256": "9c52db277136280985e6920496de80cfde29f2c44e863304d413ae286c8c39ac",
+  "frozen_files_verified": true,
+  "defaults_changed": false,
+  "limitations": [
+    "Single-game post-hoc explanation, not calibration validation.",
+    "Counterfactuals hold the observed state fixed; pooled behavior changes timing, shot mix, and accuracy together.",
+    "Recorded possession counts are reconstruction outputs, not ground truth."
+  ]
+}

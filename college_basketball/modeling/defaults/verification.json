@@ -1,0 +1,153 @@
+{
+  "created_at_utc": "2026-12-31T06:00:02.645926+00:00",
+  "release_id": "cbb-defaults-2026-12-30",
+  "checks": [
+    "All packaged assets and source digests unchanged",
+    "Exact V2 score/transition replay: halftime_blowout",
+    "Exact V2 score/transition replay: one_and_one",
+    "Exact V2 score/transition replay: overtime_start",
+    "Exact V2 score/transition replay: leader_ball",
+    "Exact V2 score/transition replay: short_shot_clock",
+    "Exact means/covariances/components for all 11516 pregame forecasts",
+    "Unchanged frozen archive: live_v1",
+    "Unchanged frozen archive: live_fouls_v2",
+    "Unchanged frozen archive: live_volume_ot_v3",
+    "Unchanged frozen archive: live_update_research_v1",
+    "Unchanged frozen archive: efficiency_persistence_v1",
+    "Combined protocol, source archives and uncertainty contract unchanged",
+    "Eight portable default-interface tests passed"
+  ],
+  "existing_suites": [
+    {
+      "directory": "college_basketball/data_collection",
+      "tests": 7,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/dataset",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/kalshi",
+      "tests": 6,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/lineups",
+      "tests": 15,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling",
+      "tests": 15,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling/combined_v1",
+      "tests": 12,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling/drift_v1",
+      "tests": 9,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling/efficiency",
+      "tests": 14,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling/efficiency/bias_v1",
+      "tests": 11,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling/efficiency/conference_v2",
+      "tests": 9,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling/game_state_v1",
+      "tests": 11,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling/joint_uncertainty_v1",
+      "tests": 16,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling/live_v1",
+      "tests": 30,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/modeling/research_cycle_v1",
+      "tests": 13,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/possession",
+      "tests": 549,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/possession/approximate",
+      "tests": 16,
+      "passed": true
+    },
+    {
+      "directory": "college_basketball/research",
+      "tests": 8,
+      "passed": true
+    }
+  ],
+  "existing_test_executions": 746,
+  "portable_tests": 8,
+  "live_exact_replay_paths": 5120,
+  "passed": true,
+  "discovery_notes": "Kalshi tests require package imports; pace discovery is limited to test_pace.py to avoid cross-experiment short-import collisions. Correct invocations passed without source changes.",
+  "clean_checkout": {
+    "source_commit": "87dbb7f4a06b8fb98e068d852c9b3976a410b7c6",
+    "ignored_research_data_present": false,
+    "checks": [
+      {
+        "command": [
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "college_basketball/modeling/defaults",
+          "-p",
+          "test_*.py"
+        ],
+        "passed": true
+      },
+      {
+        "command": [
+          "college_basketball/modeling/defaults/predict.py",
+          "pregame",
+          "--game-id",
+          "401813272",
+          "--draws",
+          "128"
+        ],
+        "passed": true
+      },
+      {
+        "command": [
+          "college_basketball/modeling/defaults/predict.py",
+          "live",
+          "--state",
+          "college_basketball/modeling/live_v1/examples/halftime_blowout.json",
+          "--draws",
+          "128"
+        ],
+        "passed": true
+      }
+    ],
+    "passed": true
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "created_at_utc": "2026-12-31T05:41:29.454051+00:00",
+  "calibration_sha256": "3e8d5ef2af46d7da04107c3ee1112066ee7bbf47986e53b452c73bdd30301036",
+  "checked_states": [
+    {
+      "season": 2025,
+      "scope": "ot_holdout",
+      "checkpoint": "ot1_120",
+      "game_id": "401721944",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "ot_holdout",
+      "checkpoint": "ot1_15",
+      "game_id": "401722201",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "ot_holdout",
+      "checkpoint": "ot1_240",
+      "game_id": "401722494",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "ot_holdout",
+      "checkpoint": "ot1_30",
+      "game_id": "401751912",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "ot_holdout",
+      "checkpoint": "ot1_60",
+      "game_id": "401725694",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "ot_train",
+      "checkpoint": "ot1_120",
+      "game_id": "401714579",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "ot_train",
+      "checkpoint": "ot1_15",
+      "game_id": "401714529",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "ot_train",
+      "checkpoint": "ot1_240",
+      "game_id": "401722519",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "ot_train",
+      "checkpoint": "ot1_30",
+      "game_id": "401724907",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "ot_train",
+      "checkpoint": "ot1_60",
+      "game_id": "401727306",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "train",
+      "checkpoint": "h1_10min",
+      "game_id": "401710003",
+      "paths": 512
+    },
+    {
+      "season": 2025,
+      "scope": "train",
+      "checkpoint": "halftime",
+      "game_id": "401718139",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "diagnostic",
+      "checkpoint": "halftime",
+      "game_id": "401811994",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "fresh",
+      "checkpoint": "h1_10min",
+      "game_id": "401813442",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "fresh",
+      "checkpoint": "halftime",
+      "game_id": "401826055",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "fresh",
+      "checkpoint": "p2_120",
+      "game_id": "401806374",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "fresh",
+      "checkpoint": "p2_15",
+      "game_id": "401823391",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "fresh",
+      "checkpoint": "p2_30",
+      "game_id": "401808636",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "fresh",
+      "checkpoint": "p2_300",
+      "game_id": "401807750",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "fresh",
+      "checkpoint": "p2_60",
+      "game_id": "401826746",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "fresh",
+      "checkpoint": "p2_600",
+      "game_id": "401808191",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "fresh",
+      "checkpoint": "p2_900",
+      "game_id": "401827691",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "ot_diagnostic",
+      "checkpoint": "ot1_120",
+      "game_id": "401851381",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "ot_diagnostic",
+      "checkpoint": "ot1_15",
+      "game_id": "401807740",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "ot_diagnostic",
+      "checkpoint": "ot1_240",
+      "game_id": "401823922",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "ot_diagnostic",
+      "checkpoint": "ot1_30",
+      "game_id": "401812127",
+      "paths": 512
+    },
+    {
+      "season": 2026,
+      "scope": "ot_diagnostic",
+      "checkpoint": "ot1_60",
+      "game_id": "401804890",
+      "paths": 512
+    }
+  ],
+  "checked_paths": 13824,
+  "checks": [
+    "v1 and v2 artifacts unchanged",
+    "all pre-evaluation lock hashes unchanged",
+    "official score and simulated scoring-component conservation",
+    "field-goal and free-throw makes do not exceed attempts",
+    "finite completed scores with no ties or lost observed points",
+    "raw efficiency updating remains disabled",
+    "public simulate API metadata"
+  ],
+  "defaults_changed": false
+}

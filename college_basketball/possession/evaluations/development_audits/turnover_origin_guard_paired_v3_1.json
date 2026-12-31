@@ -1,0 +1,4286 @@
+{
+  "created_at_utc": "2026-12-29T22:09:44.529047+00:00",
+  "scope": "Previously known development games only. Paired identical current engine with old unconstrained tag helper versus guarded non-turnover-origin helper; no input edits or new holdout access.",
+  "summary": {
+    "games": 122,
+    "gains": [],
+    "losses": [],
+    "accepted_count_changes": [],
+    "dependencies_before": 126,
+    "dependencies_after": 6
+  },
+  "results": [
+    {
+      "game_id": "401817457",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "SMU": 80,
+          "Arkansas St.": 81
+        },
+        "status": "count_certified",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              534,
+              535,
+              533
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "SMU": 80,
+          "Arkansas St.": 81
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401721793",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 63,
+          "New Hampshire": 63
+        },
+        "status": "count_certified",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              183,
+              184,
+              182
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          },
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              183,
+              184,
+              185
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 63,
+          "New Hampshire": 63
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401724707",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Texas Southern": 66,
+          "Texas St.": 65
+        },
+        "status": "count_certified",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              385,
+              386,
+              384
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Texas Southern": 66,
+          "Texas St.": 65
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401824131",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "UC Davis": 73,
+          "Seattle U": 73
+        },
+        "status": "count_certified",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              342,
+              343,
+              341
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "UC Davis": 73,
+          "Seattle U": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401600131",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 69,
+          "Abilene Christian": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              242,
+              244,
+              240
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 69,
+          "Abilene Christian": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              238,
+              239,
+              242,
+              244,
+              240
+            ],
+            "detail": {
+              "origin_event_ids": [
+                238,
+                239
+              ],
+              "turnover_event_id": 242,
+              "steal_event_id": 244,
+              "shot_event_id": 240,
+              "rule": "A unique prior ordinary opposing made basket followed only by own misses/offensive rebounds establishes a non-turnover origin for the offense entering this clock. The explicitly tagged shot must therefore follow the unique current opposing turnover and named same-shooter steal. Earlier-turnover-origin possibilities, other control/award phases, retained baskets and corrected clocks block this inference. No event or statistic is changed."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "401812335",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Mercyhurst": 65,
+          "Le Moyne": 65
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              426,
+              427,
+              428
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Mercyhurst": 65,
+          "Le Moyne": 65
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401724869",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Boston College": 82,
+          "Notre Dame": 83
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              14,
+              16,
+              9
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Boston College": 82,
+          "Notre Dame": 83
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              7,
+              14,
+              16,
+              9
+            ],
+            "detail": {
+              "origin_event_ids": [
+                7
+              ],
+              "turnover_event_id": 14,
+              "steal_event_id": 16,
+              "shot_event_id": 9,
+              "rule": "A unique prior ordinary opposing made basket followed only by own misses/offensive rebounds establishes a non-turnover origin for the offense entering this clock. The explicitly tagged shot must therefore follow the unique current opposing turnover and named same-shooter steal. Earlier-turnover-origin possibilities, other control/award phases, retained baskets and corrected clocks block this inference. No event or statistic is changed."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "401830281",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "UIC": 68,
+          "Indiana St.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              431,
+              432,
+              433
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "UIC": 68,
+          "Indiana St.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401830885",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "LSU": 69,
+          "DePaul": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              494,
+              495,
+              496
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "LSU": 69,
+          "DePaul": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401587249",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Southeast Mo. St.": 88,
+          "Southern Ind.": 90
+        },
+        "status": "unresolved",
+        "blockers": [
+          "ambiguous_possession_count"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              324,
+              325,
+              326
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Southeast Mo. St.": 88,
+          "Southern Ind.": 90
+        },
+        "status": "unresolved",
+        "blockers": [
+          "ambiguous_possession_count"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401719146",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Butler": 74,
+          "Georgetown": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              415,
+              416,
+              417
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Butler": 74,
+          "Georgetown": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401721744",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Brown": 66,
+          "Penn": 64
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              244,
+              245,
+              242
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Brown": 66,
+          "Penn": 64
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401744546",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Western Ky.": 68,
+          "FIU": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              256,
+              257,
+              258
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Western Ky.": 68,
+          "FIU": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401808678",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Georgia St.": 69,
+          "Ga. Southern": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              289,
+              290,
+              291
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Georgia St.": 69,
+          "Ga. Southern": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401594449",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Fresno St.": 63,
+          "Air Force": 63
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              357,
+              358,
+              359
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Fresno St.": 63,
+          "Air Force": 63
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401597408",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Southern Ill.": 66,
+          "North Dakota St.": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              210,
+              211,
+              212
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Southern Ill.": 66,
+          "North Dakota St.": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401600363",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Nebraska": 74,
+          "Wisconsin": 75
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              198,
+              199,
+              200
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Nebraska": 74,
+          "Wisconsin": 75
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401722609",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Southern Ind.": 78,
+          "Indiana St.": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              62,
+              63,
+              61
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Southern Ind.": 78,
+          "Indiana St.": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401700196",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "FIU": 75,
+          "UTEP": 75
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              285,
+              286,
+              284
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "FIU": 75,
+          "UTEP": 75
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401573598",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "UTEP": 82,
+          "Western Ky.": 83
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              354,
+              356,
+              357
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "UTEP": 82,
+          "Western Ky.": 83
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              352,
+              354,
+              356,
+              357
+            ],
+            "detail": {
+              "origin_event_ids": [
+                352
+              ],
+              "turnover_event_id": 354,
+              "steal_event_id": 356,
+              "shot_event_id": 357,
+              "rule": "A unique prior ordinary opposing made basket followed only by own misses/offensive rebounds establishes a non-turnover origin for the offense entering this clock. The explicitly tagged shot must therefore follow the unique current opposing turnover and named same-shooter steal. Earlier-turnover-origin possibilities, other control/award phases, retained baskets and corrected clocks block this inference. No event or statistic is changed."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "401823335",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Long Beach St.": 75,
+          "CSU Bakersfield": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              70,
+              71,
+              72
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Long Beach St.": 75,
+          "CSU Bakersfield": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401625654",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Stetson": 69,
+          "Queens (NC)": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              404,
+              405,
+              406
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Stetson": 69,
+          "Queens (NC)": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401711602",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Austin Peay": 81,
+          "Eastern Ky.": 82
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              164,
+              165,
+              166
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Austin Peay": 81,
+          "Eastern Ky.": 82
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401719372",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Northern Colo.": 81,
+          "Prairie View": 80
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              284,
+              285,
+              286
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Northern Colo.": 81,
+          "Prairie View": 80
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401597839",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Duquesne": 72,
+          "Cleary": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              453,
+              454,
+              455
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Duquesne": 72,
+          "Cleary": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401597972",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Boston U.": 65,
+          "Lehigh": 64
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              81,
+              82,
+              80
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Boston U.": 65,
+          "Lehigh": 64
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401604782",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "A&M-Corpus Christi": 82,
+          "Dallas Christian": 81
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              401,
+              402,
+              403
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "A&M-Corpus Christi": 82,
+          "Dallas Christian": 81
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401593771",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "La Salle": 69,
+          "Southern Ind.": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              172,
+              173,
+              174
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "La Salle": 69,
+          "Southern Ind.": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401722042",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Bethune-Cookman": 69,
+          "Mississippi Val.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              147,
+              149,
+              146
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Bethune-Cookman": 69,
+          "Mississippi Val.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401731990",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Grambling": 76,
+          "Biblical Stud. (TX)": 77
+        },
+        "status": "count_certified",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              191,
+              192,
+              190
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Grambling": 76,
+          "Biblical Stud. (TX)": 77
+        },
+        "status": "count_certified",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401601811",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "UNI": 72,
+          "Belmont": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              332,
+              333,
+              334
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          },
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              410,
+              411,
+              412
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "UNI": 72,
+          "Belmont": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401823736",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Fresno St.": 72,
+          "CSU Bakersfield": 70
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              135,
+              136,
+              137
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Fresno St.": 72,
+          "CSU Bakersfield": 70
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401721852",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 67,
+          "Navy": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              227,
+              228,
+              229
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 67,
+          "Navy": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401706279",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Siena": 78,
+          "Canisius": 79
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              307,
+              309,
+              306
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Siena": 78,
+          "Canisius": 79
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401858194",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Seattle U": 75,
+          "St. Thomas (MN)": 75
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              228,
+              229,
+              227
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Seattle U": 75,
+          "St. Thomas (MN)": 75
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401583832",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Texas Southern": 74,
+          "Jackson St.": 73
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              297,
+              298,
+              299
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Texas Southern": 74,
+          "Jackson St.": 73
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401587171",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Princeton": 66,
+          "Bryn Athyn": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              393,
+              397,
+              399
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Princeton": 66,
+          "Bryn Athyn": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401573483",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "UC Riverside": 71,
+          "UC Davis": 71
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              264,
+              266,
+              262
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "UC Riverside": 71,
+          "UC Davis": 71
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401812057",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Hampton": 70,
+          "William & Mary": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              510,
+              511,
+              512
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Hampton": 70,
+          "William & Mary": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401813287",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 74,
+          "Texas A&M": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              286,
+              287,
+              288
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 74,
+          "Texas A&M": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401722413",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "UC San Diego": 73,
+          "Occidental": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              8,
+              9,
+              10
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "UC San Diego": 73,
+          "Occidental": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401598762",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Boise St.": 66,
+          "Cal St. Fullerton": 64
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              24,
+              25,
+              26
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Boise St.": 66,
+          "Cal St. Fullerton": 64
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401582120",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Fordham": 72,
+          "Norfolk St.": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              571,
+              572,
+              573
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Fordham": 72,
+          "Norfolk St.": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401827435",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Tennessee": 66,
+          "Rutgers": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              535,
+              536,
+              534
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Tennessee": 66,
+          "Rutgers": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401587956",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "The Citadel": 75,
+          "VMI": 74
+        },
+        "status": "unresolved",
+        "blockers": [
+          "incomplete_ft_trip",
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              369,
+              372,
+              373
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "The Citadel": 75,
+          "VMI": 74
+        },
+        "status": "unresolved",
+        "blockers": [
+          "incomplete_ft_trip",
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401574640",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Bethune-Cookman": 66,
+          "Alabama A&M": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              519,
+              520,
+              521
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Bethune-Cookman": 66,
+          "Alabama A&M": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401577695",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Toledo": 73,
+          "UNI": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              328,
+              329,
+              330
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Toledo": 73,
+          "UNI": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401706299",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Fairfield": 77,
+          "Quinnipiac": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              130,
+              133,
+              128
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Fairfield": 77,
+          "Quinnipiac": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401817636",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Robert Morris": 60,
+          "Green Bay": 61
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              49,
+              50,
+              48
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Robert Morris": 60,
+          "Green Bay": 61
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401749974",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Pepperdine": 68,
+          "LMU (CA)": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              213,
+              215,
+              211
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          },
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              313,
+              314,
+              315
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Pepperdine": 68,
+          "LMU (CA)": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401588631",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Eastern Mich.": 66,
+          "Central Mich.": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              50,
+              52,
+              47
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Eastern Mich.": 66,
+          "Central Mich.": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401826740",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 77,
+          "Denver": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              177,
+              178,
+              179
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 77,
+          "Denver": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401711736",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "North Ala.": 73,
+          "Dalton St.": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              473,
+              474,
+              472
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "North Ala.": 73,
+          "Dalton St.": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401584400",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Stonehill": 66,
+          "Army West Point": 65
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              495,
+              497,
+              494
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Stonehill": 66,
+          "Army West Point": 65
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401597944",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "San Diego St.": 66,
+          "Colorado St.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              357,
+              364,
+              356
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "San Diego St.": 66,
+          "Colorado St.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401604209",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 69,
+          "Notre Dame": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              184,
+              185,
+              186
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 69,
+          "Notre Dame": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401819837",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "BYU": 70,
+          "California Baptist": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              432,
+              434,
+              431
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "BYU": 70,
+          "California Baptist": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401598047",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "San Francisco": 69,
+          "Fresno St.": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              116,
+              117,
+              118
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "San Francisco": 69,
+          "Fresno St.": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              113,
+              114,
+              116,
+              117,
+              118
+            ],
+            "detail": {
+              "origin_event_ids": [
+                113,
+                114
+              ],
+              "turnover_event_id": 116,
+              "steal_event_id": 117,
+              "shot_event_id": 118,
+              "rule": "A unique prior ordinary opposing made basket followed only by own misses/offensive rebounds establishes a non-turnover origin for the offense entering this clock. The explicitly tagged shot must therefore follow the unique current opposing turnover and named same-shooter steal. Earlier-turnover-origin possibilities, other control/award phases, retained baskets and corrected clocks block this inference. No event or statistic is changed."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "401726459",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "SFA": 74,
+          "Northwestern St.": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              253,
+              254,
+              252
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "SFA": 74,
+          "Northwestern St.": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401594407",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Norfolk St.": 81,
+          "Virginia-Lynchburg": 81
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              237,
+              239,
+              236
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Norfolk St.": 81,
+          "Virginia-Lynchburg": 81
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401581513",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Weber St.": 74,
+          "Yale": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              297,
+              305,
+              306
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Weber St.": 74,
+          "Yale": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              291,
+              297,
+              305,
+              306
+            ],
+            "detail": {
+              "origin_event_ids": [
+                291
+              ],
+              "turnover_event_id": 297,
+              "steal_event_id": 305,
+              "shot_event_id": 306,
+              "rule": "A unique prior ordinary opposing made basket followed only by own misses/offensive rebounds establishes a non-turnover origin for the offense entering this clock. The explicitly tagged shot must therefore follow the unique current opposing turnover and named same-shooter steal. Earlier-turnover-origin possibilities, other control/award phases, retained baskets and corrected clocks block this inference. No event or statistic is changed."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "401587923",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Wofford": 67,
+          "Chattanooga": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              219,
+              220,
+              221
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Wofford": 67,
+          "Chattanooga": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401581086",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Massachusetts": 84,
+          "UMass Lowell": 84
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              283,
+              286,
+              282
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Massachusetts": 84,
+          "UMass Lowell": 84
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401587747",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Detroit Mercy": 71,
+          "Wright St.": 71
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              305,
+              306,
+              307
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Detroit Mercy": 71,
+          "Wright St.": 71
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401589723",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Saint Mary's (CA)": 66,
+          "San Diego": 65
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              478,
+              479,
+              480
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Saint Mary's (CA)": 66,
+          "San Diego": 65
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401700309",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Western Ill.": 64,
+          "Tennessee St.": 63
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              82,
+              86,
+              81
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Western Ill.": 64,
+          "Tennessee St.": 63
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401715378",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Iowa": 77,
+          "East Texas A&M": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              67,
+              68,
+              69
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Iowa": 77,
+          "East Texas A&M": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401715308",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Missouri": 70,
+          "Howard": 70
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              417,
+              418,
+              419
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Missouri": 70,
+          "Howard": 70
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401604387",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Weber St.": 80,
+          "Navajo Tech": 80
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              41,
+              42,
+              40
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Weber St.": 80,
+          "Navajo Tech": 80
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401594114",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "UC San Diego": 60,
+          "San Diego St.": 60
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              240,
+              241,
+              242
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "UC San Diego": 60,
+          "San Diego St.": 60
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401806418",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "SIUE": 67,
+          "Southern Ind.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              458,
+              459,
+              460
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "SIUE": 67,
+          "Southern Ind.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401583821",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Alabama St.": 74,
+          "Jackson St.": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              57,
+              59,
+              60
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Alabama St.": 74,
+          "Jackson St.": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401722060",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Jackson St.": 78,
+          "Florida A&M": 79
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              127,
+              128,
+              129
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Jackson St.": 78,
+          "Florida A&M": 79
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401721949",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Vanderbilt": 73,
+          "Austin Peay": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              434,
+              435,
+              432
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Vanderbilt": 73,
+          "Austin Peay": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401720899",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "South Dakota": 66,
+          "Idaho St.": 65
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              23,
+              25,
+              21
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "South Dakota": 66,
+          "Idaho St.": 65
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401724778",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Clemson": 71,
+          "Wake Forest": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              189,
+              190,
+              191
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Clemson": 71,
+          "Wake Forest": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401812583",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "George Mason": 70,
+          "Penn": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              333,
+              337,
+              340
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "George Mason": 70,
+          "Penn": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401743890",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "High Point": 60,
+          "Radford": 58
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              127,
+              128,
+              129
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "High Point": 60,
+          "Radford": 58
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401604097",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 75,
+          "Pittsburgh": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              423,
+              426,
+              421
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 75,
+          "Pittsburgh": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401808246",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Missouri": 67,
+          "Vanderbilt": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              430,
+              431,
+              432
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Missouri": 67,
+          "Vanderbilt": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401823265",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "CSUN": 74,
+          "UC Santa Barbara": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              62,
+              64,
+              65
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "CSUN": 74,
+          "UC Santa Barbara": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401607419",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Utah": 75,
+          "Arizona St.": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              254,
+              255,
+              256
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Utah": 75,
+          "Arizona St.": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401826732",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "App State": 63,
+          "N.C. Central": 64
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              195,
+              196,
+              197
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "App State": 63,
+          "N.C. Central": 64
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401579105",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Samford": 96,
+          "Alabama A&M": 96
+        },
+        "status": "unresolved",
+        "blockers": [
+          "ambiguous_possession_count"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              683,
+              684,
+              685
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Samford": 96,
+          "Alabama A&M": 96
+        },
+        "status": "unresolved",
+        "blockers": [
+          "ambiguous_possession_count"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401601913",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Indiana St.": 77,
+          "UIC": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              164,
+              165,
+              166
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Indiana St.": 77,
+          "UIC": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401700209",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "UTEP": 80,
+          "Kennesaw St.": 81
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              187,
+              188,
+              189
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "UTEP": 80,
+          "Kennesaw St.": 81
+        },
+        "status": "unresolved",
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401827056",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "N.C. Central": 70,
+          "Longwood": 71
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              324,
+              325,
+              326
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "N.C. Central": 70,
+          "Longwood": 71
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401711749",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Ga. Southern": 84,
+          "North Florida": 84
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              479,
+              480,
+              481
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Ga. Southern": 84,
+          "North Florida": 84
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401723721",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Delaware St.": 76,
+          "N.C. Central": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              457,
+              458,
+              459
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Delaware St.": 76,
+          "N.C. Central": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401587188",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Vermont": 62,
+          "Yale": 61
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              43,
+              44,
+              41
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Vermont": 62,
+          "Yale": 61
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401808482",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Idaho": 72,
+          "Idaho St.": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              65,
+              66,
+              64
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Idaho": 72,
+          "Idaho St.": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401586907",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Florida St.": 64,
+          "SMU": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              423,
+              424,
+              425
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Florida St.": 64,
+          "SMU": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401724923",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Syracuse": 70,
+          "Virginia": 69
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              353,
+              354,
+              355
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Syracuse": 70,
+          "Virginia": 69
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401716075",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Southeastern La.": 68,
+          "Lamar University": 68
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              416,
+              417,
+              420
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Southeastern La.": 68,
+          "Lamar University": 68
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401808145",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Arkansas": 75,
+          "Tennessee": 75
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              80,
+              81,
+              82
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Arkansas": 75,
+          "Tennessee": 75
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401584390",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Lake Erie": 77,
+          "Utah Tech": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              453,
+              454,
+              451
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Lake Erie": 77,
+          "Utah Tech": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401829270",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Pepperdine": 75,
+          "Washington St.": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              473,
+              474,
+              475
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Pepperdine": 75,
+          "Washington St.": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401596871",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Saint Joseph's": 66,
+          "George Mason": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              172,
+              173,
+              174
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Saint Joseph's": 66,
+          "George Mason": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401582149",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "FGCU": 61,
+          "Norfolk St.": 62
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              395,
+              396,
+              397
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "FGCU": 61,
+          "Norfolk St.": 62
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401820638",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "NC State": 72,
+          "Wake Forest": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              15,
+              16,
+              17
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "NC State": 72,
+          "Wake Forest": 72
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401857754",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "IU Indy": 69,
+          "Purdue Fort Wayne": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              258,
+              259,
+              257
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "IU Indy": 69,
+          "Purdue Fort Wayne": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401593850",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Navy": 69,
+          "Temple": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              490,
+              491,
+              492
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Navy": 69,
+          "Temple": 69
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401830309",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Murray St.": 73,
+          "Evansville": 73
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              249,
+              250,
+              248
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Murray St.": 73,
+          "Evansville": 73
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401725576",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "South Fla.": 86,
+          "Temple": 87
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              425,
+              428,
+              423
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "South Fla.": 86,
+          "Temple": 87
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401715694",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Stanford": 61,
+          "Northern Ariz.": 61
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              187,
+              188,
+              189
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Stanford": 61,
+          "Northern Ariz.": 61
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401722593",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Evansville": 80,
+          "Green Bay": 81
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              345,
+              346,
+              347
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Evansville": 80,
+          "Green Bay": 81
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401721186",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Stonehill": 62,
+          "Mercyhurst": 63
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              279,
+              280,
+              284
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Stonehill": 62,
+          "Mercyhurst": 63
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401706717",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Saint Mary's (CA)": 63,
+          "Gonzaga": 62
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              175,
+              177,
+              173
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Saint Mary's (CA)": 63,
+          "Gonzaga": 62
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401808910",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "New Orleans": 67,
+          "Northwestern St.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              282,
+              283,
+              284
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "New Orleans": 67,
+          "Northwestern St.": 67
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401729807",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Loyola Chicago": 74,
+          "Col. of Charleston": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              440,
+              441,
+              442
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Loyola Chicago": 74,
+          "Col. of Charleston": 76
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401573562",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "UC Davis": 64,
+          "Hawaii": 64
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              10,
+              11,
+              12
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "UC Davis": 64,
+          "Hawaii": 64
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401594035",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Portland St.": 75,
+          "Lewis & Clark": 75
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              380,
+              381,
+              382
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Portland St.": 75,
+          "Lewis & Clark": 75
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401600671",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Elon": 65,
+          "UNCW": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              293,
+              294,
+              295
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Elon": 65,
+          "UNCW": 66
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401581679",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "South Alabama": 71,
+          "Louisiana": 71
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              396,
+              397,
+              398
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "South Alabama": 71,
+          "Louisiana": 71
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401727414",
+      "before": {
+        "eligible": false,
+        "counts": {
+          "Western Caro.": 78,
+          "Truett-McConnell": 78
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              226,
+              227,
+              225
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": false,
+        "counts": {
+          "Western Caro.": 78,
+          "Truett-McConnell": 78
+        },
+        "status": "unresolved",
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401581167",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Butler": 87,
+          "California": 88
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              491,
+              492,
+              493
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Butler": 87,
+          "California": 88
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401580074",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "North Dakota": 78,
+          "Omaha": 78
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              304,
+              305,
+              301
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          },
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              309,
+              310,
+              308
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "North Dakota": 78,
+          "Omaha": 78
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401827707",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 70,
+          "Kansas": 70
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              169,
+              171,
+              173
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 70,
+          "Kansas": 70
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401813295",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 75,
+          "Kansas City": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              285,
+              286,
+              287
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 75,
+          "Kansas City": 74
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401594584",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Wofford": 72,
+          "Ky. Christian": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              418,
+              419,
+              420
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Wofford": 72,
+          "Ky. Christian": 73
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    },
+    {
+      "game_id": "401573568",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Cal St. Fullerton": 68,
+          "UC Santa Barbara": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              366,
+              367,
+              368
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Cal St. Fullerton": 68,
+          "UC Santa Barbara": 68
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              360,
+              361,
+              362,
+              364,
+              366,
+              367,
+              368
+            ],
+            "detail": {
+              "origin_event_ids": [
+                360,
+                361,
+                362,
+                364
+              ],
+              "turnover_event_id": 366,
+              "steal_event_id": 367,
+              "shot_event_id": 368,
+              "rule": "A unique prior ordinary opposing made basket followed only by own misses/offensive rebounds establishes a non-turnover origin for the offense entering this clock. The explicitly tagged shot must therefore follow the unique current opposing turnover and named same-shooter steal. Earlier-turnover-origin possibilities, other control/award phases, retained baskets and corrected clocks block this inference. No event or statistic is changed."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "game_id": "401604142",
+      "before": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 75,
+          "Florida St.": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": [
+          {
+            "code": "explicit_from_turnover_shot_dependency",
+            "event_ids": [
+              408,
+              410,
+              411
+            ],
+            "detail": "The actual shot is explicitly marked fromturnover; one opposing turnover and one same-clock named steal by this shooter identify its source. Require turnover before shot without inventing an endpoint or changing any statistic."
+          }
+        ]
+      },
+      "after": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 75,
+          "Florida St.": 77
+        },
+        "status": "count_invariant",
+        "blockers": [],
+        "dependencies": []
+      }
+    }
+  ]
+}

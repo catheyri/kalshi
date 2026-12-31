@@ -1,0 +1,35 @@
+{
+  "version": "3.0.0",
+  "frozen_at_utc": "2026-12-29T20:01:36.069321+00:00",
+  "engine_files": [
+    "additional_control.py",
+    "control_repairs.py",
+    "count_ledger.py",
+    "cross_source.py",
+    "deadball_awards.py",
+    "event_alignment.py",
+    "fetch_reference_summaries.py",
+    "held_awards.py",
+    "held_control_evidence.py",
+    "held_rebound_awards.py",
+    "hybrid_counts.py",
+    "ordering.py",
+    "penalties.py",
+    "penalty_control_repairs.py",
+    "rebound_foul_awards.py",
+    "reconstruct.py",
+    "reference_adapter.py",
+    "source_normalization.py"
+  ],
+  "engine_sha256": "75c3abc28d2007aa8f833b4f0c57ae283db84a9b136395737cc4c37da1f4c65b",
+  "validator_files": [
+    "evaluate_v3.py",
+    "validate.py"
+  ],
+  "validator_sha256": "a7ad3946ef05b766778d5b008887e177eb09f2a4d89fd8af77d643f8d607b13d",
+  "selection_sha256": "52b89524baf107ab6f9281bec3cbba17a762514211b6b641635182e1c17af0d0",
+  "bulk_manifest_sha256": "09937d069e66b046fd5433b9e9be89bf99ae76b26462dd40870209e6a354f30c",
+  "reference_inputs_sha256": "15ff755ec615183f7603f69fbd45c6fe3daf3ed0fb9ad30bd949ecb409991f7a",
+  "fresh_games": 1000,
+  "statement": "Frozen before any fresh holdout outcome inspection. All 1000 selected games are retained, including missing data. Any subsequent engine, validator, selection or reference-input change requires a new evaluation."
+}

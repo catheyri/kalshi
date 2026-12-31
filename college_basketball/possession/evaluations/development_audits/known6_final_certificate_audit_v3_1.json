@@ -1,0 +1,127 @@
+{
+  "scope": "Final completed known6 development audit of the same2671 previously inspected games. The new1000-game v3.1 holdout remains uninspected.",
+  "engine_sha256": "715c8e64526079a4031378b467a3d8bbd7d7bca31d4c8e3c01a6a19c53b0d57d",
+  "report_sha256": "7bcbef83cd6c13973155d25570260e96bb267b706cfbeb26d9d607d6d9575899",
+  "calibration_summary": {
+    "periods": 5516,
+    "ledger_eligible": 4859,
+    "overlap": 4792,
+    "full_graph_control_required": 203,
+    "ledger_no_agreement": 378,
+    "ledger_count_ambiguity": 48,
+    "ledger_only_diagnostic_periods": 67,
+    "potential_chronology_only_certificates": 61,
+    "deadball_foul_award_conflict": 16,
+    "graph_ambiguous_diagnostics_not_eligible": 6,
+    "unadministered_technical_requires_full_graph": 6,
+    "unsupported_ledger_action": 3,
+    "ambiguous_team_rebound_foul_control": 3
+  },
+  "calibration_count_differences": 0,
+  "calibration_bundle_unchanged": true,
+  "accepted_count_certified_games": 54,
+  "accepted_count_certified_game_ids": [
+    "401574087",
+    "401581334",
+    "401581646",
+    "401588682",
+    "401589713",
+    "401594583",
+    "401597167",
+    "401597186",
+    "401599442",
+    "401600118",
+    "401600689",
+    "401601135",
+    "401601494",
+    "401603545",
+    "401625415",
+    "401634064",
+    "401638613",
+    "401706718",
+    "401714214",
+    "401714328",
+    "401714539",
+    "401714581",
+    "401719378",
+    "401720859",
+    "401720933",
+    "401721678",
+    "401722043",
+    "401722203",
+    "401722410",
+    "401724804",
+    "401725375",
+    "401725695",
+    "401726018",
+    "401726408",
+    "401726430",
+    "401727079",
+    "401730557",
+    "401731990",
+    "401732290",
+    "401806376",
+    "401808881",
+    "401812363",
+    "401813386",
+    "401813762",
+    "401817483",
+    "401818406",
+    "401820597",
+    "401823533",
+    "401824937",
+    "401826056",
+    "401828211",
+    "401828371",
+    "401828716",
+    "401858190"
+  ],
+  "accepted_count_certified_unreviewed_ids": [],
+  "accepted_reference_override_game_ids": [
+    "401582120",
+    "401594330",
+    "401597115",
+    "401600623",
+    "401602996",
+    "401706166",
+    "401714411",
+    "401715422",
+    "401720899",
+    "401726459",
+    "401807669"
+  ],
+  "review_findings": {
+    "prior_known3_counterexamples": "Corrected or excluded. Complete graph ambiguity can no longer be selected by an arithmetic certificate. Brown\u2013Penn is now complete graph66/64, correcting old66/65.",
+    "known4_new_certificate_methods": "All four newly count-certified methods were audited. Their unsupported from-turnover dependency was removed by a positive earlier-origin guard; all four regain complete graphs with unchanged counts.",
+    "known4_to_known6_changes": "Exactly six accepted team-count increments from preserved positive horn-boundary clocks, and three withdrawals for newly exposed boundary ambiguity. All nine source neighborhoods were inspected; no additional changed accepted counts.",
+    "source_origin_paired_review": "All122 affected known games retain eligibility and accepted counts; dependencies fall126 to6. The original source-supported horn constraint remains valid.",
+    "open_demonstrated_count_counterexamples": []
+  },
+  "limits": "Source-neighborhood review and graph/ledger agreement are conditional consistency checks, not video ground truth or proof of source completeness. The direct ledger and graph share prepared actions and some transition rules. Count-only certificates remain ineligible for possession-level features. The completed fresh audit must inspect every accepted count-certified/reference-override game and all excluded games carrying an eligible certificate.",
+  "evidence": [
+    {
+      "path": "all64_count_certificate_review_v3_1.json",
+      "sha256": "1d2ffb084747ef1039228095015ed83b863fd3dcd06533e39ef91a79d4b528f6"
+    },
+    {
+      "path": "new_known4_certificate_source_review_v3_1.json",
+      "sha256": "9679590f5e3ac26682c7053a8250a0075f762beefd667be163cd807a2cd78707"
+    },
+    {
+      "path": "turnover_origin_guard_paired_v3_1.json",
+      "sha256": "4246b4fbb1adae3396f3dc7ac1525e336a03ed17ba820bc5201a55fb05f54dae"
+    },
+    {
+      "path": "horn_boundary_integrity_v3_1.json",
+      "sha256": "2db25a7523116476089016aa70b5c50cc17f396f3ac5541548376b9df612b5fe"
+    },
+    {
+      "path": "count_certificate_counterexample_401721744.json",
+      "sha256": "9f9eaab7687528e8a299adf93c4d857f3b69b23ec5d230bd7dcdfe193c0bdd1c"
+    },
+    {
+      "path": "known6_ledger_calibration_v3_1.json",
+      "sha256": "9e866101dcab897908cd78aac9a9d67363810af5e6637e92ccb942df817608e1"
+    }
+  ]
+}

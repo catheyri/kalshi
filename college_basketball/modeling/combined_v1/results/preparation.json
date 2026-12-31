@@ -1,0 +1,55 @@
+{
+  "prepared_at_utc": "2026-12-30T23:34:58.898630+00:00",
+  "protocol_sha256": "1f3f975b005c032fe2a57f071d73d5801c2f14b7c3c5e9e060b882410ea89042",
+  "files": {
+    "data/modeling/combined_v1/inputs.npz": "2c607d52bc89ae3a584c2c2727a22ee0c6a85b1841004fd4d3ecbfebfa23c6ad",
+    "data/modeling/combined_v1/panel.json": "6c3725fdf68839ad35293c3d67127a91e1219ee4bb2326d97979ff05113e60c4",
+    "modeling/combined_v1/results/temporal_audit.json": "29f82b0db6601708ff5172bfab7f0e758d75b2d2f1b9dc9d38603d58632afb43"
+  },
+  "games": 11516,
+  "routed_games": 6770,
+  "richer_pace_archive_reproduced": true,
+  "corrected_ppp_archive_reproduced": true,
+  "unrouted_ppp_and_rating_covariance_exactly_v0": true,
+  "preserved_conference_definition_differences": [
+    {
+      "game_id": "401746072",
+      "pace_conference": 0.0,
+      "efficiency_conference": 1.0,
+      "neutral": 1.0
+    },
+    {
+      "game_id": "401758629",
+      "pace_conference": 0.0,
+      "efficiency_conference": 1.0,
+      "neutral": 1.0
+    },
+    {
+      "game_id": "401746081",
+      "pace_conference": 0.0,
+      "efficiency_conference": 1.0,
+      "neutral": 1.0
+    },
+    {
+      "game_id": "401858357",
+      "pace_conference": 0.0,
+      "efficiency_conference": 1.0,
+      "neutral": 0.0
+    },
+    {
+      "game_id": "401856567",
+      "pace_conference": 0.0,
+      "efficiency_conference": 1.0,
+      "neutral": 1.0
+    },
+    {
+      "game_id": "401856574",
+      "pace_conference": 0.0,
+      "efficiency_conference": 1.0,
+      "neutral": 1.0
+    }
+  ],
+  "source_data_and_prior_protocols_unchanged": true,
+  "evaluation_status": "Fixed-component chronological development comparison. Both seasons were previously inspected. No new tuning, fresh-holdout claim, or default promotion.",
+  "default_changed": false
+}

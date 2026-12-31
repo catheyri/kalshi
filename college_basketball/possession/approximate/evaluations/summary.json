@@ -1,0 +1,35 @@
+{
+  "version": "approximate-1.0.0",
+  "engine_sha256": "c2c4ca3b07872d5da7fc3f215222ff4c7d7389cc4e6a8ad20271c06df190f71c",
+  "summary": {
+    "games": 1000,
+    "strict": 885,
+    "estimated": 108,
+    "usable": 993,
+    "unavailable": 7
+  },
+  "special_foul": {
+    "games": 313,
+    "strict": 263,
+    "estimated": 47,
+    "usable": 310,
+    "unavailable": 3
+  },
+  "ordinary": {
+    "games": 687,
+    "strict": 622,
+    "estimated": 61,
+    "usable": 683,
+    "unavailable": 4
+  },
+  "unavailable_reasons": {
+    "uncertainty_too_wide_or_not_local": 2,
+    "hard_source_or_unmodeled_failure": 4,
+    "local_repair_budget_or_no_path": 1
+  },
+  "uncertainty_floor": 1.0,
+  "strict_labels_unchanged": true,
+  "fragments": 1151,
+  "fragment_points": 16254,
+  "artifact_directory": "data/possession/approximate/v2"
+}

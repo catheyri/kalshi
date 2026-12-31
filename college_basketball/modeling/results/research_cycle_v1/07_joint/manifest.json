@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-12-30T19:10:29.286209+00:00",
+  "efficiency_model": "log_combined_hflat_l8_r0.5",
+  "inputs": {
+    "modeling/efficiency/results/v0/selection.json": "baddea472e764e1ba21443f8a2c2129c3ca3c712fa84d316b0b2c98dc0afa09b",
+    "data/modeling/efficiency_v0/games.json": "ed8424c94bebae882c847c6671eb3bae939a351ce03aec4d52028e59edeeeccc",
+    "data/modeling/research_cycle_v1/games.json": "c90d4c9d1cf388bf094ff333495d20b14144c58f419d94b39e50b11ded45807f",
+    "data/modeling/efficiency_v0/validation_predictions.npz": "e7739edc6135a66291d2cd1b449fdea9b6f3076ea7b53ee894d8eeb7802ea17d",
+    "data/modeling/efficiency_v0/test_predictions.npz": "0345d23300a380c6a8feca1dc93b97e698488e5cd6ebea36de9af06010d1361a"
+  },
+  "candidates": [
+    [
+      "components_independent",
+      "component",
+      0.0
+    ],
+    [
+      "components_half_joint",
+      "component",
+      0.5
+    ],
+    [
+      "components_joint",
+      "component",
+      1.0
+    ],
+    [
+      "score_diagonal",
+      "direct_diagonal",
+      1.0
+    ],
+    [
+      "score_joint_strict",
+      "direct_strict",
+      1.0
+    ],
+    [
+      "score_joint_all",
+      "direct_all",
+      1.0
+    ]
+  ],
+  "selection": "Lowest average 2025 total/margin negative log density on all reconciled regulation scores",
+  "calibration": "Previous-only two-date lag, begins 2025 with a 100-game prior. Components use strict exposure games; score benchmarks distinguish strict-only and all-score training.",
+  "code_hashes": {
+    "study07_joint.py": "c44170904514def237f4cf73026d7377b04db39ad91c540ba3e5168607598e37",
+    "common.py": "79778749d707a39cab0dcd49813e92b3e5f4ae3b3b704c242e5621b5d7aa8d66",
+    "distributions.py": "1f83896b7f8149ccc3f09ca9dc81d09c7dd3083af49c47acdaeb2ec617d8dc23"
+  },
+  "scope": "Continuous moment-matched Gaussian regulation score distributions; no overtime or market execution."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "intentionally_interrupted_at_user_five_minute_stop",
+  "cohort_games": 3671,
+  "last_logged_progress": 225,
+  "completed_report": false,
+  "coverage_estimate": null,
+  "reason": "Prioritized complete frozen fresh1000 evaluation within user time limit. Partial artifacts are development diagnostics only.",
+  "fresh_result": "885/1000;88.5%;below original90percent target",
+  "exit_code": 143
+}

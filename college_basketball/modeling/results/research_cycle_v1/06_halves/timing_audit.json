@@ -1,0 +1,760 @@
+{
+  "games": 18835,
+  "duration_eligible_games": 0,
+  "state_eligible_games": 0,
+  "status_counts": [
+    {
+      "ordering": "count_certified",
+      "tier": "estimated",
+      "games": 20
+    },
+    {
+      "ordering": "count_certified",
+      "tier": "strict",
+      "games": 267
+    },
+    {
+      "ordering": "count_certified",
+      "tier": "unavailable",
+      "games": 5
+    },
+    {
+      "ordering": "count_invariant",
+      "tier": "estimated",
+      "games": 192
+    },
+    {
+      "ordering": "count_invariant",
+      "tier": "strict",
+      "games": 16305
+    },
+    {
+      "ordering": "count_invariant",
+      "tier": "unavailable",
+      "games": 142
+    },
+    {
+      "ordering": "missing",
+      "tier": "unavailable",
+      "games": 14
+    },
+    {
+      "ordering": "unique",
+      "tier": "strict",
+      "games": 1
+    },
+    {
+      "ordering": "unique",
+      "tier": "unavailable",
+      "games": 1
+    },
+    {
+      "ordering": "unresolved",
+      "tier": "estimated",
+      "games": 1716
+    },
+    {
+      "ordering": "unresolved",
+      "tier": "unavailable",
+      "games": 172
+    }
+  ],
+  "sample_policy": "First three IDs per ordering/tier stratum, including both unique-order games. Structural audit, not manual video truth.",
+  "sample": [
+    {
+      "game_id": "401573353",
+      "season": 2024,
+      "ordering": "count_invariant",
+      "tier": "strict",
+      "artifact_sha256": "329002d21976029f12f16624f5f121c43e3252e05512640d9d89acef80000b6a",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 133,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401573354",
+      "season": 2024,
+      "ordering": "count_invariant",
+      "tier": "strict",
+      "artifact_sha256": "a92b9008183eb74457c5fbf9eda26ef2fa5fb77ff6a3768ee322520ea254b4f0",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 122,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401573355",
+      "season": 2024,
+      "ordering": "count_invariant",
+      "tier": "strict",
+      "artifact_sha256": "48d82967e5d751ba358bda6970295108ba387009a16fb65e4c54aa1850576d9d",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 159,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401573387",
+      "season": 2024,
+      "ordering": "unresolved",
+      "tier": "estimated",
+      "artifact_sha256": "3dc658bea9c1854a9c384304464d19a1492347143ed63e9387b755837b5b3a73",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 134,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401573393",
+      "season": 2024,
+      "ordering": "unresolved",
+      "tier": "estimated",
+      "artifact_sha256": "e038fe19f5665a8d3086ebc008813c43553adc136df26f8c1bb48a3f9961df07",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 143,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401573395",
+      "season": 2024,
+      "ordering": "unresolved",
+      "tier": "estimated",
+      "artifact_sha256": "c42fbacded731c98973166c57a5ba9aa4c5365e0e49849c1d66536f7766fedc4",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 160,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401573409",
+      "season": 2024,
+      "ordering": "count_certified",
+      "tier": "strict",
+      "artifact_sha256": "e7563d414a40d37a89ffa17a4e3e0489e002e8820412d45767c6dca12ed02beb",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 141,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401573430",
+      "season": 2024,
+      "ordering": "count_invariant",
+      "tier": "unavailable",
+      "artifact_sha256": "112d130a483e764463afb7b7e9d6d618b21c5d8a4f61ba83386148d5d0fd6124",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 148,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401573475",
+      "season": 2024,
+      "ordering": "count_invariant",
+      "tier": "estimated",
+      "artifact_sha256": "9bdeea2944e85119e64d3764291da8d1e2337d2741963a92f23dab40429d067d",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 154,
+      "issue_counts": {
+        "incomplete_ft_trip": 2
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401573532",
+      "season": 2024,
+      "ordering": "count_certified",
+      "tier": "strict",
+      "artifact_sha256": "3aa2592489186b8312dfd165447a2c625a44d3faf6106480fb1dcfea402feae9",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 142,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401573595",
+      "season": 2024,
+      "ordering": "count_certified",
+      "tier": "strict",
+      "artifact_sha256": "24526e3028206d49f3ceb39365136af3bfd4db3442b3bae7439197ac825c7d15",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 143,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401573606",
+      "season": 2024,
+      "ordering": "count_invariant",
+      "tier": "estimated",
+      "artifact_sha256": "09396bd8b2d743379b8a7a13bac7a5274319bdc2028fe4e83bfd17a80d3a8d89",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 122,
+      "issue_counts": {
+        "unresolved_penalty_assignment": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401573608",
+      "season": 2024,
+      "ordering": "count_invariant",
+      "tier": "estimated",
+      "artifact_sha256": "da2bed1c8d38786752fee1f0bf28d5d3485621e4dc1ea2308ee678b690d4a587",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 150,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401574045",
+      "season": 2024,
+      "ordering": "count_invariant",
+      "tier": "unavailable",
+      "artifact_sha256": "995a1f89278d7e274e01c06ac5ef2a0a490df8892566e526bff9d250fe31c48f",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 138,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401574062",
+      "season": 2024,
+      "ordering": "count_certified",
+      "tier": "estimated",
+      "artifact_sha256": "2a5783b2863d3723d9a94276dc7b159c7375dd058fb3f7aeb1219a465b41d433",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 164,
+      "issue_counts": {
+        "ambiguous_possession_count": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401574099",
+      "season": 2024,
+      "ordering": "unresolved",
+      "tier": "unavailable",
+      "artifact_sha256": "6ac22ae9126c51deffa96e4cf466b991c2f0b2306651eb92342eb78166aecdf7",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 151,
+      "issue_counts": {
+        "no_consistent_event_order": 1,
+        "penalty_assignment_no_consistent_variant": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401574105",
+      "season": 2024,
+      "ordering": "unresolved",
+      "tier": "unavailable",
+      "artifact_sha256": "8a3dca6cd68b173fdd8ef2da505b65ce2dc09476375293a5d16a42aef168252b",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 162,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401574413",
+      "season": 2024,
+      "ordering": "unresolved",
+      "tier": "unavailable",
+      "artifact_sha256": "3856d8494e02e60fc8df8a2f2ee1dce7758b07ddaf2316db178ff535e2e02b9c",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 137,
+      "issue_counts": {
+        "incomplete_ft_trip": 1,
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401574521",
+      "season": 2024,
+      "ordering": "count_invariant",
+      "tier": "unavailable",
+      "artifact_sha256": "9cea3532f1d4af248a0129d85292927d91bf738b610bab7e6c75f67c015f8eb4",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 158,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401577681",
+      "season": 2024,
+      "ordering": "count_certified",
+      "tier": "unavailable",
+      "artifact_sha256": "c0255a15814569af2f07110d3d6ed3869db03b986120b29b9af273e52dd8ac79",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 163,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401580084",
+      "season": 2024,
+      "ordering": "count_certified",
+      "tier": "estimated",
+      "artifact_sha256": "1f2aec4362b0ecf3e7226338b9c0ce559e6d5a04b0e5304673d9aecc1f07c1d1",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 144,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401587235",
+      "season": 2024,
+      "ordering": null,
+      "tier": "unavailable",
+      "artifact_sha256": "ac58245d8e66408267031e17a40e42fb5c6284cccf9850b2abe9110047691a53",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 120,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401594319",
+      "season": 2024,
+      "ordering": null,
+      "tier": "unavailable",
+      "artifact_sha256": "1d949f3d03c7f8e87c62526eada89f0f96bb9baf666edf74d61d768bdba59375",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 144,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401597196",
+      "season": 2024,
+      "ordering": "count_certified",
+      "tier": "estimated",
+      "artifact_sha256": "03aa8f44506d4b8f970cf864a2f92f11c32fdc8c5fbccbf5b0d9603c09794ab1",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 141,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401603093",
+      "season": 2024,
+      "ordering": null,
+      "tier": "unavailable",
+      "artifact_sha256": "def25c4af99f8fdc446473e9adc51632e909c37614bf9ed4857bf34627a743b5",
+      "exact_event_order": false,
+      "boundary_eligible": true,
+      "possessions": 155,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401722288",
+      "season": 2025,
+      "ordering": "count_certified",
+      "tier": "unavailable",
+      "artifact_sha256": "f02951edddb0d41fc48f11d920f761717fc3ed9fd787c3527c3b05764bdcb2f6",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 159,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    },
+    {
+      "game_id": "401727345",
+      "season": 2025,
+      "ordering": "unique",
+      "tier": "strict",
+      "artifact_sha256": "ccf8185abb10189cebfec26e08ca51247b5f1abaa6d4a395a37feb9218484851",
+      "exact_event_order": true,
+      "boundary_eligible": true,
+      "possessions": 157,
+      "issue_counts": {},
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "duration_seconds",
+        "end_reason"
+      ]
+    },
+    {
+      "game_id": "401732296",
+      "season": 2025,
+      "ordering": "unique",
+      "tier": "unavailable",
+      "artifact_sha256": "9881ff128c2b882316ee52697ec0fe64d40ef99318e4d847313a27b2a9fd43aa",
+      "exact_event_order": true,
+      "boundary_eligible": false,
+      "possessions": 0,
+      "issue_counts": {
+        "unsupported_event": 494
+      },
+      "first_possession_fields": []
+    },
+    {
+      "game_id": "401822877",
+      "season": 2026,
+      "ordering": "count_certified",
+      "tier": "unavailable",
+      "artifact_sha256": "2093962034319d832a67e11eb74dd6adf13a39dbc03c6a783f42bded1737f792",
+      "exact_event_order": false,
+      "boundary_eligible": false,
+      "possessions": 158,
+      "issue_counts": {
+        "no_consistent_event_order": 1
+      },
+      "first_possession_fields": [
+        "possession_id",
+        "period",
+        "offense",
+        "start_seconds",
+        "start_reason",
+        "event_ids",
+        "points",
+        "end_seconds",
+        "end_reason",
+        "duration_seconds"
+      ]
+    }
+  ],
+  "decision": "No duration or state targets admitted. Count/lineup certificates do not certify a timing likelihood."
+}

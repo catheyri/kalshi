@@ -1,0 +1,301 @@
+{
+  "scope": "Development comparison only: original1671 known games plus all1000 formerly held-out v3 games. New v3.1 holdout not loaded.",
+  "previous_engine_sha256": [
+    "c720d8b5bf3aa15bc9f8fecff70752d088e21d06c43fd17eba9ca22f91802b46"
+  ],
+  "current_engine_sha256": "4027c5bbf7479173a51be1ff577586e997977ae7f2635c0c77fbb9b14393a7ee",
+  "summary": {
+    "games": 2671,
+    "before_eligible": 2397,
+    "after_eligible": 2409,
+    "after_coverage": 0.901909397229502,
+    "accepted_in_both": 2397,
+    "unchanged_counts": 2397,
+    "gained": 12,
+    "lost": 0,
+    "changed_accepted_counts": 0,
+    "lost_blockers": {}
+  },
+  "gained": [
+    {
+      "game_id": "401589725",
+      "season": 2024,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "San Francisco": 68,
+        "Pepperdine": 67
+      },
+      "after_counts": {
+        "San Francisco": 66,
+        "Pepperdine": 65
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401589725.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401589725.json"
+    },
+    {
+      "game_id": "401720670",
+      "season": 2025,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "A&M-Corpus Christi": 68,
+        "Lamar University": 67
+      },
+      "after_counts": {
+        "A&M-Corpus Christi": 67,
+        "Lamar University": 66
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401720670.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401720670.json"
+    },
+    {
+      "game_id": "401597173",
+      "season": 2024,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Mississippi St.": 70,
+        "Georgia": 69
+      },
+      "after_counts": {
+        "Mississippi St.": 68,
+        "Georgia": 67
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401597173.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401597173.json"
+    },
+    {
+      "game_id": "401725684",
+      "season": 2025,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "TCU": 68,
+        "Kansas": 68
+      },
+      "after_counts": {
+        "TCU": 65,
+        "Kansas": 65
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401725684.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401725684.json"
+    },
+    {
+      "game_id": "401819890",
+      "season": 2026,
+      "special_foul_game": false,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Kansas St.": 77,
+        "Tulsa": 77
+      },
+      "after_counts": {
+        "Kansas St.": 74,
+        "Tulsa": 74
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401819890.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401819890.json"
+    },
+    {
+      "game_id": "401601281",
+      "season": 2024,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Presbyterian": 73,
+        "Charleston So.": 72
+      },
+      "after_counts": {
+        "Presbyterian": 71,
+        "Charleston So.": 70
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401601281.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401601281.json"
+    },
+    {
+      "game_id": "401700384",
+      "season": 2025,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count",
+        "large_box_estimate_gap",
+        "large_provider_count_gap"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "SIUE": 76,
+        "Little Rock": 74
+      },
+      "after_counts": {
+        "SIUE": 71,
+        "Little Rock": 69
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401700384.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401700384.json"
+    },
+    {
+      "game_id": "401715668",
+      "season": 2025,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Georgia Tech": 76,
+        "Texas Southern": 76
+      },
+      "after_counts": {
+        "Georgia Tech": 73,
+        "Texas Southern": 73
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401715668.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401715668.json"
+    },
+    {
+      "game_id": "401806466",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Tennessee Tech": 69,
+        "Little Rock": 70
+      },
+      "after_counts": {
+        "Tennessee Tech": 67,
+        "Little Rock": 68
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401806466.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401806466.json"
+    },
+    {
+      "game_id": "401812313",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Boston College": 61,
+        "FDU": 61
+      },
+      "after_counts": {
+        "Boston College": 60,
+        "FDU": 60
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401812313.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401812313.json"
+    },
+    {
+      "game_id": "401813443",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Dayton": 77,
+        "Florida St.": 78
+      },
+      "after_counts": {
+        "Dayton": 76,
+        "Florida St.": 77
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401813443.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401813443.json"
+    },
+    {
+      "game_id": "401828674",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "American": 68,
+        "Colgate": 68
+      },
+      "after_counts": {
+        "American": 67,
+        "Colgate": 67
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/c720d8b5bf3a/401828674.json",
+      "after_artifact": "data/possession/v3_1/known/4027c5bbf747/401828674.json"
+    }
+  ],
+  "lost": [],
+  "changed_accepted_counts": []
+}

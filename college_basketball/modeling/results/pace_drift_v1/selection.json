@@ -1,0 +1,182 @@
+{
+  "locked_at_utc": "2026-12-30T18:19:47.041938+00:00",
+  "selected": {
+    "key": "combined_rotation_s1_l5_r0.5",
+    "config": {
+      "monthly_std": 1,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined",
+      "observation_std": 4.0
+    },
+    "games": 5115,
+    "mae": 3.128311551578737,
+    "rmse": 3.926087780908676,
+    "bias": -0.008718701554998457
+  },
+  "finalists": [
+    {
+      "key": "strict_calendar_s0_l5_r0.5",
+      "config": {
+        "monthly_std": 0,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "calendar",
+        "lane": "strict",
+        "observation_std": 4.0
+      },
+      "games": 5115,
+      "mae": 3.166714508541882,
+      "rmse": 3.975325496652818,
+      "bias": -0.10324569288320598
+    },
+    {
+      "key": "strict_calendar_s1_l5_r0.5",
+      "config": {
+        "monthly_std": 1,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "calendar",
+        "lane": "strict",
+        "observation_std": 4.0
+      },
+      "games": 5115,
+      "mae": 3.142264137437284,
+      "rmse": 3.949358381314563,
+      "bias": -0.08242426219877111
+    },
+    {
+      "key": "strict_rotation_s0_l5_r0.5",
+      "config": {
+        "monthly_std": 0,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "strict",
+        "observation_std": 4.0
+      },
+      "games": 5115,
+      "mae": 3.158191353680531,
+      "rmse": 3.959148970069047,
+      "bias": -0.053930131341161716
+    },
+    {
+      "key": "strict_rotation_s1_l5_r0.5",
+      "config": {
+        "monthly_std": 1,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "strict",
+        "observation_std": 4.0
+      },
+      "games": 5115,
+      "mae": 3.133586393334737,
+      "rmse": 3.935191607500153,
+      "bias": -0.04887954027242855
+    },
+    {
+      "key": "combined_calendar_s0_l5_r0.5",
+      "config": {
+        "monthly_std": 0,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "calendar",
+        "lane": "combined",
+        "observation_std": 4.0
+      },
+      "games": 5115,
+      "mae": 3.161588990426776,
+      "rmse": 3.966457255450626,
+      "bias": -0.06096064188660165
+    },
+    {
+      "key": "combined_calendar_s1_l5_r0.5",
+      "config": {
+        "monthly_std": 1,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "calendar",
+        "lane": "combined",
+        "observation_std": 4.0
+      },
+      "games": 5115,
+      "mae": 3.136757359370613,
+      "rmse": 3.9398412267087766,
+      "bias": -0.03899903258623968
+    },
+    {
+      "key": "combined_rotation_s0_l5_r0.5",
+      "config": {
+        "monthly_std": 0,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "combined",
+        "observation_std": 4.0
+      },
+      "games": 5115,
+      "mae": 3.1532786932794417,
+      "rmse": 3.9507386958120736,
+      "bias": -0.014740316453046473
+    },
+    {
+      "key": "combined_rotation_s1_l5_r0.5",
+      "config": {
+        "monthly_std": 1,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "combined",
+        "observation_std": 4.0
+      },
+      "games": 5115,
+      "mae": 3.128311551578737,
+      "rmse": 3.926087780908676,
+      "bias": -0.008718701554998457
+    }
+  ],
+  "positive_minus_zero": {
+    "strict/calendar": {
+      "difference": -0.024450371104597832,
+      "low": -0.04578929692315273,
+      "high": -0.004642982194574699,
+      "weeks": 23
+    },
+    "strict/rotation": {
+      "difference": -0.02460496034579344,
+      "low": -0.04473467684187637,
+      "high": -0.005602261380830685,
+      "weeks": 23
+    },
+    "combined/calendar": {
+      "difference": -0.024831631056163254,
+      "low": -0.046311154078542145,
+      "high": -0.005349451328530886,
+      "weeks": 23
+    },
+    "combined/rotation": {
+      "difference": -0.02496714170070408,
+      "low": -0.044976575010412474,
+      "high": -0.006330024357623108,
+      "weeks": 23
+    }
+  },
+  "selection_rule": "best validation MAE zero-drift and positive-drift candidate per lane/variant; prefer zero unless positive-minus-zero paired week-block interval has upper endpoint below zero; select lowest-MAE family recommendation",
+  "evaluation_status": "2026 was previously inspected and informed this model proposal; follow-up comparison only, not a fresh holdout",
+  "references": {
+    "v0_flat": {
+      "games": 5115,
+      "mae": 3.1532786932794465,
+      "rmse": 3.9507386958120843,
+      "bias": -0.014740316453115975
+    },
+    "v0_decay30": {
+      "games": 5115,
+      "mae": 3.1359204905971123,
+      "rmse": 3.9293099849230138,
+      "bias": 0.05630546290074312
+    }
+  }
+}

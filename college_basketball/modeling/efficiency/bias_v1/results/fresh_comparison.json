@@ -1,0 +1,799 @@
+{
+  "evaluated_at_utc": "2026-12-30T18:44:11.851329+00:00",
+  "protocol_sha256": "6142c90e4ebc9ff4e9b73541f40c3a62b7b7a41c595356220b03efd47b5aa4e7",
+  "coverage": {
+    "protocol_sha256": "6142c90e4ebc9ff4e9b73541f40c3a62b7b7a41c595356220b03efd47b5aa4e7",
+    "completed_at_utc": "2026-12-30T18:43:38.755426+00:00",
+    "all_completed": 2761,
+    "inferred_di": 2234,
+    "usable_efficiency": 2157,
+    "tiers": {
+      "estimated": 261,
+      "strict": 1896,
+      "unavailable": 77
+    },
+    "unusable_reasons": {
+      "game_repair_budget": 6,
+      "home_regulation_exposure": 77,
+      "away_regulation_exposure": 77,
+      "hard_source_or_unmodeled_failure": 63,
+      "local_repair_budget_or_no_path": 3,
+      "uncertainty_too_wide_or_not_local": 5,
+      "home_box_identity_or_score": 1,
+      "away_box_identity_or_score": 1
+    },
+    "processing_errors": [],
+    "source_reversals": 38,
+    "games_sha256": "37e4b528af96f9f0b6793e89e0a69909746c4eaf2e63de47cb9fb2c516a251e0",
+    "pace_labels_sha256": "9ac6f84c0f6fe19272b95c2b4cca1d6691773c7a34c19a6098ac59ff64cf9555",
+    "build_contract_sha256": "fa335804a623d10ed255cf86f94352a778742425996982c0b890f994ed1ebd67"
+  },
+  "pace": {
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "valid_player_team_games": 5522,
+    "invalid_player_box_reasons": {}
+  },
+  "model_scope_games": 2234,
+  "score_games": 2234,
+  "score_games_without_usable_exposure": 77,
+  "baseline": {
+    "efficiency_strict": {
+      "games": 1896,
+      "units": "points per 100 own regulation possessions",
+      "observations": 3792,
+      "mae": 11.687165191362647,
+      "rmse": 14.64346403979714,
+      "bias": -0.0990854723778253
+    },
+    "efficiency_estimated": {
+      "games": 261,
+      "units": "points per 100 own regulation possessions",
+      "observations": 522,
+      "mae": 10.943892598608963,
+      "rmse": 13.894789966870258,
+      "bias": -0.15038255403294912
+    },
+    "scores": {
+      "games": 2234,
+      "team_points": {
+        "observations": 4468,
+        "mae": 8.589112955881191,
+        "rmse": 10.78252507918981,
+        "bias": -0.11388974948026903
+      },
+      "regulation_total": {
+        "observations": 2234,
+        "mae": 13.14487061708945,
+        "rmse": 16.534648294011383,
+        "bias": -0.22777949896053795
+      },
+      "regulation_home_margin": {
+        "observations": 2234,
+        "mae": 10.92330230458957,
+        "rmse": 13.844016546030828,
+        "bias": 0.4727425861166066
+      }
+    }
+  },
+  "fixed": {
+    "efficiency_strict": {
+      "games": 1896,
+      "units": "points per 100 own regulation possessions",
+      "observations": 3792,
+      "mae": 11.69261699647386,
+      "rmse": 14.64979251948043,
+      "bias": -0.09723608579376322
+    },
+    "efficiency_estimated": {
+      "games": 261,
+      "units": "points per 100 own regulation possessions",
+      "observations": 522,
+      "mae": 10.983418337584927,
+      "rmse": 13.942641314676269,
+      "bias": -0.1431959605600112
+    },
+    "scores": {
+      "games": 2234,
+      "team_points": {
+        "observations": 4468,
+        "mae": 8.607559865904543,
+        "rmse": 10.792056756016612,
+        "bias": -0.1119701375312276
+      },
+      "regulation_total": {
+        "observations": 2234,
+        "mae": 13.142979784250736,
+        "rmse": 16.532989545545412,
+        "bias": -0.2239402750624553
+      },
+      "regulation_home_margin": {
+        "observations": 2234,
+        "mae": 10.953539016257201,
+        "rmse": 13.875669814002542,
+        "bias": 0.44016939949093287
+      }
+    }
+  },
+  "margin_comparison": {
+    "weeks": 9,
+    "games": 2234,
+    "unit": "paired UTC calendar-week blocks",
+    "old_bias": {
+      "estimate": 0.4727425861166066,
+      "low": -0.9698397347313182,
+      "high": 1.6944391308233862
+    },
+    "new_bias": {
+      "estimate": 0.44016939949093287,
+      "low": -0.7498842021090514,
+      "high": 1.5291034942197763
+    },
+    "bias_change": {
+      "estimate": -0.03257318662567383,
+      "low": -0.48804409043339514,
+      "high": 0.39351923150257373
+    },
+    "mae_change": {
+      "estimate": 0.030236711667632848,
+      "low": -0.0870083374450729,
+      "high": 0.13461677210890582
+    },
+    "mse_change": {
+      "estimate": 0.8774186604459664,
+      "low": -2.792290463683001,
+      "high": 4.433314353934879
+    },
+    "absolute_bias_change": {
+      "estimate": -0.03257318662567371,
+      "low": -0.5100034403109139,
+      "high": 0.27018886821317417
+    }
+  },
+  "slices": {
+    "neutral": {
+      "baseline": {
+        "games": 364,
+        "team_points": {
+          "observations": 728,
+          "mae": 8.289160535998978,
+          "rmse": 10.30709430710295,
+          "bias": -0.3997805627763019
+        },
+        "regulation_total": {
+          "observations": 364,
+          "mae": 13.245115374219438,
+          "rmse": 16.76918257791957,
+          "bias": -0.7995611255526042
+        },
+        "regulation_home_margin": {
+          "observations": 364,
+          "mae": 9.323394487616403,
+          "rmse": 11.989132074110078,
+          "bias": 0.061526682087045315
+        }
+      },
+      "fixed": {
+        "games": 364,
+        "team_points": {
+          "observations": 728,
+          "mae": 8.301420242787119,
+          "rmse": 10.317077829985045,
+          "bias": -0.3973123305129322
+        },
+        "regulation_total": {
+          "observations": 364,
+          "mae": 13.2426224218031,
+          "rmse": 16.767737727714227,
+          "bias": -0.7946246610258645
+        },
+        "regulation_home_margin": {
+          "observations": 364,
+          "mae": 9.346429274675254,
+          "rmse": 12.025445991499218,
+          "bias": 0.04468606131593917
+        }
+      },
+      "margin_comparison": {
+        "weeks": 9,
+        "games": 364,
+        "unit": "paired UTC calendar-week blocks",
+        "old_bias": {
+          "estimate": 0.061526682087045315,
+          "low": -0.5093880964135916,
+          "high": 0.6650604251655403
+        },
+        "new_bias": {
+          "estimate": 0.04468606131593917,
+          "low": -0.5118544112525998,
+          "high": 0.6604024638911412
+        },
+        "bias_change": {
+          "estimate": -0.016840620771106093,
+          "low": -0.03985160989022978,
+          "high": 0.018513632021019133
+        },
+        "mae_change": {
+          "estimate": 0.0230347870588518,
+          "low": -0.008277327854439739,
+          "high": 0.04649218930169496
+        },
+        "mse_change": {
+          "estimate": 0.8720634040095857,
+          "low": -0.10192056195724018,
+          "high": 2.189917107628048
+        },
+        "absolute_bias_change": {
+          "estimate": -0.016840620771106145,
+          "low": -0.0367575292961808,
+          "high": 0.03340469614815812
+        }
+      }
+    },
+    "conference_home": {
+      "baseline": {
+        "games": 161,
+        "team_points": {
+          "observations": 322,
+          "mae": 7.324611901985097,
+          "rmse": 9.460825476750399,
+          "bias": 0.30206895620485125
+        },
+        "regulation_total": {
+          "observations": 161,
+          "mae": 11.219935214144606,
+          "rmse": 14.057334695621151,
+          "bias": 0.604137912409703
+        },
+        "regulation_home_margin": {
+          "observations": 161,
+          "mae": 9.75952399060232,
+          "rmse": 12.665710247017476,
+          "bias": 4.922851292625705
+        }
+      },
+      "fixed": {
+        "games": 161,
+        "team_points": {
+          "observations": 322,
+          "mae": 7.144501835959442,
+          "rmse": 9.111385010158607,
+          "bias": 0.2833287238868154
+        },
+        "regulation_total": {
+          "observations": 161,
+          "mae": 11.192111028893,
+          "rmse": 14.02304660207045,
+          "bias": 0.5666574477736309
+        },
+        "regulation_home_margin": {
+          "observations": 161,
+          "mae": 8.893042706957619,
+          "rmse": 11.637160788161871,
+          "bias": 0.2605281894199156
+        }
+      },
+      "margin_comparison": {
+        "weeks": 4,
+        "games": 161,
+        "unit": "paired UTC calendar-week blocks",
+        "old_bias": {
+          "estimate": 4.922851292625705,
+          "low": 2.4033637808328323,
+          "high": 5.934526649831879
+        },
+        "new_bias": {
+          "estimate": 0.2605281894199156,
+          "low": -1.8918658394481407,
+          "high": 0.9937229479230011
+        },
+        "bias_change": {
+          "estimate": -4.662323103205789,
+          "low": -4.932172837692756,
+          "high": -4.264719659840329
+        },
+        "mae_change": {
+          "estimate": -0.8664812836447006,
+          "low": -1.321917019545848,
+          "high": -0.07412795657608577
+        },
+        "mse_change": {
+          "estimate": -24.996704851871232,
+          "low": -35.012422914966685,
+          "high": -2.086319998136601
+        },
+        "absolute_bias_change": {
+          "estimate": -4.6623231032057895,
+          "low": -4.932172837692757,
+          "high": -0.5114979413846916
+        }
+      }
+    },
+    "nonconference_home": {
+      "baseline": {
+        "games": 1709,
+        "team_points": {
+          "observations": 3418,
+          "mae": 8.772124863730458,
+          "rmse": 10.996317376565113,
+          "bias": -0.09218412957128623
+        },
+        "regulation_total": {
+          "observations": 1709,
+          "mae": 13.304862137439834,
+          "rmse": 16.69941700896994,
+          "bias": -0.18436825914257232
+        },
+        "regulation_home_margin": {
+          "observations": 1709,
+          "mae": 11.373702979797399,
+          "rmse": 14.311025642668548,
+          "bias": 0.1410954751270195
+        }
+      },
+      "fixed": {
+        "games": 1709,
+        "team_points": {
+          "observations": 3418,
+          "mae": 8.810595071074761,
+          "rmse": 11.034280609239323,
+          "bias": -0.08843506347795922
+        },
+        "regulation_total": {
+          "observations": 1709,
+          "mae": 13.305542657008802,
+          "rmse": 16.700294994099373,
+          "bias": -0.1768701269559187
+        },
+        "regulation_home_margin": {
+          "observations": 1709,
+          "mae": 11.489950866305804,
+          "rmse": 14.4264181751327,
+          "bias": 0.541326900905287
+        }
+      },
+      "margin_comparison": {
+        "weeks": 8,
+        "games": 1709,
+        "unit": "paired UTC calendar-week blocks",
+        "old_bias": {
+          "estimate": 0.1410954751270195,
+          "low": -1.4998873572229956,
+          "high": 1.65602057021645
+        },
+        "new_bias": {
+          "estimate": 0.541326900905287,
+          "low": -0.8870488136643817,
+          "high": 1.8865441726464443
+        },
+        "bias_change": {
+          "estimate": 0.40023142577826754,
+          "low": 0.2067467193393502,
+          "high": 0.681073452661709
+        },
+        "mae_change": {
+          "estimate": 0.11624788650840638,
+          "low": 0.014145062857180101,
+          "high": 0.19666986249996246
+        },
+        "mse_change": {
+          "estimate": 3.3160864186823105,
+          "low": -1.182681372424416,
+          "high": 6.404121296915875
+        },
+        "absolute_bias_change": {
+          "estimate": 0.40023142577826754,
+          "low": -0.6810734526617094,
+          "high": 0.47472439240781283
+        }
+      }
+    },
+    "strict": {
+      "baseline": {
+        "games": 1896,
+        "team_points": {
+          "observations": 3792,
+          "mae": 8.604669000175384,
+          "rmse": 10.812922652056384,
+          "bias": 0.06193669520312785
+        },
+        "regulation_total": {
+          "observations": 1896,
+          "mae": 13.117789587817162,
+          "rmse": 16.521020978905224,
+          "bias": 0.12387339040625608
+        },
+        "regulation_home_margin": {
+          "observations": 1896,
+          "mae": 10.97423175784915,
+          "rmse": 13.95467846035837,
+          "bias": 0.20886279562222954
+        }
+      },
+      "fixed": {
+        "games": 1896,
+        "team_points": {
+          "observations": 3792,
+          "mae": 8.616794436903033,
+          "rmse": 10.816791925823637,
+          "bias": 0.06323143764295752
+        },
+        "regulation_total": {
+          "observations": 1896,
+          "mae": 13.116028223666284,
+          "rmse": 16.5193136517433,
+          "bias": 0.12646287528591496
+        },
+        "regulation_home_margin": {
+          "observations": 1896,
+          "mae": 10.983624760974621,
+          "rmse": 13.968687366448616,
+          "bias": 0.16021440163435277
+        }
+      },
+      "margin_comparison": {
+        "weeks": 8,
+        "games": 1896,
+        "unit": "paired UTC calendar-week blocks",
+        "old_bias": {
+          "estimate": 0.20886279562222954,
+          "low": -1.261848250580065,
+          "high": 1.4761070037029906
+        },
+        "new_bias": {
+          "estimate": 0.16021440163435277,
+          "low": -1.0409775706694309,
+          "high": 1.2682029477032415
+        },
+        "bias_change": {
+          "estimate": -0.04864839398787674,
+          "low": -0.5152743546246872,
+          "high": 0.41031994230009056
+        },
+        "mae_change": {
+          "estimate": 0.009393003125470123,
+          "low": -0.12611332521616442,
+          "high": 0.13415826543616494
+        },
+        "mse_change": {
+          "estimate": 0.39117580959139847,
+          "low": -3.7965742829377236,
+          "high": 4.339882378138261
+        },
+        "absolute_bias_change": {
+          "estimate": -0.048648393987876765,
+          "low": -0.528101832633506,
+          "high": 0.2526936635270856
+        }
+      }
+    },
+    "estimated": {
+      "baseline": {
+        "games": 261,
+        "team_points": {
+          "observations": 522,
+          "mae": 8.365162427116982,
+          "rmse": 10.426408636334381,
+          "bias": -0.8804141789463608
+        },
+        "regulation_total": {
+          "observations": 261,
+          "mae": 12.936391901556005,
+          "rmse": 16.12324829254461,
+          "bias": -1.760828357892721
+        },
+        "regulation_home_margin": {
+          "observations": 261,
+          "mae": 10.547979157169278,
+          "rmse": 13.224252444061634,
+          "bias": 1.4517666739881883
+        }
+      },
+      "fixed": {
+        "games": 261,
+        "team_points": {
+          "observations": 522,
+          "mae": 8.414371721345981,
+          "rmse": 10.456903252107598,
+          "bias": -0.8753849041205767
+        },
+        "regulation_total": {
+          "observations": 261,
+          "mae": 12.931889770431344,
+          "rmse": 16.119589836271835,
+          "bias": -1.7507698082411538
+        },
+        "regulation_home_margin": {
+          "observations": 261,
+          "mae": 10.648377312740738,
+          "rmse": 13.3246435601901,
+          "bias": 1.529703991651648
+        }
+      },
+      "margin_comparison": {
+        "weeks": 9,
+        "games": 261,
+        "unit": "paired UTC calendar-week blocks",
+        "old_bias": {
+          "estimate": 1.4517666739881883,
+          "low": -0.17155318208439588,
+          "high": 3.090208483932663
+        },
+        "new_bias": {
+          "estimate": 1.529703991651648,
+          "low": -0.02501367221051685,
+          "high": 3.055487120540595
+        },
+        "bias_change": {
+          "estimate": 0.07793731766345963,
+          "low": -0.27892861973027594,
+          "high": 0.38941995601257834
+        },
+        "mae_change": {
+          "estimate": 0.10039815557145844,
+          "low": -0.04518121020007993,
+          "high": 0.25594299369031964
+        },
+        "mse_change": {
+          "estimate": 2.665273301845435,
+          "low": -0.9269225799128692,
+          "high": 6.067580048210557
+        },
+        "absolute_bias_change": {
+          "estimate": 0.07793731766345968,
+          "low": -0.2895155305927677,
+          "high": 0.36602649030118545
+        }
+      }
+    },
+    "unavailable": {
+      "baseline": {
+        "games": 77,
+        "team_points": {
+          "observations": 154,
+          "mae": 8.965175657513273,
+          "rmse": 11.211604266752081,
+          "bias": -1.8451113472604093
+        },
+        "regulation_total": {
+          "observations": 77,
+          "mae": 14.518358620394448,
+          "rmse": 18.166656582157323,
+          "bias": -3.6902226945208194
+        },
+        "regulation_home_margin": {
+          "observations": 77,
+          "mae": 10.941446435713289,
+          "rmse": 13.14430939848016,
+          "bias": 3.651843830829028
+        }
+      },
+      "fixed": {
+        "games": 77,
+        "team_points": {
+          "observations": 154,
+          "mae": 9.035006088198644,
+          "rmse": 11.289242418754892,
+          "bias": -1.8383458836407713
+        },
+        "regulation_total": {
+          "observations": 77,
+          "mae": 14.522131115094654,
+          "rmse": 18.17209066549096,
+          "bias": -3.6766917672815413
+        },
+        "regulation_home_margin": {
+          "observations": 77,
+          "mae": 11.247105673836014,
+          "rmse": 13.400115611547365,
+          "bias": 3.640508975882222
+        }
+      },
+      "margin_comparison": {
+        "weeks": 8,
+        "games": 77,
+        "unit": "paired UTC calendar-week blocks",
+        "old_bias": {
+          "estimate": 3.651843830829028,
+          "low": 1.5116418225862631,
+          "high": 5.687045744596159
+        },
+        "new_bias": {
+          "estimate": 3.640508975882222,
+          "low": 1.2821634945496794,
+          "high": 5.89471642642359
+        },
+        "bias_change": {
+          "estimate": -0.011334854946805724,
+          "low": -0.36797712888372813,
+          "high": 0.2923505546153649
+        },
+        "mae_change": {
+          "estimate": 0.3056592381227248,
+          "low": 0.031683461994609426,
+          "high": 0.6549487898352581
+        },
+        "mse_change": {
+          "estimate": 6.7902288398615545,
+          "low": -2.119923722100907,
+          "high": 16.621596419449784
+        },
+        "absolute_bias_change": {
+          "estimate": -0.011334854946805972,
+          "low": -0.3637222447903141,
+          "high": 0.2939403888266384
+        }
+      }
+    },
+    "November": {
+      "baseline": {
+        "games": 1294,
+        "team_points": {
+          "observations": 2588,
+          "mae": 8.801174865900164,
+          "rmse": 11.036888683558526,
+          "bias": -0.25965498471881443
+        },
+        "regulation_total": {
+          "observations": 1294,
+          "mae": 13.242796245513341,
+          "rmse": 16.712075672633286,
+          "bias": -0.5193099694376287
+        },
+        "regulation_home_margin": {
+          "observations": 1294,
+          "mae": 11.458781045229223,
+          "rmse": 14.420754972095873,
+          "bias": 0.5215371203597216
+        }
+      },
+      "fixed": {
+        "games": 1294,
+        "team_points": {
+          "observations": 2588,
+          "mae": 8.832534707042253,
+          "rmse": 11.063720352279185,
+          "bias": -0.2546555708488499
+        },
+        "regulation_total": {
+          "observations": 1294,
+          "mae": 13.244134049901584,
+          "rmse": 16.713326771898753,
+          "bias": -0.5093111416977002
+        },
+        "regulation_home_margin": {
+          "observations": 1294,
+          "mae": 11.543531712554673,
+          "rmse": 14.501322020749658,
+          "bias": 0.8602459364159158
+        }
+      },
+      "margin_comparison": {
+        "weeks": 6,
+        "games": 1294,
+        "unit": "paired UTC calendar-week blocks",
+        "old_bias": {
+          "estimate": 0.5215371203597216,
+          "low": -1.7305200722085687,
+          "high": 2.3355951910112447
+        },
+        "new_bias": {
+          "estimate": 0.8602459364159158,
+          "low": -1.0008706849411357,
+          "high": 2.5113342815243556
+        },
+        "bias_change": {
+          "estimate": 0.3387088160561944,
+          "low": 0.07196681542166797,
+          "high": 0.7672949453336441
+        },
+        "mae_change": {
+          "estimate": 0.0847506673254491,
+          "low": -0.03903691878365971,
+          "high": 0.18867288782837546
+        },
+        "mse_change": {
+          "estimate": 2.3301663842511062,
+          "low": -3.3027892975769455,
+          "high": 6.581164391515778
+        },
+        "absolute_bias_change": {
+          "estimate": 0.3387088160561943,
+          "low": -0.7672949453336435,
+          "high": 0.4867562086510028
+        }
+      }
+    },
+    "December": {
+      "baseline": {
+        "games": 940,
+        "team_points": {
+          "observations": 1880,
+          "mae": 8.297189432940181,
+          "rmse": 10.422219129986983,
+          "bias": 0.08677005307151558
+        },
+        "regulation_total": {
+          "observations": 940,
+          "mae": 13.010066613705924,
+          "rmse": 16.287241091269298,
+          "bias": 0.17354010614303159
+        },
+        "regulation_home_margin": {
+          "observations": 940,
+          "mae": 10.186164548857958,
+          "rmse": 13.008319799602694,
+          "bias": 0.4055722379138504
+        }
+      },
+      "fixed": {
+        "games": 940,
+        "team_points": {
+          "observations": 1880,
+          "mae": 8.297860456934117,
+          "rmse": 10.406491401226354,
+          "bias": 0.08445002280175448
+        },
+        "regulation_total": {
+          "observations": 940,
+          "mae": 13.003731252599463,
+          "rmse": 16.281470965508483,
+          "bias": 0.16890004560350952
+        },
+        "regulation_home_margin": {
+          "observations": 940,
+          "mae": 10.14135758114132,
+          "rmse": 12.965105334492911,
+          "bias": -0.13810617368026748
+        }
+      },
+      "margin_comparison": {
+        "weeks": 4,
+        "games": 940,
+        "unit": "paired UTC calendar-week blocks",
+        "old_bias": {
+          "estimate": 0.4055722379138504,
+          "low": -1.1752900967336353,
+          "high": 1.983829506174655
+        },
+        "new_bias": {
+          "estimate": -0.13810617368026748,
+          "low": -1.563038487718081,
+          "high": 0.9863214675909592
+        },
+        "bias_change": {
+          "estimate": -0.5436784115941179,
+          "low": -0.9982086274535389,
+          "high": -0.10264685992187823
+        },
+        "mae_change": {
+          "estimate": -0.044806967716637565,
+          "low": -0.21891035438602732,
+          "high": 0.1419538388016762
+        },
+        "mse_change": {
+          "estimate": -1.1224276742389812,
+          "low": -5.4737018503675,
+          "high": 3.6249534636854066
+        },
+        "absolute_bias_change": {
+          "estimate": -0.2674660642335829,
+          "low": -0.9982086274535389,
+          "high": 0.4440787635467589
+        }
+      }
+    }
+  },
+  "decision": {
+    "absolute_bias_reduced": true,
+    "margin_mae_not_increased": false,
+    "mae_improvement_interval_below_zero": false,
+    "warning": "Early-season follow-up; few conference games and few independent calendar-week blocks. No post-test calibration or model selection."
+  },
+  "prediction_sha256": "d571dd2ffd7f980426eccdc24cb6222e1182a0a356f441be57f502e0f107568b"
+}

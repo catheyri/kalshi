@@ -1,0 +1,295 @@
+{
+  "fresh_2026": {
+    "selected_games": 800,
+    "usable_games": 798,
+    "missing_games": [
+      "401806434",
+      "401831198"
+    ],
+    "checkpoints": {
+      "h1_10min": {
+        "games": 744,
+        "states": 744,
+        "snapshot_kinds": {
+          "fixed_clock_live": 177,
+          "fixed_clock": 567
+        },
+        "label_counts": {
+          "actual_stats_reg": 742,
+          "actual_stats_period": 744,
+          "actual_stats_final": 744
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "halftime": {
+        "games": 794,
+        "states": 794,
+        "snapshot_kinds": {
+          "halftime": 794
+        },
+        "label_counts": {
+          "actual_stats_reg": 792,
+          "actual_stats_period": 794,
+          "actual_stats_final": 794
+        },
+        "max_seconds_after_target": 0.0
+      },
+      "ot1_120": {
+        "games": 44,
+        "states": 44,
+        "snapshot_kinds": {
+          "fixed_clock": 28,
+          "fixed_clock_live": 16
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 44,
+          "actual_stats_final": 44
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "ot1_15": {
+        "games": 38,
+        "states": 38,
+        "snapshot_kinds": {
+          "fixed_clock": 29,
+          "fixed_clock_live": 9
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 38,
+          "actual_stats_final": 38
+        },
+        "max_seconds_after_target": 7.0
+      },
+      "ot1_240": {
+        "games": 49,
+        "states": 49,
+        "snapshot_kinds": {
+          "fixed_clock": 32,
+          "fixed_clock_live": 17
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 49,
+          "actual_stats_final": 49
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "ot1_30": {
+        "games": 49,
+        "states": 49,
+        "snapshot_kinds": {
+          "fixed_clock": 41,
+          "fixed_clock_live": 8
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 49,
+          "actual_stats_final": 49
+        },
+        "max_seconds_after_target": 15.0
+      },
+      "ot1_60": {
+        "games": 49,
+        "states": 49,
+        "snapshot_kinds": {
+          "fixed_clock_live": 14,
+          "fixed_clock": 35
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 49,
+          "actual_stats_final": 49
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "p2_120": {
+        "games": 724,
+        "states": 724,
+        "snapshot_kinds": {
+          "fixed_clock_live": 217,
+          "fixed_clock": 507
+        },
+        "label_counts": {
+          "actual_stats_reg": 724,
+          "actual_stats_period": 724,
+          "actual_stats_final": 724
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "p2_15": {
+        "games": 499,
+        "states": 499,
+        "snapshot_kinds": {
+          "fixed_clock": 381,
+          "fixed_clock_live": 118
+        },
+        "label_counts": {
+          "actual_stats_reg": 499,
+          "actual_stats_period": 499,
+          "actual_stats_final": 499
+        },
+        "max_seconds_after_target": 7.0
+      },
+      "p2_30": {
+        "games": 714,
+        "states": 714,
+        "snapshot_kinds": {
+          "fixed_clock": 535,
+          "fixed_clock_live": 179
+        },
+        "label_counts": {
+          "actual_stats_reg": 714,
+          "actual_stats_period": 714,
+          "actual_stats_final": 714
+        },
+        "max_seconds_after_target": 15.0
+      },
+      "p2_300": {
+        "games": 725,
+        "states": 725,
+        "snapshot_kinds": {
+          "fixed_clock_live": 197,
+          "fixed_clock": 528
+        },
+        "label_counts": {
+          "actual_stats_reg": 725,
+          "actual_stats_period": 725,
+          "actual_stats_final": 725
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "p2_60": {
+        "games": 725,
+        "states": 725,
+        "snapshot_kinds": {
+          "fixed_clock": 543,
+          "fixed_clock_live": 182
+        },
+        "label_counts": {
+          "actual_stats_reg": 725,
+          "actual_stats_period": 725,
+          "actual_stats_final": 725
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "p2_600": {
+        "games": 722,
+        "states": 722,
+        "snapshot_kinds": {
+          "fixed_clock": 549,
+          "fixed_clock_live": 173
+        },
+        "label_counts": {
+          "actual_stats_reg": 721,
+          "actual_stats_period": 722,
+          "actual_stats_final": 722
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "p2_900": {
+        "games": 733,
+        "states": 733,
+        "snapshot_kinds": {
+          "fixed_clock_live": 170,
+          "fixed_clock": 563
+        },
+        "label_counts": {
+          "actual_stats_reg": 732,
+          "actual_stats_period": 733,
+          "actual_stats_final": 733
+        },
+        "max_seconds_after_target": 20.0
+      }
+    }
+  },
+  "fresh_ot_2025": {
+    "selected_games": 100,
+    "usable_games": 90,
+    "missing_games": [
+      "401700304",
+      "401700425",
+      "401714596",
+      "401714599",
+      "401715322",
+      "401721140",
+      "401721790",
+      "401724874",
+      "401725548",
+      "401727880"
+    ],
+    "checkpoints": {
+      "ot1_120": {
+        "games": 81,
+        "states": 81,
+        "snapshot_kinds": {
+          "fixed_clock_live": 24,
+          "fixed_clock": 57
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 81,
+          "actual_stats_final": 81
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "ot1_15": {
+        "games": 68,
+        "states": 68,
+        "snapshot_kinds": {
+          "fixed_clock": 50,
+          "fixed_clock_live": 18
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 68,
+          "actual_stats_final": 68
+        },
+        "max_seconds_after_target": 7.0
+      },
+      "ot1_240": {
+        "games": 79,
+        "states": 79,
+        "snapshot_kinds": {
+          "fixed_clock_live": 26,
+          "fixed_clock": 53
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 79,
+          "actual_stats_final": 79
+        },
+        "max_seconds_after_target": 20.0
+      },
+      "ot1_30": {
+        "games": 81,
+        "states": 81,
+        "snapshot_kinds": {
+          "fixed_clock": 60,
+          "fixed_clock_live": 21
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 81,
+          "actual_stats_final": 81
+        },
+        "max_seconds_after_target": 15.0
+      },
+      "ot1_60": {
+        "games": 84,
+        "states": 84,
+        "snapshot_kinds": {
+          "fixed_clock_live": 20,
+          "fixed_clock": 64
+        },
+        "label_counts": {
+          "actual_stats_reg": 0,
+          "actual_stats_period": 84,
+          "actual_stats_final": 84
+        },
+        "max_seconds_after_target": 20.0
+      }
+    }
+  }
+}

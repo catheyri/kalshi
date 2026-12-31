@@ -1,0 +1,140 @@
+{
+  "scope": "Read-only source-neighborhood review of the seven other newly accepted basket-retention games in the paired phase scan; Brown is documented separately. No new holdout inspected.",
+  "engine_sha256": "6b6dd98999c4c224d070d0f0c7e8ac2bc15185f54ab6e6c13024dbbcc10db695",
+  "limits": "Complete observed control graphs and matching aggregates do not establish exact whistle/landing/shot order or the truth of every source foul label. No new count counterexample was established in these seven neighborhoods.",
+  "games": [
+    {
+      "game_id": "401706707",
+      "counts": {
+        "Portland": 69,
+        "Gonzaga": 69
+      },
+      "selected_retention": [
+        {
+          "code": "off_ball_foul_basket_retention",
+          "event_ids": [
+            391
+          ],
+          "detail": "Ordinary nonshooting foul during made basket; this complete path retains offense and every surviving path has identical counts. Evidence IDs: [392, 393]"
+        }
+      ],
+      "note": "Same-player made basket, ordinary bonus two-FT trip, and final defensive rebound fit one retained offensive sequence; no FT or rebound is removed.",
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401706707.json",
+      "artifact_sha256": "b66625e023bf612f637be118b34bfbe16c6d27523b9aaac3f882c45a04c78073"
+    },
+    {
+      "game_id": "401720958",
+      "counts": {
+        "Cornell": 68,
+        "Dartmouth": 68
+      },
+      "selected_retention": [
+        {
+          "code": "off_ball_foul_basket_retention",
+          "event_ids": [
+            363
+          ],
+          "detail": "Ordinary nonshooting foul during made basket; this complete path retains offense and every surviving path has identical counts. Evidence IDs: [364, 365]"
+        }
+      ],
+      "note": "Actual Cornell rebound/turnover and Dartmouth from-turnover basket precede an off-ball foul drawn by the assister. Continued Dartmouth offense supports retention while keeping the recorded turnover.",
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401720958.json",
+      "artifact_sha256": "e0b8e49650cb8f7784f0251022ea8ae2f123976d7acbb50e36d9ee28eb84d13d"
+    },
+    {
+      "game_id": "401732299",
+      "counts": {
+        "Louisiana": 71,
+        "UAB": 71
+      },
+      "selected_retention": [
+        {
+          "code": "off_ball_foul_basket_retention",
+          "event_ids": [
+            197
+          ],
+          "detail": "Ordinary nonshooting foul during made basket; this complete path retains offense and every surviving path has identical counts. Evidence IDs: [198, 199]"
+        }
+      ],
+      "note": "Made second-chance basket and same-player ordinary bonus-labelled foul precede another UAB made basket. No FT is recorded at the foul; the bonus label remains an ordinary-award metadata limitation, not proof of a missing counted event. No additional count counterexample established.",
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401732299.json",
+      "artifact_sha256": "fa2cfe8877f0eb1c2a624255b0015032504f8951e508572c937b160077ed44fb"
+    },
+    {
+      "game_id": "401809317",
+      "counts": {
+        "Wofford": 70,
+        "UNC Greensboro": 69
+      },
+      "selected_retention": [
+        {
+          "code": "off_ball_foul_basket_retention",
+          "event_ids": [
+            431
+          ],
+          "detail": "Ordinary nonshooting foul during made basket; this complete path retains offense and every surviving path has identical counts. Evidence IDs: [432, 435]"
+        }
+      ],
+      "note": "Same-player FGM plus actual singleton missed FT and opponent DREB have an ordinary bonus-labelled foul. Retained-basket+ordinary-FT and and-one semantics produce the same endpoint count; labels are not asserted as exact shooting-foul truth.",
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401809317.json",
+      "artifact_sha256": "4a965c0be6474ba881732d6aed40b7efc1c5ef2eda1acfae3470b14594e05623"
+    },
+    {
+      "game_id": "401820187",
+      "counts": {
+        "Kentucky": 72,
+        "Loyola Maryland": 71
+      },
+      "selected_retention": [
+        {
+          "code": "off_ball_foul_basket_retention",
+          "event_ids": [
+            186
+          ],
+          "detail": "Ordinary nonshooting foul during made basket; this complete path retains offense and every surviving path has identical counts. Evidence IDs: [187, 188]"
+        }
+      ],
+      "note": "Made basket and ordinary foul explicitly drawn by a different offensive teammate support the retained-basket alternative; every recorded event remains in the full graph.",
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401820187.json",
+      "artifact_sha256": "9bf1574a573c7a49a3a490034f975ffeb2aa131a3e8994fb15291e71675a8f1f"
+    },
+    {
+      "game_id": "401823185",
+      "counts": {
+        "CSU Bakersfield": 73,
+        "Cal St. Fullerton": 73
+      },
+      "selected_retention": [
+        {
+          "code": "off_ball_foul_basket_retention",
+          "event_ids": [
+            336
+          ],
+          "detail": "Ordinary nonshooting foul during made basket; this complete path retains offense and every surviving path has identical counts. Evidence IDs: [337, 338]"
+        }
+      ],
+      "note": "Same-scorer made three plus ordinary personal foul at the same clock, followed by another same-team made basket, supports retained control without inventing opponent possession.",
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401823185.json",
+      "artifact_sha256": "69a79f0967bafd33eb773f9b3f2d5778ade96b75a2c65e88e1a9ebf414d9c376"
+    },
+    {
+      "game_id": "401829045",
+      "counts": {
+        "FIU": 68,
+        "James Madison": 67
+      },
+      "selected_retention": [
+        {
+          "code": "off_ball_foul_basket_retention",
+          "event_ids": [
+            203
+          ],
+          "detail": "Ordinary nonshooting foul during made basket; this complete path retains offense and every surviving path has identical counts. Evidence IDs: [206, 207]"
+        }
+      ],
+      "note": "Same-player made basket, actual singleton missed FT, and opponent DREB with an ordinary bonus label form one complete control ending. No source attempt or foul classification is rewritten.",
+      "artifact": "data/possession/v3_1/known/6b6dd98999c4/401829045.json",
+      "artifact_sha256": "64bbacd6ca6b68d2ac9f3222337150f32f0410c0e2407c9ac55d8cf7e9c87bc4"
+    }
+  ]
+}

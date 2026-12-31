@@ -1,0 +1,123 @@
+{
+  "models": {
+    "additive_strict_hflat_l8_r0.5": {
+      "strict": {
+        "games": 5115,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10230,
+        "mae": 10.966445686079025,
+        "rmse": 13.760343944732996,
+        "bias": 0.13064339690198906
+      },
+      "estimated": {
+        "games": 593,
+        "units": "points per 100 own regulation possessions",
+        "observations": 1186,
+        "mae": 10.588349621426573,
+        "rmse": 13.55786643628983,
+        "bias": 1.0932296448458068
+      },
+      "diagnostics": {
+        "games": 5115,
+        "predictive_pearson_dispersion": 1.2054073921628923,
+        "home_away_ppp_residual_correlation": 0.16772520758668144,
+        "conditional_score_rmse": 9.30300510751746,
+        "meaning": "Descriptive out-of-sample residuals conditional on observed exposures, not a pregame score forecast, calibrated probability or fitted generative variance."
+      }
+    },
+    "additive_combined_h60_l2_r0.5": {
+      "strict": {
+        "games": 5115,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10230,
+        "mae": 10.93927016651127,
+        "rmse": 13.727321158176292,
+        "bias": -0.01296319876459763
+      },
+      "estimated": {
+        "games": 593,
+        "units": "points per 100 own regulation possessions",
+        "observations": 1186,
+        "mae": 10.581119262758314,
+        "rmse": 13.523947476317955,
+        "bias": 0.9514930517232749
+      },
+      "diagnostics": {
+        "games": 5115,
+        "predictive_pearson_dispersion": 1.2035371868790363,
+        "home_away_ppp_residual_correlation": 0.20697259775700633,
+        "conditional_score_rmse": 9.280304802647898,
+        "meaning": "Descriptive out-of-sample residuals conditional on observed exposures, not a pregame score forecast, calibrated probability or fitted generative variance."
+      }
+    },
+    "log_strict_h120_l8_r0.5": {
+      "strict": {
+        "games": 5115,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10230,
+        "mae": 10.960878746303164,
+        "rmse": 13.75489855659916,
+        "bias": 0.08602850456781516
+      },
+      "estimated": {
+        "games": 593,
+        "units": "points per 100 own regulation possessions",
+        "observations": 1186,
+        "mae": 10.565833427899848,
+        "rmse": 13.520977737324085,
+        "bias": 1.0006102516050652
+      },
+      "diagnostics": {
+        "games": 5115,
+        "predictive_pearson_dispersion": 1.2048929812520055,
+        "home_away_ppp_residual_correlation": 0.16537203768375106,
+        "conditional_score_rmse": 9.299225110476115,
+        "meaning": "Descriptive out-of-sample residuals conditional on observed exposures, not a pregame score forecast, calibrated probability or fitted generative variance."
+      }
+    },
+    "log_combined_hflat_l8_r0.5": {
+      "strict": {
+        "games": 5115,
+        "units": "points per 100 own regulation possessions",
+        "observations": 10230,
+        "mae": 10.93740016588888,
+        "rmse": 13.721428598337397,
+        "bias": 0.09417660747304511
+      },
+      "estimated": {
+        "games": 593,
+        "units": "points per 100 own regulation possessions",
+        "observations": 1186,
+        "mae": 10.575428916523173,
+        "rmse": 13.522865462412533,
+        "bias": 0.9670923350869237
+      },
+      "diagnostics": {
+        "games": 5115,
+        "predictive_pearson_dispersion": 1.1991738071834783,
+        "home_away_ppp_residual_correlation": 0.17188375918373033,
+        "conditional_score_rmse": 9.276598791268269,
+        "meaning": "Descriptive out-of-sample residuals conditional on observed exposures, not a pregame score forecast, calibrated probability or fitted generative variance."
+      }
+    }
+  },
+  "baselines": {
+    "league": {
+      "games": 5115,
+      "units": "points per 100 own regulation possessions",
+      "observations": 10230,
+      "mae": 12.478611758152814,
+      "rmse": 15.6691305007121,
+      "bias": -0.8785995205257067
+    },
+    "unadjusted_offense_defense": {
+      "games": 5115,
+      "units": "points per 100 own regulation possessions",
+      "observations": 10230,
+      "mae": 11.382691297774096,
+      "rmse": 14.349427231811399,
+      "bias": -0.9088436151320672
+    }
+  },
+  "selection_sha256": "baddea472e764e1ba21443f8a2c2129c3ca3c712fa84d316b0b2c98dc0afa09b"
+}

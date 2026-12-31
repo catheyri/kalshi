@@ -1,0 +1,86 @@
+{
+  "development": {
+    "games": 268,
+    "actual": {
+      "bonus": 7.720149253731344,
+      "shooting": 12.593283582089553,
+      "and_one": 1.8582089552238805,
+      "special": 0.39552238805970147,
+      "unknown": 1.8208955223880596,
+      "seventh_foul_entries": 1.791044776119403,
+      "tenth_foul_entries": 1.1082089552238805
+    },
+    "predicted": {
+      "none": {
+        "bonus_fta": 4.151724288712686,
+        "shooting_fta": 12.165600221548507,
+        "and_one_fta": 1.7297964523087686,
+        "seventh_foul_entries": 1.2830500816231343,
+        "tenth_foul_entries": 0.4579968808302239
+      },
+      "candidate": {
+        "bonus_fta": 8.620773087686567,
+        "shooting_fta": 14.042979681669776,
+        "and_one_fta": 1.7623145260027986,
+        "seventh_foul_entries": 1.7723206477378732,
+        "tenth_foul_entries": 1.1230851358442164
+      }
+    }
+  },
+  "previous_2026": {
+    "games": 596,
+    "actual": {
+      "bonus": 8.04026845637584,
+      "shooting": 13.541946308724832,
+      "and_one": 2.0167785234899327,
+      "special": 0.42449664429530204,
+      "unknown": 1.917785234899329,
+      "seventh_foul_entries": 1.8104026845637584,
+      "tenth_foul_entries": 1.2046979865771812
+    },
+    "predicted": {
+      "none": {
+        "bonus_fta": 4.495312172294463,
+        "shooting_fta": 12.298423408661913,
+        "and_one_fta": 1.7394167496854027,
+        "seventh_foul_entries": 1.3274040478187918,
+        "tenth_foul_entries": 0.49652959836409394
+      },
+      "candidate": {
+        "bonus_fta": 9.147011161650587,
+        "shooting_fta": 14.220635945364933,
+        "and_one_fta": 1.7791281066484899,
+        "seventh_foul_entries": 1.794398365404782,
+        "tenth_foul_entries": 1.1711491322357384
+      }
+    }
+  },
+  "fresh_2026": {
+    "games": 496,
+    "actual": {
+      "bonus": 8.161290322580646,
+      "shooting": 13.764112903225806,
+      "and_one": 1.9375,
+      "special": 0.3326612903225806,
+      "unknown": 1.7681451612903225,
+      "seventh_foul_entries": 1.8266129032258065,
+      "tenth_foul_entries": 1.2258064516129032
+    },
+    "predicted": {
+      "none": {
+        "bonus_fta": 4.522647980720766,
+        "shooting_fta": 12.298911802230343,
+        "and_one_fta": 1.7454902895035282,
+        "seventh_foul_entries": 1.3297542448966735,
+        "tenth_foul_entries": 0.4995609406502016
+      },
+      "candidate": {
+        "bonus_fta": 9.18723617061492,
+        "shooting_fta": 14.222953550277218,
+        "and_one_fta": 1.78436279296875,
+        "seventh_foul_entries": 1.7953412455897177,
+        "tenth_foul_entries": 1.173919677734375
+      }
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "locked_at_utc": "2026-12-30T03:41:58.014497+00:00",
+  "test_season": 2026,
+  "selection_rule": "minimum validation MAE within each lane/variant/flat-or-decay family; prefer flat if its paired validation MAE difference from best decay has a 95% interval containing zero",
+  "selected": {
+    "key": "combined_rotation_hflat_l5_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1532786932794465,
+    "rmse": 3.9507386958120843,
+    "bias": -0.014740316453115975
+  },
+  "finalists": [
+    {
+      "key": "strict_team_hflat_l5_r0.5",
+      "config": {
+        "half_life": null,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "team",
+        "lane": "strict"
+      },
+      "games": 5115,
+      "mae": 3.286035102284093,
+      "rmse": 4.07492089492191,
+      "bias": 0.8887279653204296
+    },
+    {
+      "key": "strict_team_h14_l1_r0.5",
+      "config": {
+        "half_life": 14,
+        "shrinkage": 1,
+        "carryover": 0.5,
+        "variant": "team",
+        "lane": "strict"
+      },
+      "games": 5115,
+      "mae": 3.2000171765700416,
+      "rmse": 3.9989639443264693,
+      "bias": 0.40258778107701776
+    },
+    {
+      "key": "strict_calendar_hflat_l5_r0.5",
+      "config": {
+        "half_life": null,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "calendar",
+        "lane": "strict"
+      },
+      "games": 5115,
+      "mae": 3.1667145085418817,
+      "rmse": 3.9753254966528164,
+      "bias": -0.10324569288318974
+    },
+    {
+      "key": "strict_calendar_h30_l1_r0.5",
+      "config": {
+        "half_life": 30,
+        "shrinkage": 1,
+        "carryover": 0.5,
+        "variant": "calendar",
+        "lane": "strict"
+      },
+      "games": 5115,
+      "mae": 3.1472907114838886,
+      "rmse": 3.9476163220088503,
+      "bias": 0.043753481970782035
+    },
+    {
+      "key": "strict_rotation_hflat_l5_r0.5",
+      "config": {
+        "half_life": null,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "strict"
+      },
+      "games": 5115,
+      "mae": 3.158191353680527,
+      "rmse": 3.9591489700690436,
+      "bias": -0.05393013134114481
+    },
+    {
+      "key": "strict_rotation_h30_l1_r0.5",
+      "config": {
+        "half_life": 30,
+        "shrinkage": 1,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "strict"
+      },
+      "games": 5115,
+      "mae": 3.1426905219656813,
+      "rmse": 3.940039323717714,
+      "bias": 0.010276794475680084
+    },
+    {
+      "key": "combined_team_hflat_l5_r0.5",
+      "config": {
+        "half_life": null,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "team",
+        "lane": "combined"
+      },
+      "games": 5115,
+      "mae": 3.28953282501095,
+      "rmse": 4.076138527759682,
+      "bias": 0.938605997501493
+    },
+    {
+      "key": "combined_team_h14_l1_r0.5",
+      "config": {
+        "half_life": 14,
+        "shrinkage": 1,
+        "carryover": 0.5,
+        "variant": "team",
+        "lane": "combined"
+      },
+      "games": 5115,
+      "mae": 3.1961907500506084,
+      "rmse": 3.9902945087240256,
+      "bias": 0.4510678422265183
+    },
+    {
+      "key": "combined_calendar_hflat_l5_r0.5",
+      "config": {
+        "half_life": null,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "calendar",
+        "lane": "combined"
+      },
+      "games": 5115,
+      "mae": 3.161588990426783,
+      "rmse": 3.9664572554506363,
+      "bias": -0.06096064188668268
+    },
+    {
+      "key": "combined_calendar_h30_l1_r0.5",
+      "config": {
+        "half_life": 30,
+        "shrinkage": 1,
+        "carryover": 0.5,
+        "variant": "calendar",
+        "lane": "combined"
+      },
+      "games": 5115,
+      "mae": 3.1407761500858187,
+      "rmse": 3.937300885330328,
+      "bias": 0.09360006840970767
+    },
+    {
+      "key": "combined_rotation_hflat_l5_r0.5",
+      "config": {
+        "half_life": null,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "combined"
+      },
+      "games": 5115,
+      "mae": 3.1532786932794465,
+      "rmse": 3.9507386958120843,
+      "bias": -0.014740316453115975
+    },
+    {
+      "key": "combined_rotation_h30_l1_r0.5",
+      "config": {
+        "half_life": 30,
+        "shrinkage": 1,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "combined"
+      },
+      "games": 5115,
+      "mae": 3.1359204905971123,
+      "rmse": 3.9293099849230138,
+      "bias": 0.05630546290074312
+    }
+  ],
+  "decay_minus_flat_validation": {
+    "strict/team": {
+      "difference": -0.08601792571405127,
+      "low": -0.11433156275733547,
+      "high": -0.05198040276686623,
+      "weeks": 23
+    },
+    "strict/calendar": {
+      "difference": -0.019423797057993086,
+      "low": -0.051278601992006415,
+      "high": 0.01220183102916104,
+      "weeks": 23
+    },
+    "strict/rotation": {
+      "difference": -0.015500831714846508,
+      "low": -0.04310880284597336,
+      "high": 0.012607461533741905,
+      "weeks": 23
+    },
+    "combined/team": {
+      "difference": -0.09334207496034158,
+      "low": -0.12094178168956532,
+      "high": -0.059786026812057524,
+      "weeks": 23
+    },
+    "combined/calendar": {
+      "difference": -0.020812840340964103,
+      "low": -0.05132198008527605,
+      "high": 0.009157703535590695,
+      "weeks": 23
+    },
+    "combined/rotation": {
+      "difference": -0.01735820268233452,
+      "low": -0.043699189281525656,
+      "high": 0.009385857872880928,
+      "weeks": 23
+    }
+  },
+  "caution": "Intervals do not account for hyperparameter search; held-out test is the separate confirmation."
+}

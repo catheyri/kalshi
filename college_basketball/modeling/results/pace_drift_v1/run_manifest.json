@@ -1,0 +1,100 @@
+{
+  "created_at_utc": "2026-12-30T18:19:04.885535+00:00",
+  "config": {
+    "version": "pace_drift_v1",
+    "warmup_season": 2024,
+    "validation_season": 2025,
+    "comparison_season": 2026,
+    "drift_std_per_30_days": [
+      0,
+      0.25,
+      0.5,
+      1,
+      2
+    ],
+    "shrinkages": [
+      1,
+      5,
+      15,
+      40
+    ],
+    "carryovers": [
+      0,
+      0.5,
+      1
+    ],
+    "variants": [
+      "calendar",
+      "rotation"
+    ],
+    "training_lanes": [
+      "strict",
+      "combined"
+    ],
+    "observation_std": 4.0,
+    "baseline_prior": 70.0,
+    "baseline_penalty": 20.0,
+    "context_penalty": 20.0,
+    "target": "regulation possessions per team, unchanged v0 cohort and labels",
+    "cutoff": "00:00 UTC; only starts at least two UTC dates earlier",
+    "state": "constant season coefficients plus independent team random walks initialized at zero on November 1",
+    "process_variance": "monthly_std squared / 30 per elapsed day, for team deviations only",
+    "previous_season_prior": "unchanged flat v0 prior fits; carryover scales stable team means; drift resets to zero each season",
+    "observation_variance": "16 / label_reliability; zero reliability excluded",
+    "selection": "best validation MAE zero-drift and positive-drift candidate per lane/variant; prefer zero unless positive-minus-zero paired week-block interval has upper endpoint below zero; select lowest-MAE family recommendation",
+    "uncertainty": "paired calendar-week bootstrap, 2000 replicates, seed 20261230; descriptive, not adjusted for search",
+    "evaluation_status": "2026 was previously inspected and informed this model proposal; follow-up comparison only, not a fresh holdout",
+    "references": [
+      {
+        "name": "v0_flat",
+        "half_life": null,
+        "shrinkage": 5,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "combined"
+      },
+      {
+        "name": "v0_decay30",
+        "half_life": 30,
+        "shrinkage": 1,
+        "carryover": 0.5,
+        "variant": "rotation",
+        "lane": "combined"
+      }
+    ]
+  },
+  "config_sha256": "0648b982bec3a0d72f520e5809ff9238e8a575b82ff2c2af5a7cb765e9c72ec4",
+  "contract": {
+    "v0_sources": {
+      "audit_dataset.py": "8b5a16cb3d4b6c3e09c610c1cf4e47805c44120b3b1a2076cb29d1728e028e1a",
+      "build_game_dataset.py": "69975c7b1ef461e9a04410e700f7eea3157ad51c23b03c9fafe1517a22b65adb",
+      "features_asof.py": "04b0b8d35213ce4e8176bae6c22872c6c32ff469f4392e7398be62ac640be6a9",
+      "pace.py": "a35a2ff415694e988ba7e4f814e7d184eb1d6964fc1603530524d97762bed717",
+      "predict_pace.py": "63719277fb17f3b915b4abdef740fcd202a26aaded6997a147caaa827f47b1f1",
+      "run_pace_experiment.py": "f6901e432993a5d1bddbb6d9e768315cdcb3a00c0ca1a58b8e5687ac6fc64656",
+      "test_pace.py": "096905dfb8bb0f010aaa6110a68419a046cce6156cb266fcbf7e9cc42497f574",
+      "write_report.py": "a6e250ddb76e6f42cc56393ee671bea269f56436b9e8b0bd247f39dbd4117caa"
+    },
+    "v0_inputs": {
+      "features.json": "6c5901c860e8a7af6ebbccb78fb12f85ca32830be50f8e8504faca97ad32bbc2",
+      "game_labels.json": "84f4e704a97f1a315860aa602b0b429d0dde111e1fb6d4b404199ac2d3c0faa8",
+      "player_feature_audit.json": "3cebe8f1f1dee01c86c56f743e11062ce2e204d087a79a439a9eb94b9757f106"
+    },
+    "v0_run_manifest_sha256": "c1569916e4ec62ea3420beefe684c3dc7a156edc413debde2ba47d5dbfe88030",
+    "v0_selection_sha256": "7c55910d40513a077e22d43741f83f718cd4efca67fd4ded9901435907d99627",
+    "v0_test_results_sha256": "cffa2ac08339e20e70ad89ba55c801c83e7676de810619615545cebca5523376",
+    "new_sources": {
+      "__init__.py": "e0cce7cbf8d0676fecb9629d94d422d2bd72a12553faaf3b8ed491020ecc834b",
+      "drift.py": "45dcd29e5d6f0ae48d95dd7d085f7162ae01ddd43d99a9357fcb3dfc574f8991",
+      "run_experiment.py": "867ae72dd4bee07deb1d5d2843d85ca353f6b85a6b9955e9c0e1696e69abdac6",
+      "test_drift.py": "8fa410cb900d1af909ac9a81fdc62dd36597be8c652c48e9cc3cd719faa489c5",
+      "write_report.py": "13f12650ec3a05c6092b2b3201474617b276b1377a9a1e68e74678d48ebb543b"
+    }
+  },
+  "runtime": {
+    "python": "3.13.1",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1"
+  },
+  "data_path": "/Users/icathey/Documents/Projects/Kalshi/college_basketball/data/modeling/pace_drift_v1"
+}

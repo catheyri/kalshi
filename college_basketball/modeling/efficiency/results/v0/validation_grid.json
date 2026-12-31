@@ -1,0 +1,1226 @@
+[
+  {
+    "key": "additive_strict_hflat_l2_r0",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.171039669912734,
+    "rmse": 14.026002714431014,
+    "bias": 0.1259436943455693,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_hflat_l2_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.000139622657715,
+    "rmse": 13.807048457024644,
+    "bias": 0.12077865771763387,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_hflat_l8_r0",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.211027699559073,
+    "rmse": 14.073131432948813,
+    "bias": 0.1401390669176268,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_hflat_l8_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.966445686079025,
+    "rmse": 13.760343944732996,
+    "bias": 0.13064339690198906,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_hflat_l24_r0",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.488969302660585,
+    "rmse": 14.41115409378265,
+    "bias": 0.1479229632670904,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_hflat_l24_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.236029800920615,
+    "rmse": 14.095081094007902,
+    "bias": 0.1377727403728936,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h60_l2_r0",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.164275047020295,
+    "rmse": 14.017143403916574,
+    "bias": 0.037274429597201744,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h60_l2_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.9682923934776,
+    "rmse": 13.769022665449482,
+    "bias": 0.030728458901682004,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h60_l8_r0",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.264638423815578,
+    "rmse": 14.137866120859025,
+    "bias": 0.055644176058214284,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h60_l8_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.98397464619068,
+    "rmse": 13.782114353127053,
+    "bias": 0.043429695987858966,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h60_l24_r0",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.574918671429597,
+    "rmse": 14.512158449219255,
+    "bias": 0.06936447843617352,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h60_l24_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.295037353414367,
+    "rmse": 14.165828906374344,
+    "bias": 0.056415328367080644,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h120_l2_r0",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.15918152438733,
+    "rmse": 14.012391540491052,
+    "bias": 0.07746599914441163,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h120_l2_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.976697529841845,
+    "rmse": 13.779602192025811,
+    "bias": 0.07169139338734416,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h120_l8_r0",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.231381126881994,
+    "rmse": 14.099879095439546,
+    "bias": 0.09379220509088211,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h120_l8_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.968359706334038,
+    "rmse": 13.764817703277448,
+    "bias": 0.08304471486503572,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h120_l24_r0",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.532056081116913,
+    "rmse": 14.462212294887204,
+    "bias": 0.10484165087948101,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_strict_h120_l24_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.265245306545054,
+    "rmse": 14.129796384938178,
+    "bias": 0.09332707223636649,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_hflat_l2_r0",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.132370622557175,
+    "rmse": 13.972213626500617,
+    "bias": 0.07433995072702938,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_hflat_l2_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.969233899247994,
+    "rmse": 13.761074790153852,
+    "bias": 0.0699354595746323,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_hflat_l8_r0",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.18288264505085,
+    "rmse": 14.036055675990044,
+    "bias": 0.09007337317448949,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_hflat_l8_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.942405704314133,
+    "rmse": 13.727746548410158,
+    "bias": 0.0827602547925756,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_hflat_l24_r0",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.465369581096567,
+    "rmse": 14.38143505745358,
+    "bias": 0.09890896723330427,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_hflat_l24_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.212116997543774,
+    "rmse": 14.064765259611303,
+    "bias": 0.09110228415847782,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h60_l2_r0",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.128779510411794,
+    "rmse": 13.966902211294139,
+    "bias": -0.007438356759377785,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h60_l2_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.93927016651127,
+    "rmse": 13.727321158176292,
+    "bias": -0.01296319876459763,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h60_l8_r0",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.239365012260043,
+    "rmse": 14.1042344472487,
+    "bias": 0.01249993598995679,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h60_l8_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.962305511432275,
+    "rmse": 13.752369560033095,
+    "bias": 0.0027239519007616697,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h60_l24_r0",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.554575361606041,
+    "rmse": 14.486682935652867,
+    "bias": 0.027085082447163976,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h60_l24_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.273213244515874,
+    "rmse": 14.138437459714517,
+    "bias": 0.016565754468478383,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h120_l2_r0",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.121691987626685,
+    "rmse": 13.960586996208614,
+    "bias": 0.02967937904165316,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h120_l2_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.946553328067628,
+    "rmse": 13.736009081932481,
+    "bias": 0.024789486279500676,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h120_l8_r0",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.205291518275535,
+    "rmse": 14.064633365150542,
+    "bias": 0.047529386751015625,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h120_l8_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.945834175120364,
+    "rmse": 13.73383405228294,
+    "bias": 0.03909556772008536,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h120_l24_r0",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.510281919381312,
+    "rmse": 14.434657572596143,
+    "bias": 0.05946725253113457,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "additive_combined_h120_l24_r0.5",
+    "config": {
+      "family": "additive",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.242247533391055,
+    "rmse": 14.10099542068919,
+    "bias": 0.050347495981745524,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_hflat_l2_r0",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.185940976438056,
+    "rmse": 14.048602850805203,
+    "bias": 0.13447801056515118,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_hflat_l2_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.021516764110464,
+    "rmse": 13.833980217946719,
+    "bias": 0.12905376441516697,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_hflat_l8_r0",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.206391437386225,
+    "rmse": 14.065733969945645,
+    "bias": 0.15038322125891077,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_hflat_l8_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.96248215633734,
+    "rmse": 13.754692897995051,
+    "bias": 0.13995857981037232,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_hflat_l24_r0",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.47425040486334,
+    "rmse": 14.39195396808209,
+    "bias": 0.15967309601632795,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_hflat_l24_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": null,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.217453117999241,
+    "rmse": 14.071314347209544,
+    "bias": 0.1485596135356922,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h60_l2_r0",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.17401470511585,
+    "rmse": 14.031882352749985,
+    "bias": 0.03118252166978252,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h60_l2_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.984981025271123,
+    "rmse": 13.788733929664962,
+    "bias": 0.023508440711973052,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h60_l8_r0",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.25234738017738,
+    "rmse": 14.12398110227554,
+    "bias": 0.05744868044329223,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h60_l8_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.973716807028707,
+    "rmse": 13.769230301771147,
+    "bias": 0.04220083228816424,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h60_l24_r0",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.557784687628885,
+    "rmse": 14.491451599105254,
+    "bias": 0.07641916229998781,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h60_l24_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 60,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.27361803729032,
+    "rmse": 14.139307196476109,
+    "bias": 0.06107140247029916,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h120_l2_r0",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.170957826569778,
+    "rmse": 14.030519407927837,
+    "bias": 0.07759277418056175,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h120_l2_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.995483899371294,
+    "rmse": 13.802449188814736,
+    "bias": 0.07130846530444895,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h120_l8_r0",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.221945164737926,
+    "rmse": 14.088550762875032,
+    "bias": 0.09868820435066172,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h120_l8_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.960878746303164,
+    "rmse": 13.75489855659916,
+    "bias": 0.08602850456781516,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h120_l24_r0",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.515942256248128,
+    "rmse": 14.44169675997402,
+    "bias": 0.11354511556184603,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_strict_h120_l24_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "strict",
+      "half_life": 120,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.244551531999223,
+    "rmse": 14.104065678566093,
+    "bias": 0.10031388274360058,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_hflat_l2_r0",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.146494512629909,
+    "rmse": 13.993317062206735,
+    "bias": 0.08665367405398773,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_hflat_l2_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.988242222891545,
+    "rmse": 13.786740987301993,
+    "bias": 0.08226413705910686,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_hflat_l8_r0",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.176998939631527,
+    "rmse": 14.027797638083047,
+    "bias": 0.10189522047055681,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_hflat_l8_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.93740016588888,
+    "rmse": 13.721428598337397,
+    "bias": 0.09417660747304511,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_hflat_l24_r0",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.450215317603607,
+    "rmse": 14.361534212636034,
+    "bias": 0.11098145109487077,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_hflat_l24_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": null,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.1931399438529,
+    "rmse": 14.040561554185205,
+    "bias": 0.10259914210675189,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h60_l2_r0",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.136545973187216,
+    "rmse": 13.980320867394463,
+    "bias": -0.010596756116108313,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h60_l2_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.954025968239673,
+    "rmse": 13.745921665819873,
+    "bias": -0.016882678911844168,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h60_l8_r0",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.226983706334483,
+    "rmse": 14.089703958643096,
+    "bias": 0.0152118422756029,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h60_l8_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.951455843286698,
+    "rmse": 13.739088324453741,
+    "bias": 0.002908931712326593,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h60_l24_r0",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.537092739903445,
+    "rmse": 14.465325228938472,
+    "bias": 0.03416476321209392,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h60_l24_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 60,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.251367233440547,
+    "rmse": 14.111543452647368,
+    "bias": 0.02157208928061618,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h120_l2_r0",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 2,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.132599393064654,
+    "rmse": 13.977321367995865,
+    "bias": 0.03310798766732544,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h120_l2_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 2,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.963446399742194,
+    "rmse": 13.757676765304835,
+    "bias": 0.02803071574716333,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h120_l8_r0",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 8,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.194924996117134,
+    "rmse": 14.05257073232526,
+    "bias": 0.0535948165968739,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h120_l8_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 8,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 10.937425692457808,
+    "rmse": 13.723400392782786,
+    "bias": 0.0437702687797938,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h120_l24_r0",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 24,
+      "carryover": 0
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.493679678580547,
+    "rmse": 14.413479403615314,
+    "bias": 0.06830692050000449,
+    "additive_floor_uses": 0
+  },
+  {
+    "key": "log_combined_h120_l24_r0.5",
+    "config": {
+      "family": "log",
+      "lane": "combined",
+      "half_life": 120,
+      "shrinkage": 24,
+      "carryover": 0.5
+    },
+    "games": 5115,
+    "units": "points per 100 own regulation possessions",
+    "observations": 10230,
+    "mae": 11.221243923185106,
+    "rmse": 14.074877442811742,
+    "bias": 0.057825316344820424,
+    "additive_floor_uses": 0
+  }
+]

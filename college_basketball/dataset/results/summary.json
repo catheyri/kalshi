@@ -1,0 +1,222 @@
+{
+  "dataset_version": "1.0.0",
+  "scope": "Full historical dataset build, not a fresh accuracy holdout or model-training run. Missing lanes and ambiguous stretches remain in denominator.",
+  "overall": {
+    "games": 18835,
+    "pace_tiers": {
+      "strict": 16573,
+      "unavailable": 334,
+      "estimated": 1928
+    },
+    "usable_for_pace": 18501,
+    "pace_coverage": 0.9822670560127422,
+    "game_seconds": 45559800,
+    "joint_identified_seconds": 44717896.0,
+    "joint_reliable_seconds": 40442521.0,
+    "joint_reliable_time_coverage": 0.8876799503070689,
+    "fully_retained_lineup_games": 15432,
+    "partly_retained_lineup_games": 1428,
+    "games_without_joint_reliable_stretches": 1975
+  },
+  "by_season": {
+    "2024": {
+      "games": 6243,
+      "pace_tiers": {
+        "strict": 5396,
+        "unavailable": 193,
+        "estimated": 654
+      },
+      "usable_for_pace": 6050,
+      "pace_coverage": 0.9690853756206952,
+      "game_seconds": 15104700,
+      "joint_identified_seconds": 14818373.0,
+      "joint_reliable_seconds": 13844986.0,
+      "joint_reliable_time_coverage": 0.916601190357968,
+      "fully_retained_lineup_games": 5253,
+      "partly_retained_lineup_games": 522,
+      "games_without_joint_reliable_stretches": 468
+    },
+    "2025": {
+      "games": 6292,
+      "pace_tiers": {
+        "strict": 5551,
+        "estimated": 656,
+        "unavailable": 85
+      },
+      "usable_for_pace": 6207,
+      "pace_coverage": 0.9864907819453274,
+      "game_seconds": 15219000,
+      "joint_identified_seconds": 14929548.0,
+      "joint_reliable_seconds": 13492281.0,
+      "joint_reliable_time_coverage": 0.8865418884289376,
+      "fully_retained_lineup_games": 5155,
+      "partly_retained_lineup_games": 465,
+      "games_without_joint_reliable_stretches": 672
+    },
+    "2026": {
+      "games": 6300,
+      "pace_tiers": {
+        "strict": 5626,
+        "estimated": 618,
+        "unavailable": 56
+      },
+      "usable_for_pace": 6244,
+      "pace_coverage": 0.9911111111111112,
+      "game_seconds": 15236100,
+      "joint_identified_seconds": 14969975.0,
+      "joint_reliable_seconds": 13105254.0,
+      "joint_reliable_time_coverage": 0.8601449189753283,
+      "fully_retained_lineup_games": 5024,
+      "partly_retained_lineup_games": 441,
+      "games_without_joint_reliable_stretches": 835
+    }
+  },
+  "export_rows": {
+    "games": 18835,
+    "game_teams": 37670,
+    "period_teams": 77712,
+    "lineup_team_stints": 879456,
+    "lineup_joint_stints": 645571,
+    "player_minutes": 381558,
+    "lineup_team_quality": 37670,
+    "player_identity_links": 307352,
+    "event_fragments": 21798,
+    "processing_errors": 0,
+    "identity_issues": 39
+  },
+  "pace_unavailable_reasons": {
+    "hard_source_or_unmodeled_failure": 158,
+    "game_repair_budget": 48,
+    "uncertainty_too_wide_or_not_local": 88,
+    "local_repair_budget_or_no_path": 39,
+    "bucket_search_limit": 1
+  },
+  "strict_blocker_game_counts": {
+    "box_stat_mismatch": 131,
+    "no_consistent_event_order": 1585,
+    "large_box_estimate_gap": 167,
+    "large_provider_count_gap": 444,
+    "ambiguous_numbered_ft_group": 61,
+    "incomplete_ft_trip": 204,
+    "steal_without_unique_turnover": 26,
+    "held_rebound_box_mismatch": 26,
+    "deadball_foul_award_conflict": 80,
+    "ambiguous_possession_count": 295,
+    "unresolved_penalty_assignment": 162,
+    "held_control_box_mismatch": 25,
+    "unsupported_event": 3,
+    "ambiguous_and_one": 22,
+    "missing_or_ambiguous_box_or_schedule": 11,
+    "penalty_assignment_no_consistent_variant": 39,
+    "ordering_search_limit": 4,
+    "unadministered_ordinary_technical_marker": 9,
+    "unadministered_technical_turnover_control_unproven": 7,
+    "penalty_assignment_variant_unresolved": 11,
+    "technical_turnover_requires_complete_graph": 4,
+    "ambiguous_penalty_assignment": 14,
+    "rebound_foul_box_mismatch": 1,
+    "ledger_rebound_box_mismatch": 4,
+    "held_control_turnover_evidence_conflict": 1,
+    "period_possession_imbalance": 3,
+    "own_basket_boundary_requires_review": 3,
+    "duration_coverage_mismatch": 2,
+    "score_mismatch": 2,
+    "isolated_ft_requires_complete_graph": 1,
+    "penalty_assignment_variant_search_limit": 1,
+    "native_rebound_interval_requires_complete_graph": 103,
+    "ambiguous_penalty_possession_count": 2,
+    "missing_ncaa_events": 3,
+    "invalid_clock_or_period": 2
+  },
+  "lineup_team_minute_statuses": [
+    {
+      "minute_validation_status": "compatible",
+      "reason": null,
+      "team_games": 35388
+    },
+    {
+      "minute_validation_status": "conflict",
+      "reason": null,
+      "team_games": 2091
+    },
+    {
+      "minute_validation_status": "incomplete_reference",
+      "reason": null,
+      "team_games": 160
+    },
+    {
+      "minute_validation_status": null,
+      "reason": "roster_state_limit",
+      "team_games": 15
+    },
+    {
+      "minute_validation_status": null,
+      "reason": "missing_or_ambiguous_player_boxes",
+      "team_games": 10
+    },
+    {
+      "minute_validation_status": null,
+      "reason": "missing_ncaa_events",
+      "team_games": 6
+    }
+  ],
+  "minute_consistency": {
+    "fully_identified_played_players": 356777,
+    "mean_absolute_seconds": 17.505884628213142,
+    "median_absolute_seconds": 16.0,
+    "p95_absolute_seconds": 39.0,
+    "max_absolute_seconds": 2100.0,
+    "within_display_allowance": 354224,
+    "within_combined_allowance": 355010
+  },
+  "processing_error_count": 0,
+  "identity_issue_counts": [
+    {
+      "lane": "lineups",
+      "code": "missing_player_box_native_id",
+      "games": 39
+    }
+  ],
+  "player_identity_link_conflicts": [
+    {
+      "season": 2025,
+      "ncaa_player_id": "9029961",
+      "espn_player_count": 2,
+      "espn_player_ids": [
+        "5175369",
+        "5250656"
+      ],
+      "teams": [
+        "62"
+      ],
+      "games": 29
+    },
+    {
+      "season": 2025,
+      "ncaa_player_id": "9046304",
+      "espn_player_count": 2,
+      "espn_player_ids": [
+        "4897877",
+        "5243122"
+      ],
+      "teams": [
+        "2837"
+      ],
+      "games": 28
+    }
+  ],
+  "regression_against_frozen_samples": {
+    "pace_games_compared": 1000,
+    "pace_differences": [],
+    "lineup_games_compared": 180,
+    "lineup_differences": []
+  },
+  "limits": [
+    "Full-corpus coverage, not independently measured accuracy.",
+    "Division membership inferred from conference metadata; unknown is not non-D-I.",
+    "Historical outcomes and hindsight-reconstructed lineups are not live/as-of predictors.",
+    "Estimated possessions and minute tolerances retain their frozen uncertainty policies.",
+    "Lineup eligibility does not certify possession timing or within-clock scoring attribution.",
+    "Supplemental reference boxes were collected for prior validation selections, not every game; coverage is reported by cache availability."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "locked_at": "2026-12-30T21:28:35.165259+00:00",
+  "selected": "ctx0_p0_e2",
+  "family_winners": {
+    "baseline": "ctx0_p0_e0",
+    "context_only": "ctx1_p0_e0",
+    "context_pace": "ctx1_p2_e0",
+    "context_efficiency": "ctx1_p0_e2",
+    "context_both": "ctx1_p0.5_e2",
+    "ratings_without_context": "ctx0_p0_e2"
+  },
+  "finalists": [
+    {
+      "key": "ctx0_p0_e2",
+      "config": {
+        "context": false,
+        "pace_multiplier": 0,
+        "efficiency_multiplier": 2
+      }
+    },
+    {
+      "key": "ctx0_p0_e0",
+      "config": {
+        "context": false,
+        "pace_multiplier": 0,
+        "efficiency_multiplier": 0
+      }
+    },
+    {
+      "key": "ctx1_p0_e0",
+      "config": {
+        "context": true,
+        "pace_multiplier": 0,
+        "efficiency_multiplier": 0
+      }
+    },
+    {
+      "key": "ctx1_p2_e0",
+      "config": {
+        "context": true,
+        "pace_multiplier": 2,
+        "efficiency_multiplier": 0
+      }
+    },
+    {
+      "key": "ctx1_p0_e2",
+      "config": {
+        "context": true,
+        "pace_multiplier": 0,
+        "efficiency_multiplier": 2
+      }
+    },
+    {
+      "key": "ctx1_p0.5_e2",
+      "config": {
+        "context": true,
+        "pace_multiplier": 0.5,
+        "efficiency_multiplier": 2
+      }
+    }
+  ],
+  "high_uncertainty_threshold": 0.6036939427315013,
+  "prediction_sha256": "a148d4c418f7ff8c74e74c94863c43e05f252755eec7c06255cfaf5458f29924",
+  "evaluation_status": "2025 selection and already-inspected 2026 development comparison; no fresh confirmation."
+}

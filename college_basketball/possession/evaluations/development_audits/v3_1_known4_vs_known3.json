@@ -1,0 +1,444 @@
+{
+  "scope": "Development comparison only: original1671 known games plus all1000 formerly held-out v3 games. New v3.1 holdout not loaded.",
+  "previous_engine_sha256": [
+    "4027c5bbf7479173a51be1ff577586e997977ae7f2635c0c77fbb9b14393a7ee"
+  ],
+  "current_engine_sha256": "6b6dd98999c4c224d070d0f0c7e8ac2bc15185f54ab6e6c13024dbbcc10db695",
+  "summary": {
+    "games": 2671,
+    "before_eligible": 2409,
+    "after_eligible": 2412,
+    "after_coverage": 0.9030325720703857,
+    "accepted_in_both": 2402,
+    "unchanged_counts": 2401,
+    "gained": 10,
+    "lost": 7,
+    "changed_accepted_counts": 1,
+    "lost_blockers": {
+      "ambiguous_possession_count": 4,
+      "large_provider_count_gap": 1,
+      "no_consistent_event_order": 2
+    }
+  },
+  "gained": [
+    {
+      "game_id": "401820187",
+      "season": 2026,
+      "special_foul_game": false,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Kentucky": 74,
+        "Loyola Maryland": 73
+      },
+      "after_counts": {
+        "Kentucky": 72,
+        "Loyola Maryland": 71
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401820187.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401820187.json"
+    },
+    {
+      "game_id": "401823453",
+      "season": 2026,
+      "special_foul_game": false,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Buffalo": 61,
+        "Penn St.-Behrend": 62
+      },
+      "after_counts": {
+        "Buffalo": 59,
+        "Penn St.-Behrend": 60
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401823453.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401823453.json"
+    },
+    {
+      "game_id": "401732299",
+      "season": 2025,
+      "special_foul_game": false,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Louisiana": 74,
+        "UAB": 73
+      },
+      "after_counts": {
+        "Louisiana": 71,
+        "UAB": 71
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401732299.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401732299.json"
+    },
+    {
+      "game_id": "401706707",
+      "season": 2025,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Portland": 72,
+        "Gonzaga": 72
+      },
+      "after_counts": {
+        "Portland": 69,
+        "Gonzaga": 69
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401706707.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401706707.json"
+    },
+    {
+      "game_id": "401829045",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "FIU": 73,
+        "James Madison": 72
+      },
+      "after_counts": {
+        "FIU": 68,
+        "James Madison": 67
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401829045.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401829045.json"
+    },
+    {
+      "game_id": "401720958",
+      "season": 2025,
+      "special_foul_game": false,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Cornell": 71,
+        "Dartmouth": 71
+      },
+      "after_counts": {
+        "Cornell": 68,
+        "Dartmouth": 68
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401720958.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401720958.json"
+    },
+    {
+      "game_id": "401823185",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "CSU Bakersfield": 75,
+        "Cal St. Fullerton": 75
+      },
+      "after_counts": {
+        "CSU Bakersfield": 73,
+        "Cal St. Fullerton": 73
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401823185.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401823185.json"
+    },
+    {
+      "game_id": "401820779",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "North Carolina": 66,
+        "Clemson": 66
+      },
+      "after_counts": {
+        "North Carolina": 66,
+        "Clemson": 65
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401820779.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401820779.json"
+    },
+    {
+      "game_id": "401809317",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "Wofford": 71,
+        "UNC Greensboro": 70
+      },
+      "after_counts": {
+        "Wofford": 70,
+        "UNC Greensboro": 69
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401809317.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401809317.json"
+    },
+    {
+      "game_id": "401831232",
+      "season": 2026,
+      "special_foul_game": true,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "after_blockers": [],
+      "before_counts": {
+        "UTEP": 72,
+        "North Dakota St.": 70
+      },
+      "after_counts": {
+        "UTEP": 68,
+        "North Dakota St.": 66
+      },
+      "before_ordering_status": "unresolved",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401831232.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401831232.json"
+    }
+  ],
+  "lost": [
+    {
+      "game_id": "401587249",
+      "season": 2024,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "before_counts": {
+        "Southeast Mo. St.": 86,
+        "Southern Ind.": 88
+      },
+      "after_counts": {
+        "Southeast Mo. St.": 88,
+        "Southern Ind.": 90
+      },
+      "before_ordering_status": "count_certified",
+      "after_ordering_status": "unresolved",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401587249.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401587249.json"
+    },
+    {
+      "game_id": "401720945",
+      "season": 2025,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "before_counts": {
+        "Akron": 67,
+        "Omaha": 67
+      },
+      "after_counts": {
+        "Akron": 67,
+        "Omaha": 67
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "unresolved",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401720945.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401720945.json"
+    },
+    {
+      "game_id": "401706468",
+      "season": 2025,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "before_counts": {
+        "UNC Greensboro": 67,
+        "Western Caro.": 67
+      },
+      "after_counts": {
+        "UNC Greensboro": 66,
+        "Western Caro.": 67
+      },
+      "before_ordering_status": "count_certified",
+      "after_ordering_status": "unresolved",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401706468.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401706468.json"
+    },
+    {
+      "game_id": "401707984",
+      "season": 2025,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "large_provider_count_gap"
+      ],
+      "before_counts": {
+        "Nebraska": 78,
+        "UTRGV": 77
+      },
+      "after_counts": {
+        "Nebraska": 78,
+        "UTRGV": 77
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401707984.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401707984.json"
+    },
+    {
+      "game_id": "401601259",
+      "season": 2024,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "before_counts": {
+        "Presbyterian": 62,
+        "Radford": 62
+      },
+      "after_counts": {
+        "Presbyterian": 63,
+        "Radford": 63
+      },
+      "before_ordering_status": "count_certified",
+      "after_ordering_status": "unresolved",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401601259.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401601259.json"
+    },
+    {
+      "game_id": "401722125",
+      "season": 2025,
+      "special_foul_game": true,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "before_counts": {
+        "Prairie View": 77,
+        "Southern U.": 77
+      },
+      "after_counts": {
+        "Prairie View": 80,
+        "Southern U.": 80
+      },
+      "before_ordering_status": "count_certified",
+      "after_ordering_status": "unresolved",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401722125.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401722125.json"
+    },
+    {
+      "game_id": "401809381",
+      "season": 2026,
+      "special_foul_game": false,
+      "before_eligible": true,
+      "after_eligible": false,
+      "before_blockers": [],
+      "after_blockers": [
+        "ambiguous_possession_count"
+      ],
+      "before_counts": {
+        "VMI": 65,
+        "Western Caro.": 64
+      },
+      "after_counts": {
+        "VMI": 66,
+        "Western Caro.": 65
+      },
+      "before_ordering_status": "count_invariant",
+      "after_ordering_status": "unresolved",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401809381.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401809381.json"
+    }
+  ],
+  "changed_accepted_counts": [
+    {
+      "game_id": "401721744",
+      "season": 2025,
+      "special_foul_game": true,
+      "before_eligible": true,
+      "after_eligible": true,
+      "before_blockers": [],
+      "after_blockers": [],
+      "before_counts": {
+        "Brown": 66,
+        "Penn": 65
+      },
+      "after_counts": {
+        "Brown": 66,
+        "Penn": 64
+      },
+      "before_ordering_status": "count_certified",
+      "after_ordering_status": "count_invariant",
+      "before_artifact": "data/possession/v3_1/known/4027c5bbf747/401721744.json",
+      "after_artifact": "data/possession/v3_1/known/6b6dd98999c4/401721744.json"
+    }
+  ]
+}

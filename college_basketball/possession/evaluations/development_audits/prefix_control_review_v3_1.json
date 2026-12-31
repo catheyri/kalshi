@@ -1,0 +1,244 @@
+{
+  "scope": "Process-local exploratory prototype on previous2671 known games only; no new holdout loaded. All prefix count vectors retained; no provider fitting or future actions. Not a frozen coverage estimate.",
+  "prototype_games": 285,
+  "prototype_counts": {
+    "before": 14,
+    "after": 17
+  },
+  "prototype_telemetry": {
+    "nonunique_or_pending_prefix": 10820,
+    "empty_prefix": 3533,
+    "new_positive_prefix": 11,
+    "future_or_missing_prerequisite": 3
+  },
+  "source_review": [
+    {
+      "game_id": "401829346",
+      "season": 2026,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_counts": {
+        "Southeast Mo. St.": 73,
+        "Webster": 71
+      },
+      "after_counts": {
+        "Southeast Mo. St.": 73,
+        "Webster": 71
+      },
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "prefix_proofs": [
+        {
+          "period": 2,
+          "time": 169.0,
+          "old_proof": {
+            "owners": [
+              1
+            ],
+            "states": [
+              [
+                1,
+                1
+              ]
+            ],
+            "time": 134.0,
+            "event_ids": [
+              280
+            ]
+          },
+          "counts": [
+            [
+              3,
+              4
+            ]
+          ],
+          "target_action_id": 285
+        },
+        {
+          "period": 2,
+          "time": 408.0,
+          "old_proof": {
+            "owners": [
+              1
+            ],
+            "states": [
+              [
+                1,
+                1
+              ]
+            ],
+            "time": 392.0,
+            "event_ids": [
+              338
+            ]
+          },
+          "counts": [
+            [
+              11,
+              11
+            ]
+          ],
+          "target_action_id": 345
+        }
+      ],
+      "review": "Earlier explicit defensive deadball awards establish entitlement after the preceding FG misses. The complete prefix includes those awards, unlike the local last-live-bucket approximation. Retain both technical-turnover interpretations and all period count vectors; no next offense is used by this prefix search."
+    },
+    {
+      "game_id": "401581513",
+      "season": 2024,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_counts": {
+        "Weber St.": 74,
+        "Yale": 73
+      },
+      "after_counts": {
+        "Weber St.": 74,
+        "Yale": 73
+      },
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "prefix_proofs": [
+        {
+          "period": 2,
+          "time": 758.0,
+          "old_proof": {
+            "owners": [
+              1
+            ],
+            "states": [
+              [
+                1,
+                1
+              ]
+            ],
+            "time": 749.0,
+            "event_ids": [
+              326
+            ]
+          },
+          "counts": [
+            [
+              20,
+              21
+            ]
+          ],
+          "target_action_id": 337
+        }
+      ],
+      "review": "Yale miss at7:31, Weber defensive deadball credit at7:30, then Weber ordinary foul with explicit Yale drawn player plus Yale FGM at7:22. The prefix ends before7:22 and establishes Weber entitlement. The observed foul can establish Yale entitlement before its same-clock shot; no missing statistical turnover is invented."
+    },
+    {
+      "game_id": "401811993",
+      "season": 2026,
+      "before_eligible": false,
+      "after_eligible": true,
+      "before_counts": {
+        "Monmouth": 69,
+        "Campbell": 68
+      },
+      "after_counts": {
+        "Monmouth": 66,
+        "Campbell": 65
+      },
+      "before_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_blockers": [],
+      "prefix_proofs": [
+        {
+          "period": 1,
+          "time": 1042.0,
+          "old_proof": {
+            "owners": [
+              0,
+              1
+            ],
+            "states": [
+              [
+                0,
+                -1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "time": 1009.0,
+            "event_ids": [
+              151,
+              152,
+              153,
+              154
+            ]
+          },
+          "counts": [
+            [
+              26,
+              26
+            ]
+          ],
+          "target_action_id": 155
+        },
+        {
+          "period": 1,
+          "time": 1042.0,
+          "old_proof": {
+            "owners": [
+              0,
+              1
+            ],
+            "states": [
+              [
+                0,
+                -1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "time": 1009.0,
+            "event_ids": [
+              151,
+              152,
+              153,
+              154
+            ]
+          },
+          "counts": [
+            [
+              26,
+              26
+            ]
+          ],
+          "target_action_id": 155
+        }
+      ],
+      "review": "The earlier made Campbell and-one establishes Monmouth incoming control. Two same-clock FG misses and opposing DREBs then have a uniquely reachable outgoing owner from that prefix; solving only that last bucket from every hypothetical incoming owner loses this information."
+    }
+  ],
+  "implementation": "prefix_control_evidence.py; all prior prepared actions, all reachable owner/miss/count vectors; bounded search fails closed; no current/future source evidence or dependencies; each supported source event is retained.",
+  "validation": "12 prefix tests cover source deadball/ordinary/retained awards, unresolved held outcomes, ambiguous count vectors, grouped-event prerequisites, all search limits, raw-clock future evidence, and hidden future second-chance FT evidence. Three actual gain cases revalidated after the future-evidence guard.",
+  "qualification": "Exploratory known-game evidence only. The before/after denominator contains only285 previously excluded development games; these are not full-cohort coverage estimates. New v3.1 holdout was never loaded."
+}

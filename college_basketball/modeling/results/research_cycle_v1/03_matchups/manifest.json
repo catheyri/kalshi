@@ -1,0 +1,72 @@
+{
+  "created_at": "2026-12-30T19:02:39.896473+00:00",
+  "candidates": [
+    {
+      "name": "baseline"
+    },
+    {
+      "name": "pace_gap",
+      "features": [
+        "conference",
+        "season_progress",
+        "neutral",
+        "strength_mismatch",
+        "rotation_change",
+        "rotation_missing",
+        "rating_gap"
+      ]
+    },
+    {
+      "name": "pace_product",
+      "features": [
+        "conference",
+        "season_progress",
+        "neutral",
+        "strength_mismatch",
+        "rotation_change",
+        "rotation_missing",
+        "rating_product"
+      ]
+    },
+    {
+      "name": "gap_product",
+      "features": [
+        "conference",
+        "season_progress",
+        "neutral",
+        "strength_mismatch",
+        "rotation_change",
+        "rotation_missing",
+        "rating_gap",
+        "rating_product"
+      ]
+    },
+    {
+      "name": "nonlinear",
+      "features": [
+        "conference",
+        "season_progress",
+        "neutral",
+        "strength_mismatch",
+        "rotation_change",
+        "rotation_missing",
+        "rating_gap",
+        "rating_product",
+        "rating_level_squared"
+      ]
+    }
+  ],
+  "objective": "all",
+  "games_sha256": "c90d4c9d1cf388bf094ff333495d20b14144c58f419d94b39e50b11ded45807f",
+  "baseline_sha256": "5c596b6480477fdea828af69bbc0704a92868b1f85118296c15382f04daf771c",
+  "code_hashes": {
+    "study01_priors.py": "db687beac7e8dee2d2fb7a58e69fe49ec4f3d44b0519dca469e061888199a32b",
+    "study02_context.py": "88f3b0f7076cfeb40eb89824643c5ff39ecb2de9e3d875c9eff2e2d7cbfd83c6",
+    "test_research.py": "c6cddcbbed81fce7ac92bd7aaa156b2288ac724e4920c5d0ef7ac20ea69c4726",
+    "study03_matchups.py": "77c210a4ab670b5839fb91bafe2aa9b9fae93693f8660cc5aa7bceb3e206cac5",
+    "cache_coach_sources.py": "f918dc6758a7b4b92cff87a30190aad053f2569c27f3def679218f359aecae08",
+    "common.py": "79778749d707a39cab0dcd49813e92b3e5f4ae3b3b704c242e5621b5d7aa8d66",
+    "prepare.py": "5f719a2b430ba070db62c661c81616cf94f687c5ac4586f676f6199b9b2af007"
+  },
+  "evaluation": "2025 selection; 2026 already-inspected development comparison"
+}

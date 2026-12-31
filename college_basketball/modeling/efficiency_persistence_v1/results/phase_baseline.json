@@ -1,0 +1,20 @@
+{
+  "2025": {
+    "games": 5708,
+    "first_half_ppp": 1.0178881817201544,
+    "second_half_ppp": 1.1097016010128025,
+    "pregame_ppp": 1.0653308213865047,
+    "first_half_surprise": -0.047442639666350435,
+    "second_half_surprise": 0.04437077962629784,
+    "current_engine_mean_halftime_ppp_adjustment": -0.011090219516852101
+  },
+  "2026": {
+    "games": 5713,
+    "first_half_ppp": 1.0407890012176702,
+    "second_half_ppp": 1.1327147820869523,
+    "pregame_ppp": 1.0887839456612456,
+    "first_half_surprise": -0.04799494444357523,
+    "second_half_surprise": 0.04393083642570689,
+    "current_engine_mean_halftime_ppp_adjustment": -0.011032339596336885
+  }
+}

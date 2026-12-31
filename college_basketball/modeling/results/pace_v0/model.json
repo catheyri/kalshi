@@ -1,0 +1,1486 @@
+{
+  "model": {
+    "half_life": null,
+    "shrinkage": 5,
+    "carryover": 0.5,
+    "variant": "rotation",
+    "lane": "combined"
+  },
+  "as_of_utc": "2026-04-09",
+  "trained_through_season": 2026,
+  "prediction_units": "regulation possessions per team",
+  "baseline": 69.1698216160546,
+  "team_effects": {
+    "2": {
+      "name": "Auburn Tigers",
+      "effect": 0.009996473169034101
+    },
+    "5": {
+      "name": "UAB Blazers",
+      "effect": 1.580872421470763
+    },
+    "6": {
+      "name": "South Alabama Jaguars",
+      "effect": -2.3574287882830216
+    },
+    "8": {
+      "name": "Arkansas Razorbacks",
+      "effect": 3.370591199207419
+    },
+    "9": {
+      "name": "Arizona State Sun Devils",
+      "effect": 1.4591837040148434
+    },
+    "12": {
+      "name": "Arizona Wildcats",
+      "effect": 2.7823834083401717
+    },
+    "13": {
+      "name": "Cal Poly Mustangs",
+      "effect": 5.915547050431797
+    },
+    "16": {
+      "name": "Sacramento State Hornets",
+      "effect": 3.3961542222091516
+    },
+    "21": {
+      "name": "San Diego State Aztecs",
+      "effect": 0.9077470691652
+    },
+    "23": {
+      "name": "San Jos\u00e9 State Spartans",
+      "effect": -2.0952890248840346
+    },
+    "24": {
+      "name": "Stanford Cardinal",
+      "effect": -0.4039360087808148
+    },
+    "25": {
+      "name": "California Golden Bears",
+      "effect": 0.7204364842402922
+    },
+    "26": {
+      "name": "UCLA Bruins",
+      "effect": -2.7899743386679146
+    },
+    "27": {
+      "name": "UC Riverside Highlanders",
+      "effect": 1.1715359525585343
+    },
+    "28": {
+      "name": "UC San Diego Tritons",
+      "effect": 0.23609836788159352
+    },
+    "30": {
+      "name": "USC Trojans",
+      "effect": 2.18264217558664
+    },
+    "36": {
+      "name": "Colorado State Rams",
+      "effect": -3.0448937616477347
+    },
+    "38": {
+      "name": "Colorado Buffaloes",
+      "effect": 1.272516233095443
+    },
+    "41": {
+      "name": "UConn Huskies",
+      "effect": -2.7593058304899998
+    },
+    "43": {
+      "name": "Yale Bulldogs",
+      "effect": -2.269078910505005
+    },
+    "44": {
+      "name": "American University Eagles",
+      "effect": -0.9322867108548191
+    },
+    "45": {
+      "name": "George Washington Revolutionaries",
+      "effect": 1.4946508763249755
+    },
+    "46": {
+      "name": "Georgetown Hoyas",
+      "effect": -0.817703345630562
+    },
+    "47": {
+      "name": "Howard Bison",
+      "effect": 1.62050898327839
+    },
+    "48": {
+      "name": "Delaware Blue Hens",
+      "effect": -3.4995216056712874
+    },
+    "50": {
+      "name": "Florida A&M Rattlers",
+      "effect": 0.9424015529217733
+    },
+    "52": {
+      "name": "Florida State Seminoles",
+      "effect": 2.5437936475268867
+    },
+    "55": {
+      "name": "Jacksonville State Gamecocks",
+      "effect": -2.107376148919429
+    },
+    "56": {
+      "name": "Stetson Hatters",
+      "effect": -0.603847077857882
+    },
+    "57": {
+      "name": "Florida Gators",
+      "effect": 2.9340698157802927
+    },
+    "58": {
+      "name": "South Florida Bulls",
+      "effect": 3.763741059697479
+    },
+    "59": {
+      "name": "Georgia Tech Yellow Jackets",
+      "effect": 3.0961521545586796
+    },
+    "61": {
+      "name": "Georgia Bulldogs",
+      "effect": 3.6174982667430453
+    },
+    "62": {
+      "name": "Hawai'i Rainbow Warriors",
+      "effect": 1.5966231591463742
+    },
+    "66": {
+      "name": "Iowa State Cyclones",
+      "effect": 0.12263420252910283
+    },
+    "68": {
+      "name": "Boise State Broncos",
+      "effect": -2.0668499770482347
+    },
+    "70": {
+      "name": "Idaho Vandals",
+      "effect": 0.2625043684277249
+    },
+    "71": {
+      "name": "Bradley Braves",
+      "effect": -0.203899357742273
+    },
+    "77": {
+      "name": "Northwestern Wildcats",
+      "effect": -2.252525928232424
+    },
+    "79": {
+      "name": "Southern Illinois Salukis",
+      "effect": 1.46524413197653
+    },
+    "82": {
+      "name": "UIC Flames",
+      "effect": -0.3472593497856734
+    },
+    "84": {
+      "name": "Indiana Hoosiers",
+      "effect": -1.2214207389541176
+    },
+    "85": {
+      "name": "IU Indianapolis Jaguars",
+      "effect": 4.897493120041215
+    },
+    "87": {
+      "name": "Notre Dame Fighting Irish",
+      "effect": -1.2730640594996228
+    },
+    "88": {
+      "name": "Southern Indiana Screaming Eagles",
+      "effect": 0.51733717512484
+    },
+    "91": {
+      "name": "Bellarmine Knights",
+      "effect": -2.5088392358769243
+    },
+    "93": {
+      "name": "Murray State Racers",
+      "effect": 3.506864495962005
+    },
+    "94": {
+      "name": "Northern Kentucky Norse",
+      "effect": 1.7396606228067435
+    },
+    "96": {
+      "name": "Kentucky Wildcats",
+      "effect": 1.157724767591601
+    },
+    "97": {
+      "name": "Louisville Cardinals",
+      "effect": 2.4622764642278616
+    },
+    "98": {
+      "name": "Western Kentucky Hilltoppers",
+      "effect": 2.6930210437991895
+    },
+    "99": {
+      "name": "LSU Tigers",
+      "effect": -0.30015297122741963
+    },
+    "103": {
+      "name": "Boston College Eagles",
+      "effect": -1.2148664355833525
+    },
+    "104": {
+      "name": "Boston University Terriers",
+      "effect": -3.87182069210313
+    },
+    "107": {
+      "name": "Holy Cross Crusaders",
+      "effect": -1.2197749295184193
+    },
+    "108": {
+      "name": "Harvard Crimson",
+      "effect": -3.674964209352759
+    },
+    "111": {
+      "name": "Northeastern Huskies",
+      "effect": 1.9952429093843886
+    },
+    "113": {
+      "name": "Massachusetts Minutemen",
+      "effect": 2.4008297919395916
+    },
+    "116": {
+      "name": "Mount St. Mary's Mountaineers",
+      "effect": 0.43555264743187655
+    },
+    "119": {
+      "name": "Towson Tigers",
+      "effect": -3.1715024339996534
+    },
+    "120": {
+      "name": "Maryland Terrapins",
+      "effect": -0.7847737271874212
+    },
+    "127": {
+      "name": "Michigan State Spartans",
+      "effect": -1.2318888982164844
+    },
+    "130": {
+      "name": "Michigan Wolverines",
+      "effect": 2.841774862765771
+    },
+    "135": {
+      "name": "Minnesota Golden Gophers",
+      "effect": -4.216621384289636
+    },
+    "139": {
+      "name": "Saint Louis Billikens",
+      "effect": 3.1489615136417055
+    },
+    "140": {
+      "name": "Kansas City Roos",
+      "effect": 1.6347529144167114
+    },
+    "142": {
+      "name": "Missouri Tigers",
+      "effect": -0.7767004990540494
+    },
+    "145": {
+      "name": "Ole Miss Rebels",
+      "effect": -0.9628159105520996
+    },
+    "147": {
+      "name": "Montana State Bobcats",
+      "effect": -1.7198181332054023
+    },
+    "149": {
+      "name": "Montana Grizzlies",
+      "effect": 2.2686049256133147
+    },
+    "150": {
+      "name": "Duke Blue Devils",
+      "effect": -1.552666459294657
+    },
+    "151": {
+      "name": "East Carolina Pirates",
+      "effect": 0.9582540152826593
+    },
+    "152": {
+      "name": "NC State Wolfpack",
+      "effect": 1.2614162447249055
+    },
+    "153": {
+      "name": "North Carolina Tar Heels",
+      "effect": 0.7835618643691149
+    },
+    "154": {
+      "name": "Wake Forest Demon Deacons",
+      "effect": 0.6285715644883416
+    },
+    "155": {
+      "name": "North Dakota Fighting Hawks",
+      "effect": -0.13274776058298385
+    },
+    "156": {
+      "name": "Creighton Bluejays",
+      "effect": 0.6130436184570203
+    },
+    "158": {
+      "name": "Nebraska Cornhuskers",
+      "effect": -0.6576250023407793
+    },
+    "159": {
+      "name": "Dartmouth Big Green",
+      "effect": 1.7238786635655714
+    },
+    "160": {
+      "name": "New Hampshire Wildcats",
+      "effect": 0.2413628213611979
+    },
+    "161": {
+      "name": "Fairleigh Dickinson Knights",
+      "effect": -2.5689500586192424
+    },
+    "163": {
+      "name": "Princeton Tigers",
+      "effect": -3.324024702616476
+    },
+    "164": {
+      "name": "Rutgers Scarlet Knights",
+      "effect": -0.22450845698881294
+    },
+    "166": {
+      "name": "New Mexico State Aggies",
+      "effect": -0.5008727585580981
+    },
+    "167": {
+      "name": "New Mexico Lobos",
+      "effect": 2.5639075184166216
+    },
+    "171": {
+      "name": "Columbia Lions",
+      "effect": -0.1265082622143505
+    },
+    "172": {
+      "name": "Cornell Big Red",
+      "effect": 3.284861049160372
+    },
+    "179": {
+      "name": "St. Bonaventure Bonnies",
+      "effect": -0.022828168209618038
+    },
+    "183": {
+      "name": "Syracuse Orange",
+      "effect": 0.26002743917097176
+    },
+    "189": {
+      "name": "Bowling Green Falcons",
+      "effect": 0.8925259500623407
+    },
+    "193": {
+      "name": "Miami (OH) RedHawks",
+      "effect": 1.7508763367265459
+    },
+    "194": {
+      "name": "Ohio State Buckeyes",
+      "effect": -0.76263611446814
+    },
+    "195": {
+      "name": "Ohio Bobcats",
+      "effect": 1.0925504560410888
+    },
+    "197": {
+      "name": "Oklahoma State Cowboys",
+      "effect": 4.41756771261276
+    },
+    "198": {
+      "name": "Oral Roberts Golden Eagles",
+      "effect": 0.645364328400256
+    },
+    "201": {
+      "name": "Oklahoma Sooners",
+      "effect": -0.34252462854855564
+    },
+    "202": {
+      "name": "Tulsa Golden Hurricane",
+      "effect": 0.4665760733231176
+    },
+    "204": {
+      "name": "Oregon State Beavers",
+      "effect": -2.0857460289211387
+    },
+    "213": {
+      "name": "Penn State Nittany Lions",
+      "effect": 0.2981888051788278
+    },
+    "218": {
+      "name": "Temple Owls",
+      "effect": -2.2762447511727077
+    },
+    "219": {
+      "name": "Pennsylvania Quakers",
+      "effect": 1.4820608353105882
+    },
+    "221": {
+      "name": "Pittsburgh Panthers",
+      "effect": -3.2178076212164526
+    },
+    "222": {
+      "name": "Villanova Wildcats",
+      "effect": -2.263437191689033
+    },
+    "225": {
+      "name": "Brown Bears",
+      "effect": -0.6309328875408812
+    },
+    "227": {
+      "name": "Rhode Island Rams",
+      "effect": -0.8260495537682521
+    },
+    "228": {
+      "name": "Clemson Tigers",
+      "effect": -3.1734003628394643
+    },
+    "231": {
+      "name": "Furman Paladins",
+      "effect": -1.0955837874389236
+    },
+    "232": {
+      "name": "Charleston Cougars",
+      "effect": 0.5216833304041641
+    },
+    "233": {
+      "name": "South Dakota Coyotes",
+      "effect": 2.3933634023780326
+    },
+    "235": {
+      "name": "Memphis Tigers",
+      "effect": 2.265565764713285
+    },
+    "236": {
+      "name": "Chattanooga Mocs",
+      "effect": -0.3991191922989657
+    },
+    "238": {
+      "name": "Vanderbilt Commodores",
+      "effect": 1.3296121893594495
+    },
+    "239": {
+      "name": "Baylor Bears",
+      "effect": 0.0943280022498958
+    },
+    "242": {
+      "name": "Rice Owls",
+      "effect": -1.443019490579811
+    },
+    "245": {
+      "name": "Texas A&M Aggies",
+      "effect": 2.883185539341853
+    },
+    "248": {
+      "name": "Houston Cougars",
+      "effect": -3.5241960785087354
+    },
+    "249": {
+      "name": "North Texas Mean Green",
+      "effect": -2.416739802294184
+    },
+    "250": {
+      "name": "UT Arlington Mavericks",
+      "effect": -1.940439687126511
+    },
+    "251": {
+      "name": "Texas Longhorns",
+      "effect": -0.862713726874612
+    },
+    "252": {
+      "name": "BYU Cougars",
+      "effect": 2.1645135116457657
+    },
+    "253": {
+      "name": "Southern Utah Thunderbirds",
+      "effect": 2.715360136633437
+    },
+    "254": {
+      "name": "Utah Utes",
+      "effect": -0.7981885010414117
+    },
+    "256": {
+      "name": "James Madison Dukes",
+      "effect": -1.1873422063685528
+    },
+    "257": {
+      "name": "Richmond Spiders",
+      "effect": -0.37341879391810395
+    },
+    "258": {
+      "name": "Virginia Cavaliers",
+      "effect": -1.8630923403412933
+    },
+    "259": {
+      "name": "Virginia Tech Hokies",
+      "effect": -0.8985393318053511
+    },
+    "261": {
+      "name": "Vermont Catamounts",
+      "effect": -2.466667796258932
+    },
+    "264": {
+      "name": "Washington Huskies",
+      "effect": -0.33973592911235034
+    },
+    "265": {
+      "name": "Washington State Cougars",
+      "effect": 0.5051107306555598
+    },
+    "269": {
+      "name": "Marquette Golden Eagles",
+      "effect": 1.6528019323890524
+    },
+    "270": {
+      "name": "Milwaukee Panthers",
+      "effect": 0.12372812983656441
+    },
+    "275": {
+      "name": "Wisconsin Badgers",
+      "effect": 0.771690151735156
+    },
+    "276": {
+      "name": "Marshall Thundering Herd",
+      "effect": 1.9746853643022924
+    },
+    "277": {
+      "name": "West Virginia Mountaineers",
+      "effect": -4.0201385030148975
+    },
+    "278": {
+      "name": "Fresno State Bulldogs",
+      "effect": 0.7837856468281574
+    },
+    "279": {
+      "name": "Pacific Tigers",
+      "effect": -2.703820453559458
+    },
+    "282": {
+      "name": "Indiana State Sycamores",
+      "effect": 0.9927117127810093
+    },
+    "284": {
+      "name": "Stonehill Skyhawks",
+      "effect": -1.4754828629821537
+    },
+    "288": {
+      "name": "Lipscomb Bisons",
+      "effect": 2.1620255097569787
+    },
+    "290": {
+      "name": "Georgia Southern Eagles",
+      "effect": 2.7598982429079064
+    },
+    "292": {
+      "name": "UT Rio Grande Valley Vaqueros",
+      "effect": -0.32626933953958565
+    },
+    "294": {
+      "name": "Jacksonville Dolphins",
+      "effect": -2.9623913097587584
+    },
+    "295": {
+      "name": "Old Dominion Monarchs",
+      "effect": 1.6117312945648132
+    },
+    "299": {
+      "name": "Long Beach State Beach",
+      "effect": 0.8340959790301105
+    },
+    "300": {
+      "name": "UC Irvine Anteaters",
+      "effect": 1.1929753663053002
+    },
+    "301": {
+      "name": "San Diego Toreros",
+      "effect": 0.6363070064376697
+    },
+    "302": {
+      "name": "UC Davis Aggies",
+      "effect": 1.392006600111963
+    },
+    "304": {
+      "name": "Idaho State Bengals",
+      "effect": -2.4448089215680566
+    },
+    "305": {
+      "name": "DePaul Blue Demons",
+      "effect": -1.126383959436369
+    },
+    "309": {
+      "name": "Louisiana Ragin' Cajuns",
+      "effect": -3.735102908815806
+    },
+    "311": {
+      "name": "Maine Black Bears",
+      "effect": -2.4881455444564557
+    },
+    "314": {
+      "name": "Iona Gaels",
+      "effect": 1.2311134452826202
+    },
+    "315": {
+      "name": "Niagara Purple Eagles",
+      "effect": -4.1479521482128225
+    },
+    "322": {
+      "name": "Lafayette Leopards",
+      "effect": -0.8431512721882798
+    },
+    "324": {
+      "name": "Coastal Carolina Chanticleers",
+      "effect": -1.0381155441970695
+    },
+    "325": {
+      "name": "Cleveland State Vikings",
+      "effect": 1.8249523654508157
+    },
+    "326": {
+      "name": "Texas State Bobcats",
+      "effect": -0.9003536027379423
+    },
+    "328": {
+      "name": "Utah State Aggies",
+      "effect": 0.24379698766250707
+    },
+    "331": {
+      "name": "Eastern Washington Eagles",
+      "effect": 0.20182637080096266
+    },
+    "333": {
+      "name": "Alabama Crimson Tide",
+      "effect": 5.570350141568909
+    },
+    "338": {
+      "name": "Kennesaw State Owls",
+      "effect": 3.341854833406537
+    },
+    "339": {
+      "name": "Evansville Purple Aces",
+      "effect": -0.40735121410412456
+    },
+    "344": {
+      "name": "Mississippi State Bulldogs",
+      "effect": 1.902555222782673
+    },
+    "349": {
+      "name": "Army Black Knights",
+      "effect": -0.2821407877928108
+    },
+    "350": {
+      "name": "UNC Wilmington Seahawks",
+      "effect": -2.1892662714356264
+    },
+    "356": {
+      "name": "Illinois Fighting Illini",
+      "effect": -1.872096827932828
+    },
+    "357": {
+      "name": "Texas A&M-Corpus Christi Islanders",
+      "effect": -1.008626969411271
+    },
+    "399": {
+      "name": "UAlbany Great Danes",
+      "effect": -1.5441623043575334
+    },
+    "526": {
+      "name": "Florida Gulf Coast Eagles",
+      "effect": -0.0009915026892802455
+    },
+    "2000": {
+      "name": "Abilene Christian Wildcats",
+      "effect": 0.37839579105643556
+    },
+    "2005": {
+      "name": "Air Force Falcons",
+      "effect": -1.5307974979808787
+    },
+    "2006": {
+      "name": "Akron Zips",
+      "effect": 1.9980475502061688
+    },
+    "2010": {
+      "name": "Alabama A&M Bulldogs",
+      "effect": -1.083257133752548
+    },
+    "2011": {
+      "name": "Alabama State Hornets",
+      "effect": 1.4639129026912219
+    },
+    "2016": {
+      "name": "Alcorn State Braves",
+      "effect": 0.3660643283401877
+    },
+    "2026": {
+      "name": "App State Mountaineers",
+      "effect": -3.9563534642318388
+    },
+    "2029": {
+      "name": "Arkansas-Pine Bluff Golden Lions",
+      "effect": 1.5436584344846283
+    },
+    "2031": {
+      "name": "Little Rock Trojans",
+      "effect": -0.6143402969562543
+    },
+    "2032": {
+      "name": "Arkansas State Red Wolves",
+      "effect": 3.965635888076243
+    },
+    "2046": {
+      "name": "Austin Peay Governors",
+      "effect": 1.1399874245631558
+    },
+    "2050": {
+      "name": "Ball State Cardinals",
+      "effect": -3.1803271325199374
+    },
+    "2057": {
+      "name": "Belmont Bruins",
+      "effect": 1.6973387833987106
+    },
+    "2065": {
+      "name": "Bethune-Cookman Wildcats",
+      "effect": 0.7694397406646626
+    },
+    "2066": {
+      "name": "Binghamton Bearcats",
+      "effect": -2.0107048961818714
+    },
+    "2083": {
+      "name": "Bucknell Bison",
+      "effect": -0.6989332820737234
+    },
+    "2084": {
+      "name": "Buffalo Bulls",
+      "effect": -0.06746200073236765
+    },
+    "2086": {
+      "name": "Butler Bulldogs",
+      "effect": 1.469484773406792
+    },
+    "2097": {
+      "name": "Campbell Fighting Camels",
+      "effect": 1.687521692980721
+    },
+    "2099": {
+      "name": "Canisius Golden Griffins",
+      "effect": -2.8954404707355184
+    },
+    "2110": {
+      "name": "Central Arkansas Bears",
+      "effect": 0.8425959949580811
+    },
+    "2115": {
+      "name": "Central Connecticut Blue Devils",
+      "effect": -2.086731523708969
+    },
+    "2116": {
+      "name": "UCF Knights",
+      "effect": 1.6495459874627505
+    },
+    "2117": {
+      "name": "Central Michigan Chippewas",
+      "effect": -0.3858640609564569
+    },
+    "2127": {
+      "name": "Charleston Southern Buccaneers",
+      "effect": 3.858580509367107
+    },
+    "2130": {
+      "name": "Chicago State Cougars",
+      "effect": -1.283907618545009
+    },
+    "2132": {
+      "name": "Cincinnati Bearcats",
+      "effect": -0.18851840974554626
+    },
+    "2142": {
+      "name": "Colgate Raiders",
+      "effect": -0.9687164958108428
+    },
+    "2154": {
+      "name": "Coppin State Eagles",
+      "effect": -0.03479747835100743
+    },
+    "2166": {
+      "name": "Davidson Wildcats",
+      "effect": -2.9366286300537086
+    },
+    "2168": {
+      "name": "Dayton Flyers",
+      "effect": -0.5538430221427776
+    },
+    "2169": {
+      "name": "Delaware State Hornets",
+      "effect": -0.9958679099978545
+    },
+    "2172": {
+      "name": "Denver Pioneers",
+      "effect": 0.20639845569171156
+    },
+    "2174": {
+      "name": "Detroit Mercy Titans",
+      "effect": 1.3874518319501585
+    },
+    "2181": {
+      "name": "Drake Bulldogs",
+      "effect": -0.16486083169027413
+    },
+    "2182": {
+      "name": "Drexel Dragons",
+      "effect": -2.697473037840881
+    },
+    "2184": {
+      "name": "Duquesne Dukes",
+      "effect": 0.7928667176661051
+    },
+    "2193": {
+      "name": "East Tennessee State Buccaneers",
+      "effect": -1.1896079583374848
+    },
+    "2197": {
+      "name": "Eastern Illinois Panthers",
+      "effect": -1.453621041132018
+    },
+    "2198": {
+      "name": "Eastern Kentucky Colonels",
+      "effect": 0.08836550408592415
+    },
+    "2199": {
+      "name": "Eastern Michigan Eagles",
+      "effect": -0.9552598824128089
+    },
+    "2210": {
+      "name": "Elon Phoenix",
+      "effect": -0.5802446362875886
+    },
+    "2217": {
+      "name": "Fairfield Stags",
+      "effect": -0.1558327938214906
+    },
+    "2226": {
+      "name": "Florida Atlantic Owls",
+      "effect": 2.5897885824910927
+    },
+    "2229": {
+      "name": "Florida International Panthers",
+      "effect": 3.362863157635862
+    },
+    "2230": {
+      "name": "Fordham Rams",
+      "effect": -2.2968165694041507
+    },
+    "2239": {
+      "name": "Cal State Fullerton Titans",
+      "effect": 4.715125107174116
+    },
+    "2241": {
+      "name": "Gardner-Webb Runnin' Bulldogs",
+      "effect": 1.5621300531759041
+    },
+    "2244": {
+      "name": "George Mason Patriots",
+      "effect": -3.7205434915055675
+    },
+    "2247": {
+      "name": "Georgia State Panthers",
+      "effect": 0.3067982834962004
+    },
+    "2250": {
+      "name": "Gonzaga Bulldogs",
+      "effect": 1.4368698245293308
+    },
+    "2253": {
+      "name": "Grand Canyon Lopes",
+      "effect": 0.387156482728138
+    },
+    "2261": {
+      "name": "Hampton Pirates",
+      "effect": -1.5063962522524394
+    },
+    "2272": {
+      "name": "High Point Panthers",
+      "effect": 1.6697721483838424
+    },
+    "2275": {
+      "name": "Hofstra Pride",
+      "effect": -2.323645200576386
+    },
+    "2277": {
+      "name": "Houston Christian Huskies",
+      "effect": -2.2983317054005945
+    },
+    "2287": {
+      "name": "Illinois State Redbirds",
+      "effect": -0.6471448955246021
+    },
+    "2294": {
+      "name": "Iowa Hawkeyes",
+      "effect": -3.918720834740024
+    },
+    "2296": {
+      "name": "Jackson State Tigers",
+      "effect": 2.1412535351298314
+    },
+    "2305": {
+      "name": "Kansas Jayhawks",
+      "effect": 0.36884804427176776
+    },
+    "2306": {
+      "name": "Kansas State Wildcats",
+      "effect": 3.6505170148405823
+    },
+    "2309": {
+      "name": "Kent State Golden Flashes",
+      "effect": 2.305554911837767
+    },
+    "2320": {
+      "name": "Lamar Cardinals",
+      "effect": -1.237999875616111
+    },
+    "2325": {
+      "name": "La Salle Explorers",
+      "effect": -0.9559689992875618
+    },
+    "2329": {
+      "name": "Lehigh Mountain Hawks",
+      "effect": -0.8057259038190572
+    },
+    "2330": {
+      "name": "Le Moyne Dolphins",
+      "effect": 1.8789084932627664
+    },
+    "2335": {
+      "name": "Liberty Flames",
+      "effect": -2.945575361411077
+    },
+    "2344": {
+      "name": "Longwood Lancers",
+      "effect": 0.9466798118755549
+    },
+    "2348": {
+      "name": "Louisiana Tech Bulldogs",
+      "effect": -2.66042492799242
+    },
+    "2349": {
+      "name": "UMass Lowell River Hawks",
+      "effect": 1.5380834122341365
+    },
+    "2350": {
+      "name": "Loyola Chicago Ramblers",
+      "effect": -2.0303634377221176
+    },
+    "2351": {
+      "name": "Loyola Marymount Lions",
+      "effect": -0.09270077330966135
+    },
+    "2352": {
+      "name": "Loyola Maryland Greyhounds",
+      "effect": 0.6831183477973408
+    },
+    "2363": {
+      "name": "Manhattan Jaspers",
+      "effect": 0.5624636374300049
+    },
+    "2368": {
+      "name": "Marist Red Foxes",
+      "effect": -1.070913305857434
+    },
+    "2377": {
+      "name": "McNeese Cowboys",
+      "effect": -1.085962837133083
+    },
+    "2378": {
+      "name": "UMBC Retrievers",
+      "effect": -0.8192378201746499
+    },
+    "2379": {
+      "name": "Maryland Eastern Shore Hawks",
+      "effect": -3.358383261644738
+    },
+    "2382": {
+      "name": "Mercer Bears",
+      "effect": 1.8661206925109843
+    },
+    "2385": {
+      "name": "Mercyhurst Lakers",
+      "effect": -2.492969825662778
+    },
+    "2390": {
+      "name": "Miami Hurricanes",
+      "effect": 0.3961551720496171
+    },
+    "2393": {
+      "name": "Middle Tennessee Blue Raiders",
+      "effect": -1.1954488666441527
+    },
+    "2400": {
+      "name": "Mississippi Valley State Delta Devils",
+      "effect": -0.7960660654499934
+    },
+    "2405": {
+      "name": "Monmouth Hawks",
+      "effect": -0.46086916799544775
+    },
+    "2413": {
+      "name": "Morehead State Eagles",
+      "effect": -1.908189945518093
+    },
+    "2415": {
+      "name": "Morgan State Bears",
+      "effect": 2.4286519352747966
+    },
+    "2426": {
+      "name": "Navy Midshipmen",
+      "effect": -1.770545042547542
+    },
+    "2427": {
+      "name": "UNC Asheville Bulldogs",
+      "effect": -2.3548670266441625
+    },
+    "2428": {
+      "name": "North Carolina Central Eagles",
+      "effect": -1.3779222798513167
+    },
+    "2429": {
+      "name": "Charlotte 49ers",
+      "effect": -3.346386378513911
+    },
+    "2430": {
+      "name": "UNC Greensboro Spartans",
+      "effect": 0.33900622442026396
+    },
+    "2433": {
+      "name": "UL Monroe Warhawks",
+      "effect": 2.5400899037674027
+    },
+    "2437": {
+      "name": "Omaha Mavericks",
+      "effect": -0.20184056801529066
+    },
+    "2439": {
+      "name": "UNLV Rebels",
+      "effect": 1.8659001096813586
+    },
+    "2440": {
+      "name": "Nevada Wolf Pack",
+      "effect": -1.1829367789978673
+    },
+    "2441": {
+      "name": "New Haven Chargers",
+      "effect": -2.7761447139774034
+    },
+    "2443": {
+      "name": "New Orleans Privateers",
+      "effect": 1.8600610055128692
+    },
+    "2447": {
+      "name": "Nicholls Colonels",
+      "effect": 0.7625447134983341
+    },
+    "2448": {
+      "name": "North Carolina A&T Aggies",
+      "effect": 1.0582784539949055
+    },
+    "2449": {
+      "name": "North Dakota State Bison",
+      "effect": -0.7734019250218147
+    },
+    "2450": {
+      "name": "Norfolk State Spartans",
+      "effect": -0.2500009799537066
+    },
+    "2453": {
+      "name": "North Alabama Lions",
+      "effect": -2.1581611150872653
+    },
+    "2454": {
+      "name": "North Florida Ospreys",
+      "effect": 2.7550036748601845
+    },
+    "2458": {
+      "name": "Northern Colorado Bears",
+      "effect": 1.1468773795292106
+    },
+    "2459": {
+      "name": "Northern Illinois Huskies",
+      "effect": 0.2800724970108645
+    },
+    "2460": {
+      "name": "Northern Iowa Panthers",
+      "effect": -4.054061219144428
+    },
+    "2463": {
+      "name": "Cal State Northridge Matadors",
+      "effect": 5.562926056806731
+    },
+    "2464": {
+      "name": "Northern Arizona Lumberjacks",
+      "effect": -2.269407556307485
+    },
+    "2466": {
+      "name": "Northwestern State Demons",
+      "effect": -2.1281117560932894
+    },
+    "2473": {
+      "name": "Oakland Golden Grizzlies",
+      "effect": 1.7926826015194715
+    },
+    "2483": {
+      "name": "Oregon Ducks",
+      "effect": -0.8969105708504411
+    },
+    "2492": {
+      "name": "Pepperdine Waves",
+      "effect": 0.7520235482702519
+    },
+    "2501": {
+      "name": "Portland Pilots",
+      "effect": 0.8827017758974889
+    },
+    "2502": {
+      "name": "Portland State Vikings",
+      "effect": 0.3976430196991304
+    },
+    "2504": {
+      "name": "Prairie View A&M Panthers",
+      "effect": 2.9306418512006434
+    },
+    "2506": {
+      "name": "Presbyterian Blue Hose",
+      "effect": -2.7359040850073186
+    },
+    "2507": {
+      "name": "Providence Friars",
+      "effect": 3.4997385873198867
+    },
+    "2509": {
+      "name": "Purdue Boilermakers",
+      "effect": -2.8600955966388093
+    },
+    "2511": {
+      "name": "Queens University Royals",
+      "effect": 1.8243615500602206
+    },
+    "2514": {
+      "name": "Quinnipiac Bobcats",
+      "effect": 2.101871458309039
+    },
+    "2515": {
+      "name": "Radford Highlanders",
+      "effect": 3.0089382468748314
+    },
+    "2520": {
+      "name": "Rider Broncs",
+      "effect": -2.0373922980731622
+    },
+    "2523": {
+      "name": "Robert Morris Colonials",
+      "effect": -2.396954088008161
+    },
+    "2529": {
+      "name": "Sacred Heart Pioneers",
+      "effect": 1.0504410337663141
+    },
+    "2534": {
+      "name": "Sam Houston Bearkats",
+      "effect": 2.655520494183339
+    },
+    "2535": {
+      "name": "Samford Bulldogs",
+      "effect": 0.5086999240537743
+    },
+    "2539": {
+      "name": "San Francisco Dons",
+      "effect": -1.4175584687175706
+    },
+    "2540": {
+      "name": "UC Santa Barbara Gauchos",
+      "effect": -2.305338994456022
+    },
+    "2541": {
+      "name": "Santa Clara Broncos",
+      "effect": 1.4683408943774128
+    },
+    "2545": {
+      "name": "SE Louisiana Lions",
+      "effect": -1.3924713480574271
+    },
+    "2546": {
+      "name": "Southeast Missouri State Redhawks",
+      "effect": 1.1556688353712061
+    },
+    "2547": {
+      "name": "Seattle U Redhawks",
+      "effect": 0.47656095692251504
+    },
+    "2550": {
+      "name": "Seton Hall Pirates",
+      "effect": -2.0734364115545123
+    },
+    "2561": {
+      "name": "Siena Saints",
+      "effect": -2.3199963884123425
+    },
+    "2565": {
+      "name": "SIU Edwardsville Cougars",
+      "effect": -2.63390208818186
+    },
+    "2567": {
+      "name": "SMU Mustangs",
+      "effect": 1.4715256839542332
+    },
+    "2569": {
+      "name": "South Carolina State Bulldogs",
+      "effect": 0.8374565698386878
+    },
+    "2571": {
+      "name": "South Dakota State Jackrabbits",
+      "effect": 0.1568288969479294
+    },
+    "2572": {
+      "name": "Southern Miss Golden Eagles",
+      "effect": 1.678111672912775
+    },
+    "2579": {
+      "name": "South Carolina Gamecocks",
+      "effect": -1.2325867283791792
+    },
+    "2582": {
+      "name": "Southern Jaguars",
+      "effect": 2.1100188928873256
+    },
+    "2598": {
+      "name": "Saint Francis Red Wolves",
+      "effect": 2.0504766415704103
+    },
+    "2599": {
+      "name": "St. John's Red Storm",
+      "effect": 1.8433080273961595
+    },
+    "2603": {
+      "name": "Saint Joseph's Hawks",
+      "effect": 0.724364189162022
+    },
+    "2608": {
+      "name": "Saint Mary's Gaels",
+      "effect": -2.7265342966326194
+    },
+    "2612": {
+      "name": "Saint Peter's Peacocks",
+      "effect": -2.2043462196876047
+    },
+    "2617": {
+      "name": "Stephen F. Austin Lumberjacks",
+      "effect": -1.4398073603161976
+    },
+    "2619": {
+      "name": "Stony Brook Seawolves",
+      "effect": -1.015965848321541
+    },
+    "2623": {
+      "name": "Missouri State Bears",
+      "effect": -1.8136380541827735
+    },
+    "2627": {
+      "name": "Tarleton State Texans",
+      "effect": 1.4310081185343835
+    },
+    "2628": {
+      "name": "TCU Horned Frogs",
+      "effect": -0.15423600590205871
+    },
+    "2630": {
+      "name": "UT Martin Skyhawks",
+      "effect": -1.974260020726559
+    },
+    "2633": {
+      "name": "Tennessee Volunteers",
+      "effect": -1.952332959496267
+    },
+    "2634": {
+      "name": "Tennessee State Tigers",
+      "effect": 3.290142715904794
+    },
+    "2635": {
+      "name": "Tennessee Tech Golden Eagles",
+      "effect": 0.1280345652963692
+    },
+    "2636": {
+      "name": "UTSA Roadrunners",
+      "effect": 1.2526803147393148
+    },
+    "2638": {
+      "name": "UTEP Miners",
+      "effect": -1.4206918153069183
+    },
+    "2640": {
+      "name": "Texas Southern Tigers",
+      "effect": 1.7431546972654397
+    },
+    "2641": {
+      "name": "Texas Tech Red Raiders",
+      "effect": -0.9206616904717525
+    },
+    "2643": {
+      "name": "The Citadel Bulldogs",
+      "effect": -2.629494587418963
+    },
+    "2649": {
+      "name": "Toledo Rockets",
+      "effect": 0.9680737644536794
+    },
+    "2653": {
+      "name": "Troy Trojans",
+      "effect": -2.0975838308445085
+    },
+    "2655": {
+      "name": "Tulane Green Wave",
+      "effect": -0.18157160270403913
+    },
+    "2670": {
+      "name": "VCU Rams",
+      "effect": 1.1306702474050665
+    },
+    "2674": {
+      "name": "Valparaiso Beacons",
+      "effect": -1.799955969456612
+    },
+    "2678": {
+      "name": "VMI Keydets",
+      "effect": 0.15265491693825456
+    },
+    "2681": {
+      "name": "Wagner Seahawks",
+      "effect": -1.9294078994880492
+    },
+    "2692": {
+      "name": "Weber State Wildcats",
+      "effect": 1.012934296320975
+    },
+    "2698": {
+      "name": "West Georgia Wolves",
+      "effect": 1.7467135994940417
+    },
+    "2710": {
+      "name": "Western Illinois Leathernecks",
+      "effect": -1.4685260029612348
+    },
+    "2711": {
+      "name": "Western Michigan Broncos",
+      "effect": 0.252723377895175
+    },
+    "2717": {
+      "name": "Western Carolina Catamounts",
+      "effect": 0.7557268570404244
+    },
+    "2724": {
+      "name": "Wichita State Shockers",
+      "effect": 0.023625932637152406
+    },
+    "2729": {
+      "name": "William & Mary Tribe",
+      "effect": 4.5470856542269695
+    },
+    "2737": {
+      "name": "Winthrop Eagles",
+      "effect": 2.8172544480900523
+    },
+    "2739": {
+      "name": "Green Bay Phoenix",
+      "effect": -3.3748950299613965
+    },
+    "2747": {
+      "name": "Wofford Terriers",
+      "effect": 0.17882122052362542
+    },
+    "2750": {
+      "name": "Wright State Raiders",
+      "effect": -0.09000709530225606
+    },
+    "2751": {
+      "name": "Wyoming Cowboys",
+      "effect": -0.9729210676891471
+    },
+    "2752": {
+      "name": "Xavier Musketeers",
+      "effect": 2.8340583552163956
+    },
+    "2754": {
+      "name": "Youngstown State Penguins",
+      "effect": -0.20298648157770105
+    },
+    "2755": {
+      "name": "Grambling Tigers",
+      "effect": -0.3549502965942386
+    },
+    "2771": {
+      "name": "Merrimack Warriors",
+      "effect": -4.029099134340272
+    },
+    "2803": {
+      "name": "Bryant Bulldogs",
+      "effect": -2.2257343705318946
+    },
+    "2815": {
+      "name": "Lindenwood Lions",
+      "effect": 4.15724667923476
+    },
+    "2837": {
+      "name": "East Texas A&M Lions",
+      "effect": 0.8835446125625851
+    },
+    "2856": {
+      "name": "California Baptist Lancers",
+      "effect": -1.155584281007269
+    },
+    "2870": {
+      "name": "Purdue Fort Wayne Mastodons",
+      "effect": 0.39864626786722773
+    },
+    "2885": {
+      "name": "NJIT Highlanders",
+      "effect": 0.3345020923472637
+    },
+    "2900": {
+      "name": "St. Thomas-Minnesota Tommies",
+      "effect": 0.7523099261898762
+    },
+    "2908": {
+      "name": "South Carolina Upstate Spartans",
+      "effect": 0.6067145141697156
+    },
+    "2916": {
+      "name": "Incarnate Word Cardinals",
+      "effect": -1.900404419925847
+    },
+    "2934": {
+      "name": "Cal State Bakersfield Roadrunners",
+      "effect": 2.5105755309351028
+    },
+    "3084": {
+      "name": "Utah Valley Wolverines",
+      "effect": 0.9171233482180444
+    },
+    "3101": {
+      "name": "Utah Tech Trailblazers",
+      "effect": -0.37876382730518227
+    },
+    "112358": {
+      "name": "Long Island University Sharks",
+      "effect": 0.5126599535750644
+    }
+  },
+  "context_coefficients": {
+    "conference": -0.8036825617964013,
+    "season_progress": -1.328535494264396,
+    "neutral": -0.7531262962042398,
+    "strength_mismatch": 0.4332889270805845,
+    "rotation_change": -1.5145075479059629,
+    "rotation_missing": 1.3026931769505474
+  },
+  "unknown_team_effect": 0.0,
+  "selection_sha256": "7c55910d40513a077e22d43741f83f718cd4efca67fd4ded9901435907d99627",
+  "warning": "Historical end-of-2026-season fit, not current-season/live calibration."
+}

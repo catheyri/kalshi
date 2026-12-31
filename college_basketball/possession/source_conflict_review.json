@@ -1,0 +1,805 @@
+{
+  "purpose": "Targeted source-conflict evidence; no blanket box-total override is authorized by this artifact.",
+  "games": [
+    {
+      "game_id": "401706714",
+      "season": 2025,
+      "game_date": "2025-01-30",
+      "official_source": {
+        "url": "https://pacifictigers.com/sports/mens-basketball/stats/2024-25/washington-state/boxscore/9688",
+        "fetched_url": "https://pacifictigers.com/sports/mens-basketball/stats/2024-25/washington-state/boxscore/9688",
+        "retrieved_at_utc": "2026-12-29T18:36:28.458149+00:00",
+        "sha256": "57f3cb48c69d6c1504cd06559ce6dd9071d7ef5a4ac3abcbba9837f39eabe313",
+        "path": "college_basketball/data/penalty_review/401706714_official_pacific_box.html",
+        "bytes": 954332
+      },
+      "teams": {
+        "Washington St.": {
+          "published_totals": {
+            "MIN": "200",
+            "FG": "24-47",
+            "3PT": "9-19",
+            "FT": "11-16",
+            "ORB-DRB": "8-16",
+            "REB": "24",
+            "PF": "11",
+            "A": "17",
+            "TO": "15",
+            "BLK": "2",
+            "STL": "8",
+            "PTS": "68"
+          },
+          "published_team_row": {
+            "MIN": "0",
+            "FG": "0-0",
+            "3PT": "0-0",
+            "FT": "0-0",
+            "ORB-DRB": "2-1",
+            "REB": "3",
+            "PF": "0",
+            "A": "0",
+            "TO": "0",
+            "BLK": "0",
+            "STL": "0",
+            "PTS": "0"
+          },
+          "players": [
+            {
+              "name": "32 Erikstrup,Dane",
+              "turnovers": 2
+            },
+            {
+              "name": "08 Calmese,Nate",
+              "turnovers": 2
+            },
+            {
+              "name": "04 Watts,LeJuan",
+              "turnovers": 5
+            },
+            {
+              "name": "12 Watts,Isaiah",
+              "turnovers": 1
+            },
+            {
+              "name": "03 Price,Ethan",
+              "turnovers": 3
+            },
+            {
+              "name": "22 Okafor,ND",
+              "turnovers": 1
+            },
+            {
+              "name": "05 Thrastarson,Tomas",
+              "turnovers": 0
+            },
+            {
+              "name": "15 Vavers,Rihards",
+              "turnovers": 1
+            },
+            {
+              "name": "10 Gerrits,Parker",
+              "turnovers": 0
+            }
+          ],
+          "player_turnovers_sum": 15,
+          "ncaa_event_stats": {
+            "points": 68,
+            "fga": 47,
+            "fgm": 24,
+            "fta": 16,
+            "ftm": 11,
+            "to": 15,
+            "tpa": 19,
+            "tpm": 9
+          },
+          "ncaa_turnover_event_ids": [
+            17,
+            22,
+            48,
+            58,
+            79,
+            85,
+            89,
+            105,
+            138,
+            198,
+            216,
+            252,
+            273,
+            298,
+            348
+          ],
+          "ncaa_team_turnover_events": [],
+          "espn_box": {
+            "team_display_name": "Washington State Cougars",
+            "turnovers": 15,
+            "team_turnovers": 0,
+            "total_turnovers": 15
+          }
+        },
+        "Pacific": {
+          "published_totals": {
+            "MIN": "200",
+            "FG": "28-59",
+            "3PT": "9-25",
+            "FT": "5-10",
+            "ORB-DRB": "16-18",
+            "REB": "34",
+            "PF": "18",
+            "A": "19",
+            "TO": "15",
+            "BLK": "3",
+            "STL": "6",
+            "PTS": "70"
+          },
+          "published_team_row": {
+            "MIN": "0",
+            "FG": "0-0",
+            "3PT": "0-0",
+            "FT": "0-0",
+            "ORB-DRB": "5-3",
+            "REB": "8",
+            "PF": "0",
+            "A": "0",
+            "TO": "3",
+            "BLK": "0",
+            "STL": "0",
+            "PTS": "0"
+          },
+          "players": [
+            {
+              "name": "02 Ralph, Elias",
+              "turnovers": 2
+            },
+            {
+              "name": "10 Gardner, Jazz",
+              "turnovers": 1
+            },
+            {
+              "name": "01 Washington, Lamar",
+              "turnovers": 6
+            },
+            {
+              "name": "22 Fisher, Elijah",
+              "turnovers": 0
+            },
+            {
+              "name": "00 Koulibaly, Jefferson",
+              "turnovers": 1
+            },
+            {
+              "name": "03 Krivokapic, Petar",
+              "turnovers": 2
+            },
+            {
+              "name": "33 Benton, Carter",
+              "turnovers": 0
+            },
+            {
+              "name": "11 Smith, Burke",
+              "turnovers": 0
+            }
+          ],
+          "player_turnovers_sum": 12,
+          "ncaa_event_stats": {
+            "points": 70,
+            "fga": 59,
+            "fgm": 28,
+            "fta": 10,
+            "ftm": 5,
+            "to": 15,
+            "tpa": 25,
+            "tpm": 9
+          },
+          "ncaa_turnover_event_ids": [
+            23,
+            31,
+            46,
+            61,
+            83,
+            87,
+            106,
+            169,
+            234,
+            296,
+            323,
+            333,
+            354,
+            361,
+            403
+          ],
+          "ncaa_team_turnover_events": [
+            {
+              "event_id": 234,
+              "period": 2,
+              "clock": "17:59",
+              "description": "Team, turnover shotclock team;"
+            },
+            {
+              "event_id": 296,
+              "period": 2,
+              "clock": "12:48",
+              "description": "Team, turnover shotclock team;"
+            },
+            {
+              "event_id": 354,
+              "period": 2,
+              "clock": "07:34",
+              "description": "Team, turnover shotclock team;"
+            }
+          ],
+          "espn_box": {
+            "team_display_name": "Pacific Tigers",
+            "turnovers": 12,
+            "team_turnovers": 3,
+            "total_turnovers": 12
+          }
+        }
+      },
+      "finding": "Official school box explicitly totals Pacific turnovers as 15 = 12 individual + 3 team, matching 15 NCAA turnover events. ESPN live and archived boxes report total_turnovers=12 despite team_turnovers=3. Both teams official FG/FT/points totals also match NCAA events. The discrepancy is in the ESPN reference total; no NCAA event deletion or technical-turnover adjustment is appropriate.",
+      "fallback_proposal": "Parse official Sidearm overall-stats tables using caption/team identity and data-label fields; require game date, teams, final scores, player/team sum identities and all FG/3PT/FT/TO core counts to reconcile before using an alternate box reference. Archive raw HTML and SHA. Retain conflicting ESPN values and source-specific discrepancy warning."
+    },
+    {
+      "game_id": "401706698",
+      "season": 2025,
+      "game_date": "2025-01-18",
+      "official_source": {
+        "url": "https://osubeavers.com/sports/mens-basketball/stats/2024/san-francisco/boxscore/21908",
+        "fetched_url": "https://osubeavers.com/sports/mens-basketball/stats/2024/san-francisco/boxscore/21908",
+        "retrieved_at_utc": "2026-12-29T18:38:09.401474+00:00",
+        "sha256": "47b0d408a2266dd31455f19695856bd96003e7d547b6057ddea24349bf357435",
+        "path": "college_basketball/data/penalty_review/401706698_official_oregonstate_box.html",
+        "bytes": 2660597
+      },
+      "ncaa_event_excerpt": [
+        {
+          "game_play_number": 15,
+          "period": 1,
+          "clock": "17:01",
+          "event_team": "San Francisco",
+          "event_description": "Marcus Williams, 2pt jumpshot pointsinthepaint;  missed"
+        },
+        {
+          "game_play_number": 16,
+          "period": 1,
+          "clock": "17:01",
+          "event_team": "Oregon St.",
+          "event_description": "Parsa Fallah, rebound defensive"
+        },
+        {
+          "game_play_number": 17,
+          "period": 1,
+          "clock": "16:54",
+          "event_team": "San Francisco",
+          "event_description": "Junjie Wang, substitution out"
+        },
+        {
+          "game_play_number": 18,
+          "period": 1,
+          "clock": "16:54",
+          "event_team": "San Francisco",
+          "event_description": "Veniamin Abosi, substitution in"
+        },
+        {
+          "game_play_number": 19,
+          "period": 1,
+          "clock": "16:28",
+          "event_team": "Oregon St.",
+          "event_description": "Nate Kingz, 2pt layup pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 20,
+          "period": 1,
+          "clock": "16:18",
+          "event_team": "San Francisco",
+          "event_description": "Marcus Williams, 2pt layup pointsinthepaint;  made - Carlton Linguard, Jr., assist"
+        },
+        {
+          "game_play_number": 21,
+          "period": 1,
+          "clock": "15:57",
+          "event_team": "Oregon St.",
+          "event_description": "Parsa Fallah, 2pt layup pointsinthepaint;  made - Michael Rataj, assist"
+        },
+        {
+          "game_play_number": 22,
+          "period": 1,
+          "clock": "15:19",
+          "event_team": "San Francisco",
+          "event_description": "Marcus Williams, turnover travel"
+        },
+        {
+          "game_play_number": 23,
+          "period": 1,
+          "clock": "15:19",
+          "event_team": "San Francisco",
+          "event_description": "James O'Donnell, substitution in"
+        },
+        {
+          "game_play_number": 24,
+          "period": 1,
+          "clock": "15:19",
+          "event_team": "San Francisco",
+          "event_description": "Carlton Linguard, Jr., substitution out"
+        },
+        {
+          "game_play_number": 25,
+          "period": 1,
+          "clock": "15:19",
+          "event_team": "San Francisco",
+          "event_description": "Ryan Beasley, substitution in"
+        },
+        {
+          "game_play_number": 26,
+          "period": 1,
+          "clock": "15:19",
+          "event_team": "San Francisco",
+          "event_description": "Tyrone Riley IV, substitution out"
+        },
+        {
+          "game_play_number": 27,
+          "period": 1,
+          "clock": "15:15",
+          "event_team": "Oregon St.",
+          "event_description": "Parsa Fallah, 2pt layup fromturnover;pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 28,
+          "period": 1,
+          "clock": "15:09",
+          "event_team": "Oregon St.",
+          "event_description": "Parsa Fallah, 2pt layup pointsinthepaint;  made"
+        },
+        {
+          "game_play_number": 29,
+          "period": 1,
+          "clock": "15:08",
+          "event_team": "San Francisco",
+          "event_description": "Ryan Beasley, foulon"
+        },
+        {
+          "game_play_number": 30,
+          "period": 1,
+          "clock": "15:08",
+          "event_team": "Oregon St.",
+          "event_description": "Damarco Minor, foul personal shooting;2freethrow;"
+        },
+        {
+          "game_play_number": 31,
+          "period": 1,
+          "clock": "14:36",
+          "event_team": "San Francisco",
+          "event_description": "Ryan Beasley, freethrow 1of2 fastbreak;  made"
+        }
+      ],
+      "finding": "Official Oregon State play-by-play repeats the same control gap as the NCAA and ESPN feeds: San Francisco turnover at15:19, Oregon State Parsa Fallah made baskets at15:15 and15:09 with no intervening control-changing event, then Oregon State foul at15:08. The official scoreboard advances Oregon State from10 to12 to14. Full-game core counts match existing box references. This is not solved by the alternative published play-by-play; the missing or misordered control fact still requires adjudication.",
+      "next_evidence_needed": "Independent StatBroadcast log, original scorer record, or video around first-half15:19\u201315:08. Do not invent a turnover or delete either scoring play solely to make the control path feasible."
+    }
+  ],
+  "espn_turnover_decomposition_evidence": {
+    "interpretation": "Explicit ESPN teamTurnovers is the unattributed Team-row component, corroborated against official team and player totals in these three games. Aggregate turnovers/totalTurnovers sometimes omit that component and sometimes already include it. Never add Team turnovers to an already inclusive total. Require independent athlete sums, exact game/team/date/final score, allcore shooting for both teams, and matching actual Team turnover events. Missing/zero Team metadata does not authorize inferring a missing component.",
+    "games": [
+      {
+        "game_id": "401706714",
+        "official_source": {
+          "url": "https://pacifictigers.com/sports/mens-basketball/stats/2024-25/washington-state/boxscore/9688",
+          "path": "college_basketball/data/penalty_review/401706714_official_pacific_box.html",
+          "sha256": "57f3cb48c69d6c1504cd06559ce6dd9071d7ef5a4ac3abcbba9837f39eabe313"
+        },
+        "official_team_rows": [
+          {
+            "caption": "Washington St. 68",
+            "player_turnovers_sum": 15,
+            "explicit_team_row_turnovers": 0,
+            "official_total_turnovers": 15,
+            "official_core": {
+              "FG": "24-47",
+              "3PT": "9-19",
+              "FT": "11-16",
+              "PTS": "68"
+            }
+          },
+          {
+            "caption": "Pacific 70",
+            "player_turnovers_sum": 12,
+            "explicit_team_row_turnovers": 3,
+            "official_total_turnovers": 15,
+            "official_core": {
+              "FG": "28-59",
+              "3PT": "9-25",
+              "FT": "5-10",
+              "PTS": "70"
+            }
+          }
+        ],
+        "espn_fields": [
+          {
+            "team_id": "265",
+            "team": "Washington State Cougars",
+            "turnovers": 15,
+            "teamTurnovers": 0,
+            "totalTurnovers": 15
+          },
+          {
+            "team_id": "279",
+            "team": "Pacific Tigers",
+            "turnovers": 12,
+            "teamTurnovers": 3,
+            "totalTurnovers": 12
+          }
+        ],
+        "espn_source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401706714",
+          "game_id": "401706714",
+          "fetched_at_utc": "2026-12-29T19:23:23.654390+00:00",
+          "sha256": "90c6c0dccc9fa71209e2d7f41b26d5d034d160d6e2b476dd032d3ed60951fabc",
+          "known_development_only": true
+        }
+      },
+      {
+        "game_id": "401575407",
+        "official_source": {
+          "url": "https://pacifictigers.com/sports/mens-basketball/stats/2023-24/mississippi-valley-state/boxscore/9116",
+          "path": "college_basketball/data/penalty_review/401575407_official_box.html",
+          "sha256": "e12fa8ad12f9cbfbcda5bf50fc18fffde1ad6128cca20b5c6e011ab17000683e"
+        },
+        "official_team_rows": [
+          {
+            "caption": "Mississippi Val. 65",
+            "player_turnovers_sum": 16,
+            "explicit_team_row_turnovers": 3,
+            "official_total_turnovers": 19,
+            "official_core": {
+              "FG": "23-48",
+              "3PT": "3-13",
+              "FT": "16-22",
+              "PTS": "65"
+            }
+          },
+          {
+            "caption": "Pacific 68",
+            "player_turnovers_sum": 16,
+            "explicit_team_row_turnovers": 0,
+            "official_total_turnovers": 16,
+            "official_core": {
+              "FG": "23-57",
+              "3PT": "9-31",
+              "FT": "13-21",
+              "PTS": "68"
+            }
+          }
+        ],
+        "espn_fields": [
+          {
+            "team_id": "2400",
+            "team": "Mississippi Valley State Delta Devils",
+            "turnovers": 19,
+            "teamTurnovers": 3,
+            "totalTurnovers": 19
+          },
+          {
+            "team_id": "279",
+            "team": "Pacific Tigers",
+            "turnovers": 16,
+            "teamTurnovers": 0,
+            "totalTurnovers": 16
+          }
+        ],
+        "espn_source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401575407",
+          "game_id": "401575407",
+          "fetched_at_utc": "2026-12-29T19:23:23.774840+00:00",
+          "sha256": "c6f40646dc746bf3fcc1ae9f928ff4b159a86903a58b06d0a13fd44cf0781c53",
+          "known_development_only": true
+        }
+      },
+      {
+        "game_id": "401607612",
+        "official_source": {
+          "url": "https://hubison.com/sports/mens-basketball/stats/2023-24/morehouse-college/boxscore/10396",
+          "path": "college_basketball/data/penalty_review/401607612_official_box.html",
+          "sha256": "b0ef99d2ee3c458628644be756a29cdb12ce43338c9e916c29140e555b06b3e4"
+        },
+        "official_team_rows": [
+          {
+            "caption": "Morehouse 72",
+            "player_turnovers_sum": 14,
+            "explicit_team_row_turnovers": 1,
+            "official_total_turnovers": 15,
+            "official_core": {
+              "FG": "26-65",
+              "3PT": "7-22",
+              "FT": "13-18",
+              "PTS": "72"
+            }
+          },
+          {
+            "caption": "Howard 78",
+            "player_turnovers_sum": 21,
+            "explicit_team_row_turnovers": 1,
+            "official_total_turnovers": 22,
+            "official_core": {
+              "FG": "25-53",
+              "3PT": "9-26",
+              "FT": "19-21",
+              "PTS": "78"
+            }
+          }
+        ],
+        "espn_fields": [
+          {
+            "team_id": "60",
+            "team": "Morehouse Maroon Tigers",
+            "turnovers": 15,
+            "teamTurnovers": 1,
+            "totalTurnovers": 15
+          },
+          {
+            "team_id": "47",
+            "team": "Howard Bison",
+            "turnovers": 22,
+            "teamTurnovers": 1,
+            "totalTurnovers": 22
+          }
+        ],
+        "espn_source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401607612",
+          "game_id": "401607612",
+          "fetched_at_utc": "2026-12-29T19:23:23.788314+00:00",
+          "sha256": "e23d4fcbb774b40da904fda2b81d277046a18fce045f2bb90ca57759f63b678a",
+          "known_development_only": true
+        }
+      }
+    ]
+  },
+  "latest_espn_pbp_comparison": {
+    "scope": "Read-only comparison of three previously diagnosed development exclusions; no holdout outcomes or validation inputs used.",
+    "conclusion": "Refreshing the public ESPN summary did not correct a play clock, text, type or event inventory in any of these three games. Some running-score fields changed, but the unresolved control gaps persist. This small targeted check does not estimate the frequency of correctable PBP revisions in the wider sample.",
+    "comparison_summary": {
+      "path": "college_basketball/data/penalty_review/live_pbp_check/comparison_summary.json",
+      "sha256": "438e395ce58db10e5049a3c49f02cc7bf737c1e74eb087221077de0994b6ab4d"
+    },
+    "comparison_windows": {
+      "path": "college_basketball/data/penalty_review/live_pbp_check/comparison_windows.json",
+      "sha256": "b883a61682074861f756c457c2839c79cb6645ff0f51812e0d4b293077c2b26d"
+    },
+    "games": [
+      {
+        "game_id": "401724923",
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401724923",
+          "game_id": "401724923",
+          "fetched_at_utc": "2026-12-29T19:55:07.903730+00:00",
+          "sha256": "03257c29bec4e598fe74067c0570368fc5b0e22f0070238c3fbc400463fec4a6",
+          "purpose": "known-only source PBP comparison, not validation input",
+          "path": "college_basketball/data/penalty_review/live_pbp_check/401724923.json"
+        },
+        "archived_plays": 413,
+        "live_plays": 413,
+        "added_event_ids": [],
+        "removed_event_ids": [],
+        "changed_fields": [
+          {
+            "id": "401724923113157864",
+            "fields": {
+              "away_score": {
+                "archived": 12,
+                "live": 13
+              }
+            }
+          },
+          {
+            "id": "401724923113164793",
+            "fields": {
+              "home_score": {
+                "archived": 70,
+                "live": 69
+              },
+              "away_score": {
+                "archived": 55,
+                "live": 53
+              }
+            }
+          },
+          {
+            "id": "401724923113164794",
+            "fields": {
+              "home_score": {
+                "archived": 70,
+                "live": 69
+              },
+              "away_score": {
+                "archived": 55,
+                "live": 53
+              }
+            }
+          }
+        ],
+        "ncaa_event_ids_in_review_window": [
+          420,
+          421,
+          422,
+          423,
+          424,
+          425,
+          426,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432
+        ],
+        "live_espn_event_ids_in_review_window": [
+          "401724923113165306",
+          "401724923113165358",
+          "401724923113165359",
+          "401724923113165372",
+          "401724923113165373",
+          "401724923113165428",
+          "401724923113165444",
+          "401724923113165461",
+          "401724923113165468",
+          "401724923113165469",
+          "401724923113165374",
+          "401724923113165471",
+          "401724923113165493",
+          "401724923113165511"
+        ],
+        "finding": "The late Virginia consecutive made field goals at 0:13 and 0:11 remain. No control event or clock correction was added. The 0:13 layup has an earlier ESPN event ID than the 0:14 foul/FT records, but IDs alone do not establish a corrected game clock.",
+        "next_evidence_needed": "Independent official chronology, StatBroadcast scorer feed or video; event IDs and box equality alone do not justify inserting, deleting or moving an event."
+      },
+      {
+        "game_id": "401706644",
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401706644",
+          "game_id": "401706644",
+          "fetched_at_utc": "2026-12-29T19:55:07.903703+00:00",
+          "sha256": "503991d83a1aab1caa01359781cb41b04890ecdd30f97f4e7adb8865ce2bcc7c",
+          "purpose": "known-only source PBP comparison, not validation input",
+          "path": "college_basketball/data/penalty_review/live_pbp_check/401706644.json"
+        },
+        "archived_plays": 327,
+        "live_plays": 327,
+        "added_event_ids": [],
+        "removed_event_ids": [],
+        "changed_fields": [],
+        "ncaa_event_ids_in_review_window": [
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194
+        ],
+        "live_espn_event_ids_in_review_window": [
+          "401706644101958101",
+          "401706644101958601",
+          "401706644101958701",
+          "401706644101958702",
+          "401706644101959301",
+          "401706644101959601",
+          "401706644101959602",
+          "401706644101959603",
+          "401706644101959604",
+          "401706644101965401",
+          "401706644101968601",
+          "401706644101969001",
+          "401706644101969101",
+          "401706644101969401",
+          "401706644101969801",
+          "401706644101974901",
+          "401706644101974902",
+          "401706644101974903",
+          "401706644101975001",
+          "401706644101976001",
+          "401706644101976301"
+        ],
+        "finding": "Both McKeever offensive-rebound credits at 4:03 remain around a missed layup; these may be two real rebounds rather than a duplicate. The unresolved gap is Pacific possession at 3:13 following the Saint Marys miss at 3:45, with Pacific team defensive rebound still delayed to 3:01 after Saint Marys defensive rebound at 3:05.",
+        "next_evidence_needed": "Independent official chronology, StatBroadcast scorer feed or video; event IDs and box equality alone do not justify inserting, deleting or moving an event."
+      },
+      {
+        "game_id": "401700209",
+        "source": {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401700209",
+          "game_id": "401700209",
+          "fetched_at_utc": "2026-12-29T19:55:07.914657+00:00",
+          "sha256": "de50e81003e337c7fa2ef80a7464f51756bc80bd8d5963ee8179737f4fe0fe52",
+          "purpose": "known-only source PBP comparison, not validation input",
+          "path": "college_basketball/data/penalty_review/live_pbp_check/401700209.json"
+        },
+        "archived_plays": 347,
+        "live_plays": 347,
+        "added_event_ids": [],
+        "removed_event_ids": [],
+        "changed_fields": [
+          {
+            "id": "401700209102998606",
+            "fields": {
+              "home_score": {
+                "archived": 73,
+                "live": 72
+              }
+            }
+          },
+          {
+            "id": "401700209102998608",
+            "fields": {
+              "home_score": {
+                "archived": 73,
+                "live": 72
+              }
+            }
+          }
+        ],
+        "ncaa_event_ids_in_review_window": [
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226
+        ],
+        "live_espn_event_ids_in_review_window": [
+          "401700209101959101",
+          "401700209101964901",
+          "401700209101964902",
+          "401700209101967901",
+          "401700209101967902",
+          "401700209101968401",
+          "401700209101969301",
+          "401700209101969401",
+          "401700209101969402",
+          "401700209101969403",
+          "401700209101969501",
+          "401700209101975201",
+          "401700209101975202",
+          "401700209101975601",
+          "401700209101975602",
+          "401700209101975603",
+          "401700209101975604"
+        ],
+        "finding": "Kennesaw defensive rebound at 4:08 and a defensive UTEP foul at 3:50 still precede a UTEP turnover at 3:20 with no intervening control transfer. No added shot, rebound, turnover or clock repair appears.",
+        "next_evidence_needed": "Independent official chronology, StatBroadcast scorer feed or video; event IDs and box equality alone do not justify inserting, deleting or moving an event."
+      }
+    ]
+  }
+}

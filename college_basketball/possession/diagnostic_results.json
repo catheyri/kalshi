@@ -1,0 +1,1796 @@
+{
+  "version": "2.0.0",
+  "cohort": "diagnostic",
+  "created_at_utc": "2026-12-29T17:43:00.273862+00:00",
+  "engine_sha256": "9cfa46379aac12c0fa9c862014173516be5796f534c991d0c8231efed89991bf",
+  "validator_sha256": "6c9ef9bb08741bad499b7205c30b4fac494259c5ef9217c61f6f8518e7562c01",
+  "selection_sha256": "abee45434eeb1aed48f8e7450fad4cae9854771f6ff9c8a661db9862b1375537",
+  "inventory_path": "data/bulk/inventories/20261229T044500029324Z",
+  "inputs": [
+    {
+      "path": "data/bulk/sources/ncaa_pbp/947485381/ncaa_mbb_pbp_2026.parquet",
+      "sha256": "0e45b3661f13aaf6122872d5e40ba8110d19a528c78f12fd94bc122e7391672a",
+      "dataset": "ncaa_pbp",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_pbp/950835255/ncaa_mbb_pbp_2025.parquet",
+      "sha256": "1313d3ce4df82b67362920dfdbb257b0535051f766beaf3bf68b43abc7db6764",
+      "dataset": "ncaa_pbp",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_pbp/950835384/ncaa_mbb_pbp_2024.parquet",
+      "sha256": "fcb584226999b36aa66cc64d45daedba983085cc57a6e5a10d9c749f2fb73b60",
+      "dataset": "ncaa_pbp",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_pbp/ncaa_mbb_pbp_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_possessions/947484271/ncaa_mbb_possessions_2026.parquet",
+      "sha256": "05687557a9c1fb4c719687584fe42f4755b49e4ee58088c617d26a85e2bfe037",
+      "dataset": "ncaa_possessions",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_possessions/950834813/ncaa_mbb_possessions_2025.parquet",
+      "sha256": "4fcb958183e83b2b6da0f5be425603a5975471ad6445c4e1faa84215ee7bd59c",
+      "dataset": "ncaa_possessions",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_possessions/950834344/ncaa_mbb_possessions_2024.parquet",
+      "sha256": "c3ad8c7116c43d10cd4ea451d61423f27a89a1a08381e2e7a56bbcec78be26db",
+      "dataset": "ncaa_possessions",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_possessions/ncaa_mbb_possessions_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_team_box/938513231/ncaa_mbb_team_box_2026.parquet",
+      "sha256": "e6862f34f80aca2873cc4c9e91599cedf507626547dc18ec1f8ecc20d7a9a107",
+      "dataset": "ncaa_team_box",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_team_box/950834046/ncaa_mbb_team_box_2025.parquet",
+      "sha256": "4b1c0996466e22ca3e2cfb967cc5d3ac1363e7f25cf1c603d0c26ebc94408ade",
+      "dataset": "ncaa_team_box",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/ncaa_team_box/950833670/ncaa_mbb_team_box_2024.parquet",
+      "sha256": "257c1d8e45dc0832a415cb4e4537fb7c963690d726c7903a659694f8a0651a62",
+      "dataset": "ncaa_team_box",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/ncaa_mbb_team_box/ncaa_mbb_team_box_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_pbp/959609636/play_by_play_2026.parquet",
+      "sha256": "c73e48aa08790148d83127a06ab60560b158b1a09ff92ca8ec30ba8adef712c8",
+      "dataset": "espn_pbp",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_pbp/play_by_play_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_pbp/956222681/play_by_play_2025.parquet",
+      "sha256": "b4f2aa6a82b02fada375d453489f65667d433a65e8b86733427ccbf86766a9b7",
+      "dataset": "espn_pbp",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_pbp/play_by_play_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_pbp/956188223/play_by_play_2024.parquet",
+      "sha256": "488ba5268b0df59a9f14b35c3c5e940ffd0cc6d68f67da30a59d8959604639c6",
+      "dataset": "espn_pbp",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_pbp/play_by_play_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_schedule/540063494/mbb_schedule_2026.parquet",
+      "sha256": "480896940f9502e537513386efa1ece6ed9cac0bcd8bd30f3493aa6254912aec",
+      "dataset": "espn_schedule",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_schedule/476258610/mbb_schedule_2025.parquet",
+      "sha256": "e01bf54b51c8d71b00cd8144e9a022ed170af2c2e57787b1cef672340891c45b",
+      "dataset": "espn_schedule",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_schedule/203075540/mbb_schedule_2024.parquet",
+      "sha256": "27889ecf392a9a6281e7898dc39d51a2f4a4576f689533dda0d67c4d57d52602",
+      "dataset": "espn_schedule",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2024.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_team_box/868650057/team_box_2026.parquet",
+      "sha256": "9cc4a0b24281f81187d59d924280b14cd0b8e0eb7db47f272889b5b8204ed712",
+      "dataset": "espn_team_box",
+      "season": 2026,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2026.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_team_box/955059245/team_box_2025.parquet",
+      "sha256": "338bde1740a76b2afa0cdd87c56bfac9c500359fb27fdd5d68f02bf71e926ed6",
+      "dataset": "espn_team_box",
+      "season": 2025,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2025.parquet"
+    },
+    {
+      "path": "data/bulk/sources/espn_team_box/868417462/team_box_2024.parquet",
+      "sha256": "1bcd0510d61d63d64971dc3bc44d582ac7ebc6d45142ebaa99cb62d4b2f7ec01",
+      "dataset": "espn_team_box",
+      "season": 2024,
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_team_boxscores/team_box_2024.parquet"
+    }
+  ],
+  "summary": {
+    "games": 11,
+    "eligible_for_pace": 7,
+    "eligible_for_possession_features": 0,
+    "count_invariant_eligible": 7,
+    "clock_window_eligible": 0,
+    "scoring_matches_box": 11,
+    "core_box_stats_match": 11,
+    "event_score_conserved": 11,
+    "overtime_games": 0,
+    "overtime_eligible": 0,
+    "special_foul_games": 1,
+    "games_with_repairs": 11,
+    "blocker_game_counts": {
+      "large_provider_count_gap": 2,
+      "no_consistent_event_order": 4,
+      "incomplete_ft_trip": 1
+    },
+    "repair_game_counts": {
+      "ft_attempt_number_order": 8,
+      "same_clock_constraint_order": 6,
+      "and_one_grouped": 11,
+      "ft_clock_drift_grouped": 4,
+      "flagrant_ft_retained_control": 1
+    }
+  },
+  "games": [
+    {
+      "game_id": "401606134",
+      "season": 2024,
+      "eligible_for_pace": true,
+      "blockers": [],
+      "teams": {
+        "home": {
+          "name": "South Alabama",
+          "box_name": "South Alabama Jaguars",
+          "box_score": 86,
+          "espn_team_id": 6,
+          "espn_home_away": "home",
+          "reconstructed_score": 86,
+          "score_match": true,
+          "reconstructed_possessions": 60,
+          "ncaa_provider_possessions": 61,
+          "ncaa_provider_naive_points": 86,
+          "espn_provider_possessions": 60,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 62.4
+        },
+        "away": {
+          "name": "SIUE",
+          "box_name": "SIU Edwardsville Cougars",
+          "box_score": 74,
+          "espn_team_id": 2565,
+          "espn_home_away": "away",
+          "reconstructed_score": 74,
+          "score_match": true,
+          "reconstructed_possessions": 61,
+          "ncaa_provider_possessions": 61,
+          "ncaa_provider_naive_points": 74,
+          "espn_provider_possessions": 60,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 63.225
+        }
+      },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": 60.5,
+      "diagnostic_count_average_per_40": 60.5,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 61.0,
+          "difference_per_40": -0.5
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 60.0,
+          "difference_per_40": 0.5
+        },
+        "box_estimate": {
+          "reference_per_40": 62.8125,
+          "difference_per_40": -2.3125
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 369,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 369,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            101,
+            99,
+            104
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            62,
+            65
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            195,
+            200
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            211,
+            215
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            226,
+            231
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            285,
+            289
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            161,
+            162,
+            160,
+            166
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            309,
+            313,
+            314,
+            312
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        }
+      ],
+      "issues": [],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401606134.json"
+    },
+    {
+      "game_id": "401604202",
+      "season": 2024,
+      "eligible_for_pace": true,
+      "blockers": [],
+      "teams": {
+        "home": {
+          "name": "Louisville",
+          "box_name": "Louisville Cardinals",
+          "box_score": 50,
+          "espn_team_id": 97,
+          "espn_home_away": "home",
+          "reconstructed_score": 50,
+          "score_match": true,
+          "reconstructed_possessions": 66,
+          "ncaa_provider_possessions": 66,
+          "ncaa_provider_naive_points": 50,
+          "espn_provider_possessions": 67,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 66.6
+        },
+        "away": {
+          "name": "Notre Dame",
+          "box_name": "Notre Dame Fighting Irish",
+          "box_score": 72,
+          "espn_team_id": 87,
+          "espn_home_away": "away",
+          "reconstructed_score": 72,
+          "score_match": true,
+          "reconstructed_possessions": 66,
+          "ncaa_provider_possessions": 65,
+          "ncaa_provider_naive_points": 72,
+          "espn_provider_possessions": 66,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 65.8
+        }
+      },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": 66.0,
+      "diagnostic_count_average_per_40": 66.0,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 65.5,
+          "difference_per_40": 0.5
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 66.5,
+          "difference_per_40": -0.5
+        },
+        "box_estimate": {
+          "reference_per_40": 66.19999999999999,
+          "difference_per_40": -0.19999999999998863
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 424,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 424,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            370,
+            369
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            130,
+            132
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            279,
+            290
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            338,
+            341
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            79,
+            78
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        }
+      ],
+      "issues": [],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401604202.json"
+    },
+    {
+      "game_id": "401583721",
+      "season": 2024,
+      "eligible_for_pace": true,
+      "blockers": [],
+      "teams": {
+        "home": {
+          "name": "Queens (NC)",
+          "box_name": "Queens University Royals",
+          "box_score": 112,
+          "espn_team_id": 2511,
+          "espn_home_away": "home",
+          "reconstructed_score": 112,
+          "score_match": true,
+          "reconstructed_possessions": 73,
+          "ncaa_provider_possessions": 72,
+          "ncaa_provider_naive_points": 112,
+          "espn_provider_possessions": 72,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 73.925
+        },
+        "away": {
+          "name": "CarolinaU",
+          "box_name": "Carolina University Bruins",
+          "box_score": 64,
+          "espn_team_id": 108942,
+          "espn_home_away": "away",
+          "reconstructed_score": 64,
+          "score_match": true,
+          "reconstructed_possessions": 74,
+          "ncaa_provider_possessions": 73,
+          "ncaa_provider_naive_points": 64,
+          "espn_provider_possessions": 73,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 73.75
+        }
+      },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": 73.5,
+      "diagnostic_count_average_per_40": 73.5,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 72.5,
+          "difference_per_40": 1.0
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 72.5,
+          "difference_per_40": 1.0
+        },
+        "box_estimate": {
+          "reference_per_40": 73.8375,
+          "difference_per_40": -0.3375000000000057
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 534,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 0,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            451,
+            449
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            473,
+            471
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            521,
+            517
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            14,
+            17
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            109,
+            112
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            239,
+            246
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            256,
+            257
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            289,
+            292
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            358,
+            365
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            396,
+            399
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            453,
+            458
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            59,
+            58
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            531,
+            530,
+            533
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        }
+      ],
+      "issues": [],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401583721.json"
+    },
+    {
+      "game_id": "401720878",
+      "season": 2025,
+      "eligible_for_pace": true,
+      "blockers": [],
+      "teams": {
+        "home": {
+          "name": "Idaho St.",
+          "box_name": "Idaho State Bengals",
+          "box_score": 87,
+          "espn_team_id": 304,
+          "espn_home_away": "home",
+          "reconstructed_score": 87,
+          "score_match": true,
+          "reconstructed_possessions": 65,
+          "ncaa_provider_possessions": 66,
+          "ncaa_provider_naive_points": 87,
+          "espn_provider_possessions": 66,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 66.025
+        },
+        "away": {
+          "name": "Southern Ore.",
+          "box_name": "Southern Oregon Raiders",
+          "box_score": 63,
+          "espn_team_id": 2584,
+          "espn_home_away": "away",
+          "reconstructed_score": 63,
+          "score_match": true,
+          "reconstructed_possessions": 65,
+          "ncaa_provider_possessions": 66,
+          "ncaa_provider_naive_points": 63,
+          "espn_provider_possessions": 65,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 65.175
+        }
+      },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": 65.0,
+      "diagnostic_count_average_per_40": 65.0,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 66.0,
+          "difference_per_40": -1.0
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 65.5,
+          "difference_per_40": -0.5
+        },
+        "box_estimate": {
+          "reference_per_40": 65.6,
+          "difference_per_40": -0.5999999999999943
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 485,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 0,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            406,
+            405,
+            404
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            471,
+            470
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            280,
+            283
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            44,
+            42,
+            41,
+            45,
+            48
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            179,
+            178,
+            181
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            305,
+            304
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            465,
+            471,
+            470,
+            469
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        }
+      ],
+      "issues": [],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401720878.json"
+    },
+    {
+      "game_id": "401714313",
+      "season": 2025,
+      "eligible_for_pace": false,
+      "blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "teams": {
+        "home": {
+          "name": "CSU Bakersfield",
+          "box_name": "Cal State Bakersfield Roadrunners",
+          "box_score": 75,
+          "espn_team_id": 2934,
+          "espn_home_away": "home",
+          "reconstructed_score": 75,
+          "score_match": true,
+          "reconstructed_possessions": 69,
+          "ncaa_provider_possessions": 66,
+          "ncaa_provider_naive_points": 75,
+          "espn_provider_possessions": 65,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 66.675
+        },
+        "away": {
+          "name": "UC Davis",
+          "box_name": "UC Davis Aggies",
+          "box_score": 64,
+          "espn_team_id": 302,
+          "espn_home_away": "away",
+          "reconstructed_score": 64,
+          "score_match": true,
+          "reconstructed_possessions": 68,
+          "ncaa_provider_possessions": 65,
+          "ncaa_provider_naive_points": 64,
+          "espn_provider_possessions": 64,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 64.3
+        }
+      },
+      "ordering_status": "unresolved",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": null,
+      "diagnostic_count_average_per_40": 68.5,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 65.5,
+          "difference_per_40": 3.0
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 64.5,
+          "difference_per_40": 4.0
+        },
+        "box_estimate": {
+          "reference_per_40": 65.4875,
+          "difference_per_40": 3.012500000000003
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 523,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 122,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            225,
+            223
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            435,
+            433,
+            438
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "ft_clock_drift_grouped",
+          "event_ids": [
+            144,
+            147
+          ],
+          "detail": "Consecutive numbered attempts, same shooter/team, no live action at an intervening clock; retain raw timestamps."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            165,
+            167
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            442,
+            447
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            457,
+            462
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        }
+      ],
+      "issues": [
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            10
+          ],
+          "detail": {
+            "period": 1,
+            "time": 86.0,
+            "incoming_states": [
+              [
+                1,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "fg",
+                "team": "CSU Bakersfield",
+                "event_ids": [
+                  10
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401714313.json"
+    },
+    {
+      "game_id": "401727130",
+      "season": 2025,
+      "eligible_for_pace": false,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "teams": {
+        "home": {
+          "name": "South Carolina St.",
+          "box_name": "South Carolina State Bulldogs",
+          "box_score": 87,
+          "espn_team_id": 2569,
+          "espn_home_away": "home",
+          "reconstructed_score": 87,
+          "score_match": true,
+          "reconstructed_possessions": 75,
+          "ncaa_provider_possessions": 74,
+          "ncaa_provider_naive_points": 87,
+          "espn_provider_possessions": 74,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 73.65
+        },
+        "away": {
+          "name": "N.C. Central",
+          "box_name": "North Carolina Central Eagles",
+          "box_score": 71,
+          "espn_team_id": 2428,
+          "espn_home_away": "away",
+          "reconstructed_score": 71,
+          "score_match": true,
+          "reconstructed_possessions": 76,
+          "ncaa_provider_possessions": 77,
+          "ncaa_provider_naive_points": 71,
+          "espn_provider_possessions": 75,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 72.55
+        }
+      },
+      "ordering_status": "unresolved",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": null,
+      "diagnostic_count_average_per_40": 75.5,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 75.5,
+          "difference_per_40": 0.0
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 74.5,
+          "difference_per_40": 1.0
+        },
+        "box_estimate": {
+          "reference_per_40": 73.1,
+          "difference_per_40": 2.4000000000000057
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 510,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 448,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_clock_drift_grouped",
+          "event_ids": [
+            446,
+            453
+          ],
+          "detail": "Consecutive numbered attempts, same shooter/team, no live action at an intervening clock; retain raw timestamps."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            27,
+            34
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            241,
+            246
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            401,
+            400
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        }
+      ],
+      "issues": [
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            78
+          ],
+          "detail": {
+            "period": 1,
+            "time": 408.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "fg",
+                "team": "N.C. Central",
+                "event_ids": [
+                  78
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401727130.json"
+    },
+    {
+      "game_id": "401824948",
+      "season": 2026,
+      "eligible_for_pace": true,
+      "blockers": [],
+      "teams": {
+        "home": {
+          "name": "Lipscomb",
+          "box_name": "Lipscomb Bisons",
+          "box_score": 98,
+          "espn_team_id": 288,
+          "espn_home_away": "home",
+          "reconstructed_score": 98,
+          "score_match": true,
+          "reconstructed_possessions": 76,
+          "ncaa_provider_possessions": 75,
+          "ncaa_provider_naive_points": 98,
+          "espn_provider_possessions": 76,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 75.55
+        },
+        "away": {
+          "name": "Bryan",
+          "box_name": "Bryan Lions",
+          "box_score": 53,
+          "espn_team_id": 2081,
+          "espn_home_away": "away",
+          "reconstructed_score": 53,
+          "score_match": true,
+          "reconstructed_possessions": 75,
+          "ncaa_provider_possessions": 75,
+          "ncaa_provider_naive_points": 53,
+          "espn_provider_possessions": 76,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 75.75
+        }
+      },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": 75.5,
+      "diagnostic_count_average_per_40": 75.5,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 75.0,
+          "difference_per_40": 0.5
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 76.0,
+          "difference_per_40": -0.5
+        },
+        "box_estimate": {
+          "reference_per_40": 75.65,
+          "difference_per_40": -0.15000000000000568
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 525,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 0,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_clock_drift_grouped",
+          "event_ids": [
+            47,
+            51
+          ],
+          "detail": "Consecutive numbered attempts, same shooter/team, no live action at an intervening clock; retain raw timestamps."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            183,
+            186
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            449,
+            450
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            55,
+            54
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            304,
+            303
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            509,
+            508
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        }
+      ],
+      "issues": [],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401824948.json"
+    },
+    {
+      "game_id": "401812785",
+      "season": 2026,
+      "eligible_for_pace": true,
+      "blockers": [],
+      "teams": {
+        "home": {
+          "name": "UConn",
+          "box_name": "UConn Huskies",
+          "box_score": 79,
+          "espn_team_id": 41,
+          "espn_home_away": "home",
+          "reconstructed_score": 79,
+          "score_match": true,
+          "reconstructed_possessions": 67,
+          "ncaa_provider_possessions": 66,
+          "ncaa_provider_naive_points": 79,
+          "espn_provider_possessions": 65,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 67.5
+        },
+        "away": {
+          "name": "New Haven",
+          "box_name": "New Haven Chargers",
+          "box_score": 55,
+          "espn_team_id": 2441,
+          "espn_home_away": "away",
+          "reconstructed_score": 55,
+          "score_match": true,
+          "reconstructed_possessions": 65,
+          "ncaa_provider_possessions": 66,
+          "ncaa_provider_naive_points": 55,
+          "espn_provider_possessions": 65,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 65.65
+        }
+      },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": 66.0,
+      "diagnostic_count_average_per_40": 66.0,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 66.0,
+          "difference_per_40": 0.0
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 65.0,
+          "difference_per_40": 1.0
+        },
+        "box_estimate": {
+          "reference_per_40": 66.575,
+          "difference_per_40": -0.5750000000000028
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 433,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 433,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            56,
+            55
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            179,
+            177
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            332,
+            331
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            171,
+            174
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            232,
+            233
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            277,
+            280
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            391,
+            393
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            170,
+            169,
+            171,
+            174,
+            173
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            329,
+            332,
+            331,
+            330
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        },
+        {
+          "code": "same_clock_constraint_order",
+          "event_ids": [
+            337,
+            336,
+            338,
+            340,
+            341
+          ],
+          "detail": "Reordered only this clock bucket. All retained actions satisfy control/miss/FT rules; every surviving path has identical per-team period counts."
+        }
+      ],
+      "issues": [],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401812785.json"
+    },
+    {
+      "game_id": "401830012",
+      "season": 2026,
+      "eligible_for_pace": false,
+      "blockers": [
+        "no_consistent_event_order"
+      ],
+      "teams": {
+        "home": {
+          "name": "Dartmouth",
+          "box_name": "Dartmouth Big Green",
+          "box_score": 90,
+          "espn_team_id": 159,
+          "espn_home_away": "home",
+          "reconstructed_score": 90,
+          "score_match": true,
+          "reconstructed_possessions": 79,
+          "ncaa_provider_possessions": 78,
+          "ncaa_provider_naive_points": 90,
+          "espn_provider_possessions": 77,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 77.675
+        },
+        "away": {
+          "name": "Cornell",
+          "box_name": "Cornell Big Red",
+          "box_score": 111,
+          "espn_team_id": 172,
+          "espn_home_away": "away",
+          "reconstructed_score": 111,
+          "score_match": true,
+          "reconstructed_possessions": 79,
+          "ncaa_provider_possessions": 78,
+          "ncaa_provider_naive_points": 111,
+          "espn_provider_possessions": 77,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 78.125
+        }
+      },
+      "ordering_status": "unresolved",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": null,
+      "diagnostic_count_average_per_40": 79.0,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 78.0,
+          "difference_per_40": 1.0
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 77.0,
+          "difference_per_40": 2.0
+        },
+        "box_estimate": {
+          "reference_per_40": 77.9,
+          "difference_per_40": 1.0999999999999943
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 547,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 547,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_clock_drift_grouped",
+          "event_ids": [
+            324,
+            325
+          ],
+          "detail": "Consecutive numbered attempts, same shooter/team, no live action at an intervening clock; retain raw timestamps."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            239,
+            248
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            277,
+            280
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            384,
+            387
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        }
+      ],
+      "issues": [
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            367,
+            369,
+            374,
+            372,
+            375,
+            376,
+            377
+          ],
+          "detail": {
+            "period": 2,
+            "time": 390.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "foul",
+                "team": "Cornell",
+                "event_ids": [
+                  367
+                ]
+              },
+              {
+                "kind": "ft_trip",
+                "team": "Dartmouth",
+                "event_ids": [
+                  369,
+                  374
+                ]
+              },
+              {
+                "kind": "foul",
+                "team": "Cornell",
+                "event_ids": [
+                  372
+                ]
+              },
+              {
+                "kind": "ft_trip",
+                "team": "Dartmouth",
+                "event_ids": [
+                  375,
+                  376
+                ]
+              },
+              {
+                "kind": "dreb",
+                "team": "Cornell",
+                "event_ids": [
+                  377
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401830012.json"
+    },
+    {
+      "game_id": "401828716",
+      "season": 2026,
+      "eligible_for_pace": false,
+      "blockers": [
+        "incomplete_ft_trip",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "teams": {
+        "home": {
+          "name": "Morgan St.",
+          "box_name": "Morgan State Bears",
+          "box_score": 59,
+          "espn_team_id": 2415,
+          "espn_home_away": "home",
+          "reconstructed_score": 59,
+          "score_match": true,
+          "reconstructed_possessions": 75,
+          "ncaa_provider_possessions": 73,
+          "ncaa_provider_naive_points": 59,
+          "espn_provider_possessions": 71,
+          "box_stat_errors": {},
+          "assist_disagreement": true,
+          "box_estimate": 71.3
+        },
+        "away": {
+          "name": "Howard",
+          "box_name": "Howard Bison",
+          "box_score": 84,
+          "espn_team_id": 47,
+          "espn_home_away": "away",
+          "reconstructed_score": 84,
+          "score_match": true,
+          "reconstructed_possessions": 75,
+          "ncaa_provider_possessions": 74,
+          "ncaa_provider_naive_points": 84,
+          "espn_provider_possessions": 72,
+          "box_stat_errors": {},
+          "assist_disagreement": true,
+          "box_estimate": 72.775
+        }
+      },
+      "ordering_status": "unresolved",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": null,
+      "diagnostic_count_average_per_40": 75.0,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 73.5,
+          "difference_per_40": 1.5
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 71.5,
+          "difference_per_40": 3.5
+        },
+        "box_estimate": {
+          "reference_per_40": 72.0375,
+          "difference_per_40": 2.9625000000000057
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 534,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 534,
+      "special_foul_game": false,
+      "repairs": [
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            223,
+            222
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            14,
+            17
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            258,
+            259
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            288,
+            289
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            337,
+            340
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            366,
+            369
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            371,
+            374
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            433,
+            438
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            525,
+            528
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        }
+      ],
+      "issues": [
+        {
+          "code": "incomplete_ft_trip",
+          "event_ids": [
+            148
+          ],
+          "detail": null
+        },
+        {
+          "code": "incomplete_ft_trip",
+          "event_ids": [
+            153
+          ],
+          "detail": null
+        },
+        {
+          "code": "no_consistent_event_order",
+          "event_ids": [
+            127
+          ],
+          "detail": {
+            "period": 1,
+            "time": 626.0,
+            "incoming_states": [
+              [
+                0,
+                -1
+              ]
+            ],
+            "actions": [
+              {
+                "kind": "fg",
+                "team": "Howard",
+                "event_ids": [
+                  127
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401828716.json"
+    },
+    {
+      "game_id": "401708421",
+      "season": 2025,
+      "eligible_for_pace": true,
+      "blockers": [],
+      "teams": {
+        "home": {
+          "name": "Kentucky",
+          "box_name": "Kentucky Wildcats",
+          "box_score": 78,
+          "espn_team_id": 96,
+          "espn_home_away": "home",
+          "reconstructed_score": 78,
+          "score_match": true,
+          "reconstructed_possessions": 73,
+          "ncaa_provider_possessions": 75,
+          "ncaa_provider_naive_points": 80,
+          "espn_provider_possessions": 73,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 74.05
+        },
+        "away": {
+          "name": "Auburn",
+          "box_name": "Auburn Tigers",
+          "box_score": 94,
+          "espn_team_id": 2,
+          "espn_home_away": "away",
+          "reconstructed_score": 94,
+          "score_match": true,
+          "reconstructed_possessions": 74,
+          "ncaa_provider_possessions": 73,
+          "ncaa_provider_naive_points": 92,
+          "espn_provider_possessions": 73,
+          "box_stat_errors": {},
+          "assist_disagreement": false,
+          "box_estimate": 73.725
+        }
+      },
+      "ordering_status": "count_invariant",
+      "uncertain_event_clocks": false,
+      "eligible_for_possession_features": false,
+      "pace_per_40": 73.5,
+      "diagnostic_count_average_per_40": 73.5,
+      "comparisons": {
+        "ncaa_provider_possessions": {
+          "reference_per_40": 74.0,
+          "difference_per_40": -0.5
+        },
+        "espn_provider_possessions": {
+          "reference_per_40": 73.0,
+          "difference_per_40": 0.5
+        },
+        "box_estimate": {
+          "reference_per_40": 73.88749999999999,
+          "difference_per_40": -0.38749999999998863
+        }
+      },
+      "periods": [
+        1,
+        2
+      ],
+      "duration_coverage_seconds": 2400.0,
+      "rows": 539,
+      "event_score_conserved": true,
+      "source_home_away_reversed": false,
+      "lineup_complete_rows": 539,
+      "special_foul_game": true,
+      "repairs": [
+        {
+          "code": "ft_attempt_number_order",
+          "event_ids": [
+            210,
+            209
+          ],
+          "detail": "Unique same-clock numbered FT attempts are ordered by their explicit attempt number."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            46,
+            51
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            106,
+            109
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            119,
+            120
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            133,
+            136
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            345,
+            352
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "and_one_grouped",
+          "event_ids": [
+            388,
+            393
+          ],
+          "detail": "Single FT, matching made basket/shooter, and shooting-foul evidence; no intervening clock with live action."
+        },
+        {
+          "code": "flagrant_ft_retained_control",
+          "event_ids": [
+            262,
+            263,
+            260
+          ],
+          "detail": "Unique flagrant penalty and numbered FT trip; offended team receives the throw-in, including after a missed final FT."
+        }
+      ],
+      "issues": [],
+      "artifact": "data/possession/diagnostic/9cfa46379aac/401708421.json"
+    }
+  ]
+}

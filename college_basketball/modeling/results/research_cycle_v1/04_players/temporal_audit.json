@@ -1,0 +1,1306 @@
+{
+  "v_ridge_0.1": [
+    {
+      "week": 2862,
+      "latest_allowed_day": 20029,
+      "first_forecast_day": 20031,
+      "training_games": 5566,
+      "iterations": 22
+    },
+    {
+      "week": 2863,
+      "latest_allowed_day": 20036,
+      "first_forecast_day": 20038,
+      "training_games": 5824,
+      "iterations": 22
+    },
+    {
+      "week": 2864,
+      "latest_allowed_day": 20043,
+      "first_forecast_day": 20045,
+      "training_games": 6104,
+      "iterations": 22
+    },
+    {
+      "week": 2865,
+      "latest_allowed_day": 20050,
+      "first_forecast_day": 20052,
+      "training_games": 6415,
+      "iterations": 22
+    },
+    {
+      "week": 2866,
+      "latest_allowed_day": 20057,
+      "first_forecast_day": 20059,
+      "training_games": 6755,
+      "iterations": 22
+    },
+    {
+      "week": 2867,
+      "latest_allowed_day": 20064,
+      "first_forecast_day": 20066,
+      "training_games": 7028,
+      "iterations": 22
+    },
+    {
+      "week": 2868,
+      "latest_allowed_day": 20071,
+      "first_forecast_day": 20073,
+      "training_games": 7218,
+      "iterations": 22
+    },
+    {
+      "week": 2869,
+      "latest_allowed_day": 20078,
+      "first_forecast_day": 20080,
+      "training_games": 7501,
+      "iterations": 22
+    },
+    {
+      "week": 2870,
+      "latest_allowed_day": 20085,
+      "first_forecast_day": 20087,
+      "training_games": 7589,
+      "iterations": 22
+    },
+    {
+      "week": 2871,
+      "latest_allowed_day": 20092,
+      "first_forecast_day": 20094,
+      "training_games": 7904,
+      "iterations": 22
+    },
+    {
+      "week": 2872,
+      "latest_allowed_day": 20099,
+      "first_forecast_day": 20101,
+      "training_games": 8232,
+      "iterations": 22
+    },
+    {
+      "week": 2873,
+      "latest_allowed_day": 20106,
+      "first_forecast_day": 20108,
+      "training_games": 8576,
+      "iterations": 22
+    },
+    {
+      "week": 2874,
+      "latest_allowed_day": 20113,
+      "first_forecast_day": 20115,
+      "training_games": 8907,
+      "iterations": 22
+    },
+    {
+      "week": 2875,
+      "latest_allowed_day": 20120,
+      "first_forecast_day": 20122,
+      "training_games": 9246,
+      "iterations": 22
+    },
+    {
+      "week": 2876,
+      "latest_allowed_day": 20127,
+      "first_forecast_day": 20129,
+      "training_games": 9587,
+      "iterations": 22
+    },
+    {
+      "week": 2877,
+      "latest_allowed_day": 20134,
+      "first_forecast_day": 20136,
+      "training_games": 9913,
+      "iterations": 22
+    },
+    {
+      "week": 2878,
+      "latest_allowed_day": 20141,
+      "first_forecast_day": 20143,
+      "training_games": 10243,
+      "iterations": 23
+    },
+    {
+      "week": 2879,
+      "latest_allowed_day": 20148,
+      "first_forecast_day": 20150,
+      "training_games": 10597,
+      "iterations": 23
+    },
+    {
+      "week": 2880,
+      "latest_allowed_day": 20155,
+      "first_forecast_day": 20157,
+      "training_games": 10906,
+      "iterations": 24
+    },
+    {
+      "week": 2881,
+      "latest_allowed_day": 20162,
+      "first_forecast_day": 20165,
+      "training_games": 11142,
+      "iterations": 24
+    },
+    {
+      "week": 2882,
+      "latest_allowed_day": 20169,
+      "first_forecast_day": 20171,
+      "training_games": 11210,
+      "iterations": 24
+    },
+    {
+      "week": 2883,
+      "latest_allowed_day": 20176,
+      "first_forecast_day": 20178,
+      "training_games": 11250,
+      "iterations": 24
+    },
+    {
+      "week": 2884,
+      "latest_allowed_day": 20183,
+      "first_forecast_day": 20186,
+      "training_games": 11271,
+      "iterations": 24
+    }
+  ],
+  "v_ridge_1.0": [
+    {
+      "week": 2862,
+      "latest_allowed_day": 20029,
+      "first_forecast_day": 20031,
+      "training_games": 5566,
+      "iterations": 9
+    },
+    {
+      "week": 2863,
+      "latest_allowed_day": 20036,
+      "first_forecast_day": 20038,
+      "training_games": 5824,
+      "iterations": 9
+    },
+    {
+      "week": 2864,
+      "latest_allowed_day": 20043,
+      "first_forecast_day": 20045,
+      "training_games": 6104,
+      "iterations": 9
+    },
+    {
+      "week": 2865,
+      "latest_allowed_day": 20050,
+      "first_forecast_day": 20052,
+      "training_games": 6415,
+      "iterations": 9
+    },
+    {
+      "week": 2866,
+      "latest_allowed_day": 20057,
+      "first_forecast_day": 20059,
+      "training_games": 6755,
+      "iterations": 9
+    },
+    {
+      "week": 2867,
+      "latest_allowed_day": 20064,
+      "first_forecast_day": 20066,
+      "training_games": 7028,
+      "iterations": 9
+    },
+    {
+      "week": 2868,
+      "latest_allowed_day": 20071,
+      "first_forecast_day": 20073,
+      "training_games": 7218,
+      "iterations": 9
+    },
+    {
+      "week": 2869,
+      "latest_allowed_day": 20078,
+      "first_forecast_day": 20080,
+      "training_games": 7501,
+      "iterations": 9
+    },
+    {
+      "week": 2870,
+      "latest_allowed_day": 20085,
+      "first_forecast_day": 20087,
+      "training_games": 7589,
+      "iterations": 9
+    },
+    {
+      "week": 2871,
+      "latest_allowed_day": 20092,
+      "first_forecast_day": 20094,
+      "training_games": 7904,
+      "iterations": 9
+    },
+    {
+      "week": 2872,
+      "latest_allowed_day": 20099,
+      "first_forecast_day": 20101,
+      "training_games": 8232,
+      "iterations": 9
+    },
+    {
+      "week": 2873,
+      "latest_allowed_day": 20106,
+      "first_forecast_day": 20108,
+      "training_games": 8576,
+      "iterations": 9
+    },
+    {
+      "week": 2874,
+      "latest_allowed_day": 20113,
+      "first_forecast_day": 20115,
+      "training_games": 8907,
+      "iterations": 9
+    },
+    {
+      "week": 2875,
+      "latest_allowed_day": 20120,
+      "first_forecast_day": 20122,
+      "training_games": 9246,
+      "iterations": 9
+    },
+    {
+      "week": 2876,
+      "latest_allowed_day": 20127,
+      "first_forecast_day": 20129,
+      "training_games": 9587,
+      "iterations": 9
+    },
+    {
+      "week": 2877,
+      "latest_allowed_day": 20134,
+      "first_forecast_day": 20136,
+      "training_games": 9913,
+      "iterations": 9
+    },
+    {
+      "week": 2878,
+      "latest_allowed_day": 20141,
+      "first_forecast_day": 20143,
+      "training_games": 10243,
+      "iterations": 9
+    },
+    {
+      "week": 2879,
+      "latest_allowed_day": 20148,
+      "first_forecast_day": 20150,
+      "training_games": 10597,
+      "iterations": 9
+    },
+    {
+      "week": 2880,
+      "latest_allowed_day": 20155,
+      "first_forecast_day": 20157,
+      "training_games": 10906,
+      "iterations": 9
+    },
+    {
+      "week": 2881,
+      "latest_allowed_day": 20162,
+      "first_forecast_day": 20165,
+      "training_games": 11142,
+      "iterations": 9
+    },
+    {
+      "week": 2882,
+      "latest_allowed_day": 20169,
+      "first_forecast_day": 20171,
+      "training_games": 11210,
+      "iterations": 9
+    },
+    {
+      "week": 2883,
+      "latest_allowed_day": 20176,
+      "first_forecast_day": 20178,
+      "training_games": 11250,
+      "iterations": 9
+    },
+    {
+      "week": 2884,
+      "latest_allowed_day": 20183,
+      "first_forecast_day": 20186,
+      "training_games": 11271,
+      "iterations": 9
+    }
+  ],
+  "v_ridge_10.0": [
+    {
+      "week": 2862,
+      "latest_allowed_day": 20029,
+      "first_forecast_day": 20031,
+      "training_games": 5566,
+      "iterations": 5
+    },
+    {
+      "week": 2863,
+      "latest_allowed_day": 20036,
+      "first_forecast_day": 20038,
+      "training_games": 5824,
+      "iterations": 5
+    },
+    {
+      "week": 2864,
+      "latest_allowed_day": 20043,
+      "first_forecast_day": 20045,
+      "training_games": 6104,
+      "iterations": 5
+    },
+    {
+      "week": 2865,
+      "latest_allowed_day": 20050,
+      "first_forecast_day": 20052,
+      "training_games": 6415,
+      "iterations": 5
+    },
+    {
+      "week": 2866,
+      "latest_allowed_day": 20057,
+      "first_forecast_day": 20059,
+      "training_games": 6755,
+      "iterations": 5
+    },
+    {
+      "week": 2867,
+      "latest_allowed_day": 20064,
+      "first_forecast_day": 20066,
+      "training_games": 7028,
+      "iterations": 5
+    },
+    {
+      "week": 2868,
+      "latest_allowed_day": 20071,
+      "first_forecast_day": 20073,
+      "training_games": 7218,
+      "iterations": 5
+    },
+    {
+      "week": 2869,
+      "latest_allowed_day": 20078,
+      "first_forecast_day": 20080,
+      "training_games": 7501,
+      "iterations": 5
+    },
+    {
+      "week": 2870,
+      "latest_allowed_day": 20085,
+      "first_forecast_day": 20087,
+      "training_games": 7589,
+      "iterations": 5
+    },
+    {
+      "week": 2871,
+      "latest_allowed_day": 20092,
+      "first_forecast_day": 20094,
+      "training_games": 7904,
+      "iterations": 5
+    },
+    {
+      "week": 2872,
+      "latest_allowed_day": 20099,
+      "first_forecast_day": 20101,
+      "training_games": 8232,
+      "iterations": 5
+    },
+    {
+      "week": 2873,
+      "latest_allowed_day": 20106,
+      "first_forecast_day": 20108,
+      "training_games": 8576,
+      "iterations": 5
+    },
+    {
+      "week": 2874,
+      "latest_allowed_day": 20113,
+      "first_forecast_day": 20115,
+      "training_games": 8907,
+      "iterations": 5
+    },
+    {
+      "week": 2875,
+      "latest_allowed_day": 20120,
+      "first_forecast_day": 20122,
+      "training_games": 9246,
+      "iterations": 5
+    },
+    {
+      "week": 2876,
+      "latest_allowed_day": 20127,
+      "first_forecast_day": 20129,
+      "training_games": 9587,
+      "iterations": 5
+    },
+    {
+      "week": 2877,
+      "latest_allowed_day": 20134,
+      "first_forecast_day": 20136,
+      "training_games": 9913,
+      "iterations": 5
+    },
+    {
+      "week": 2878,
+      "latest_allowed_day": 20141,
+      "first_forecast_day": 20143,
+      "training_games": 10243,
+      "iterations": 5
+    },
+    {
+      "week": 2879,
+      "latest_allowed_day": 20148,
+      "first_forecast_day": 20150,
+      "training_games": 10597,
+      "iterations": 5
+    },
+    {
+      "week": 2880,
+      "latest_allowed_day": 20155,
+      "first_forecast_day": 20157,
+      "training_games": 10906,
+      "iterations": 5
+    },
+    {
+      "week": 2881,
+      "latest_allowed_day": 20162,
+      "first_forecast_day": 20165,
+      "training_games": 11142,
+      "iterations": 5
+    },
+    {
+      "week": 2882,
+      "latest_allowed_day": 20169,
+      "first_forecast_day": 20171,
+      "training_games": 11210,
+      "iterations": 5
+    },
+    {
+      "week": 2883,
+      "latest_allowed_day": 20176,
+      "first_forecast_day": 20178,
+      "training_games": 11250,
+      "iterations": 5
+    },
+    {
+      "week": 2884,
+      "latest_allowed_day": 20183,
+      "first_forecast_day": 20186,
+      "training_games": 11271,
+      "iterations": 5
+    }
+  ],
+  "v_ridge_100.0": [
+    {
+      "week": 2862,
+      "latest_allowed_day": 20029,
+      "first_forecast_day": 20031,
+      "training_games": 5566,
+      "iterations": 3
+    },
+    {
+      "week": 2863,
+      "latest_allowed_day": 20036,
+      "first_forecast_day": 20038,
+      "training_games": 5824,
+      "iterations": 3
+    },
+    {
+      "week": 2864,
+      "latest_allowed_day": 20043,
+      "first_forecast_day": 20045,
+      "training_games": 6104,
+      "iterations": 3
+    },
+    {
+      "week": 2865,
+      "latest_allowed_day": 20050,
+      "first_forecast_day": 20052,
+      "training_games": 6415,
+      "iterations": 3
+    },
+    {
+      "week": 2866,
+      "latest_allowed_day": 20057,
+      "first_forecast_day": 20059,
+      "training_games": 6755,
+      "iterations": 3
+    },
+    {
+      "week": 2867,
+      "latest_allowed_day": 20064,
+      "first_forecast_day": 20066,
+      "training_games": 7028,
+      "iterations": 3
+    },
+    {
+      "week": 2868,
+      "latest_allowed_day": 20071,
+      "first_forecast_day": 20073,
+      "training_games": 7218,
+      "iterations": 3
+    },
+    {
+      "week": 2869,
+      "latest_allowed_day": 20078,
+      "first_forecast_day": 20080,
+      "training_games": 7501,
+      "iterations": 3
+    },
+    {
+      "week": 2870,
+      "latest_allowed_day": 20085,
+      "first_forecast_day": 20087,
+      "training_games": 7589,
+      "iterations": 3
+    },
+    {
+      "week": 2871,
+      "latest_allowed_day": 20092,
+      "first_forecast_day": 20094,
+      "training_games": 7904,
+      "iterations": 3
+    },
+    {
+      "week": 2872,
+      "latest_allowed_day": 20099,
+      "first_forecast_day": 20101,
+      "training_games": 8232,
+      "iterations": 3
+    },
+    {
+      "week": 2873,
+      "latest_allowed_day": 20106,
+      "first_forecast_day": 20108,
+      "training_games": 8576,
+      "iterations": 3
+    },
+    {
+      "week": 2874,
+      "latest_allowed_day": 20113,
+      "first_forecast_day": 20115,
+      "training_games": 8907,
+      "iterations": 3
+    },
+    {
+      "week": 2875,
+      "latest_allowed_day": 20120,
+      "first_forecast_day": 20122,
+      "training_games": 9246,
+      "iterations": 3
+    },
+    {
+      "week": 2876,
+      "latest_allowed_day": 20127,
+      "first_forecast_day": 20129,
+      "training_games": 9587,
+      "iterations": 3
+    },
+    {
+      "week": 2877,
+      "latest_allowed_day": 20134,
+      "first_forecast_day": 20136,
+      "training_games": 9913,
+      "iterations": 3
+    },
+    {
+      "week": 2878,
+      "latest_allowed_day": 20141,
+      "first_forecast_day": 20143,
+      "training_games": 10243,
+      "iterations": 3
+    },
+    {
+      "week": 2879,
+      "latest_allowed_day": 20148,
+      "first_forecast_day": 20150,
+      "training_games": 10597,
+      "iterations": 3
+    },
+    {
+      "week": 2880,
+      "latest_allowed_day": 20155,
+      "first_forecast_day": 20157,
+      "training_games": 10906,
+      "iterations": 3
+    },
+    {
+      "week": 2881,
+      "latest_allowed_day": 20162,
+      "first_forecast_day": 20165,
+      "training_games": 11142,
+      "iterations": 3
+    },
+    {
+      "week": 2882,
+      "latest_allowed_day": 20169,
+      "first_forecast_day": 20171,
+      "training_games": 11210,
+      "iterations": 3
+    },
+    {
+      "week": 2883,
+      "latest_allowed_day": 20176,
+      "first_forecast_day": 20178,
+      "training_games": 11250,
+      "iterations": 3
+    },
+    {
+      "week": 2884,
+      "latest_allowed_day": 20183,
+      "first_forecast_day": 20186,
+      "training_games": 11271,
+      "iterations": 3
+    }
+  ],
+  "t_ridge_0.1": [
+    {
+      "week": 2914,
+      "latest_allowed_day": 20393,
+      "first_forecast_day": 20395,
+      "training_games": 11274,
+      "iterations": 24
+    },
+    {
+      "week": 2915,
+      "latest_allowed_day": 20400,
+      "first_forecast_day": 20402,
+      "training_games": 11539,
+      "iterations": 24
+    },
+    {
+      "week": 2916,
+      "latest_allowed_day": 20407,
+      "first_forecast_day": 20409,
+      "training_games": 11828,
+      "iterations": 24
+    },
+    {
+      "week": 2917,
+      "latest_allowed_day": 20414,
+      "first_forecast_day": 20416,
+      "training_games": 12124,
+      "iterations": 24
+    },
+    {
+      "week": 2918,
+      "latest_allowed_day": 20421,
+      "first_forecast_day": 20423,
+      "training_games": 12475,
+      "iterations": 24
+    },
+    {
+      "week": 2919,
+      "latest_allowed_day": 20428,
+      "first_forecast_day": 20430,
+      "training_games": 12743,
+      "iterations": 24
+    },
+    {
+      "week": 2920,
+      "latest_allowed_day": 20435,
+      "first_forecast_day": 20437,
+      "training_games": 12954,
+      "iterations": 24
+    },
+    {
+      "week": 2921,
+      "latest_allowed_day": 20442,
+      "first_forecast_day": 20444,
+      "training_games": 13185,
+      "iterations": 24
+    },
+    {
+      "week": 2922,
+      "latest_allowed_day": 20449,
+      "first_forecast_day": 20451,
+      "training_games": 13306,
+      "iterations": 24
+    },
+    {
+      "week": 2923,
+      "latest_allowed_day": 20456,
+      "first_forecast_day": 20458,
+      "training_games": 13636,
+      "iterations": 24
+    },
+    {
+      "week": 2924,
+      "latest_allowed_day": 20463,
+      "first_forecast_day": 20465,
+      "training_games": 13985,
+      "iterations": 24
+    },
+    {
+      "week": 2925,
+      "latest_allowed_day": 20470,
+      "first_forecast_day": 20472,
+      "training_games": 14316,
+      "iterations": 24
+    },
+    {
+      "week": 2926,
+      "latest_allowed_day": 20477,
+      "first_forecast_day": 20479,
+      "training_games": 14664,
+      "iterations": 24
+    },
+    {
+      "week": 2927,
+      "latest_allowed_day": 20484,
+      "first_forecast_day": 20486,
+      "training_games": 14977,
+      "iterations": 24
+    },
+    {
+      "week": 2928,
+      "latest_allowed_day": 20491,
+      "first_forecast_day": 20493,
+      "training_games": 15317,
+      "iterations": 24
+    },
+    {
+      "week": 2929,
+      "latest_allowed_day": 20498,
+      "first_forecast_day": 20500,
+      "training_games": 15644,
+      "iterations": 24
+    },
+    {
+      "week": 2930,
+      "latest_allowed_day": 20505,
+      "first_forecast_day": 20508,
+      "training_games": 15990,
+      "iterations": 24
+    },
+    {
+      "week": 2931,
+      "latest_allowed_day": 20512,
+      "first_forecast_day": 20514,
+      "training_games": 16341,
+      "iterations": 24
+    },
+    {
+      "week": 2932,
+      "latest_allowed_day": 20519,
+      "first_forecast_day": 20521,
+      "training_games": 16641,
+      "iterations": 24
+    },
+    {
+      "week": 2933,
+      "latest_allowed_day": 20526,
+      "first_forecast_day": 20529,
+      "training_games": 16872,
+      "iterations": 24
+    },
+    {
+      "week": 2934,
+      "latest_allowed_day": 20533,
+      "first_forecast_day": 20535,
+      "training_games": 16940,
+      "iterations": 25
+    },
+    {
+      "week": 2935,
+      "latest_allowed_day": 20540,
+      "first_forecast_day": 20545,
+      "training_games": 16971,
+      "iterations": 25
+    },
+    {
+      "week": 2936,
+      "latest_allowed_day": 20547,
+      "first_forecast_day": 20549,
+      "training_games": 16983,
+      "iterations": 25
+    }
+  ],
+  "t_ridge_1.0": [
+    {
+      "week": 2914,
+      "latest_allowed_day": 20393,
+      "first_forecast_day": 20395,
+      "training_games": 11274,
+      "iterations": 9
+    },
+    {
+      "week": 2915,
+      "latest_allowed_day": 20400,
+      "first_forecast_day": 20402,
+      "training_games": 11539,
+      "iterations": 9
+    },
+    {
+      "week": 2916,
+      "latest_allowed_day": 20407,
+      "first_forecast_day": 20409,
+      "training_games": 11828,
+      "iterations": 9
+    },
+    {
+      "week": 2917,
+      "latest_allowed_day": 20414,
+      "first_forecast_day": 20416,
+      "training_games": 12124,
+      "iterations": 9
+    },
+    {
+      "week": 2918,
+      "latest_allowed_day": 20421,
+      "first_forecast_day": 20423,
+      "training_games": 12475,
+      "iterations": 9
+    },
+    {
+      "week": 2919,
+      "latest_allowed_day": 20428,
+      "first_forecast_day": 20430,
+      "training_games": 12743,
+      "iterations": 9
+    },
+    {
+      "week": 2920,
+      "latest_allowed_day": 20435,
+      "first_forecast_day": 20437,
+      "training_games": 12954,
+      "iterations": 9
+    },
+    {
+      "week": 2921,
+      "latest_allowed_day": 20442,
+      "first_forecast_day": 20444,
+      "training_games": 13185,
+      "iterations": 9
+    },
+    {
+      "week": 2922,
+      "latest_allowed_day": 20449,
+      "first_forecast_day": 20451,
+      "training_games": 13306,
+      "iterations": 9
+    },
+    {
+      "week": 2923,
+      "latest_allowed_day": 20456,
+      "first_forecast_day": 20458,
+      "training_games": 13636,
+      "iterations": 9
+    },
+    {
+      "week": 2924,
+      "latest_allowed_day": 20463,
+      "first_forecast_day": 20465,
+      "training_games": 13985,
+      "iterations": 9
+    },
+    {
+      "week": 2925,
+      "latest_allowed_day": 20470,
+      "first_forecast_day": 20472,
+      "training_games": 14316,
+      "iterations": 9
+    },
+    {
+      "week": 2926,
+      "latest_allowed_day": 20477,
+      "first_forecast_day": 20479,
+      "training_games": 14664,
+      "iterations": 9
+    },
+    {
+      "week": 2927,
+      "latest_allowed_day": 20484,
+      "first_forecast_day": 20486,
+      "training_games": 14977,
+      "iterations": 9
+    },
+    {
+      "week": 2928,
+      "latest_allowed_day": 20491,
+      "first_forecast_day": 20493,
+      "training_games": 15317,
+      "iterations": 9
+    },
+    {
+      "week": 2929,
+      "latest_allowed_day": 20498,
+      "first_forecast_day": 20500,
+      "training_games": 15644,
+      "iterations": 9
+    },
+    {
+      "week": 2930,
+      "latest_allowed_day": 20505,
+      "first_forecast_day": 20508,
+      "training_games": 15990,
+      "iterations": 9
+    },
+    {
+      "week": 2931,
+      "latest_allowed_day": 20512,
+      "first_forecast_day": 20514,
+      "training_games": 16341,
+      "iterations": 9
+    },
+    {
+      "week": 2932,
+      "latest_allowed_day": 20519,
+      "first_forecast_day": 20521,
+      "training_games": 16641,
+      "iterations": 9
+    },
+    {
+      "week": 2933,
+      "latest_allowed_day": 20526,
+      "first_forecast_day": 20529,
+      "training_games": 16872,
+      "iterations": 10
+    },
+    {
+      "week": 2934,
+      "latest_allowed_day": 20533,
+      "first_forecast_day": 20535,
+      "training_games": 16940,
+      "iterations": 10
+    },
+    {
+      "week": 2935,
+      "latest_allowed_day": 20540,
+      "first_forecast_day": 20545,
+      "training_games": 16971,
+      "iterations": 10
+    },
+    {
+      "week": 2936,
+      "latest_allowed_day": 20547,
+      "first_forecast_day": 20549,
+      "training_games": 16983,
+      "iterations": 10
+    }
+  ],
+  "t_ridge_10.0": [
+    {
+      "week": 2914,
+      "latest_allowed_day": 20393,
+      "first_forecast_day": 20395,
+      "training_games": 11274,
+      "iterations": 5
+    },
+    {
+      "week": 2915,
+      "latest_allowed_day": 20400,
+      "first_forecast_day": 20402,
+      "training_games": 11539,
+      "iterations": 5
+    },
+    {
+      "week": 2916,
+      "latest_allowed_day": 20407,
+      "first_forecast_day": 20409,
+      "training_games": 11828,
+      "iterations": 5
+    },
+    {
+      "week": 2917,
+      "latest_allowed_day": 20414,
+      "first_forecast_day": 20416,
+      "training_games": 12124,
+      "iterations": 5
+    },
+    {
+      "week": 2918,
+      "latest_allowed_day": 20421,
+      "first_forecast_day": 20423,
+      "training_games": 12475,
+      "iterations": 5
+    },
+    {
+      "week": 2919,
+      "latest_allowed_day": 20428,
+      "first_forecast_day": 20430,
+      "training_games": 12743,
+      "iterations": 5
+    },
+    {
+      "week": 2920,
+      "latest_allowed_day": 20435,
+      "first_forecast_day": 20437,
+      "training_games": 12954,
+      "iterations": 5
+    },
+    {
+      "week": 2921,
+      "latest_allowed_day": 20442,
+      "first_forecast_day": 20444,
+      "training_games": 13185,
+      "iterations": 5
+    },
+    {
+      "week": 2922,
+      "latest_allowed_day": 20449,
+      "first_forecast_day": 20451,
+      "training_games": 13306,
+      "iterations": 5
+    },
+    {
+      "week": 2923,
+      "latest_allowed_day": 20456,
+      "first_forecast_day": 20458,
+      "training_games": 13636,
+      "iterations": 5
+    },
+    {
+      "week": 2924,
+      "latest_allowed_day": 20463,
+      "first_forecast_day": 20465,
+      "training_games": 13985,
+      "iterations": 5
+    },
+    {
+      "week": 2925,
+      "latest_allowed_day": 20470,
+      "first_forecast_day": 20472,
+      "training_games": 14316,
+      "iterations": 5
+    },
+    {
+      "week": 2926,
+      "latest_allowed_day": 20477,
+      "first_forecast_day": 20479,
+      "training_games": 14664,
+      "iterations": 5
+    },
+    {
+      "week": 2927,
+      "latest_allowed_day": 20484,
+      "first_forecast_day": 20486,
+      "training_games": 14977,
+      "iterations": 5
+    },
+    {
+      "week": 2928,
+      "latest_allowed_day": 20491,
+      "first_forecast_day": 20493,
+      "training_games": 15317,
+      "iterations": 5
+    },
+    {
+      "week": 2929,
+      "latest_allowed_day": 20498,
+      "first_forecast_day": 20500,
+      "training_games": 15644,
+      "iterations": 5
+    },
+    {
+      "week": 2930,
+      "latest_allowed_day": 20505,
+      "first_forecast_day": 20508,
+      "training_games": 15990,
+      "iterations": 5
+    },
+    {
+      "week": 2931,
+      "latest_allowed_day": 20512,
+      "first_forecast_day": 20514,
+      "training_games": 16341,
+      "iterations": 5
+    },
+    {
+      "week": 2932,
+      "latest_allowed_day": 20519,
+      "first_forecast_day": 20521,
+      "training_games": 16641,
+      "iterations": 5
+    },
+    {
+      "week": 2933,
+      "latest_allowed_day": 20526,
+      "first_forecast_day": 20529,
+      "training_games": 16872,
+      "iterations": 5
+    },
+    {
+      "week": 2934,
+      "latest_allowed_day": 20533,
+      "first_forecast_day": 20535,
+      "training_games": 16940,
+      "iterations": 5
+    },
+    {
+      "week": 2935,
+      "latest_allowed_day": 20540,
+      "first_forecast_day": 20545,
+      "training_games": 16971,
+      "iterations": 5
+    },
+    {
+      "week": 2936,
+      "latest_allowed_day": 20547,
+      "first_forecast_day": 20549,
+      "training_games": 16983,
+      "iterations": 5
+    }
+  ],
+  "t_ridge_100.0": [
+    {
+      "week": 2914,
+      "latest_allowed_day": 20393,
+      "first_forecast_day": 20395,
+      "training_games": 11274,
+      "iterations": 3
+    },
+    {
+      "week": 2915,
+      "latest_allowed_day": 20400,
+      "first_forecast_day": 20402,
+      "training_games": 11539,
+      "iterations": 3
+    },
+    {
+      "week": 2916,
+      "latest_allowed_day": 20407,
+      "first_forecast_day": 20409,
+      "training_games": 11828,
+      "iterations": 3
+    },
+    {
+      "week": 2917,
+      "latest_allowed_day": 20414,
+      "first_forecast_day": 20416,
+      "training_games": 12124,
+      "iterations": 3
+    },
+    {
+      "week": 2918,
+      "latest_allowed_day": 20421,
+      "first_forecast_day": 20423,
+      "training_games": 12475,
+      "iterations": 3
+    },
+    {
+      "week": 2919,
+      "latest_allowed_day": 20428,
+      "first_forecast_day": 20430,
+      "training_games": 12743,
+      "iterations": 3
+    },
+    {
+      "week": 2920,
+      "latest_allowed_day": 20435,
+      "first_forecast_day": 20437,
+      "training_games": 12954,
+      "iterations": 3
+    },
+    {
+      "week": 2921,
+      "latest_allowed_day": 20442,
+      "first_forecast_day": 20444,
+      "training_games": 13185,
+      "iterations": 3
+    },
+    {
+      "week": 2922,
+      "latest_allowed_day": 20449,
+      "first_forecast_day": 20451,
+      "training_games": 13306,
+      "iterations": 3
+    },
+    {
+      "week": 2923,
+      "latest_allowed_day": 20456,
+      "first_forecast_day": 20458,
+      "training_games": 13636,
+      "iterations": 3
+    },
+    {
+      "week": 2924,
+      "latest_allowed_day": 20463,
+      "first_forecast_day": 20465,
+      "training_games": 13985,
+      "iterations": 3
+    },
+    {
+      "week": 2925,
+      "latest_allowed_day": 20470,
+      "first_forecast_day": 20472,
+      "training_games": 14316,
+      "iterations": 3
+    },
+    {
+      "week": 2926,
+      "latest_allowed_day": 20477,
+      "first_forecast_day": 20479,
+      "training_games": 14664,
+      "iterations": 3
+    },
+    {
+      "week": 2927,
+      "latest_allowed_day": 20484,
+      "first_forecast_day": 20486,
+      "training_games": 14977,
+      "iterations": 3
+    },
+    {
+      "week": 2928,
+      "latest_allowed_day": 20491,
+      "first_forecast_day": 20493,
+      "training_games": 15317,
+      "iterations": 3
+    },
+    {
+      "week": 2929,
+      "latest_allowed_day": 20498,
+      "first_forecast_day": 20500,
+      "training_games": 15644,
+      "iterations": 3
+    },
+    {
+      "week": 2930,
+      "latest_allowed_day": 20505,
+      "first_forecast_day": 20508,
+      "training_games": 15990,
+      "iterations": 3
+    },
+    {
+      "week": 2931,
+      "latest_allowed_day": 20512,
+      "first_forecast_day": 20514,
+      "training_games": 16341,
+      "iterations": 3
+    },
+    {
+      "week": 2932,
+      "latest_allowed_day": 20519,
+      "first_forecast_day": 20521,
+      "training_games": 16641,
+      "iterations": 3
+    },
+    {
+      "week": 2933,
+      "latest_allowed_day": 20526,
+      "first_forecast_day": 20529,
+      "training_games": 16872,
+      "iterations": 3
+    },
+    {
+      "week": 2934,
+      "latest_allowed_day": 20533,
+      "first_forecast_day": 20535,
+      "training_games": 16940,
+      "iterations": 3
+    },
+    {
+      "week": 2935,
+      "latest_allowed_day": 20540,
+      "first_forecast_day": 20545,
+      "training_games": 16971,
+      "iterations": 3
+    },
+    {
+      "week": 2936,
+      "latest_allowed_day": 20547,
+      "first_forecast_day": 20549,
+      "training_games": 16983,
+      "iterations": 3
+    }
+  ]
+}

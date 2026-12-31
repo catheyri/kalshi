@@ -1,0 +1,847 @@
+{
+  "version": 1,
+  "scope": "Men\u2019s NCAA Division I college basketball; all available years and statuses; single-market game, season and tournament contracts. No women, D2/D3 or parlays.",
+  "series": [
+    {
+      "ticker": "KXMAKEMARMAD",
+      "title": "Make March Madness Tournament"
+    },
+    {
+      "ticker": "KXMARMAD",
+      "title": "Men's College Basketball Tournament Champion"
+    },
+    {
+      "ticker": "KXMARMAD1SEED",
+      "title": "March Madness 1 Seeds"
+    },
+    {
+      "ticker": "KXMARMAD3D",
+      "title": "Men's March Madness Triple Double"
+    },
+    {
+      "ticker": "KXMARMADCONF",
+      "title": "March Madness Conference"
+    },
+    {
+      "ticker": "KXMARMADCONFWIN",
+      "title": "March Madness Conference Winner"
+    },
+    {
+      "ticker": "KXMARMADHIGHSEED",
+      "title": "March Madness Highest Seed to Reach Round"
+    },
+    {
+      "ticker": "KXMARMADPTS",
+      "title": "Men's March Madness Points"
+    },
+    {
+      "ticker": "KXMARMADREGION",
+      "title": "March Madness Region Winner"
+    },
+    {
+      "ticker": "KXMARMADROUND",
+      "title": "Reach March Madness Round"
+    },
+    {
+      "ticker": "KXMARMADSEED",
+      "title": "Men's College Basketball Tournament Seeds"
+    },
+    {
+      "ticker": "KXMARMADSEEDDIF",
+      "title": "March Madness Biggest Upset"
+    },
+    {
+      "ticker": "KXMARMADSEEDROUND",
+      "title": "March Madness Seed Round"
+    },
+    {
+      "ticker": "KXMARMADSEEDSUM",
+      "title": "March Madness Sum of Seeds"
+    },
+    {
+      "ticker": "KXMARMADSEEDWIN",
+      "title": "March Madness Seed Win"
+    },
+    {
+      "ticker": "KXMARMADUPSET",
+      "title": "March Madness Upsets"
+    },
+    {
+      "ticker": "KXNCAABACC",
+      "title": "ACC Men's Basketball Tournament"
+    },
+    {
+      "ticker": "KXNCAABBIG10",
+      "title": "Big Ten Men's Basketball Tournament"
+    },
+    {
+      "ticker": "KXNCAABBIG12",
+      "title": "Big 12 Men's Basketball Tournament"
+    },
+    {
+      "ticker": "KXNCAABBIGEAST",
+      "title": "Big East Men's Basketball Tournament"
+    },
+    {
+      "ticker": "KXNCAABBIGTEN",
+      "title": "Big Ten Men's Basketball Tournament"
+    },
+    {
+      "ticker": "KXNCAABGAME",
+      "title": "College Basketball Game"
+    },
+    {
+      "ticker": "KXNCAABIVY",
+      "title": "Ivy League Men's Basketball Tournament"
+    },
+    {
+      "ticker": "KXNCAABSEC",
+      "title": "SEC Men's Basketball Tournament"
+    },
+    {
+      "ticker": "KXNCAAMACC",
+      "title": "ACC MEN'S BASKETBALL TOURNAMENT"
+    },
+    {
+      "ticker": "KXNCAAMB1H",
+      "title": "Men's College Basketball 1st Half Winner"
+    },
+    {
+      "ticker": "KXNCAAMB1HSPREAD",
+      "title": "Men's College Basketball 1st Half Spread"
+    },
+    {
+      "ticker": "KXNCAAMB1HTEAMTOTAL",
+      "title": "Men's College Basketball 1st Half Team Total"
+    },
+    {
+      "ticker": "KXNCAAMB1HTOTAL",
+      "title": "Men's College Basketball 1st Half Total"
+    },
+    {
+      "ticker": "KXNCAAMB1HWINNER",
+      "title": "College Basketball 1H Winner"
+    },
+    {
+      "ticker": "KXNCAAMB2H",
+      "title": "Men's College Basketball 2nd Half Winner"
+    },
+    {
+      "ticker": "KXNCAAMB2HSPREAD",
+      "title": "Men's College Basketball 2nd Half Spread"
+    },
+    {
+      "ticker": "KXNCAAMB2HTEAMTOTAL",
+      "title": "Men's College Basketball 2nd Half Team Total"
+    },
+    {
+      "ticker": "KXNCAAMB2HTOTAL",
+      "title": "Men's College Basketball 2nd Half Total"
+    },
+    {
+      "ticker": "KXNCAAMBA10",
+      "title": "Atlantic-10 Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBACC",
+      "title": "ACC Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBACCQUAL",
+      "title": "Men's College Basketball ACC Championship Qualifiers"
+    },
+    {
+      "ticker": "KXNCAAMBACCREG",
+      "title": "Men's College Basketball ACC Regular Season Champion"
+    },
+    {
+      "ticker": "KXNCAAMBACCREGTOP",
+      "title": "Men's College Basketball ACC Regular Season Top Finishers"
+    },
+    {
+      "ticker": "KXNCAAMBAE",
+      "title": "American East Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBALLAMER",
+      "title": "Men's College Basketball AP All American"
+    },
+    {
+      "ticker": "KXNCAAMBAMER",
+      "title": "American Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBAPANY",
+      "title": "Men's College Basketball AP Rank Anytime in Season"
+    },
+    {
+      "ticker": "KXNCAAMBAPCHURN",
+      "title": "Men's College Basketball Teams to be Ranked #1"
+    },
+    {
+      "ticker": "KXNCAAMBAPRANK",
+      "title": "Men's College Basketball AP Poll"
+    },
+    {
+      "ticker": "KXNCAAMBASUN",
+      "title": "Atlantic Sun Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBAWARD",
+      "title": "Men's College Basketball Awards"
+    },
+    {
+      "ticker": "KXNCAAMBBIG10",
+      "title": "Big Ten Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBBIG10REG",
+      "title": "Men's College Basketball Big Ten Regular Season Champion"
+    },
+    {
+      "ticker": "KXNCAAMBBIG10REGTOP",
+      "title": "Men's College Basketball Big Ten Regular Season Top Finishers"
+    },
+    {
+      "ticker": "KXNCAAMBBIG12",
+      "title": "Big 12 Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBBIG12QUAL",
+      "title": "Men's College Basketball Big 12 Championship Qualifiers"
+    },
+    {
+      "ticker": "KXNCAAMBBIG12REG",
+      "title": "Men's College Basketball Big 12 Regular Season Champion"
+    },
+    {
+      "ticker": "KXNCAAMBBIG12REGTOP",
+      "title": "Men's College Basketball Big 12 Regular Season Top Finishers"
+    },
+    {
+      "ticker": "KXNCAAMBBIGEAST",
+      "title": "Big East Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBBIGEASTQUAL",
+      "title": "Men's College Basketball Big East Championship Qualifiers"
+    },
+    {
+      "ticker": "KXNCAAMBBIGEASTREG",
+      "title": "Men's College Basketball Big East Regular Season Champion"
+    },
+    {
+      "ticker": "KXNCAAMBBIGEASTREGTOP",
+      "title": "Men's College Basketball Big East Regular Season Top Finishers"
+    },
+    {
+      "ticker": "KXNCAAMBBIGTENQUAL",
+      "title": "Men's College Basketball Big Ten Championship Qualifiers"
+    },
+    {
+      "ticker": "KXNCAAMBBIGTENREG",
+      "title": "Men's College Basketball Big Ten Regular Season Champion"
+    },
+    {
+      "ticker": "KXNCAAMBBIGTENREGTOP",
+      "title": "Men's College Basketball Big Ten Regular Season Top Finishers"
+    },
+    {
+      "ticker": "KXNCAAMBBOTHQUAL",
+      "title": "Men's College Basketball Both Teams to Qualify"
+    },
+    {
+      "ticker": "KXNCAAMBBSKY",
+      "title": "Big Sky Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBBSKYREG",
+      "title": "Men's College Basketball Big Sky Regular Season Champion"
+    },
+    {
+      "ticker": "KXNCAAMBBSOU",
+      "title": "Big South Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBBWEST",
+      "title": "Big West Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBCAA",
+      "title": "Coastal Athletic Association Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBCBC",
+      "title": "Men's College Basketball Crown Winner"
+    },
+    {
+      "ticker": "KXNCAAMBCOACHLEAVE",
+      "title": "Men's College Basketball Coach Out By"
+    },
+    {
+      "ticker": "KXNCAAMBCONF",
+      "title": "NCAAMB Conference to Win Championship "
+    },
+    {
+      "ticker": "KXNCAAMBCONF1SEED",
+      "title": "Men's College Basketball Conference Tournament #1 Seed"
+    },
+    {
+      "ticker": "KXNCAAMBCONFAWARD",
+      "title": "Men's College Basketball Conference Awards"
+    },
+    {
+      "ticker": "KXNCAAMBCONFLEADER",
+      "title": "Men's College Basketball Conference Stat Leader"
+    },
+    {
+      "ticker": "KXNCAAMBCOTY",
+      "title": "Men's College Basketball Naismith Coach of the Year"
+    },
+    {
+      "ticker": "KXNCAAMBEARLYTOURNEY",
+      "title": "NCAAMB Early Season Tournaments"
+    },
+    {
+      "ticker": "KXNCAAMBFIRST10",
+      "title": "Men's College Basketball Race to 10 Points"
+    },
+    {
+      "ticker": "KXNCAAMBFIRST25",
+      "title": "Men's College Basketball Race to 25 Points"
+    },
+    {
+      "ticker": "KXNCAAMBFIRST3PT",
+      "title": "Men's College Basketball First Team to Make a Three"
+    },
+    {
+      "ticker": "KXNCAAMBFIRST50",
+      "title": "Men's College Basketball Race to 50 Points"
+    },
+    {
+      "ticker": "KXNCAAMBGAME",
+      "title": "Men's College Basketball Game"
+    },
+    {
+      "ticker": "KXNCAAMBHL",
+      "title": "Horizon League conference tournament winner"
+    },
+    {
+      "ticker": "KXNCAAMBHOR",
+      "title": "Horizon League Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBHTEAMTOTAL",
+      "title": "Mens College Basketball 1st Half Team Total"
+    },
+    {
+      "ticker": "KXNCAAMBIG12",
+      "title": "Big 12 MEN'S BASKETBALL TOURNAMENT"
+    },
+    {
+      "ticker": "KXNCAAMBIGEAST",
+      "title": "Big East Men's basketball tournament"
+    },
+    {
+      "ticker": "KXNCAAMBIGTEN",
+      "title": "big ten MEN'S BASKETBALL TOURNAMENT"
+    },
+    {
+      "ticker": "KXNCAAMBIVY",
+      "title": "Ivy League Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBKENPOMRANK",
+      "title": "Men's College Basketball KenPom Ratings"
+    },
+    {
+      "ticker": "KXNCAAMBKENPOMTOP",
+      "title": "Men's College Basketball KenPom Top Ratings"
+    },
+    {
+      "ticker": "KXNCAAMBMAA",
+      "title": "Metro Atlantic Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBMAMER",
+      "title": "Mid-American Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBMEAC",
+      "title": "Mid-Eastern Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBMOP",
+      "title": "Men's College Basketball Most Outstanding Player"
+    },
+    {
+      "ticker": "KXNCAAMBMVAL",
+      "title": "Missouri Valley Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBMW",
+      "title": "Mountain West Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBNAISMITH",
+      "title": "Men's College Basketball Naismith"
+    },
+    {
+      "ticker": "KXNCAAMBNEC",
+      "title": "Northeast Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBNEXTCOACH",
+      "title": "Men's College Basketball Next Coach"
+    },
+    {
+      "ticker": "KXNCAAMBNIT",
+      "title": "Men's NIT Tournament Champion"
+    },
+    {
+      "ticker": "KXNCAAMBOT",
+      "title": "Men's College Basketball Overtime"
+    },
+    {
+      "ticker": "KXNCAAMBOV",
+      "title": "Ohio Valley Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBPAC12",
+      "title": "Pac-12 Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBPAC12REG",
+      "title": "Men's College Basketball Pac-12 Regular Season Champion"
+    },
+    {
+      "ticker": "KXNCAAMBPAT",
+      "title": "Patriot League Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBPE16CHAMP",
+      "title": "Players Era 16 Champ to Win National Championship"
+    },
+    {
+      "ticker": "KXNCAAMBRACE",
+      "title": "Men's College Basketball Race to Points"
+    },
+    {
+      "ticker": "KXNCAAMBSBELT",
+      "title": "Sun Belt Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBSEC",
+      "title": "SEC Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBSECQUAL",
+      "title": "Men's College Basketball SEC Championship Qualifiers"
+    },
+    {
+      "ticker": "KXNCAAMBSECREG",
+      "title": "Men's College Basketball SEC Regular Season Champion"
+    },
+    {
+      "ticker": "KXNCAAMBSECREGTOP",
+      "title": "Men's College Basketball SEC Regular Season Top Finishers"
+    },
+    {
+      "ticker": "KXNCAAMBSLC",
+      "title": "Southland Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBSOCON",
+      "title": "Southern Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBSPREAD",
+      "title": "Men's College Basketball Spread"
+    },
+    {
+      "ticker": "KXNCAAMBSTATLEADER",
+      "title": "Men's College Basketball Stat Leader"
+    },
+    {
+      "ticker": "KXNCAAMBSUM",
+      "title": "Summit League Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBSUN",
+      "title": "Atlantic Sun Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBSWAC",
+      "title": "Southwestern Atlantic Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBTEAMMOSTPTS",
+      "title": "College Basketball Team with the Most Points Scored"
+    },
+    {
+      "ticker": "KXNCAAMBTEAMSQUAL",
+      "title": "Men's College Basketball Teams to Qualify"
+    },
+    {
+      "ticker": "KXNCAAMBTEAMTOTAL",
+      "title": "Men's College Basketball Team Total"
+    },
+    {
+      "ticker": "KXNCAAMBTOPAPRANK",
+      "title": "Men's College Basketball AP Poll Top Rank"
+    },
+    {
+      "ticker": "KXNCAAMBTOTAL",
+      "title": "Men's College Basketball Total Points"
+    },
+    {
+      "ticker": "KXNCAAMBTOURNEY",
+      "title": "Men's College Basketball Early Season Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBUAC",
+      "title": "United Athletic Conference Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBUNDEFEATED",
+      "title": "Undefeated in College Basketball Regular Season"
+    },
+    {
+      "ticker": "KXNCAAMBUNDEFEATEDHOME",
+      "title": "Men's College Basketball Teams to go Undefeated at Home"
+    },
+    {
+      "ticker": "KXNCAAMBUSA",
+      "title": "Conference USA Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBWAC",
+      "title": "Western Athletic Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBWCC",
+      "title": "West Coast Conference Tournament"
+    },
+    {
+      "ticker": "KXNCAAMBWINMARGIN",
+      "title": "Men's College Basketball Winning Margin"
+    },
+    {
+      "ticker": "KXNCAAMBWINS",
+      "title": "Men's College Basketball Win Totals"
+    },
+    {
+      "ticker": "KXNCAAMIVYLEAGUE",
+      "title": "Ivy League MEN'S BASKETBALL TOURNAMENT"
+    },
+    {
+      "ticker": "KXNCAAMPAC12",
+      "title": "PAC-12 MEN'S BASKETBALL TOURNAMENT"
+    },
+    {
+      "ticker": "KXNCAAMSEC",
+      "title": "SEC MEN'S BASKETBALL TOURNAMENT"
+    },
+    {
+      "ticker": "KXNCAANIT",
+      "title": "NIT Champion"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "ticker": "KXWMARMADSEED",
+      "title": "Women's College Basketball Tournament Seeds",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXWMARMADROUND",
+      "title": "Reach March Madness Round",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXWMARMAD1SEED",
+      "title": "Women's March Madness 1 Seeds",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXWMARMAD",
+      "title": "Women's College Basketball Champion",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBWINS",
+      "title": "Women's College Basketball Win Totals",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBWINMARGIN",
+      "title": "Women's College Basketball Winning Margin",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBWBIT",
+      "title": "WBIT Winner",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBUNDEFEATEDHOME",
+      "title": "Women's College Basketball Teams to go Undefeated at Home",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBUNDEFEATED",
+      "title": "Undefeated in Women's College Basketball Regular Season",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBTOTAL",
+      "title": "Women's College Basketball Total Points",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBTOPAPRANK",
+      "title": "Women's College Basketball AP Poll Top Rank",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBTEAMTOTAL",
+      "title": "Women's College Basketball Team Total",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBSTATLEADER",
+      "title": "Women's College Basketball Stat Leader",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBSPREAD",
+      "title": "Women's College Basketball Spread",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBSEC",
+      "title": "Women's College Basketball SEC Conference Tournament Champion",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBRACE",
+      "title": "Women's College Basketball Race to Points",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBOT",
+      "title": "Women's College Basketball Overtime",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBNIT",
+      "title": "Women's NIT Tournament Champion",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBMOP",
+      "title": "Women's College Basketball Most Outstanding Player",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBH",
+      "title": "NCAA Women's Basketball Half Winners",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBGAME",
+      "title": "Women's College Basketball Game",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBFIRST3PT",
+      "title": "Women's College Basketball First Team to Make a Three",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBCONFSTREAK",
+      "title": "Women's College Basketball Conference Championship Streak",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBCONF",
+      "title": "NCAAWB Conference to win Championship",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBBIGTEN",
+      "title": "Women's College Basketball Big Ten Conference Tournament Champion",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBBIGEAST",
+      "title": "Women's College Basketball Big East Conference Tournament Champion",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBBIG12",
+      "title": "Women's College Basketball Big 12 Conference Tournament Champion",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBBBBB",
+      "title": "NCAAWB Conference Champions",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBAWARD",
+      "title": "Women's College Basketball Awards",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBAPRANK",
+      "title": "Women's College Basketball AP Poll",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWBACC",
+      "title": "Women's College Basketball ACC Conference Tournament Champion",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB4QTOTAL",
+      "title": "Women's College Basketball 4th Quarter Total",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB4QSPREAD",
+      "title": "Women's College Basketball 4th Quarter Spread",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB4Q",
+      "title": "Women's College Basketball 4th Quarter Winner",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB3QTOTAL",
+      "title": "Women's College Basketball 3rd Quarter Total",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB3QSPREAD",
+      "title": "Women's College Basketball 3rd Quarter Spread",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB3Q",
+      "title": "Women's College Basketball 3rd Quarter Winner",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB2QTOTAL",
+      "title": "Women's College Basketball 2nd Quarter Total",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB2QSPREAD",
+      "title": "Women's College Basketball 2nd Quarter Spread",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB2Q",
+      "title": "Women's College Basketball 2nd Quarter Winner",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB2HTOTAL",
+      "title": "Women's College Basketball 2nd Half Total",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB2HTEAMTOTAL",
+      "title": "Women's College Basketball 2nd Half Team Total",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB2HSPREAD",
+      "title": "Women's College Basketball 2nd Half Spread",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB2H",
+      "title": "Women's College Basketball 2nd Half Winner",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB1QTOTAL",
+      "title": "Women's College Basketball 1st Quarter Total",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB1QSPREAD",
+      "title": "Women's College Basketball 1st Quarter Spread",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB1Q",
+      "title": "Women's College Basketball 1st Quarter Winner",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB1HTOTAL",
+      "title": "Women's College Basketball 1st Half Total",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB1HTEAMTOTAL",
+      "title": "Women's College Basketball 1st Half Team Total",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB1HSPREAD",
+      "title": "Women's College Basketball 1st Half Spread",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB1H",
+      "title": "Women's College Basketball 1st Half Winner",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAWB",
+      "title": "Women's March Madness Champion",
+      "reason": "women: separate scope"
+    },
+    {
+      "ticker": "KXNCAAMBSGP",
+      "title": "College Basketball Same Game Parlay",
+      "reason": "multivariate/parlay"
+    },
+    {
+      "ticker": "KXNCAAMBD3GAME",
+      "title": "Men's College Basketball D3 Game",
+      "reason": "Division II/III"
+    },
+    {
+      "ticker": "KXNCAAMBD3",
+      "title": "Men's College Basketball Division III Tournament Champion",
+      "reason": "Division II/III"
+    },
+    {
+      "ticker": "KXNCAAMBD23",
+      "title": "D2/D3 Tournament Champion",
+      "reason": "Division II/III"
+    },
+    {
+      "ticker": "KXNCAAMBD2",
+      "title": "Men's College Basketball Division II Tournament Champion",
+      "reason": "Division II/III"
+    },
+    {
+      "ticker": "KXNCAAMBACHAMP",
+      "title": "College Baseball Championship",
+      "reason": "baseball, despite ticker prefix"
+    },
+    {
+      "ticker": "KXNCAAMB2ML",
+      "title": "College Basketball 2-Moneyline Combo",
+      "reason": "multivariate/combo"
+    }
+  ]
+}

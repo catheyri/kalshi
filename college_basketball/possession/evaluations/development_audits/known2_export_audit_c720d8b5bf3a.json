@@ -1,0 +1,33 @@
+{
+  "engine_sha256": "c720d8b5bf3aa15bc9f8fecff70752d088e21d06c43fd17eba9ca22f91802b46",
+  "cohort": "known",
+  "report": "/Users/icathey/Documents/Projects/Kalshi/college_basketball/possession/v3_1_known_results.json",
+  "cache": "/Users/icathey/Documents/Projects/Kalshi/college_basketball/data/possession/v3_1/known/c720d8b5bf3a",
+  "games": 2671,
+  "eligible_games": 2397,
+  "count_certified_games": 65,
+  "possession_rows": 372057,
+  "raw_rows": 1290777,
+  "scoring_events": 214490,
+  "supplemental_scoring_games": 9,
+  "raw_points": 395276,
+  "allocated_points": 395276,
+  "checks": {
+    "failed_games_with_nonnull_pace": 0,
+    "approved_games_without_valid_pace": 0,
+    "detailed_feature_games": 0,
+    "detailed_feature_rows": 0,
+    "diagnostic_rows_approved": 0,
+    "count_certificate_rows_approved": 0,
+    "failed_game_rows_approved": 0,
+    "row_game_gate_mismatch": 0,
+    "orphan_possession_rows": 0,
+    "duplicate_games": 0,
+    "duplicate_possession_ids": 0,
+    "games_minus_games_json": 0,
+    "games_json_minus_games": 0,
+    "possessions_minus_possessions_json": 0,
+    "possessions_json_minus_possessions": 0
+  },
+  "artifact_violations": []
+}

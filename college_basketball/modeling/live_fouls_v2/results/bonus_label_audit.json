@@ -1,0 +1,7 @@
+{
+  "created_at_utc": "2026-12-31T04:33:10.571568+00:00",
+  "games": 1749,
+  "source_sha256": "dc0c80fda1b09fa06d6914d85482dd97dbcbc7db411b74a8b6620ab3a08c706b",
+  "interpretation": "Validation labels only. Unique same-clock foul; unresolved/compound trips remain unknown, never used as features. First-half counts reset and second-half counts carry through overtime.",
+  "defaults_changed": false
+}

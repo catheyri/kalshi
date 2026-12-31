@@ -1,0 +1,3803 @@
+{
+  "scope": "All2671 known games, source-action screen followed by full current validation for candidates; no new holdout read.",
+  "reference_engine_sha256": "4027c5bbf7479173a51be1ff577586e997977ae7f2635c0c77fbb9b14393a7ee",
+  "candidates": [
+    {
+      "game_id": "401573572",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 121,
+          "foul_event_id": 119,
+          "drawn_event_ids": [
+            120
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "UC Riverside": 80,
+        "Cal St. Fullerton": 79
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 2,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              274,
+              279,
+              280,
+              281,
+              282,
+              285,
+              287
+            ],
+            "detail": {
+              "period": 2,
+              "time": 160.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "and_one",
+                  "team": "UC Riverside",
+                  "event_ids": [
+                    274,
+                    279
+                  ]
+                },
+                {
+                  "kind": "fg",
+                  "team": "Cal St. Fullerton",
+                  "event_ids": [
+                    280
+                  ]
+                },
+                {
+                  "kind": "dreb",
+                  "team": "UC Riverside",
+                  "event_ids": [
+                    281
+                  ]
+                },
+                {
+                  "kind": "fg",
+                  "team": "UC Riverside",
+                  "event_ids": [
+                    282
+                  ]
+                },
+                {
+                  "kind": "ft_trip",
+                  "team": "UC Riverside",
+                  "event_ids": [
+                    285
+                  ]
+                },
+                {
+                  "kind": "foul",
+                  "team": "Cal St. Fullerton",
+                  "event_ids": [
+                    287
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "ledger_no_agreement",
+          "period": 2,
+          "possible_counts": [],
+          "accounting_diagnostics": []
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 121,
+          "foul_event_id": 119,
+          "drawn_event_ids": [
+            120
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401573622",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 150,
+          "foul_event_id": 149,
+          "drawn_event_ids": [
+            147
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "FIU": 72,
+        "Middle Tenn.": 71
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 150,
+          "foul_event_id": 149,
+          "drawn_event_ids": [
+            147
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401581221",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 405,
+          "foul_event_id": 404,
+          "drawn_event_ids": [
+            403
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "New Hampshire": 77,
+        "Maine": 77
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              13,
+              15,
+              16
+            ],
+            "detail": {
+              "period": 1,
+              "time": 144.0,
+              "incoming_states": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "to",
+                  "team": "Maine",
+                  "event_ids": [
+                    13
+                  ]
+                },
+                {
+                  "kind": "foul",
+                  "team": "Maine",
+                  "event_ids": [
+                    15
+                  ]
+                },
+                {
+                  "kind": "dreb",
+                  "team": "New Hampshire",
+                  "event_ids": [
+                    16
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "ledger_no_agreement",
+          "period": 1,
+          "possible_counts": [],
+          "accounting_diagnostics": [
+            {
+              "attempt_base": [
+                39,
+                37
+              ],
+              "endpoint_base": [
+                39,
+                37
+              ],
+              "retained_fg_event_ids": [],
+              "first_owners": [
+                0
+              ],
+              "boundary_options": [
+                [
+                  0,
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    [
+                      0,
+                      0
+                    ]
+                  ]
+                ]
+              ],
+              "adjustment_deltas": [
+                {
+                  "attempt": [
+                    0,
+                    0
+                  ],
+                  "endpoint": [
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "ledger_no_agreement",
+      "independent_ledger_phase_evidence": null
+    },
+    {
+      "game_id": "401581513",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 336,
+          "foul_event_id": 337,
+          "drawn_event_ids": [
+            338
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Weber St.": 74,
+        "Yale": 73
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 336,
+          "foul_event_id": 337,
+          "drawn_event_ids": [
+            338
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401583832",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 392,
+          "foul_event_id": 387,
+          "drawn_event_ids": [
+            386
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Texas Southern": 74,
+        "Jackson St.": 73
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 2,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              213
+            ],
+            "detail": {
+              "period": 2,
+              "time": 152.0,
+              "incoming_states": [
+                [
+                  1,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Texas Southern",
+                  "event_ids": [
+                    213
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 2,
+          "evidence": [
+            {
+              "made_fg_event_id": 392,
+              "foul_event_id": 387,
+              "drawn_event_ids": [
+                386
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 392,
+          "foul_event_id": 387,
+          "drawn_event_ids": [
+            386
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401586907",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 475,
+          "foul_event_id": 471,
+          "drawn_event_ids": [
+            472
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Florida St.": 64,
+        "SMU": 66
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 475,
+          "foul_event_id": 471,
+          "drawn_event_ids": [
+            472
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401587131",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 236,
+          "foul_event_id": 231,
+          "drawn_event_ids": [
+            233
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Missouri": 70,
+        "Seton Hall": 70
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 236,
+          "foul_event_id": 231,
+          "drawn_event_ids": [
+            233
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401587207",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 152,
+          "foul_event_id": 151,
+          "drawn_event_ids": [
+            150
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Bradley": 67,
+        "Vermont": 68
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 152,
+          "foul_event_id": 151,
+          "drawn_event_ids": [
+            150
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401588631",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 40,
+          "foul_event_id": 37,
+          "drawn_event_ids": [
+            38
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Eastern Mich.": 66,
+        "Central Mich.": 66
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 40,
+          "foul_event_id": 37,
+          "drawn_event_ids": [
+            38
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401593972",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 372,
+          "foul_event_id": 368,
+          "drawn_event_ids": [
+            369,
+            371
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 372,
+          "foul_event_id": 370,
+          "drawn_event_ids": [
+            369,
+            371
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Stanford": 74,
+        "Eastern Wash.": 75
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 372,
+          "foul_event_id": 368,
+          "drawn_event_ids": [
+            369,
+            371
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 372,
+          "foul_event_id": 370,
+          "drawn_event_ids": [
+            369,
+            371
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401594373",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 82,
+          "foul_event_id": 87,
+          "drawn_event_ids": [
+            85
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Quinnipiac": 79,
+        "Manhattan": 78
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 82,
+          "foul_event_id": 87,
+          "drawn_event_ids": [
+            85
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401594492",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 179,
+          "foul_event_id": 177,
+          "drawn_event_ids": [
+            178
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Army West Point": 63,
+        "Bucknell": 64
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              35
+            ],
+            "detail": {
+              "period": 1,
+              "time": 162.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Bucknell",
+                  "event_ids": [
+                    35
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 1,
+          "evidence": [
+            {
+              "made_fg_event_id": 179,
+              "foul_event_id": 177,
+              "drawn_event_ids": [
+                178
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 179,
+          "foul_event_id": 177,
+          "drawn_event_ids": [
+            178
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401594624",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 187,
+          "foul_event_id": 186,
+          "drawn_event_ids": [
+            181
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "California Baptist": 75,
+        "San Fran. St.": 75
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 2,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              413,
+              414,
+              416,
+              415,
+              417,
+              418
+            ],
+            "detail": {
+              "period": 2,
+              "time": 871.0,
+              "incoming_states": [
+                [
+                  1,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "foul",
+                  "team": "California Baptist",
+                  "event_ids": [
+                    413
+                  ]
+                },
+                {
+                  "kind": "dreb",
+                  "team": "California Baptist",
+                  "event_ids": [
+                    414
+                  ]
+                },
+                {
+                  "kind": "ft_trip",
+                  "team": "San Fran. St.",
+                  "event_ids": [
+                    416,
+                    415
+                  ]
+                },
+                {
+                  "kind": "fg",
+                  "team": "San Fran. St.",
+                  "event_ids": [
+                    417
+                  ]
+                },
+                {
+                  "kind": "dreb",
+                  "team": "California Baptist",
+                  "event_ids": [
+                    418
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "ledger_no_agreement",
+          "period": 2,
+          "possible_counts": [],
+          "accounting_diagnostics": []
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 187,
+          "foul_event_id": 186,
+          "drawn_event_ids": [
+            181
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401597832",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 266,
+          "foul_event_id": 265,
+          "drawn_event_ids": [
+            264
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Davidson": 64,
+        "Boston U.": 63
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 266,
+          "foul_event_id": 265,
+          "drawn_event_ids": [
+            264
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401597848",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 133,
+          "foul_event_id": 129,
+          "drawn_event_ids": [
+            130
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Vermont": 62,
+        "Dartmouth": 60
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 133,
+          "foul_event_id": 129,
+          "drawn_event_ids": [
+            130
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401599986",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 489,
+          "foul_event_id": 483,
+          "drawn_event_ids": [
+            482
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Jacksonville": 91,
+        "Johnson (FL)": 90
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 489,
+          "foul_event_id": 483,
+          "drawn_event_ids": [
+            482
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401600084",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 33,
+          "foul_event_id": 27,
+          "drawn_event_ids": [
+            29,
+            30
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 33,
+          "foul_event_id": 28,
+          "drawn_event_ids": [
+            29,
+            30
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Little Rock": 78,
+        "Tulsa": 81
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 33,
+          "foul_event_id": 27,
+          "drawn_event_ids": [
+            29,
+            30
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 33,
+          "foul_event_id": 28,
+          "drawn_event_ids": [
+            29,
+            30
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401600346",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 227,
+          "foul_event_id": 222,
+          "drawn_event_ids": [
+            223
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Purdue": 69,
+        "Michigan": 70
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 227,
+          "foul_event_id": 222,
+          "drawn_event_ids": [
+            223
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401601259",
+      "before_eligible": true,
+      "before_ordering": "count_certified",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 181,
+          "foul_event_id": 169,
+          "drawn_event_ids": [
+            170,
+            172
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 181,
+          "foul_event_id": 171,
+          "drawn_event_ids": [
+            170,
+            172
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 184,
+          "foul_event_id": 169,
+          "drawn_event_ids": [
+            170,
+            172
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 184,
+          "foul_event_id": 171,
+          "drawn_event_ids": [
+            170,
+            172
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Presbyterian": 63,
+        "Radford": 63
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              2
+            ],
+            "detail": {
+              "period": 1,
+              "time": 16.0,
+              "incoming_states": [
+                [
+                  1,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "jump_win",
+                  "team": "Presbyterian",
+                  "event_ids": [
+                    2
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 1,
+          "evidence": [
+            {
+              "made_fg_event_id": 181,
+              "foul_event_id": 169,
+              "drawn_event_ids": [
+                170,
+                172
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            },
+            {
+              "made_fg_event_id": 181,
+              "foul_event_id": 171,
+              "drawn_event_ids": [
+                170,
+                172
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            },
+            {
+              "made_fg_event_id": 184,
+              "foul_event_id": 169,
+              "drawn_event_ids": [
+                170,
+                172
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            },
+            {
+              "made_fg_event_id": 184,
+              "foul_event_id": 171,
+              "drawn_event_ids": [
+                170,
+                172
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 181,
+          "foul_event_id": 169,
+          "drawn_event_ids": [
+            170,
+            172
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 181,
+          "foul_event_id": 171,
+          "drawn_event_ids": [
+            170,
+            172
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 184,
+          "foul_event_id": 169,
+          "drawn_event_ids": [
+            170,
+            172
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 184,
+          "foul_event_id": 171,
+          "drawn_event_ids": [
+            170,
+            172
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401601904",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 370,
+          "foul_event_id": 375,
+          "drawn_event_ids": [
+            374
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "UNI": 69,
+        "Bradley": 68
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 370,
+          "foul_event_id": 375,
+          "drawn_event_ids": [
+            374
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401603431",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 366,
+          "foul_event_id": 360,
+          "drawn_event_ids": [
+            361
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 369,
+          "foul_event_id": 360,
+          "drawn_event_ids": [
+            361
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Texas Tech": 68,
+        "BYU": 69
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 366,
+          "foul_event_id": 360,
+          "drawn_event_ids": [
+            361
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 369,
+          "foul_event_id": 360,
+          "drawn_event_ids": [
+            361
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401607419",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 378,
+          "foul_event_id": 379,
+          "drawn_event_ids": [
+            380
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Utah": 75,
+        "Arizona St.": 76
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 378,
+          "foul_event_id": 379,
+          "drawn_event_ids": [
+            380
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401625670",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 137,
+          "foul_event_id": 133,
+          "drawn_event_ids": [
+            134
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Indiana St.": 71,
+        "Drake": 71
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 137,
+          "foul_event_id": 133,
+          "drawn_event_ids": [
+            134
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401700351",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 397,
+          "foul_event_id": 390,
+          "drawn_event_ids": [
+            389
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Morehead St.": 63,
+        "Little Rock": 64
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 397,
+          "foul_event_id": 390,
+          "drawn_event_ids": [
+            389
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401700363",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 320,
+          "foul_event_id": 315,
+          "drawn_event_ids": [
+            316
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Southeast Mo. St.": 68,
+        "Tennessee Tech": 67
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 320,
+          "foul_event_id": 315,
+          "drawn_event_ids": [
+            316
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401706399",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 206,
+          "foul_event_id": 208,
+          "drawn_event_ids": [
+            207
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 209,
+          "foul_event_id": 208,
+          "drawn_event_ids": [
+            207
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Ball St.": 66,
+        "Central Mich.": 66
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              206,
+              208,
+              209
+            ],
+            "detail": {
+              "period": 1,
+              "time": 1156.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Ball St.",
+                  "event_ids": [
+                    206
+                  ]
+                },
+                {
+                  "kind": "foul",
+                  "team": "Central Mich.",
+                  "event_ids": [
+                    208
+                  ]
+                },
+                {
+                  "kind": "fg",
+                  "team": "Ball St.",
+                  "event_ids": [
+                    209
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 1,
+          "evidence": [
+            {
+              "made_fg_event_id": 206,
+              "foul_event_id": 208,
+              "drawn_event_ids": [
+                207
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            },
+            {
+              "made_fg_event_id": 209,
+              "foul_event_id": 208,
+              "drawn_event_ids": [
+                207
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 206,
+          "foul_event_id": 208,
+          "drawn_event_ids": [
+            207
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 209,
+          "foul_event_id": 208,
+          "drawn_event_ids": [
+            207
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401706707",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 391,
+          "foul_event_id": 393,
+          "drawn_event_ids": [
+            392
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Portland": 72,
+        "Gonzaga": 72
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 2,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              389,
+              391,
+              393,
+              396,
+              397,
+              398
+            ],
+            "detail": {
+              "period": 2,
+              "time": 997.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "to",
+                  "team": "Portland",
+                  "event_ids": [
+                    389
+                  ]
+                },
+                {
+                  "kind": "fg",
+                  "team": "Gonzaga",
+                  "event_ids": [
+                    391
+                  ]
+                },
+                {
+                  "kind": "foul",
+                  "team": "Portland",
+                  "event_ids": [
+                    393
+                  ]
+                },
+                {
+                  "kind": "dreb",
+                  "team": "Portland",
+                  "event_ids": [
+                    396
+                  ]
+                },
+                {
+                  "kind": "ft_trip",
+                  "team": "Gonzaga",
+                  "event_ids": [
+                    397,
+                    398
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 2,
+          "evidence": [
+            {
+              "made_fg_event_id": 391,
+              "foul_event_id": 393,
+              "drawn_event_ids": [
+                392
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 391,
+          "foul_event_id": 393,
+          "drawn_event_ids": [
+            392
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401714548",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 181,
+          "foul_event_id": 183,
+          "drawn_event_ids": [
+            182
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "James Madison": 69,
+        "Marshall": 69
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 181,
+          "foul_event_id": 183,
+          "drawn_event_ids": [
+            182
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401718480",
+      "before_eligible": false,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 242,
+          "foul_event_id": 240,
+          "drawn_event_ids": [
+            241
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "count_invariant",
+      "after_blockers": [
+        "incomplete_ft_trip"
+      ],
+      "after_counts": {
+        "Montana St.": 62,
+        "Eastern Wash.": 60
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unresolved_preparation",
+      "independent_ledger_phase_evidence": null
+    },
+    {
+      "game_id": "401720937",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 265,
+          "foul_event_id": 257,
+          "drawn_event_ids": [
+            258
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Sacramento St.": 63,
+        "Montana": 63
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 265,
+          "foul_event_id": 257,
+          "drawn_event_ids": [
+            258
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401720945",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 256,
+          "foul_event_id": 248,
+          "drawn_event_ids": [
+            249,
+            251
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 256,
+          "foul_event_id": 250,
+          "drawn_event_ids": [
+            249,
+            251
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Akron": 67,
+        "Omaha": 67
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 256,
+          "foul_event_id": 248,
+          "drawn_event_ids": [
+            249,
+            251
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 256,
+          "foul_event_id": 250,
+          "drawn_event_ids": [
+            249,
+            251
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401720958",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 363,
+          "foul_event_id": 365,
+          "drawn_event_ids": [
+            364
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Cornell": 71,
+        "Dartmouth": 71
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 2,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              366
+            ],
+            "detail": {
+              "period": 2,
+              "time": 715.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Dartmouth",
+                  "event_ids": [
+                    366
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 2,
+          "evidence": [
+            {
+              "made_fg_event_id": 363,
+              "foul_event_id": 365,
+              "drawn_event_ids": [
+                364
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 363,
+          "foul_event_id": 365,
+          "drawn_event_ids": [
+            364
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401721252",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 300,
+          "foul_event_id": 299,
+          "drawn_event_ids": [
+            298
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Southern U.": 65,
+        "Alabama A&M": 66
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 2,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              436,
+              437,
+              438,
+              439
+            ],
+            "detail": {
+              "period": 2,
+              "time": 1033.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Southern U.",
+                  "event_ids": [
+                    436
+                  ]
+                },
+                {
+                  "kind": "fg",
+                  "team": "Alabama A&M",
+                  "event_ids": [
+                    437
+                  ]
+                },
+                {
+                  "kind": "deadball",
+                  "team": "Southern U.",
+                  "event_ids": [
+                    438
+                  ]
+                },
+                {
+                  "kind": "dreb",
+                  "team": "Southern U.",
+                  "event_ids": [
+                    439
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 2,
+          "evidence": [
+            {
+              "made_fg_event_id": 300,
+              "foul_event_id": 299,
+              "drawn_event_ids": [
+                298
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 300,
+          "foul_event_id": 299,
+          "drawn_event_ids": [
+            298
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401721744",
+      "before_eligible": true,
+      "before_ordering": "count_certified",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 57,
+          "foul_event_id": 58,
+          "drawn_event_ids": [
+            59
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Brown": 67,
+        "Penn": 66
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              60
+            ],
+            "detail": {
+              "period": 1,
+              "time": 386.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Penn",
+                  "event_ids": [
+                    60
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 1,
+          "evidence": [
+            {
+              "made_fg_event_id": 57,
+              "foul_event_id": 58,
+              "drawn_event_ids": [
+                59
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 57,
+          "foul_event_id": 58,
+          "drawn_event_ids": [
+            59
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401721844",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 260,
+          "foul_event_id": 256,
+          "drawn_event_ids": [
+            257
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Colgate": 68,
+        "Army West Point": 69
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 260,
+          "foul_event_id": 256,
+          "drawn_event_ids": [
+            257
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401722527",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 19,
+          "foul_event_id": 17,
+          "drawn_event_ids": [
+            18
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Bradley": 63,
+        "Southern Ill.": 63
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 19,
+          "foul_event_id": 17,
+          "drawn_event_ids": [
+            18
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401725203",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 174,
+          "foul_event_id": 170,
+          "drawn_event_ids": [
+            171
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Portland": 75,
+        "Lewis & Clark": 75
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 174,
+          "foul_event_id": 170,
+          "drawn_event_ids": [
+            171
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401725735",
+      "before_eligible": false,
+      "before_ordering": null,
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 24,
+          "foul_event_id": 22,
+          "drawn_event_ids": [
+            23
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "count_invariant",
+      "after_blockers": [
+        "missing_or_ambiguous_box_or_schedule"
+      ],
+      "after_counts": {
+        "BYU": 66,
+        "Kansas St.": 66
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 24,
+          "foul_event_id": 22,
+          "drawn_event_ids": [
+            23
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401727823",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 219,
+          "foul_event_id": 217,
+          "drawn_event_ids": [
+            218
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Colorado St.": 63,
+        "Boise St.": 63
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 219,
+          "foul_event_id": 217,
+          "drawn_event_ids": [
+            218
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401727842",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 228,
+          "foul_event_id": 224,
+          "drawn_event_ids": [
+            225
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "large_box_estimate_gap",
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "South Carolina St.": 93,
+        "Morris": 92
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              33
+            ],
+            "detail": {
+              "period": 1,
+              "time": 137.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "to",
+                  "team": "Morris",
+                  "event_ids": [
+                    33
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 1,
+          "evidence": [
+            {
+              "made_fg_event_id": 228,
+              "foul_event_id": 224,
+              "drawn_event_ids": [
+                225
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 228,
+          "foul_event_id": 224,
+          "drawn_event_ids": [
+            225
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401732299",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 197,
+          "foul_event_id": 199,
+          "drawn_event_ids": [
+            198
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Louisiana": 74,
+        "UAB": 73
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              202
+            ],
+            "detail": {
+              "period": 1,
+              "time": 987.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "UAB",
+                  "event_ids": [
+                    202
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 1,
+          "evidence": [
+            {
+              "made_fg_event_id": 197,
+              "foul_event_id": 199,
+              "drawn_event_ids": [
+                198
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 197,
+          "foul_event_id": 199,
+          "drawn_event_ids": [
+            198
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401804853",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 236,
+          "foul_event_id": 241,
+          "drawn_event_ids": [
+            240
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order",
+        "unresolved_penalty_assignment"
+      ],
+      "after_counts": {
+        "Louisiana Tech": 65,
+        "UTEP": 64
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unresolved_preparation",
+      "independent_ledger_phase_evidence": null
+    },
+    {
+      "game_id": "401808497",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 239,
+          "foul_event_id": 237,
+          "drawn_event_ids": [
+            236
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Idaho St.": 68,
+        "Montana": 66
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 239,
+          "foul_event_id": 237,
+          "drawn_event_ids": [
+            236
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401809317",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 431,
+          "foul_event_id": 435,
+          "drawn_event_ids": [
+            432
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Wofford": 71,
+        "UNC Greensboro": 70
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 2,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              428,
+              429,
+              430,
+              431,
+              433,
+              434,
+              435
+            ],
+            "detail": {
+              "period": 2,
+              "time": 925.0,
+              "incoming_states": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "oreb",
+                  "team": "Wofford",
+                  "event_ids": [
+                    428
+                  ]
+                },
+                {
+                  "kind": "oreb",
+                  "team": "Wofford",
+                  "event_ids": [
+                    429
+                  ]
+                },
+                {
+                  "kind": "fg",
+                  "team": "Wofford",
+                  "event_ids": [
+                    430
+                  ]
+                },
+                {
+                  "kind": "fg",
+                  "team": "Wofford",
+                  "event_ids": [
+                    431
+                  ]
+                },
+                {
+                  "kind": "ft_trip",
+                  "team": "Wofford",
+                  "event_ids": [
+                    433
+                  ]
+                },
+                {
+                  "kind": "dreb",
+                  "team": "UNC Greensboro",
+                  "event_ids": [
+                    434
+                  ]
+                },
+                {
+                  "kind": "foul",
+                  "team": "UNC Greensboro",
+                  "event_ids": [
+                    435
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 2,
+          "evidence": [
+            {
+              "made_fg_event_id": 431,
+              "foul_event_id": 435,
+              "drawn_event_ids": [
+                432
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 431,
+          "foul_event_id": 435,
+          "drawn_event_ids": [
+            432
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401809331",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 358,
+          "foul_event_id": 356,
+          "drawn_event_ids": [
+            357
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "VMI": 68,
+        "The Citadel": 68
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 358,
+          "foul_event_id": 356,
+          "drawn_event_ids": [
+            357
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401809381",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 282,
+          "foul_event_id": 274,
+          "drawn_event_ids": [
+            275,
+            283
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 282,
+          "foul_event_id": 284,
+          "drawn_event_ids": [
+            275,
+            283
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "VMI": 65,
+        "Western Caro.": 64
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 282,
+          "foul_event_id": 274,
+          "drawn_event_ids": [
+            275,
+            283
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        },
+        {
+          "made_fg_event_id": 282,
+          "foul_event_id": 284,
+          "drawn_event_ids": [
+            275,
+            283
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401811110",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 503,
+          "foul_event_id": 491,
+          "drawn_event_ids": [
+            492
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Northern Colo.": 77,
+        "South Dakota": 78
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 503,
+          "foul_event_id": 491,
+          "drawn_event_ids": [
+            492
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401812583",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 340,
+          "foul_event_id": 336,
+          "drawn_event_ids": [
+            334
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "George Mason": 70,
+        "Penn": 68
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 340,
+          "foul_event_id": 336,
+          "drawn_event_ids": [
+            334
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401813768",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 464,
+          "foul_event_id": 456,
+          "drawn_event_ids": [
+            455
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Ohio": 67,
+        "Bowling Green": 68
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 464,
+          "foul_event_id": 456,
+          "drawn_event_ids": [
+            455
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401820187",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 186,
+          "foul_event_id": 187,
+          "drawn_event_ids": [
+            188
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Kentucky": 74,
+        "Loyola Maryland": 73
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              200
+            ],
+            "detail": {
+              "period": 1,
+              "time": 1080.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Loyola Maryland",
+                  "event_ids": [
+                    200
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 1,
+          "evidence": [
+            {
+              "made_fg_event_id": 186,
+              "foul_event_id": 187,
+              "drawn_event_ids": [
+                188
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 186,
+          "foul_event_id": 187,
+          "drawn_event_ids": [
+            188
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401820845",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 64,
+          "foul_event_id": 63,
+          "drawn_event_ids": [
+            62
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "incomplete_ft_trip",
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Charleston So.": 85,
+        "Warren Wilson": 85
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unresolved_preparation",
+      "independent_ledger_phase_evidence": null
+    },
+    {
+      "game_id": "401823185",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 336,
+          "foul_event_id": 337,
+          "drawn_event_ids": [
+            338
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "CSU Bakersfield": 75,
+        "Cal St. Fullerton": 75
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 2,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              341
+            ],
+            "detail": {
+              "period": 2,
+              "time": 488.0,
+              "incoming_states": [
+                [
+                  0,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "Cal St. Fullerton",
+                  "event_ids": [
+                    341
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 2,
+          "evidence": [
+            {
+              "made_fg_event_id": 336,
+              "foul_event_id": 337,
+              "drawn_event_ids": [
+                338
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 336,
+          "foul_event_id": 337,
+          "drawn_event_ids": [
+            338
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401825456",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 87,
+          "foul_event_id": 84,
+          "drawn_event_ids": [
+            83
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Michigan": 71,
+        "Indiana": 72
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 87,
+          "foul_event_id": 84,
+          "drawn_event_ids": [
+            83
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401827597",
+      "before_eligible": false,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 364,
+          "foul_event_id": 359,
+          "drawn_event_ids": [
+            358
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "count_invariant",
+      "after_blockers": [
+        "deadball_foul_award_conflict"
+      ],
+      "after_counts": {
+        "TCU": 65,
+        "Baylor": 64
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unresolved_preparation",
+      "independent_ledger_phase_evidence": null
+    },
+    {
+      "game_id": "401827621",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 370,
+          "foul_event_id": 364,
+          "drawn_event_ids": [
+            365
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Cincinnati": 72,
+        "Colorado": 72
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 370,
+          "foul_event_id": 364,
+          "drawn_event_ids": [
+            365
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401829045",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 203,
+          "foul_event_id": 207,
+          "drawn_event_ids": [
+            206
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "FIU": 73,
+        "James Madison": 72
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              203,
+              204,
+              205,
+              207
+            ],
+            "detail": {
+              "period": 1,
+              "time": 967.0,
+              "incoming_states": [
+                [
+                  1,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "fg",
+                  "team": "James Madison",
+                  "event_ids": [
+                    203
+                  ]
+                },
+                {
+                  "kind": "ft_trip",
+                  "team": "James Madison",
+                  "event_ids": [
+                    204
+                  ]
+                },
+                {
+                  "kind": "dreb",
+                  "team": "FIU",
+                  "event_ids": [
+                    205
+                  ]
+                },
+                {
+                  "kind": "foul",
+                  "team": "FIU",
+                  "event_ids": [
+                    207
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 1,
+          "evidence": [
+            {
+              "made_fg_event_id": 203,
+              "foul_event_id": 207,
+              "drawn_event_ids": [
+                206
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 203,
+          "foul_event_id": 207,
+          "drawn_event_ids": [
+            206
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401829456",
+      "before_eligible": false,
+      "before_ordering": "unresolved",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 86,
+          "foul_event_id": 77,
+          "drawn_event_ids": [
+            80
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": false,
+      "after_ordering": "unresolved",
+      "after_blockers": [
+        "large_provider_count_gap",
+        "no_consistent_event_order"
+      ],
+      "after_counts": {
+        "Western Ill.": 78,
+        "North Dakota": 78
+      },
+      "count_certificate": {
+        "eligible": false,
+        "period": 1,
+        "graph_issues": [
+          {
+            "code": "no_consistent_event_order",
+            "event_ids": [
+              87
+            ],
+            "detail": {
+              "period": 1,
+              "time": 551.0,
+              "incoming_states": [
+                [
+                  1,
+                  -1
+                ]
+              ],
+              "actions": [
+                {
+                  "kind": "to",
+                  "team": "Western Ill.",
+                  "event_ids": [
+                    87
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ledger_rejection": {
+          "eligible": false,
+          "reason": "unmodeled_made_basket_foul_phase",
+          "period": 1,
+          "evidence": [
+            {
+              "made_fg_event_id": 86,
+              "foul_event_id": 77,
+              "drawn_event_ids": [
+                80
+              ],
+              "unmodeled_phases": [
+                "basket_with_retained_control",
+                "basket_before_foul_award"
+              ]
+            }
+          ]
+        }
+      },
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 86,
+          "foul_event_id": 77,
+          "drawn_event_ids": [
+            80
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401830206",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 517,
+          "foul_event_id": 519,
+          "drawn_event_ids": [
+            520
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Southern Ill.": 70,
+        "Belmont": 71
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 517,
+          "foul_event_id": 519,
+          "drawn_event_ids": [
+            520
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    },
+    {
+      "game_id": "401851579",
+      "before_eligible": true,
+      "before_ordering": "count_invariant",
+      "candidate_evidence": [
+        {
+          "made_fg_event_id": 41,
+          "foul_event_id": 40,
+          "drawn_event_ids": [
+            39
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ],
+      "after_eligible": true,
+      "after_ordering": "count_invariant",
+      "after_blockers": [],
+      "after_counts": {
+        "Chattanooga": 65,
+        "The Citadel": 64
+      },
+      "count_certificate": null,
+      "reference_override": false,
+      "independent_ledger_reason": "unmodeled_made_basket_foul_phase",
+      "independent_ledger_phase_evidence": [
+        {
+          "made_fg_event_id": 41,
+          "foul_event_id": 40,
+          "drawn_event_ids": [
+            39
+          ],
+          "unmodeled_phases": [
+            "basket_with_retained_control",
+            "basket_before_foul_award"
+          ]
+        }
+      ]
+    }
+  ]
+}

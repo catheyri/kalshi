@@ -1,0 +1,207 @@
+{
+  "created_at_utc": "2026-12-31T05:33:19.085427+00:00",
+  "regulation_cohorts": {
+    "earlier_random": {
+      "games": 596,
+      "old_total_bias": 0.30785313548657717,
+      "old_regulation_bias": 0.5343140467701343,
+      "old_ot_probability": 0.04453927878565436,
+      "observed_ot_rate": 0.06040268456375839,
+      "actual_ot_points": 1.2969798657718121,
+      "instrumented_decomposition": {
+        "v2": {
+          "points": {
+            "predicted": 79.35872942009229,
+            "actual": 78.83892617449665,
+            "bias": 0.5198032455956376
+          },
+          "fga": {
+            "predicted": 57.934317979236575,
+            "actual": 56.988255033557046,
+            "bias": 0.9460629456795302
+          },
+          "fta": {
+            "predicted": 24.614274197776847,
+            "actual": 25.303691275167786,
+            "bias": -0.6894170773909396
+          },
+          "turnovers": {
+            "predicted": 12.184743996434564,
+            "actual": 10.79026845637584,
+            "bias": 1.3944755400587248
+          },
+          "oreb": {
+            "predicted": 9.242806863464764,
+            "actual": 10.786912751677852,
+            "bias": -1.5441058882130871
+          },
+          "box_exposure": {
+            "predicted": 71.70653575922819,
+            "actual": 68.12523489932886,
+            "bias": 3.5813008598993283
+          },
+          "ot_fga": {
+            "predicted": 0.6717586645343959,
+            "actual": 0.8808724832214765,
+            "bias": -0.20911381868708054
+          }
+        },
+        "reference_only": {
+          "points": {
+            "predicted": 78.82662902422399,
+            "actual": 78.83892617449665,
+            "bias": -0.012297150272651007
+          },
+          "fga": {
+            "predicted": 57.62259464135906,
+            "actual": 56.988255033557046,
+            "bias": 0.6343396078020134
+          },
+          "fta": {
+            "predicted": 24.341361026635905,
+            "actual": 25.303691275167786,
+            "bias": -0.9623302485318792
+          },
+          "turnovers": {
+            "predicted": 12.149427170721477,
+            "actual": 10.79026845637584,
+            "bias": 1.3591587143456376
+          },
+          "oreb": {
+            "predicted": 9.193052970322986,
+            "actual": 10.786912751677852,
+            "bias": -1.5938597813548658
+          },
+          "box_exposure": {
+            "predicted": 71.28916769347735,
+            "actual": 68.12523489932886,
+            "bias": 3.1639327941484896
+          },
+          "ot_fga": {
+            "predicted": 0.6750668519295302,
+            "actual": 0.8808724832214765,
+            "bias": -0.20580563129194632
+          }
+        }
+      }
+    },
+    "previous_fresh": {
+      "games": 496,
+      "old_total_bias": 1.4679398075226815,
+      "old_regulation_bias": 0.7205269105972782,
+      "old_ot_probability": 0.04510104271673387,
+      "observed_ot_rate": 0.016129032258064516,
+      "actual_ot_points": 0.3387096774193548,
+      "instrumented_decomposition": {
+        "v2": {
+          "points": {
+            "predicted": 79.5310211489899,
+            "actual": 78.86666666666666,
+            "bias": 0.6643544823232324
+          },
+          "fga": {
+            "predicted": 57.94183830492424,
+            "actual": 56.77777777777778,
+            "bias": 1.1640605271464646
+          },
+          "fta": {
+            "predicted": 24.64192313762626,
+            "actual": 25.828282828282827,
+            "bias": -1.1863596906565657
+          },
+          "turnovers": {
+            "predicted": 12.176718355429292,
+            "actual": 11.212121212121213,
+            "bias": 0.9645971433080808
+          },
+          "oreb": {
+            "predicted": 9.233051215277778,
+            "actual": 10.58989898989899,
+            "bias": -1.3568477746212122
+          },
+          "box_exposure": {
+            "predicted": 71.72795162563132,
+            "actual": 68.76444444444444,
+            "bias": 2.9635071811868685
+          },
+          "ot_fga": {
+            "predicted": 0.6965573705808081,
+            "actual": 0.2101010101010101,
+            "bias": 0.48645636047979796
+          }
+        },
+        "reference_only": {
+          "points": {
+            "predicted": 78.99166469381314,
+            "actual": 78.86666666666666,
+            "bias": 0.12499802714646464
+          },
+          "fga": {
+            "predicted": 57.617116477272724,
+            "actual": 56.77777777777778,
+            "bias": 0.8393386994949495
+          },
+          "fta": {
+            "predicted": 24.358662799873738,
+            "actual": 25.828282828282827,
+            "bias": -1.469620028409091
+          },
+          "turnovers": {
+            "predicted": 12.151856455176768,
+            "actual": 11.212121212121213,
+            "bias": 0.9397352430555556
+          },
+          "oreb": {
+            "predicted": 9.178864820075757,
+            "actual": 10.58989898989899,
+            "bias": -1.4110341698232323
+          },
+          "box_exposure": {
+            "predicted": 71.30791974431818,
+            "actual": 68.76444444444444,
+            "bias": 2.543475299873737
+          },
+          "ot_fga": {
+            "predicted": 0.6887803819444445,
+            "actual": 0.2101010101010101,
+            "bias": 0.47867937184343434
+          }
+        }
+      }
+    }
+  },
+  "season_2026_ot_rate": 0.056362681603360755,
+  "old_ot_sample": {
+    "games": 314,
+    "periods": {
+      "3": 286,
+      "4": 25,
+      "5": 3
+    },
+    "terminal_periods": {
+      "3": 264,
+      "5": 8,
+      "4": 42
+    },
+    "actual_additional_ot_at_retrospectively_selected_state": 0.07961783439490445,
+    "actual_second_ot_from_first_ot_start": 0.1592356687898089
+  },
+  "pace_reference": {
+    "development": 68.3200682716493,
+    "frozen": 68.06794394181303,
+    "seasons": {
+      "2024": {
+        "games": 5566,
+        "mean": 68.3200682716493
+      },
+      "2025": {
+        "games": 5708,
+        "mean": 67.82209180098108
+      }
+    },
+    "source": "Observed regulation possessions per team from eligible training games only",
+    "old_development": 70.0,
+    "old_frozen": 68.9130095084412
+  },
+  "defaults_changed": false
+}

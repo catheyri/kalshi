@@ -1,0 +1,28 @@
+{
+  "version": "pace_drift_v1",
+  "warmup_season": 2024,
+  "validation_season": 2025,
+  "comparison_season": 2026,
+  "drift_std_per_30_days": [0, 0.25, 0.5, 1, 2],
+  "shrinkages": [1, 5, 15, 40],
+  "carryovers": [0, 0.5, 1],
+  "variants": ["calendar", "rotation"],
+  "training_lanes": ["strict", "combined"],
+  "observation_std": 4.0,
+  "baseline_prior": 70.0,
+  "baseline_penalty": 20.0,
+  "context_penalty": 20.0,
+  "target": "regulation possessions per team, unchanged v0 cohort and labels",
+  "cutoff": "00:00 UTC; only starts at least two UTC dates earlier",
+  "state": "constant season coefficients plus independent team random walks initialized at zero on November 1",
+  "process_variance": "monthly_std squared / 30 per elapsed day, for team deviations only",
+  "previous_season_prior": "unchanged flat v0 prior fits; carryover scales stable team means; drift resets to zero each season",
+  "observation_variance": "16 / label_reliability; zero reliability excluded",
+  "selection": "best validation MAE zero-drift and positive-drift candidate per lane/variant; prefer zero unless positive-minus-zero paired week-block interval has upper endpoint below zero; select lowest-MAE family recommendation",
+  "uncertainty": "paired calendar-week bootstrap, 2000 replicates, seed 20261230; descriptive, not adjusted for search",
+  "evaluation_status": "2026 was previously inspected and informed this model proposal; follow-up comparison only, not a fresh holdout",
+  "references": [
+    {"name": "v0_flat", "half_life": null, "shrinkage": 5, "carryover": 0.5, "variant": "rotation", "lane": "combined"},
+    {"name": "v0_decay30", "half_life": 30, "shrinkage": 1, "carryover": 0.5, "variant": "rotation", "lane": "combined"}
+  ]
+}

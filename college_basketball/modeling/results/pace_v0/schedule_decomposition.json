@@ -1,0 +1,20 @@
+{
+  "conference": {
+    "games": 3283,
+    "target": 67.21778860798051,
+    "prediction": 67.20817886099101,
+    "baseline": 69.36904618093254,
+    "context_effect": -2.1269356395940946,
+    "team_effects": -0.03393168034744014,
+    "residual": 0.00960974698950128
+  },
+  "nonconference": {
+    "games": 1874,
+    "target": 69.43810032017076,
+    "prediction": 69.5603428081423,
+    "baseline": 69.38028818815101,
+    "context_effect": 0.1331551341989623,
+    "team_effects": 0.04689948579230421,
+    "residual": -0.12224248797153278
+  }
+}

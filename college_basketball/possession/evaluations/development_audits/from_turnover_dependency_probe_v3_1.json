@@ -1,0 +1,3421 @@
+{
+  "summary": {
+    "affected": 122,
+    "gains": [
+      "401600131"
+    ],
+    "losses": [],
+    "accepted_count_changes": []
+  },
+  "results": [
+    {
+      "game_id": "401812335",
+      "edges": [
+        [
+          426,
+          428,
+          427
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Mercyhurst": 65,
+          "Le Moyne": 65
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Mercyhurst": 65,
+          "Le Moyne": 65
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401724869",
+      "edges": [
+        [
+          14,
+          9,
+          16
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Boston College": 82,
+          "Notre Dame": 83
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Boston College": 82,
+          "Notre Dame": 83
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401830281",
+      "edges": [
+        [
+          431,
+          433,
+          432
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "UIC": 68,
+          "Indiana St.": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "UIC": 68,
+          "Indiana St.": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401830885",
+      "edges": [
+        [
+          494,
+          496,
+          495
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "LSU": 69,
+          "DePaul": 68
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "LSU": 69,
+          "DePaul": 68
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401587249",
+      "edges": [
+        [
+          324,
+          326,
+          325
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Southeast Mo. St.": 88,
+          "Southern Ind.": 90
+        },
+        "blockers": [
+          "ambiguous_possession_count"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Southeast Mo. St.": 88,
+          "Southern Ind.": 90
+        },
+        "blockers": [
+          "ambiguous_possession_count"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401719146",
+      "edges": [
+        [
+          415,
+          417,
+          416
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Butler": 74,
+          "Georgetown": 74
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Butler": 74,
+          "Georgetown": 74
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401721744",
+      "edges": [
+        [
+          244,
+          242,
+          245
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Brown": 67,
+          "Penn": 66
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Brown": 67,
+          "Penn": 66
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401744546",
+      "edges": [
+        [
+          256,
+          258,
+          257
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Western Ky.": 68,
+          "FIU": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Western Ky.": 68,
+          "FIU": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401808678",
+      "edges": [
+        [
+          289,
+          291,
+          290
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Georgia St.": 69,
+          "Ga. Southern": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Georgia St.": 69,
+          "Ga. Southern": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401594449",
+      "edges": [
+        [
+          357,
+          359,
+          358
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Fresno St.": 63,
+          "Air Force": 63
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Fresno St.": 63,
+          "Air Force": 63
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401724707",
+      "edges": [
+        [
+          385,
+          384,
+          386
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Texas Southern": 66,
+          "Texas St.": 65
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Texas Southern": 66,
+          "Texas St.": 65
+        },
+        "blockers": [],
+        "status": "count_certified"
+      }
+    },
+    {
+      "game_id": "401597408",
+      "edges": [
+        [
+          210,
+          212,
+          211
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Southern Ill.": 66,
+          "North Dakota St.": 66
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Southern Ill.": 66,
+          "North Dakota St.": 66
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401600363",
+      "edges": [
+        [
+          198,
+          200,
+          199
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Nebraska": 74,
+          "Wisconsin": 75
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Nebraska": 74,
+          "Wisconsin": 75
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401722609",
+      "edges": [
+        [
+          62,
+          61,
+          63
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Southern Ind.": 78,
+          "Indiana St.": 77
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Southern Ind.": 78,
+          "Indiana St.": 77
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401700196",
+      "edges": [
+        [
+          285,
+          284,
+          286
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "FIU": 75,
+          "UTEP": 75
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "FIU": 75,
+          "UTEP": 75
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401573598",
+      "edges": [
+        [
+          354,
+          357,
+          356
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "UTEP": 82,
+          "Western Ky.": 83
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "UTEP": 82,
+          "Western Ky.": 83
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401823335",
+      "edges": [
+        [
+          70,
+          72,
+          71
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Long Beach St.": 75,
+          "CSU Bakersfield": 76
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Long Beach St.": 75,
+          "CSU Bakersfield": 76
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401625654",
+      "edges": [
+        [
+          404,
+          406,
+          405
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Stetson": 69,
+          "Queens (NC)": 68
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Stetson": 69,
+          "Queens (NC)": 68
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401711602",
+      "edges": [
+        [
+          164,
+          166,
+          165
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Austin Peay": 81,
+          "Eastern Ky.": 82
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Austin Peay": 81,
+          "Eastern Ky.": 82
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401719372",
+      "edges": [
+        [
+          284,
+          286,
+          285
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Northern Colo.": 81,
+          "Prairie View": 80
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Northern Colo.": 81,
+          "Prairie View": 80
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401597839",
+      "edges": [
+        [
+          453,
+          455,
+          454
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Duquesne": 72,
+          "Cleary": 72
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Duquesne": 72,
+          "Cleary": 72
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401597972",
+      "edges": [
+        [
+          81,
+          80,
+          82
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Boston U.": 65,
+          "Lehigh": 64
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Boston U.": 65,
+          "Lehigh": 64
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401604782",
+      "edges": [
+        [
+          401,
+          403,
+          402
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "A&M-Corpus Christi": 82,
+          "Dallas Christian": 81
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "A&M-Corpus Christi": 82,
+          "Dallas Christian": 81
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401593771",
+      "edges": [
+        [
+          172,
+          174,
+          173
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "La Salle": 69,
+          "Southern Ind.": 69
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "La Salle": 69,
+          "Southern Ind.": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401722042",
+      "edges": [
+        [
+          147,
+          146,
+          149
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Bethune-Cookman": 69,
+          "Mississippi Val.": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Bethune-Cookman": 69,
+          "Mississippi Val.": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401731990",
+      "edges": [
+        [
+          191,
+          190,
+          192
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Grambling": 76,
+          "Biblical Stud. (TX)": 77
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Grambling": 76,
+          "Biblical Stud. (TX)": 77
+        },
+        "blockers": [],
+        "status": "count_certified"
+      }
+    },
+    {
+      "game_id": "401601811",
+      "edges": [
+        [
+          332,
+          334,
+          333
+        ],
+        [
+          410,
+          412,
+          411
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "UNI": 72,
+          "Belmont": 72
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "UNI": 72,
+          "Belmont": 72
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401823736",
+      "edges": [
+        [
+          135,
+          137,
+          136
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Fresno St.": 72,
+          "CSU Bakersfield": 70
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Fresno St.": 72,
+          "CSU Bakersfield": 70
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401721852",
+      "edges": [
+        [
+          227,
+          229,
+          228
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 67,
+          "Navy": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 67,
+          "Navy": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401706279",
+      "edges": [
+        [
+          307,
+          306,
+          309
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Siena": 78,
+          "Canisius": 79
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Siena": 78,
+          "Canisius": 79
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401858194",
+      "edges": [
+        [
+          228,
+          227,
+          229
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Seattle U": 75,
+          "St. Thomas (MN)": 75
+        },
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Seattle U": 75,
+          "St. Thomas (MN)": 75
+        },
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401583832",
+      "edges": [
+        [
+          297,
+          299,
+          298
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Texas Southern": 74,
+          "Jackson St.": 73
+        },
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Texas Southern": 74,
+          "Jackson St.": 73
+        },
+        "blockers": [
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401587171",
+      "edges": [
+        [
+          393,
+          399,
+          397
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Princeton": 66,
+          "Bryn Athyn": 66
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Princeton": 66,
+          "Bryn Athyn": 66
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401573483",
+      "edges": [
+        [
+          264,
+          262,
+          266
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "UC Riverside": 71,
+          "UC Davis": 71
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "UC Riverside": 71,
+          "UC Davis": 71
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401812057",
+      "edges": [
+        [
+          510,
+          512,
+          511
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Hampton": 70,
+          "William & Mary": 72
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Hampton": 70,
+          "William & Mary": 72
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401813287",
+      "edges": [
+        [
+          286,
+          288,
+          287
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 74,
+          "Texas A&M": 73
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 74,
+          "Texas A&M": 73
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401722413",
+      "edges": [
+        [
+          8,
+          10,
+          9
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "UC San Diego": 73,
+          "Occidental": 72
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "UC San Diego": 73,
+          "Occidental": 72
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401598762",
+      "edges": [
+        [
+          24,
+          26,
+          25
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Boise St.": 66,
+          "Cal St. Fullerton": 64
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Boise St.": 66,
+          "Cal St. Fullerton": 64
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401582120",
+      "edges": [
+        [
+          571,
+          573,
+          572
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Fordham": 72,
+          "Norfolk St.": 73
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Fordham": 72,
+          "Norfolk St.": 73
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401827435",
+      "edges": [
+        [
+          535,
+          534,
+          536
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Tennessee": 66,
+          "Rutgers": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Tennessee": 66,
+          "Rutgers": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401587956",
+      "edges": [
+        [
+          369,
+          373,
+          372
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "The Citadel": 75,
+          "VMI": 74
+        },
+        "blockers": [
+          "incomplete_ft_trip",
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "The Citadel": 75,
+          "VMI": 74
+        },
+        "blockers": [
+          "incomplete_ft_trip",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401574640",
+      "edges": [
+        [
+          519,
+          521,
+          520
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Bethune-Cookman": 66,
+          "Alabama A&M": 68
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Bethune-Cookman": 66,
+          "Alabama A&M": 68
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401577695",
+      "edges": [
+        [
+          328,
+          330,
+          329
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Toledo": 73,
+          "UNI": 73
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Toledo": 73,
+          "UNI": 73
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401706299",
+      "edges": [
+        [
+          130,
+          128,
+          133
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Fairfield": 77,
+          "Quinnipiac": 77
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Fairfield": 77,
+          "Quinnipiac": 77
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401817636",
+      "edges": [
+        [
+          49,
+          48,
+          50
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Robert Morris": 60,
+          "Green Bay": 61
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Robert Morris": 60,
+          "Green Bay": 61
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401721793",
+      "edges": [
+        [
+          183,
+          182,
+          184
+        ],
+        [
+          183,
+          185,
+          184
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 63,
+          "New Hampshire": 63
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Holy Cross": 63,
+          "New Hampshire": 63
+        },
+        "blockers": [],
+        "status": "count_certified"
+      }
+    },
+    {
+      "game_id": "401749974",
+      "edges": [
+        [
+          213,
+          211,
+          215
+        ],
+        [
+          313,
+          315,
+          314
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Pepperdine": 68,
+          "LMU (CA)": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Pepperdine": 68,
+          "LMU (CA)": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401588631",
+      "edges": [
+        [
+          50,
+          47,
+          52
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Eastern Mich.": 66,
+          "Central Mich.": 66
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Eastern Mich.": 66,
+          "Central Mich.": 66
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401826740",
+      "edges": [
+        [
+          177,
+          179,
+          178
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 77,
+          "Denver": 77
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 77,
+          "Denver": 77
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401711736",
+      "edges": [
+        [
+          473,
+          472,
+          474
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "North Ala.": 73,
+          "Dalton St.": 73
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "North Ala.": 73,
+          "Dalton St.": 73
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401584400",
+      "edges": [
+        [
+          495,
+          494,
+          497
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Stonehill": 66,
+          "Army West Point": 65
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Stonehill": 66,
+          "Army West Point": 65
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401597944",
+      "edges": [
+        [
+          357,
+          356,
+          364
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "San Diego St.": 66,
+          "Colorado St.": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "San Diego St.": 66,
+          "Colorado St.": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401604209",
+      "edges": [
+        [
+          184,
+          186,
+          185
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 69,
+          "Notre Dame": 69
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 69,
+          "Notre Dame": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401819837",
+      "edges": [
+        [
+          432,
+          431,
+          434
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "BYU": 70,
+          "California Baptist": 69
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "BYU": 70,
+          "California Baptist": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401598047",
+      "edges": [
+        [
+          116,
+          118,
+          117
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "San Francisco": 69,
+          "Fresno St.": 68
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "San Francisco": 69,
+          "Fresno St.": 68
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401726459",
+      "edges": [
+        [
+          253,
+          252,
+          254
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "SFA": 74,
+          "Northwestern St.": 74
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "SFA": 74,
+          "Northwestern St.": 74
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401594407",
+      "edges": [
+        [
+          237,
+          236,
+          239
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Norfolk St.": 81,
+          "Virginia-Lynchburg": 81
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Norfolk St.": 81,
+          "Virginia-Lynchburg": 81
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401581513",
+      "edges": [
+        [
+          297,
+          306,
+          305
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Weber St.": 74,
+          "Yale": 73
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Weber St.": 74,
+          "Yale": 73
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401587923",
+      "edges": [
+        [
+          219,
+          221,
+          220
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Wofford": 67,
+          "Chattanooga": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Wofford": 67,
+          "Chattanooga": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401581086",
+      "edges": [
+        [
+          283,
+          282,
+          286
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Massachusetts": 84,
+          "UMass Lowell": 84
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Massachusetts": 84,
+          "UMass Lowell": 84
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401587747",
+      "edges": [
+        [
+          305,
+          307,
+          306
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Detroit Mercy": 71,
+          "Wright St.": 71
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Detroit Mercy": 71,
+          "Wright St.": 71
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401589723",
+      "edges": [
+        [
+          478,
+          480,
+          479
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Saint Mary's (CA)": 66,
+          "San Diego": 65
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Saint Mary's (CA)": 66,
+          "San Diego": 65
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401700309",
+      "edges": [
+        [
+          82,
+          81,
+          86
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Western Ill.": 64,
+          "Tennessee St.": 63
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Western Ill.": 64,
+          "Tennessee St.": 63
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401715378",
+      "edges": [
+        [
+          67,
+          69,
+          68
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Iowa": 77,
+          "East Texas A&M": 77
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Iowa": 77,
+          "East Texas A&M": 77
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401715308",
+      "edges": [
+        [
+          417,
+          419,
+          418
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Missouri": 70,
+          "Howard": 70
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Missouri": 70,
+          "Howard": 70
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401604387",
+      "edges": [
+        [
+          41,
+          40,
+          42
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Weber St.": 80,
+          "Navajo Tech": 80
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Weber St.": 80,
+          "Navajo Tech": 80
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401594114",
+      "edges": [
+        [
+          240,
+          242,
+          241
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "UC San Diego": 60,
+          "San Diego St.": 60
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "UC San Diego": 60,
+          "San Diego St.": 60
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401806418",
+      "edges": [
+        [
+          458,
+          460,
+          459
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "SIUE": 67,
+          "Southern Ind.": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "SIUE": 67,
+          "Southern Ind.": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401583821",
+      "edges": [
+        [
+          57,
+          60,
+          59
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Alabama St.": 74,
+          "Jackson St.": 74
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Alabama St.": 74,
+          "Jackson St.": 74
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401722060",
+      "edges": [
+        [
+          127,
+          129,
+          128
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Jackson St.": 78,
+          "Florida A&M": 79
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Jackson St.": 78,
+          "Florida A&M": 79
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401721949",
+      "edges": [
+        [
+          434,
+          432,
+          435
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Vanderbilt": 73,
+          "Austin Peay": 73
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Vanderbilt": 73,
+          "Austin Peay": 73
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401720899",
+      "edges": [
+        [
+          23,
+          21,
+          25
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "South Dakota": 66,
+          "Idaho St.": 65
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "South Dakota": 66,
+          "Idaho St.": 65
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401724778",
+      "edges": [
+        [
+          189,
+          191,
+          190
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Clemson": 71,
+          "Wake Forest": 69
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Clemson": 71,
+          "Wake Forest": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401812583",
+      "edges": [
+        [
+          333,
+          340,
+          337
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "George Mason": 70,
+          "Penn": 68
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "George Mason": 70,
+          "Penn": 68
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401743890",
+      "edges": [
+        [
+          127,
+          129,
+          128
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "High Point": 60,
+          "Radford": 58
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "High Point": 60,
+          "Radford": 58
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401604097",
+      "edges": [
+        [
+          423,
+          421,
+          426
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 75,
+          "Pittsburgh": 76
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 75,
+          "Pittsburgh": 76
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401808246",
+      "edges": [
+        [
+          430,
+          432,
+          431
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Missouri": 67,
+          "Vanderbilt": 69
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Missouri": 67,
+          "Vanderbilt": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401823265",
+      "edges": [
+        [
+          62,
+          65,
+          64
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "CSUN": 74,
+          "UC Santa Barbara": 74
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "CSUN": 74,
+          "UC Santa Barbara": 74
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401607419",
+      "edges": [
+        [
+          254,
+          256,
+          255
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Utah": 75,
+          "Arizona St.": 76
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Utah": 75,
+          "Arizona St.": 76
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401826732",
+      "edges": [
+        [
+          195,
+          197,
+          196
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "App State": 63,
+          "N.C. Central": 64
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "App State": 63,
+          "N.C. Central": 64
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401579105",
+      "edges": [
+        [
+          683,
+          685,
+          684
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Samford": 96,
+          "Alabama A&M": 96
+        },
+        "blockers": [
+          "ambiguous_possession_count"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Samford": 96,
+          "Alabama A&M": 96
+        },
+        "blockers": [
+          "ambiguous_possession_count"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401601913",
+      "edges": [
+        [
+          164,
+          166,
+          165
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Indiana St.": 77,
+          "UIC": 76
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Indiana St.": 77,
+          "UIC": 76
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401700209",
+      "edges": [
+        [
+          187,
+          189,
+          188
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "UTEP": 80,
+          "Kennesaw St.": 81
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "UTEP": 80,
+          "Kennesaw St.": 81
+        },
+        "blockers": [
+          "large_box_estimate_gap",
+          "large_provider_count_gap",
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401827056",
+      "edges": [
+        [
+          324,
+          326,
+          325
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "N.C. Central": 70,
+          "Longwood": 71
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "N.C. Central": 70,
+          "Longwood": 71
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401711749",
+      "edges": [
+        [
+          479,
+          481,
+          480
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Ga. Southern": 84,
+          "North Florida": 84
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Ga. Southern": 84,
+          "North Florida": 84
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401723721",
+      "edges": [
+        [
+          457,
+          459,
+          458
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Delaware St.": 76,
+          "N.C. Central": 76
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Delaware St.": 76,
+          "N.C. Central": 76
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401587188",
+      "edges": [
+        [
+          43,
+          41,
+          44
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Vermont": 62,
+          "Yale": 61
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Vermont": 62,
+          "Yale": 61
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401808482",
+      "edges": [
+        [
+          65,
+          64,
+          66
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Idaho": 72,
+          "Idaho St.": 72
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Idaho": 72,
+          "Idaho St.": 72
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401586907",
+      "edges": [
+        [
+          423,
+          425,
+          424
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Florida St.": 64,
+          "SMU": 66
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Florida St.": 64,
+          "SMU": 66
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401724923",
+      "edges": [
+        [
+          353,
+          355,
+          354
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Syracuse": 70,
+          "Virginia": 69
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Syracuse": 70,
+          "Virginia": 69
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401716075",
+      "edges": [
+        [
+          416,
+          420,
+          417
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Southeastern La.": 68,
+          "Lamar University": 68
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Southeastern La.": 68,
+          "Lamar University": 68
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401808145",
+      "edges": [
+        [
+          80,
+          82,
+          81
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Arkansas": 75,
+          "Tennessee": 75
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Arkansas": 75,
+          "Tennessee": 75
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401584390",
+      "edges": [
+        [
+          453,
+          451,
+          454
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Lake Erie": 77,
+          "Utah Tech": 77
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Lake Erie": 77,
+          "Utah Tech": 77
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401829270",
+      "edges": [
+        [
+          473,
+          475,
+          474
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Pepperdine": 75,
+          "Washington St.": 76
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Pepperdine": 75,
+          "Washington St.": 76
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401596871",
+      "edges": [
+        [
+          172,
+          174,
+          173
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Saint Joseph's": 66,
+          "George Mason": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Saint Joseph's": 66,
+          "George Mason": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401824131",
+      "edges": [
+        [
+          342,
+          341,
+          343
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "UC Davis": 73,
+          "Seattle U": 73
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "UC Davis": 73,
+          "Seattle U": 73
+        },
+        "blockers": [],
+        "status": "count_certified"
+      }
+    },
+    {
+      "game_id": "401582149",
+      "edges": [
+        [
+          395,
+          397,
+          396
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "FGCU": 61,
+          "Norfolk St.": 62
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "FGCU": 61,
+          "Norfolk St.": 62
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401820638",
+      "edges": [
+        [
+          15,
+          17,
+          16
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "NC State": 72,
+          "Wake Forest": 72
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "NC State": 72,
+          "Wake Forest": 72
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401857754",
+      "edges": [
+        [
+          258,
+          257,
+          259
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "IU Indy": 69,
+          "Purdue Fort Wayne": 69
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "IU Indy": 69,
+          "Purdue Fort Wayne": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401593850",
+      "edges": [
+        [
+          490,
+          492,
+          491
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Navy": 69,
+          "Temple": 69
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Navy": 69,
+          "Temple": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401830309",
+      "edges": [
+        [
+          249,
+          248,
+          250
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Murray St.": 73,
+          "Evansville": 73
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Murray St.": 73,
+          "Evansville": 73
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401725576",
+      "edges": [
+        [
+          425,
+          423,
+          428
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "South Fla.": 86,
+          "Temple": 87
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "South Fla.": 86,
+          "Temple": 87
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401715694",
+      "edges": [
+        [
+          187,
+          189,
+          188
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Stanford": 61,
+          "Northern Ariz.": 61
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Stanford": 61,
+          "Northern Ariz.": 61
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401722593",
+      "edges": [
+        [
+          345,
+          347,
+          346
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Evansville": 80,
+          "Green Bay": 81
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Evansville": 80,
+          "Green Bay": 81
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401721186",
+      "edges": [
+        [
+          279,
+          284,
+          280
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Stonehill": 62,
+          "Mercyhurst": 63
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Stonehill": 62,
+          "Mercyhurst": 63
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401706717",
+      "edges": [
+        [
+          175,
+          173,
+          177
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Saint Mary's (CA)": 63,
+          "Gonzaga": 62
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Saint Mary's (CA)": 63,
+          "Gonzaga": 62
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401808910",
+      "edges": [
+        [
+          282,
+          284,
+          283
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "New Orleans": 67,
+          "Northwestern St.": 67
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "New Orleans": 67,
+          "Northwestern St.": 67
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401729807",
+      "edges": [
+        [
+          440,
+          442,
+          441
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Loyola Chicago": 74,
+          "Col. of Charleston": 76
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Loyola Chicago": 74,
+          "Col. of Charleston": 76
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401573562",
+      "edges": [
+        [
+          10,
+          12,
+          11
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "UC Davis": 64,
+          "Hawaii": 64
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "UC Davis": 64,
+          "Hawaii": 64
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401594035",
+      "edges": [
+        [
+          380,
+          382,
+          381
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Portland St.": 75,
+          "Lewis & Clark": 75
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Portland St.": 75,
+          "Lewis & Clark": 75
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401600671",
+      "edges": [
+        [
+          293,
+          295,
+          294
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Elon": 65,
+          "UNCW": 66
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Elon": 65,
+          "UNCW": 66
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401817457",
+      "edges": [
+        [
+          534,
+          533,
+          535
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "SMU": 80,
+          "Arkansas St.": 81
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "SMU": 80,
+          "Arkansas St.": 81
+        },
+        "blockers": [],
+        "status": "count_certified"
+      }
+    },
+    {
+      "game_id": "401581679",
+      "edges": [
+        [
+          396,
+          398,
+          397
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "South Alabama": 71,
+          "Louisiana": 71
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "South Alabama": 71,
+          "Louisiana": 71
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401727414",
+      "edges": [
+        [
+          226,
+          225,
+          227
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Western Caro.": 78,
+          "Truett-McConnell": 78
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ]
+      },
+      "prototype": {
+        "eligible": false,
+        "counts": {
+          "Western Caro.": 78,
+          "Truett-McConnell": 78
+        },
+        "blockers": [
+          "no_consistent_event_order"
+        ],
+        "status": "unresolved"
+      }
+    },
+    {
+      "game_id": "401581167",
+      "edges": [
+        [
+          491,
+          493,
+          492
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Butler": 87,
+          "California": 88
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Butler": 87,
+          "California": 88
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401580074",
+      "edges": [
+        [
+          304,
+          301,
+          305
+        ],
+        [
+          309,
+          308,
+          310
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "North Dakota": 78,
+          "Omaha": 78
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "North Dakota": 78,
+          "Omaha": 78
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401600131",
+      "edges": [
+        [
+          242,
+          240,
+          244
+        ]
+      ],
+      "baseline": {
+        "eligible": false,
+        "counts": {
+          "Oklahoma St.": 70,
+          "Abilene Christian": 71
+        },
+        "blockers": [
+          "ambiguous_possession_count"
+        ]
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 69,
+          "Abilene Christian": 69
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401827707",
+      "edges": [
+        [
+          169,
+          173,
+          171
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 70,
+          "Kansas": 70
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Arizona": 70,
+          "Kansas": 70
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401813295",
+      "edges": [
+        [
+          285,
+          287,
+          286
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 75,
+          "Kansas City": 74
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Oklahoma St.": 75,
+          "Kansas City": 74
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401594584",
+      "edges": [
+        [
+          418,
+          420,
+          419
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Wofford": 72,
+          "Ky. Christian": 73
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Wofford": 72,
+          "Ky. Christian": 73
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401573568",
+      "edges": [
+        [
+          366,
+          368,
+          367
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Cal St. Fullerton": 68,
+          "UC Santa Barbara": 68
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Cal St. Fullerton": 68,
+          "UC Santa Barbara": 68
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    },
+    {
+      "game_id": "401604142",
+      "edges": [
+        [
+          408,
+          411,
+          410
+        ]
+      ],
+      "baseline": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 75,
+          "Florida St.": 77
+        },
+        "blockers": []
+      },
+      "prototype": {
+        "eligible": true,
+        "counts": {
+          "Syracuse": 75,
+          "Florida St.": 77
+        },
+        "blockers": [],
+        "status": "count_invariant"
+      }
+    }
+  ],
+  "created_at_utc": "2026-12-29T21:40:24.927819+00:00",
+  "scope": "Read-only paired development evaluation; no new holdout inspected. Existing source events and all statistical validation gates remain intact.",
+  "production_status": "Implemented with stricter unchanged-clock and named-player guards in source_control_dependencies.py; focused graph regression and negative evidence tests pass."
+}
