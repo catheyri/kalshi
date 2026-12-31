@@ -1,0 +1,77 @@
+{
+  "created_at_utc": "2026-12-31T09:21:13.638573+00:00",
+  "audit": {
+    "2026_games": 1200,
+    "2026_fga_verified": 1200,
+    "2026_fta_verified": 1200,
+    "primitive_final_scoring_mismatch_states": 10,
+    "2027_games": 600,
+    "2027_fga_verified": 600,
+    "2027_fta_verified": 600
+  },
+  "states_by_scope": {
+    "primary": 6659,
+    "pending_primary": 1037,
+    "external": 3333,
+    "pending_external": 543
+  },
+  "games_by_scope": {
+    "external": 600,
+    "pending_external": 386,
+    "pending_primary": 733,
+    "primary": 1198
+  },
+  "states_sha256": "105e10a00505fcae30039fa08919f2a49a65e3a62c9779a85423f66208ae6edc",
+  "checkpoints": {
+    "halftime": {
+      "states": 1792,
+      "games": 1792
+    },
+    "p1_600": {
+      "states": 1654,
+      "games": 1654
+    },
+    "p2_120": {
+      "states": 1609,
+      "games": 1609
+    },
+    "p2_240": {
+      "states": 1635,
+      "games": 1635
+    },
+    "p2_300": {
+      "states": 1649,
+      "games": 1649
+    },
+    "p2_600": {
+      "states": 1653,
+      "games": 1653
+    },
+    "pending_p1_600": {
+      "states": 195,
+      "games": 195
+    },
+    "pending_p2_120": {
+      "states": 382,
+      "games": 382
+    },
+    "pending_p2_240": {
+      "states": 367,
+      "games": 367
+    },
+    "pending_p2_300": {
+      "states": 366,
+      "games": 366
+    },
+    "pending_p2_600": {
+      "states": 270,
+      "games": 270
+    }
+  },
+  "selected_without_states": [
+    "401828154",
+    "401829315"
+  ],
+  "selected_games": 1800,
+  "defaults_changed": false
+}

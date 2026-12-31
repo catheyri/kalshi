@@ -1,0 +1,51 @@
+{
+  "verified_utc": "2026-12-31T09:49:09.798256+00:00",
+  "release_id": "cbb-defaults-2026-12-31-strong-total-anchor",
+  "default_runtime_tests": {
+    "passed": 19,
+    "command": "python -m unittest discover -s college_basketball/modeling/defaults -p 'test_*.py' -v"
+  },
+  "study_tests": {
+    "passed": 6,
+    "command": "python -m unittest discover -s college_basketball/modeling/market_anchor_tails_v2 -p 'test_experiment.py' -v"
+  },
+  "portable_without_ignored_data": {
+    "passed": true,
+    "data_directory_present": false,
+    "copied_modules": [
+      "defaults",
+      "live_v1",
+      "live_fouls_v2"
+    ],
+    "states": 4,
+    "draws_per_head": 128,
+    "total_means": [
+      136.375,
+      155.8828125,
+      156.796875,
+      152.3671875
+    ]
+  },
+  "golden_fixtures": {
+    "games": 2,
+    "states": 8,
+    "draws_per_head": 2048,
+    "exact_fitted_shifts": true,
+    "exact_promoted_paths": true,
+    "old_half_anchor_fixtures_retained": true
+  },
+  "runtime_source_sha256": {
+    "modeling/defaults/market_backend.py": "31dd46f8591e1a7d64a5a239b1918401f3a45ce64b0fc823bbc8eee27cba1b18",
+    "modeling/defaults/registry.json": "b47852d91077fa0d2dd2db7fb239cd769b4c23d69252a343d658787ea1f461c1",
+    "modeling/defaults/test_market_defaults.py": "96630e2bc2a56faa5ea0e629c6cd8b8197ec4fecc59af39aa42207d4d3c230d4",
+    "modeling/defaults/test_strong_total_defaults.py": "680be97b385728ba56c2187030efcb84989328968b8bf8f2d5de26fbe57ca8f0",
+    "modeling/defaults/strong_total_test_fixtures.json": "7d9001a88205f2c38164be6caafeccc29f0d5cc80e67c2040b275b98b31cfa68",
+    "modeling/defaults/strong_total_test_paths.npz": "7a4127651c9ba0a3dffdad775df2dea062603866fe862007f9531170dcbc6df2"
+  },
+  "fitted_assets_unchanged": {
+    "weights/live.json": "e7eec8ba0c06d1bfc77af62dac3176bee45368986d462aa167877f79b97b3bab",
+    "weights/live.npz": "93fee5b203919dedbfee4be692033993f4ca690a6c48b94c3c524605f6ee26bb",
+    "weights/pregame.json": "d3e599a5f56f0f9f7c12af278bc5d37818e44e6de5be2e4c7484f90419e63f54",
+    "weights/pregame.npz": "1f99cdccc918fcf933ce7cede89b3821a229043ad37eb41daaa95dd0217cc780"
+  }
+}

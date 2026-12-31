@@ -1,0 +1,3131 @@
+{
+  "selected": {
+    "winner": "winner_100",
+    "total": "joint_100",
+    "margin": "joint_75"
+  },
+  "summaries": {
+    "test_mar_apr_2026/primary": {
+      "games": 200,
+      "states": 1122,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.13510813830296198,
+          "win_logloss": 0.4026184056227236,
+          "total_crps": 6.574432255983353,
+          "margin_crps": 4.311184929728507,
+          "total_bias": 1.1257500813802084,
+          "margin_bias": 0.2796836751302083,
+          "total_line_brier": 0.1822266061250751,
+          "spread_line_brier": 0.16031132334286405,
+          "joint_brier": 0.5482277447314612
+        },
+        "winner_75": {
+          "win_brier": 0.1351104587316513,
+          "win_logloss": 0.40178091395563525,
+          "total_crps": 6.563250003298124,
+          "margin_crps": 4.318832663615544,
+          "total_bias": 1.075618570963541,
+          "margin_bias": 0.5332118326822917,
+          "total_line_brier": 0.18147221529547544,
+          "spread_line_brier": 0.15999035591522032,
+          "joint_brier": 0.5470498238017852
+        },
+        "winner_100": {
+          "win_brier": 0.13537744798262913,
+          "win_logloss": 0.40212796043570437,
+          "total_crps": 6.565464058299858,
+          "margin_crps": 4.334165095070998,
+          "total_bias": 1.0198057047526041,
+          "margin_bias": 0.7943705647786458,
+          "total_line_brier": 0.18156999081851327,
+          "spread_line_brier": 0.15955899488884967,
+          "joint_brier": 0.5465199050631327
+        },
+        "joint_50": {
+          "win_brier": 0.13514210478464764,
+          "win_logloss": 0.40237871864558544,
+          "total_crps": 6.38448563361168,
+          "margin_crps": 4.309148669838906,
+          "total_bias": 0.20502148437499992,
+          "margin_bias": 0.2823221028645833,
+          "total_line_brier": 0.1740169445248636,
+          "spread_line_brier": 0.16004507990227532,
+          "joint_brier": 0.5396463356766047
+        },
+        "joint_75": {
+          "win_brier": 0.13520496519406636,
+          "win_logloss": 0.4018734284672982,
+          "total_crps": 6.319261365969976,
+          "margin_crps": 4.313851149161657,
+          "total_bias": -0.3216079101562499,
+          "margin_bias": 0.5323767089843751,
+          "total_line_brier": 0.17119689805834903,
+          "spread_line_brier": 0.15948792646840676,
+          "joint_brier": 0.5356185480447588
+        },
+        "joint_100": {
+          "win_brier": 0.13539825224876403,
+          "win_logloss": 0.40199614293913327,
+          "total_crps": 6.284238830983639,
+          "margin_crps": 4.329598065157731,
+          "total_bias": -0.8447650960286458,
+          "margin_bias": 0.8065298258463541,
+          "total_line_brier": 0.16844877882224776,
+          "spread_line_brier": 0.15977283062803788,
+          "joint_brier": 0.5324929449010023
+        }
+      }
+    },
+    "test_mar_apr_2026/total_available": {
+      "games": 187,
+      "states": 1052,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.13377407336617536,
+          "win_logloss": 0.40008439986319977,
+          "total_crps": 6.413028976539026,
+          "margin_crps": 4.275647316047002,
+          "total_bias": 1.5744838667000889,
+          "margin_bias": 0.05550069281974156,
+          "total_line_brier": 0.1822266061250751,
+          "spread_line_brier": 0.1588356845519122,
+          "joint_brier": 0.5482277447314612
+        },
+        "winner_75": {
+          "win_brier": 0.13365407478788108,
+          "win_logloss": 0.3990543176245552,
+          "total_crps": 6.402603160038777,
+          "margin_crps": 4.279371902649416,
+          "total_bias": 1.5234806706773616,
+          "margin_bias": 0.3201482599431818,
+          "total_line_brier": 0.18147221529547544,
+          "spread_line_brier": 0.15841353713084882,
+          "joint_brier": 0.5470498238017852
+        },
+        "winner_100": {
+          "win_brier": 0.13400780512899851,
+          "win_logloss": 0.39967445942692176,
+          "total_crps": 6.402690041490204,
+          "margin_crps": 4.291909747561457,
+          "total_bias": 1.4690336122019831,
+          "margin_bias": 0.5879526393298795,
+          "total_line_brier": 0.18156999081851327,
+          "spread_line_brier": 0.15798226363306167,
+          "joint_brier": 0.5465199050631327
+        },
+        "joint_50": {
+          "win_brier": 0.13381040115407444,
+          "win_logloss": 0.39982805015503053,
+          "total_crps": 6.209877508761835,
+          "margin_crps": 4.273469497983256,
+          "total_bias": 0.5897473993148395,
+          "margin_bias": 0.058322540663992894,
+          "total_line_brier": 0.1740169445248636,
+          "spread_line_brier": 0.1585594747793228,
+          "joint_brier": 0.5396463356766047
+        },
+        "joint_75": {
+          "win_brier": 0.1337551512182715,
+          "win_logloss": 0.39915326362633374,
+          "total_crps": 6.141652745784072,
+          "margin_crps": 4.274044079704081,
+          "total_bias": 0.029120797821969732,
+          "margin_bias": 0.31925507951760246,
+          "total_line_brier": 0.17119689805834903,
+          "spread_line_brier": 0.15789230016463582,
+          "joint_brier": 0.5356185480447588
+        },
+        "joint_100": {
+          "win_brier": 0.13403005568101445,
+          "win_logloss": 0.3995334781471666,
+          "total_crps": 6.101914397301734,
+          "margin_crps": 4.287025223590049,
+          "total_bias": -0.5251597576175357,
+          "margin_bias": 0.6009571966215463,
+          "total_line_brier": 0.16844877882224776,
+          "spread_line_brier": 0.15820410391863657,
+          "joint_brier": 0.5324929449010023
+        }
+      }
+    },
+    "test_mar_apr_2026/pregame": {
+      "games": 200,
+      "states": 200,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.20302941918373107,
+          "win_logloss": 0.5871385780024382,
+          "total_crps": 9.579012199640275,
+          "margin_crps": 6.338287857770919,
+          "total_bias": 4.73428955078125,
+          "margin_bias": 0.34160400390625,
+          "total_line_brier": 0.28172032335862757,
+          "spread_line_brier": 0.25133892924515244,
+          "joint_brier": 0.7823985247688497
+        },
+        "winner_75": {
+          "win_brier": 0.2043517768383026,
+          "win_logloss": 0.5883775505095745,
+          "total_crps": 9.55030397415161,
+          "margin_crps": 6.389309785366058,
+          "total_bias": 4.6662548828125,
+          "margin_bias": 0.887041015625,
+          "total_line_brier": 0.2812719587336249,
+          "spread_line_brier": 0.2523797172861001,
+          "joint_brier": 0.7839381325053659
+        },
+        "winner_100": {
+          "win_brier": 0.20481983542442322,
+          "win_logloss": 0.588899306201835,
+          "total_crps": 9.554563230276107,
+          "margin_crps": 6.435206464529037,
+          "total_bias": 4.62193115234375,
+          "margin_bias": 1.47958251953125,
+          "total_line_brier": 0.2807659784102822,
+          "spread_line_brier": 0.25214972446874245,
+          "joint_brier": 0.7841871536989263
+        },
+        "joint_50": {
+          "win_brier": 0.2023309028148651,
+          "win_logloss": 0.5853740863033146,
+          "total_crps": 8.999357810020447,
+          "margin_crps": 6.331190605163574,
+          "total_bias": 2.784873046875,
+          "margin_bias": 0.3623193359375,
+          "total_line_brier": 0.2598347396136605,
+          "spread_line_brier": 0.25202126355515314,
+          "joint_brier": 0.7632203433602889
+        },
+        "joint_75": {
+          "win_brier": 0.20462018609046936,
+          "win_logloss": 0.5886561501379426,
+          "total_crps": 8.796112813949584,
+          "margin_crps": 6.36840452671051,
+          "total_bias": 1.67796875,
+          "margin_bias": 0.9137939453125,
+          "total_line_brier": 0.251512108002117,
+          "spread_line_brier": 0.2517732738219586,
+          "joint_brier": 0.7549940226549771
+        },
+        "joint_100": {
+          "win_brier": 0.2052309989929199,
+          "win_logloss": 0.5890624668266529,
+          "total_crps": 8.658611847162247,
+          "margin_crps": 6.423104766607285,
+          "total_bias": 0.59758544921875,
+          "margin_bias": 1.51381103515625,
+          "total_line_brier": 0.24427673140949108,
+          "spread_line_brier": 0.2530587100491081,
+          "joint_brier": 0.7482052078859054
+        }
+      }
+    },
+    "test_mar_apr_2026/p1_600": {
+      "games": 180,
+      "states": 180,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.18629450268215603,
+          "win_logloss": 0.5447679171584923,
+          "total_crps": 8.129350924491883,
+          "margin_crps": 5.949779955546061,
+          "total_bias": 2.5702256944444444,
+          "margin_bias": 0.4251736111111111,
+          "total_line_brier": 0.23593910064922988,
+          "spread_line_brier": 0.22601338912700786,
+          "joint_brier": 0.7153709795348038
+        },
+        "winner_75": {
+          "win_brier": 0.1862307588259379,
+          "win_logloss": 0.5432639686988538,
+          "total_crps": 8.102016301949819,
+          "margin_crps": 5.959531780083974,
+          "total_bias": 2.4677435980902778,
+          "margin_bias": 0.8417833116319444,
+          "total_line_brier": 0.23447032087653347,
+          "spread_line_brier": 0.22629786222830586,
+          "joint_brier": 0.7122420672128892
+        },
+        "winner_100": {
+          "win_brier": 0.18561518324746026,
+          "win_logloss": 0.5408421980502205,
+          "total_crps": 8.113462075922225,
+          "margin_crps": 5.9774888184335495,
+          "total_bias": 2.3712863498263888,
+          "margin_bias": 1.2726264105902778,
+          "total_line_brier": 0.2341017483254156,
+          "spread_line_brier": 0.22544409214765176,
+          "joint_brier": 0.710307149492072
+        },
+        "joint_50": {
+          "win_brier": 0.18595026863945854,
+          "win_logloss": 0.5433100544646717,
+          "total_crps": 7.778072430027856,
+          "margin_crps": 5.938608745733897,
+          "total_bias": 1.0613525390625,
+          "margin_bias": 0.41691351996527776,
+          "total_line_brier": 0.22113747286373342,
+          "spread_line_brier": 0.22580607869159217,
+          "joint_brier": 0.7007233235962997
+        },
+        "joint_75": {
+          "win_brier": 0.18586424324247572,
+          "win_logloss": 0.5421359232702029,
+          "total_crps": 7.64236171775394,
+          "margin_crps": 5.95200347105662,
+          "total_bias": 0.24212239583333334,
+          "margin_bias": 0.80634765625,
+          "total_line_brier": 0.2162257933757714,
+          "spread_line_brier": 0.22533530613471722,
+          "joint_brier": 0.6929047940045419
+        },
+        "joint_100": {
+          "win_brier": 0.18576464917924668,
+          "win_logloss": 0.540646812193634,
+          "total_crps": 7.585352619489034,
+          "margin_crps": 5.978827918900384,
+          "total_bias": -0.5994574652777778,
+          "margin_bias": 1.255251736111111,
+          "total_line_brier": 0.2128630093568881,
+          "spread_line_brier": 0.22673962582116838,
+          "joint_brier": 0.6889874018155612
+        }
+      }
+    },
+    "test_mar_apr_2026/halftime": {
+      "games": 199,
+      "states": 199,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.15542779975201018,
+          "win_logloss": 0.45592996517897694,
+          "total_crps": 7.077479483494208,
+          "margin_crps": 4.9101470067872475,
+          "total_bias": 1.7342007891017588,
+          "margin_bias": -0.26602985631281406,
+          "total_line_brier": 0.19842997674019106,
+          "spread_line_brier": 0.18138469068497573,
+          "joint_brier": 0.6138475479618195
+        },
+        "winner_75": {
+          "win_brier": 0.1542336964727047,
+          "win_logloss": 0.45249345459066387,
+          "total_crps": 7.079458718323828,
+          "margin_crps": 4.862266662731842,
+          "total_bias": 1.680256752512563,
+          "margin_bias": -0.004107451319095477,
+          "total_line_brier": 0.1967642948191653,
+          "spread_line_brier": 0.17969702068388152,
+          "joint_brier": 0.6102370164727652
+        },
+        "winner_100": {
+          "win_brier": 0.15455540340749463,
+          "win_logloss": 0.45298058935131513,
+          "total_crps": 7.07754695115976,
+          "margin_crps": 4.86736756712947,
+          "total_bias": 1.5900989321608041,
+          "margin_bias": 0.2664347126256281,
+          "total_line_brier": 0.19721618647216468,
+          "spread_line_brier": 0.1788281628504936,
+          "joint_brier": 0.6074929365547754
+        },
+        "joint_50": {
+          "win_brier": 0.15704610359728635,
+          "win_logloss": 0.45949348076642677,
+          "total_crps": 6.907189529744824,
+          "margin_crps": 4.91533898588401,
+          "total_bias": 0.732421875,
+          "margin_bias": -0.2555894707914573,
+          "total_line_brier": 0.18997513863348192,
+          "spread_line_brier": 0.18186056428622704,
+          "joint_brier": 0.6046808176143195
+        },
+        "joint_75": {
+          "win_brier": 0.15414985220635954,
+          "win_logloss": 0.45207183760545766,
+          "total_crps": 6.835881616601992,
+          "margin_crps": 4.867193694090723,
+          "total_bias": 0.1672915358040201,
+          "margin_bias": -0.006011502826633166,
+          "total_line_brier": 0.18740475305946924,
+          "spread_line_brier": 0.1792676127636371,
+          "joint_brier": 0.596537220862604
+        },
+        "joint_100": {
+          "win_brier": 0.15488708917819075,
+          "win_logloss": 0.4532984157374781,
+          "total_crps": 6.802339321404845,
+          "margin_crps": 4.856846095329553,
+          "total_bias": -0.37740460113065327,
+          "margin_bias": 0.29078497958542715,
+          "total_line_brier": 0.18389642110434912,
+          "spread_line_brier": 0.17831824727626663,
+          "joint_brier": 0.591039260228475
+        }
+      }
+    },
+    "test_mar_apr_2026/p2_600": {
+      "games": 185,
+      "states": 185,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.10832829217653017,
+          "win_logloss": 0.33302679426050447,
+          "total_crps": 5.389412760090184,
+          "margin_crps": 3.544139389089636,
+          "total_bias": 0.06615551097972973,
+          "margin_bias": 0.08235061233108108,
+          "total_line_brier": 0.13654277917277607,
+          "spread_line_brier": 0.12392357208209331,
+          "joint_brier": 0.4507490058854825
+        },
+        "winner_75": {
+          "win_brier": 0.10842736347301586,
+          "win_logloss": 0.33234298558403447,
+          "total_crps": 5.387196521501283,
+          "margin_crps": 3.5521513668266502,
+          "total_bias": 0.0485034839527027,
+          "margin_bias": 0.21140994510135136,
+          "total_line_brier": 0.1369825208807267,
+          "spread_line_brier": 0.12372982701775748,
+          "joint_brier": 0.4512444507179922
+        },
+        "winner_100": {
+          "win_brier": 0.10901392730506691,
+          "win_logloss": 0.3334560834159839,
+          "total_crps": 5.3890311009175065,
+          "margin_crps": 3.552876343598237,
+          "total_bias": -0.002565456081081081,
+          "margin_bias": 0.3467219172297297,
+          "total_line_brier": 0.1369658770588781,
+          "spread_line_brier": 0.12313649774263691,
+          "joint_brier": 0.4507632503619773
+        },
+        "joint_50": {
+          "win_brier": 0.10777248949617953,
+          "win_logloss": 0.3320744674976989,
+          "total_crps": 5.357472418450021,
+          "margin_crps": 3.547331953048706,
+          "total_bias": -0.3953098606418919,
+          "margin_bias": 0.06372730152027027,
+          "total_line_brier": 0.13526577618769828,
+          "spread_line_brier": 0.1229759927568489,
+          "joint_brier": 0.4469507526111052
+        },
+        "joint_75": {
+          "win_brier": 0.10823436943260399,
+          "win_logloss": 0.33205851399016917,
+          "total_crps": 5.349615966951525,
+          "margin_crps": 3.5459786196012755,
+          "total_bias": -0.6642551731418919,
+          "margin_bias": 0.2092087204391892,
+          "total_line_brier": 0.134033367123907,
+          "spread_line_brier": 0.1232760911547272,
+          "joint_brier": 0.44567161350580997
+        },
+        "joint_100": {
+          "win_brier": 0.10879666998579696,
+          "win_logloss": 0.33402914791451416,
+          "total_crps": 5.350020295220452,
+          "margin_crps": 3.547984368092305,
+          "total_bias": -0.964965160472973,
+          "margin_bias": 0.3457717483108108,
+          "total_line_brier": 0.13337685055815415,
+          "spread_line_brier": 0.12341251453207858,
+          "joint_brier": 0.44434771785846333
+        }
+      }
+    },
+    "test_mar_apr_2026/p2_300": {
+      "games": 172,
+      "states": 172,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.07428658147190892,
+          "win_logloss": 0.23648186192056161,
+          "total_crps": 4.418033810549004,
+          "margin_crps": 2.4257643999055376,
+          "total_bias": -0.7582269712936046,
+          "margin_bias": 0.5712606740552325,
+          "total_line_brier": 0.11023890972137451,
+          "spread_line_brier": 0.08045456937687126,
+          "joint_brier": 0.33936973854347513
+        },
+        "winner_75": {
+          "win_brier": 0.07406069511591001,
+          "win_logloss": 0.23681586894349127,
+          "total_crps": 4.413253549919572,
+          "margin_crps": 2.431737296803053,
+          "total_bias": -0.7828369140625,
+          "margin_bias": 0.6517958530159884,
+          "total_line_brier": 0.10952975573363127,
+          "spread_line_brier": 0.0797106877058566,
+          "joint_brier": 0.3371256781213077
+        },
+        "winner_100": {
+          "win_brier": 0.07457808561103288,
+          "win_logloss": 0.23787588412495939,
+          "total_crps": 4.4130855452182685,
+          "margin_crps": 2.436794337838195,
+          "total_bias": -0.8043610328851745,
+          "margin_bias": 0.7197407567223837,
+          "total_line_brier": 0.11026642351974676,
+          "spread_line_brier": 0.0793638200816994,
+          "joint_brier": 0.33725776790100853
+        },
+        "joint_50": {
+          "win_brier": 0.0740313543829807,
+          "win_logloss": 0.23571525500987295,
+          "total_crps": 4.417565697847411,
+          "margin_crps": 2.424207046974537,
+          "total_bias": -0.9805766260901163,
+          "margin_bias": 0.5828545148982558,
+          "total_line_brier": 0.10943298869662815,
+          "spread_line_brier": 0.0797813110008925,
+          "joint_brier": 0.3373662895626492
+        },
+        "joint_75": {
+          "win_brier": 0.07519527368767318,
+          "win_logloss": 0.23899354415245552,
+          "total_crps": 4.433241982792699,
+          "margin_crps": 2.435673766357954,
+          "total_bias": -1.1439521257267442,
+          "margin_bias": 0.6501748728197675,
+          "total_line_brier": 0.1098035235463837,
+          "spread_line_brier": 0.0796212621791634,
+          "joint_brier": 0.33710508287688834
+        },
+        "joint_100": {
+          "win_brier": 0.07464176416397095,
+          "win_logloss": 0.23811031355823975,
+          "total_crps": 4.428484488365262,
+          "margin_crps": 2.4439387030379716,
+          "total_bias": -1.2990580714026163,
+          "margin_bias": 0.7382329896438954,
+          "total_line_brier": 0.1090756787194146,
+          "spread_line_brier": 0.0799491348380814,
+          "joint_brier": 0.33738922778471014
+        }
+      }
+    },
+    "test_mar_apr_2026/p2_240": {
+      "games": 186,
+      "states": 186,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.07073814125471217,
+          "win_logloss": 0.22353850011464596,
+          "total_crps": 4.361063982850762,
+          "margin_crps": 2.411870848747992,
+          "total_bias": -1.37559328797043,
+          "margin_bias": 0.45404905913978494,
+          "total_line_brier": 0.10729080200195312,
+          "spread_line_brier": 0.07715828642660742,
+          "joint_brier": 0.33122238976614815
+        },
+        "winner_75": {
+          "win_brier": 0.0709750472858388,
+          "win_logloss": 0.22324985102265235,
+          "total_crps": 4.355832394733224,
+          "margin_crps": 2.4241202082685245,
+          "total_bias": -1.4061029905913978,
+          "margin_bias": 0.5321688088037635,
+          "total_line_brier": 0.10697099004473005,
+          "spread_line_brier": 0.0769282045943961,
+          "joint_brier": 0.33120860508510047
+        },
+        "winner_100": {
+          "win_brier": 0.0714340171506328,
+          "win_logloss": 0.22498937948980677,
+          "total_crps": 4.354668487784683,
+          "margin_crps": 2.4292671129267704,
+          "total_bias": -1.4220928889448925,
+          "margin_bias": 0.5888540616599462,
+          "total_line_brier": 0.1072953919001988,
+          "spread_line_brier": 0.07705213615248875,
+          "joint_brier": 0.33209502356392995
+        },
+        "joint_50": {
+          "win_brier": 0.07102144277223976,
+          "win_logloss": 0.22320729250894014,
+          "total_crps": 4.379837928279754,
+          "margin_crps": 2.412225930921493,
+          "total_bias": -1.5847299227150538,
+          "margin_bias": 0.4612630208333333,
+          "total_line_brier": 0.1066469042641776,
+          "spread_line_brier": 0.07653599285947683,
+          "joint_brier": 0.32980192729404995
+        },
+        "joint_75": {
+          "win_brier": 0.07102848381124517,
+          "win_logloss": 0.22375130159006335,
+          "total_crps": 4.396718475126451,
+          "margin_crps": 2.4211016944659653,
+          "total_bias": -1.728155976982527,
+          "margin_bias": 0.5328277259744624,
+          "total_line_brier": 0.10736350331987654,
+          "spread_line_brier": 0.07626666416779407,
+          "joint_brier": 0.33166688646589004
+        },
+        "joint_100": {
+          "win_brier": 0.07097362318346577,
+          "win_logloss": 0.2235204708253718,
+          "total_crps": 4.415206502842647,
+          "margin_crps": 2.4202498018100695,
+          "total_bias": -1.8578655283938172,
+          "margin_bias": 0.591022450436828,
+          "total_line_brier": 0.1068927914755685,
+          "spread_line_brier": 0.07642193788981569,
+          "joint_brier": 0.3307815442766462
+        }
+      }
+    },
+    "test_mar_apr_2026/p2_120": {
+      "games": 177,
+      "states": 177,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.045625267729247354,
+          "win_logloss": 0.15286120636942482,
+          "total_crps": 3.608874306166913,
+          "margin_crps": 1.6915567002053988,
+          "total_bias": -1.2969439662782485,
+          "margin_bias": 0.0330127780720339,
+          "total_line_brier": 0.07100660501126044,
+          "spread_line_brier": 0.05705326518347097,
+          "joint_brier": 0.22832514711482796
+        },
+        "winner_75": {
+          "win_brier": 0.045673715192719365,
+          "win_logloss": 0.15250005876746228,
+          "total_crps": 3.6072987055374406,
+          "margin_crps": 1.689007613618495,
+          "total_bias": -1.299892964336158,
+          "margin_bias": 0.06514830508474577,
+          "total_line_brier": 0.07095568337126407,
+          "spread_line_brier": 0.05700693019600802,
+          "joint_brier": 0.22842189366232135
+        },
+        "winner_100": {
+          "win_brier": 0.04583542495124084,
+          "win_logloss": 0.15287133035661907,
+          "total_crps": 3.6038364394236417,
+          "margin_crps": 1.6942528223587294,
+          "total_bias": -1.3178462658898304,
+          "margin_bias": 0.09649761652542373,
+          "total_line_brier": 0.07054074367363296,
+          "spread_line_brier": 0.05662454006283782,
+          "joint_brier": 0.226911978807278
+        },
+        "joint_50": {
+          "win_brier": 0.04626596176018149,
+          "win_logloss": 0.15454494962062432,
+          "total_crps": 3.6178946064016912,
+          "margin_crps": 1.6879674458907823,
+          "total_bias": -1.4098196945621468,
+          "margin_bias": 0.04256046963276836,
+          "total_line_brier": 0.07034516905596157,
+          "spread_line_brier": 0.05713183519452117,
+          "joint_brier": 0.22750516137677038
+        },
+        "joint_75": {
+          "win_brier": 0.04613838357440496,
+          "win_logloss": 0.15312512818572882,
+          "total_crps": 3.6158441581295033,
+          "margin_crps": 1.6888380966617562,
+          "total_bias": -1.4832439530367232,
+          "margin_bias": 0.07017456744350282,
+          "total_line_brier": 0.07031526822529867,
+          "spread_line_brier": 0.056481409904568694,
+          "joint_brier": 0.22743479220453136
+        },
+        "joint_100": {
+          "win_brier": 0.04607003826206013,
+          "win_logloss": 0.15361843214737295,
+          "total_crps": 3.623233341227817,
+          "margin_crps": 1.6907584397806286,
+          "total_bias": -1.5376528292725988,
+          "margin_bias": 0.10397080243644068,
+          "total_line_brier": 0.07029923421894005,
+          "spread_line_brier": 0.056444937406584274,
+          "joint_brier": 0.22728952247939424
+        }
+      }
+    },
+    "replication_2027/primary": {
+      "games": 600,
+      "states": 3393,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.12746972776121565,
+          "win_logloss": 0.38212175335946463,
+          "total_crps": 6.5933353787130775,
+          "margin_crps": 4.768034909288089,
+          "total_bias": 0.36660365125868055,
+          "margin_bias": 0.4016756998697917,
+          "total_line_brier": 0.16373565769599413,
+          "spread_line_brier": 0.1675012699101854,
+          "joint_brier": 0.536281453283241
+        },
+        "winner_75": {
+          "win_brier": 0.1260303326845169,
+          "win_logloss": 0.37741841643829216,
+          "total_crps": 6.59078481187423,
+          "margin_crps": 4.713584525922934,
+          "total_bias": 0.2940399169921875,
+          "margin_bias": 0.5459976264105902,
+          "total_line_brier": 0.16361591273629153,
+          "spread_line_brier": 0.1653660343741489,
+          "joint_brier": 0.5342585969804675
+        },
+        "winner_100": {
+          "win_brier": 0.12572244558731716,
+          "win_logloss": 0.37637881153821173,
+          "total_crps": 6.592467435359954,
+          "margin_crps": 4.711033734877904,
+          "total_bias": 0.21714732530381947,
+          "margin_bias": 0.6973021375868056,
+          "total_line_brier": 0.16347501311818546,
+          "spread_line_brier": 0.16510761578877767,
+          "joint_brier": 0.5341727554723714
+        },
+        "joint_50": {
+          "win_brier": 0.12694156184461383,
+          "win_logloss": 0.38069706284593985,
+          "total_crps": 6.463838218185637,
+          "margin_crps": 4.760731056398816,
+          "total_bias": 0.19202137586805548,
+          "margin_bias": 0.391331298828125,
+          "total_line_brier": 0.1595316199411137,
+          "spread_line_brier": 0.16719613619307988,
+          "joint_brier": 0.5310281838965922
+        },
+        "joint_75": {
+          "win_brier": 0.1256221205525928,
+          "win_logloss": 0.37611679457702324,
+          "total_crps": 6.429888045046066,
+          "margin_crps": 4.710009062025282,
+          "total_bias": 0.02241335720486108,
+          "margin_bias": 0.5428202582465279,
+          "total_line_brier": 0.15857561079574511,
+          "spread_line_brier": 0.16492345313816523,
+          "joint_brier": 0.5276243688461932
+        },
+        "joint_100": {
+          "win_brier": 0.12518814489576552,
+          "win_logloss": 0.3744658512467085,
+          "total_crps": 6.423523046473662,
+          "margin_crps": 4.70721513842874,
+          "total_bias": -0.1583970675998264,
+          "margin_bias": 0.6906377631293402,
+          "total_line_brier": 0.1583321985878226,
+          "spread_line_brier": 0.1646303283210988,
+          "joint_brier": 0.5273874180742566
+        }
+      }
+    },
+    "replication_2027/total_available": {
+      "games": 551,
+      "states": 3121,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.1282635354375522,
+          "win_logloss": 0.38425835686154075,
+          "total_crps": 6.651821442675893,
+          "margin_crps": 4.769610974482889,
+          "total_bias": 0.44516747781023136,
+          "margin_bias": 0.38064280912072745,
+          "total_line_brier": 0.16373565769599413,
+          "spread_line_brier": 0.16960749510819842,
+          "joint_brier": 0.536281453283241
+        },
+        "winner_75": {
+          "win_brier": 0.12707169993458844,
+          "win_logloss": 0.38021403750763294,
+          "total_crps": 6.649412937959036,
+          "margin_crps": 4.717928547471203,
+          "total_bias": 0.3734448700043482,
+          "margin_bias": 0.51815356135152,
+          "total_line_brier": 0.16361591273629153,
+          "spread_line_brier": 0.1674721667382601,
+          "joint_brier": 0.5342585969804675
+        },
+        "winner_100": {
+          "win_brier": 0.12695794684628753,
+          "win_logloss": 0.3797785510813266,
+          "total_crps": 6.649534999105473,
+          "margin_crps": 4.719077513308793,
+          "total_bias": 0.2996601527053085,
+          "margin_bias": 0.6638517680921052,
+          "total_line_brier": 0.16347501311818546,
+          "spread_line_brier": 0.16730676458569502,
+          "joint_brier": 0.5341727554723714
+        },
+        "joint_50": {
+          "win_brier": 0.12768840013816726,
+          "win_logloss": 0.3827069697324757,
+          "total_crps": 6.510808200722236,
+          "margin_crps": 4.761657595656096,
+          "total_bias": 0.2550597369129991,
+          "margin_bias": 0.3693784885671885,
+          "total_line_brier": 0.1595316199411137,
+          "spread_line_brier": 0.169277790698517,
+          "joint_brier": 0.5310281838965922
+        },
+        "joint_75": {
+          "win_brier": 0.12662718581634078,
+          "win_logloss": 0.3787966634300261,
+          "total_crps": 6.47420774722056,
+          "margin_crps": 4.714035120359422,
+          "total_bias": 0.077662772232305,
+          "margin_bias": 0.5146936323162432,
+          "total_line_brier": 0.15857561079574511,
+          "spread_line_brier": 0.16699394693833017,
+          "joint_brier": 0.5276243688461932
+        },
+        "joint_100": {
+          "win_brier": 0.12637613121120406,
+          "win_logloss": 0.3776954727239727,
+          "total_crps": 6.4655665175596,
+          "margin_crps": 4.714919332057436,
+          "total_bias": -0.1092811099846869,
+          "margin_bias": 0.6565947360150105,
+          "total_line_brier": 0.1583321985878226,
+          "spread_line_brier": 0.16679104385751017,
+          "joint_brier": 0.5273874180742566
+        }
+      }
+    },
+    "replication_2027/pregame": {
+      "games": 600,
+      "states": 600,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.1889720610777537,
+          "win_logloss": 0.548863559102585,
+          "total_crps": 9.89767750898997,
+          "margin_crps": 7.00442894299825,
+          "total_bias": 1.7093587239583334,
+          "margin_bias": 0.5383333333333333,
+          "total_line_brier": 0.2646290252083226,
+          "spread_line_brier": 0.25903984537570895,
+          "joint_brier": 0.7734036517053954
+        },
+        "winner_75": {
+          "win_brier": 0.18548211296399433,
+          "win_logloss": 0.5384114540605396,
+          "total_crps": 9.891315777301788,
+          "margin_crps": 6.838723876476288,
+          "total_bias": 1.6368880208333334,
+          "margin_bias": 0.83990234375,
+          "total_line_brier": 0.2638748354141595,
+          "spread_line_brier": 0.2529845741840541,
+          "joint_brier": 0.7674533776129676
+        },
+        "winner_100": {
+          "win_brier": 0.18457889159520466,
+          "win_logloss": 0.5358302976892998,
+          "total_crps": 9.906412523587544,
+          "margin_crps": 6.816834823290507,
+          "total_bias": 1.5194140625,
+          "margin_bias": 1.1759586588541666,
+          "total_line_brier": 0.2648557318533397,
+          "spread_line_brier": 0.2516127008705866,
+          "joint_brier": 0.7677201438932383
+        },
+        "joint_50": {
+          "win_brier": 0.1882367714246114,
+          "win_logloss": 0.5473763838811582,
+          "total_crps": 9.543357998927434,
+          "margin_crps": 6.992963469425837,
+          "total_bias": 1.3277498372395833,
+          "margin_bias": 0.5221525065104167,
+          "total_line_brier": 0.25312527078465846,
+          "spread_line_brier": 0.2591277949731519,
+          "joint_brier": 0.7618078015716782
+        },
+        "joint_75": {
+          "win_brier": 0.18484591682751975,
+          "win_logloss": 0.5370612456018322,
+          "total_crps": 9.45051641146342,
+          "margin_crps": 6.840696049531301,
+          "total_bias": 1.0457600911458333,
+          "margin_bias": 0.8528434244791666,
+          "total_line_brier": 0.25027778490485386,
+          "spread_line_brier": 0.25267127853539,
+          "joint_brier": 0.75415699580189
+        },
+        "joint_100": {
+          "win_brier": 0.18343765258789063,
+          "win_logloss": 0.5324263912508823,
+          "total_crps": 9.422195008595784,
+          "margin_crps": 6.823336857159933,
+          "total_bias": 0.7008463541666666,
+          "margin_bias": 1.16349609375,
+          "total_line_brier": 0.24930923603840185,
+          "spread_line_brier": 0.25156053389379013,
+          "joint_brier": 0.7521991694018189
+        }
+      }
+    },
+    "replication_2027/p1_600": {
+      "games": 549,
+      "states": 549,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.16841104556085415,
+          "win_logloss": 0.49710026863856477,
+          "total_crps": 8.681222921729304,
+          "margin_crps": 6.473895991869094,
+          "total_bias": 0.850861651867031,
+          "margin_bias": 0.6398832394125683,
+          "total_line_brier": 0.220506342157485,
+          "spread_line_brier": 0.23461826387441384,
+          "joint_brier": 0.7036017701485007
+        },
+        "winner_75": {
+          "win_brier": 0.16624957355645184,
+          "win_logloss": 0.4902185789450421,
+          "total_crps": 8.6780600282881,
+          "margin_crps": 6.402704822995407,
+          "total_bias": 0.7369960652891621,
+          "margin_bias": 0.9028249160405283,
+          "total_line_brier": 0.22079171973561484,
+          "spread_line_brier": 0.23105168297605694,
+          "joint_brier": 0.7007254553909457
+        },
+        "winner_100": {
+          "win_brier": 0.16613133096955512,
+          "win_logloss": 0.491678169137124,
+          "total_crps": 8.68060070352259,
+          "margin_crps": 6.39901790766551,
+          "total_bias": 0.64807017731102,
+          "margin_bias": 1.1511901966643898,
+          "total_line_brier": 0.22059135068030583,
+          "spread_line_brier": 0.23046517417115986,
+          "joint_brier": 0.7005331278332868
+        },
+        "joint_50": {
+          "win_brier": 0.1676101632456962,
+          "win_logloss": 0.4956390201305223,
+          "total_crps": 8.44031278292338,
+          "margin_crps": 6.471038161296879,
+          "total_bias": 0.5698722464139344,
+          "margin_bias": 0.6289498306580146,
+          "total_line_brier": 0.2119239086196536,
+          "spread_line_brier": 0.23428755526272757,
+          "joint_brier": 0.6930531969866782
+        },
+        "joint_75": {
+          "win_brier": 0.16544322802503686,
+          "win_logloss": 0.48825548654086964,
+          "total_crps": 8.36931277797956,
+          "margin_crps": 6.401623626875747,
+          "total_bias": 0.316070056352459,
+          "margin_bias": 0.8933341160063752,
+          "total_line_brier": 0.2095750513530913,
+          "spread_line_brier": 0.23059831475311854,
+          "joint_brier": 0.6861141334968769
+        },
+        "joint_100": {
+          "win_brier": 0.16504366801736134,
+          "win_logloss": 0.48743728901105954,
+          "total_crps": 8.351682362877824,
+          "margin_crps": 6.401044462113649,
+          "total_bias": 0.05088708874089253,
+          "margin_bias": 1.1407023779030054,
+          "total_line_brier": 0.20859969844893803,
+          "spread_line_brier": 0.229359691997744,
+          "joint_brier": 0.684344752014533
+        }
+      }
+    },
+    "replication_2027/halftime": {
+      "games": 600,
+      "states": 600,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.14212438225746155,
+          "win_logloss": 0.42469912646546165,
+          "total_crps": 7.03401845018069,
+          "margin_crps": 5.46782834649086,
+          "total_bias": 0.40512288411458336,
+          "margin_bias": 0.7419962565104167,
+          "total_line_brier": 0.1710980055336511,
+          "spread_line_brier": 0.1895556268080475,
+          "joint_brier": 0.5956576281272516
+        },
+        "winner_75": {
+          "win_brier": 0.14037685791651408,
+          "win_logloss": 0.41927306137590137,
+          "total_crps": 7.040312469005585,
+          "margin_crps": 5.425786419709524,
+          "total_bias": 0.31305013020833333,
+          "margin_bias": 0.89166015625,
+          "total_line_brier": 0.17085315527803452,
+          "spread_line_brier": 0.18753345008532757,
+          "joint_brier": 0.592836838090018
+        },
+        "winner_100": {
+          "win_brier": 0.14006903171539306,
+          "win_logloss": 0.41753233001982165,
+          "total_crps": 7.032637866735459,
+          "margin_crps": 5.442350223461787,
+          "total_bias": 0.21705322265625,
+          "margin_bias": 1.0548592122395832,
+          "total_line_brier": 0.17009614816378335,
+          "spread_line_brier": 0.18765163834834636,
+          "joint_brier": 0.5939270949988776
+        },
+        "joint_50": {
+          "win_brier": 0.14179655075073241,
+          "win_logloss": 0.42428177986216814,
+          "total_crps": 6.9306005485852555,
+          "margin_crps": 5.4571090881029765,
+          "total_bias": 0.2197216796875,
+          "margin_bias": 0.7236474609375,
+          "total_line_brier": 0.16752251003701543,
+          "spread_line_brier": 0.18902483887234428,
+          "joint_brier": 0.5908886207623428
+        },
+        "joint_75": {
+          "win_brier": 0.14010399460792541,
+          "win_logloss": 0.41865211695233445,
+          "total_crps": 6.907025178670883,
+          "margin_crps": 5.415650971333186,
+          "total_bias": 0.0027286783854166665,
+          "margin_bias": 0.87885986328125,
+          "total_line_brier": 0.16704086080436914,
+          "spread_line_brier": 0.18676533938693834,
+          "joint_brier": 0.5877437948734127
+        },
+        "joint_100": {
+          "win_brier": 0.13998792608579,
+          "win_logloss": 0.41660064306342093,
+          "total_crps": 6.903128114541372,
+          "margin_crps": 5.425639862219493,
+          "total_bias": -0.19931315104166666,
+          "margin_bias": 1.037392578125,
+          "total_line_brier": 0.1666571617991868,
+          "spread_line_brier": 0.1873955110949908,
+          "joint_brier": 0.5887816988127061
+        }
+      }
+    },
+    "replication_2027/p2_600": {
+      "games": 557,
+      "states": 557,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.10087984511411383,
+          "win_logloss": 0.30971750229564904,
+          "total_crps": 5.25319668078123,
+          "margin_crps": 3.8433904754837283,
+          "total_bias": 0.20385873681552963,
+          "margin_bias": 0.38972996381283664,
+          "total_line_brier": 0.12692512215919866,
+          "spread_line_brier": 0.12174602942680245,
+          "joint_brier": 0.44309453025879153
+        },
+        "winner_75": {
+          "win_brier": 0.1008380542323662,
+          "win_logloss": 0.30948982105130435,
+          "total_crps": 5.239031751879242,
+          "margin_crps": 3.8275170022324128,
+          "total_bias": 0.12063176756059246,
+          "margin_bias": 0.4561432268289946,
+          "total_line_brier": 0.1266505056214564,
+          "spread_line_brier": 0.12148262137797342,
+          "joint_brier": 0.44369114450661534
+        },
+        "winner_100": {
+          "win_brier": 0.10002048482158668,
+          "win_logloss": 0.3065283787509959,
+          "total_crps": 5.2361032051072725,
+          "margin_crps": 3.8184005028469556,
+          "total_bias": 0.05437016101885099,
+          "margin_bias": 0.5414942633527827,
+          "total_line_brier": 0.1264076806966541,
+          "spread_line_brier": 0.12104846336948338,
+          "joint_brier": 0.44220500107271127
+        },
+        "joint_50": {
+          "win_brier": 0.10072328329514345,
+          "win_logloss": 0.3094058956791945,
+          "total_crps": 5.209499976793354,
+          "margin_crps": 3.835515224741006,
+          "total_bias": 0.10236286046903052,
+          "margin_bias": 0.3811407722733393,
+          "total_line_brier": 0.12539873539822774,
+          "spread_line_brier": 0.12120118025523513,
+          "joint_brier": 0.44040266672770184
+        },
+        "joint_75": {
+          "win_brier": 0.1004327131130965,
+          "win_logloss": 0.308036596158735,
+          "total_crps": 5.201966542529888,
+          "margin_crps": 3.825246327227279,
+          "total_bias": -0.01687507013016158,
+          "margin_bias": 0.454757279510772,
+          "total_line_brier": 0.1252824000941897,
+          "spread_line_brier": 0.1209326319730104,
+          "joint_brier": 0.44016846787019903
+        },
+        "joint_100": {
+          "win_brier": 0.10020294908561227,
+          "win_logloss": 0.3068222284324421,
+          "total_crps": 5.203706270916458,
+          "margin_crps": 3.8202563166832366,
+          "total_bias": -0.12426801643850988,
+          "margin_bias": 0.5431589780632855,
+          "total_line_brier": 0.12553047161657832,
+          "spread_line_brier": 0.12043096636658285,
+          "joint_brier": 0.4408680071313697
+        }
+      }
+    },
+    "replication_2027/p2_300": {
+      "games": 547,
+      "states": 547,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.08007285145998437,
+          "win_logloss": 0.25280918510562916,
+          "total_crps": 4.276941847321756,
+          "margin_crps": 2.7550840826749368,
+          "total_bias": -0.7054949940013712,
+          "margin_bias": 0.161235467607404,
+          "total_line_brier": 0.10258846453936452,
+          "spread_line_brier": 0.0947447370532794,
+          "joint_brier": 0.34969764960130384
+        },
+        "winner_75": {
+          "win_brier": 0.08020841574102258,
+          "win_logloss": 0.25144718035985053,
+          "total_crps": 4.276691817714266,
+          "margin_crps": 2.7516666443735853,
+          "total_bias": -0.745933072440585,
+          "margin_bias": 0.1935611146023766,
+          "total_line_brier": 0.10256485872534642,
+          "spread_line_brier": 0.09456666054264191,
+          "joint_brier": 0.34938455460252704
+        },
+        "winner_100": {
+          "win_brier": 0.08091049612767082,
+          "win_logloss": 0.2527810559868308,
+          "total_crps": 4.276746436926303,
+          "margin_crps": 2.755848899401956,
+          "total_bias": -0.7823747429159049,
+          "margin_bias": 0.22621079467550273,
+          "total_line_brier": 0.10195840924859521,
+          "spread_line_brier": 0.09433789949941906,
+          "joint_brier": 0.34770368795375317
+        },
+        "joint_50": {
+          "win_brier": 0.07981055092332132,
+          "win_logloss": 0.25099258474031616,
+          "total_crps": 4.270827924529638,
+          "margin_crps": 2.7544005985015927,
+          "total_bias": -0.7548060443327239,
+          "margin_bias": 0.1618112288619744,
+          "total_line_brier": 0.10202568365758159,
+          "spread_line_brier": 0.09476694300685934,
+          "joint_brier": 0.3482962408594527
+        },
+        "joint_75": {
+          "win_brier": 0.08003797871103234,
+          "win_logloss": 0.2504090937533195,
+          "total_crps": 4.2725330763368765,
+          "margin_crps": 2.7531519167166087,
+          "total_bias": -0.825953174988574,
+          "margin_bias": 0.1922408806558501,
+          "total_line_brier": 0.10146403740126773,
+          "spread_line_brier": 0.09423163403143693,
+          "joint_brier": 0.34672898972058935
+        },
+        "joint_100": {
+          "win_brier": 0.08029459468625363,
+          "win_logloss": 0.25078943911510576,
+          "total_crps": 4.277239365377199,
+          "margin_crps": 2.7531493969765615,
+          "total_bias": -0.8959773480347349,
+          "margin_bias": 0.2307597549131627,
+          "total_line_brier": 0.10143754871717962,
+          "spread_line_brier": 0.09411277626225799,
+          "joint_brier": 0.34661788078793754
+        }
+      }
+    },
+    "replication_2027/p2_240": {
+      "games": 540,
+      "states": 540,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.07342610579949838,
+          "win_logloss": 0.22682113713052873,
+          "total_crps": 3.9297643339192425,
+          "margin_crps": 2.5670692139201696,
+          "total_bias": -0.48442473234953703,
+          "margin_bias": 0.15588740596064815,
+          "total_line_brier": 0.08739363046056295,
+          "spread_line_brier": 0.08980904241058409,
+          "joint_brier": 0.3107428867292602
+        },
+        "winner_75": {
+          "win_brier": 0.07330945023783932,
+          "win_logloss": 0.22610463978154657,
+          "total_crps": 3.9323208972259804,
+          "margin_crps": 2.5639690297621267,
+          "total_bias": -0.5100287543402777,
+          "margin_bias": 0.1921992549189815,
+          "total_line_brier": 0.08780221862486567,
+          "spread_line_brier": 0.08962427398372937,
+          "joint_brier": 0.3113261327703959
+        },
+        "winner_100": {
+          "win_brier": 0.0733138609815527,
+          "win_logloss": 0.22525593267432684,
+          "total_crps": 3.9308155046568976,
+          "margin_crps": 2.5677708859796877,
+          "total_bias": -0.5526828342013889,
+          "margin_bias": 0.21876356336805555,
+          "total_line_brier": 0.08755866734378309,
+          "spread_line_brier": 0.09003721634087535,
+          "joint_brier": 0.3120911348904811
+        },
+        "joint_50": {
+          "win_brier": 0.07269603234750253,
+          "win_logloss": 0.22406229873580805,
+          "total_crps": 3.9268451160854765,
+          "margin_crps": 2.5627729928051983,
+          "total_bias": -0.5179144965277778,
+          "margin_bias": 0.15045753761574074,
+          "total_line_brier": 0.08746079125078807,
+          "spread_line_brier": 0.08953323391820654,
+          "joint_brier": 0.3104359648534371
+        },
+        "joint_75": {
+          "win_brier": 0.07322953762831512,
+          "win_logloss": 0.22485209675632628,
+          "total_crps": 3.9220981496351737,
+          "margin_crps": 2.5609303999830177,
+          "total_bias": -0.5722122757523148,
+          "margin_bias": 0.18643391927083333,
+          "total_line_brier": 0.08733167514264822,
+          "spread_line_brier": 0.08937456474598203,
+          "joint_brier": 0.3093172039728442
+        },
+        "joint_100": {
+          "win_brier": 0.07328036096360949,
+          "win_logloss": 0.22545435991667415,
+          "total_crps": 3.9271475416642647,
+          "margin_crps": 2.567256188834155,
+          "total_bias": -0.6405662254050926,
+          "margin_bias": 0.21067979600694445,
+          "total_line_brier": 0.08730336126074734,
+          "spread_line_brier": 0.08958811107628148,
+          "joint_brier": 0.3092022436783027
+        }
+      }
+    },
+    "replication_2027/p2_120": {
+      "games": 540,
+      "states": 540,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.05334731384559914,
+          "win_logloss": 0.17001672586601796,
+          "total_crps": 3.377094230386946,
+          "margin_crps": 1.8457215613789029,
+          "total_bias": -0.510862449363426,
+          "margin_bias": 0.15886592158564813,
+          "total_line_brier": 0.07232190901974597,
+          "spread_line_brier": 0.061517232667919315,
+          "joint_brier": 0.25194953788410535
+        },
+        "winner_75": {
+          "win_brier": 0.053678918767858436,
+          "win_logloss": 0.17078469555348702,
+          "total_crps": 3.3756615108913843,
+          "margin_crps": 1.8446386072370742,
+          "total_bias": -0.5399269386574074,
+          "margin_bias": 0.1772044994212963,
+          "total_line_brier": 0.07255388359468146,
+          "spread_line_brier": 0.06148194580297781,
+          "joint_brier": 0.2520972115934388
+        },
+        "winner_100": {
+          "win_brier": 0.053676856888665095,
+          "win_logloss": 0.17014264543726745,
+          "total_crps": 3.3807071721112285,
+          "margin_crps": 1.8435795148213705,
+          "total_bias": -0.561888744212963,
+          "margin_bias": 0.18789424189814816,
+          "total_line_brier": 0.07274574639806786,
+          "spread_line_brier": 0.06146423784647702,
+          "joint_brier": 0.2523059253850259
+        },
+        "joint_50": {
+          "win_brier": 0.05340775825359203,
+          "win_logloss": 0.1703401120319327,
+          "total_crps": 3.37755817439821,
+          "margin_crps": 1.8458929136947348,
+          "total_bias": -0.5391936125578703,
+          "margin_bias": 0.15873390480324073,
+          "total_line_brier": 0.07221533208487024,
+          "spread_line_brier": 0.061376824259986806,
+          "joint_brier": 0.25077614803944737
+        },
+        "joint_75": {
+          "win_brier": 0.053348816765679256,
+          "win_logloss": 0.16938058673337766,
+          "total_crps": 3.375259178214603,
+          "margin_crps": 1.8423527898611847,
+          "total_bias": -0.5750443070023148,
+          "margin_bias": 0.17123390480324074,
+          "total_line_brier": 0.07208724577264135,
+          "spread_line_brier": 0.06106382688496712,
+          "joint_brier": 0.2497877503229567
+        },
+        "joint_100": {
+          "win_brier": 0.05357090941181889,
+          "win_logloss": 0.16967948363510954,
+          "total_crps": 3.3741341577635873,
+          "margin_crps": 1.8454662751268458,
+          "total_bias": -0.6107014973958333,
+          "margin_bias": 0.18770164207175927,
+          "total_line_brier": 0.07216690726069562,
+          "spread_line_brier": 0.06102067952879102,
+          "joint_brier": 0.24976218436375136
+        }
+      }
+    },
+    "pooled/primary": {
+      "games": 800,
+      "states": 4515,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.12937933039665223,
+          "win_logloss": 0.3872459164252794,
+          "total_crps": 6.588609598030646,
+          "margin_crps": 4.653822414398193,
+          "total_bias": 0.5563902587890626,
+          "margin_bias": 0.37117769368489584,
+          "total_line_brier": 0.16842103351745502,
+          "spread_line_brier": 0.16569212641594372,
+          "joint_brier": 0.539379867292696
+        },
+        "winner_75": {
+          "win_brier": 0.1283003641963005,
+          "win_logloss": 0.38350904081762793,
+          "total_crps": 6.583901109730204,
+          "margin_crps": 4.614896560346086,
+          "total_bias": 0.4894345804850259,
+          "margin_bias": 0.5428011779785157,
+          "total_line_brier": 0.16814047720589503,
+          "spread_line_brier": 0.1640133993274146,
+          "joint_brier": 0.5375761551158162
+        },
+        "winner_100": {
+          "win_brier": 0.12813619618614513,
+          "win_logloss": 0.3828160987625849,
+          "total_crps": 6.585716591094931,
+          "margin_crps": 4.616816574926178,
+          "total_bias": 0.41781192016601565,
+          "margin_bias": 0.7215692443847657,
+          "total_line_brier": 0.16806005489320075,
+          "spread_line_brier": 0.16371146474521603,
+          "joint_brier": 0.5373751368502803
+        },
+        "joint_50": {
+          "win_brier": 0.12899169757962226,
+          "win_logloss": 0.38611747679585123,
+          "total_crps": 6.444000072042147,
+          "margin_crps": 4.647835459758839,
+          "total_bias": 0.19527140299479165,
+          "margin_bias": 0.3640789998372396,
+          "total_line_brier": 0.16320202061477393,
+          "spread_line_brier": 0.16539677831964783,
+          "joint_brier": 0.5332634049546536
+        },
+        "joint_75": {
+          "win_brier": 0.1280178317129612,
+          "win_logloss": 0.38255595304959195,
+          "total_crps": 6.402231375277043,
+          "margin_crps": 4.610969583809376,
+          "total_bias": -0.06359195963541665,
+          "margin_bias": 0.5402093709309896,
+          "total_line_brier": 0.16177368764954855,
+          "spread_line_brier": 0.16355575900855027,
+          "joint_brier": 0.5296977551293164
+        },
+        "joint_100": {
+          "win_brier": 0.12774067173401515,
+          "win_logloss": 0.3813484241698147,
+          "total_crps": 6.388701992601155,
+          "margin_crps": 4.612810870110988,
+          "total_bias": -0.3299890747070313,
+          "margin_bias": 0.7196107788085936,
+          "total_line_brier": 0.1608956139046756,
+          "spread_line_brier": 0.1634080785773195,
+          "joint_brier": 0.5287115977089327
+        }
+      }
+    },
+    "pooled/total_available": {
+      "games": 738,
+      "states": 4173,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.12965983705361253,
+          "win_logloss": 0.38826847886873617,
+          "total_crps": 6.591314408573463,
+          "margin_crps": 4.644446741247781,
+          "total_bias": 0.7313221725560355,
+          "margin_bias": 0.2982558501122121,
+          "total_line_brier": 0.16842103351745502,
+          "spread_line_brier": 0.1668136968085791,
+          "joint_brier": 0.539379867292696
+        },
+        "winner_75": {
+          "win_brier": 0.1287395916657073,
+          "win_logloss": 0.3849879296239805,
+          "total_crps": 6.586874416995501,
+          "margin_crps": 4.6068037607751675,
+          "total_bias": 0.6648496054052337,
+          "margin_bias": 0.467981486333418,
+          "total_line_brier": 0.16814047720589503,
+          "spread_line_brier": 0.16512270247115063,
+          "joint_brier": 0.5375761551158162
+        },
+        "winner_100": {
+          "win_brier": 0.12874429305071428,
+          "win_logloss": 0.38481992623122674,
+          "total_crps": 6.586987564045777,
+          "margin_crps": 4.610838526595037,
+          "total_bias": 0.5959648097864443,
+          "margin_bias": 0.6446198750317581,
+          "total_line_brier": 0.16806005489320075,
+          "spread_line_brier": 0.16488834339548358,
+          "joint_brier": 0.5373751368502803
+        },
+        "joint_50": {
+          "win_brier": 0.12923963887797033,
+          "win_logloss": 0.38704523807802826,
+          "total_crps": 6.434556114818991,
+          "margin_crps": 4.637956817519482,
+          "total_bias": 0.33986541830750355,
+          "margin_bias": 0.29056078903074184,
+          "total_line_brier": 0.16320202061477393,
+          "spread_line_brier": 0.16649786687481474,
+          "joint_brier": 0.5332634049546536
+        },
+        "joint_75": {
+          "win_brier": 0.12843332339108474,
+          "win_logloss": 0.38395477215185475,
+          "total_crps": 6.389942455528659,
+          "margin_crps": 4.602546875640521,
+          "total_bias": 0.06536284104703025,
+          "margin_bias": 0.46517193939843043,
+          "total_line_brier": 0.16177368764954855,
+          "spread_line_brier": 0.16463332565305855,
+          "joint_brier": 0.5296977551293164
+        },
+        "joint_100": {
+          "win_brier": 0.12831554025707745,
+          "win_logloss": 0.3832289510629121,
+          "total_crps": 6.3734216036189215,
+          "margin_crps": 4.606496299153099,
+          "total_bias": -0.21465957489978543,
+          "margin_bias": 0.6424968771172087,
+          "total_line_brier": 0.1608956139046756,
+          "spread_line_brier": 0.16456391796490355,
+          "joint_brier": 0.5287115977089327
+        }
+      }
+    },
+    "pooled/pregame": {
+      "games": 800,
+      "states": 800,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.19248640060424804,
+          "win_logloss": 0.5584323138275483,
+          "total_crps": 9.818011181652546,
+          "margin_crps": 6.837893671691417,
+          "total_bias": 2.4655914306640625,
+          "margin_bias": 0.4891510009765625,
+          "total_line_brier": 0.26895974709735654,
+          "spread_line_brier": 0.2571021310704846,
+          "joint_brier": 0.775736579947928
+        },
+        "winner_75": {
+          "win_brier": 0.19019952893257142,
+          "win_logloss": 0.5509029781727983,
+          "total_crps": 9.806062826514244,
+          "margin_crps": 6.72637035369873,
+          "total_bias": 2.394229736328125,
+          "margin_bias": 0.85168701171875,
+          "total_line_brier": 0.26828304958860405,
+          "spread_line_brier": 0.2528323793225715,
+          "joint_brier": 0.7717288965656424
+        },
+        "winner_100": {
+          "win_brier": 0.1896391275525093,
+          "win_logloss": 0.5490975498174335,
+          "total_crps": 9.818450200259685,
+          "margin_crps": 6.72142773360014,
+          "total_bias": 2.2950433349609374,
+          "margin_bias": 1.2518646240234375,
+          "total_line_brier": 0.268887189991752,
+          "spread_line_brier": 0.2517478274309527,
+          "joint_brier": 0.7719910604447829
+        },
+        "joint_50": {
+          "win_brier": 0.19176030427217483,
+          "win_logloss": 0.5568758094866973,
+          "total_crps": 9.407357951700687,
+          "margin_crps": 6.827520253360271,
+          "total_bias": 1.6920306396484375,
+          "margin_bias": 0.4821942138671875,
+          "total_line_brier": 0.2548253665448527,
+          "spread_line_brier": 0.25733964050480984,
+          "joint_brier": 0.7621741612311375
+        },
+        "joint_75": {
+          "win_brier": 0.18978948414325714,
+          "win_logloss": 0.5499599717358598,
+          "total_crps": 9.286915512084962,
+          "margin_crps": 6.722623168826103,
+          "total_bias": 1.203812255859375,
+          "margin_bias": 0.8680810546875,
+          "total_line_brier": 0.2505905469904747,
+          "spread_line_brier": 0.25244532144796367,
+          "joint_brier": 0.7543740887582385
+        },
+        "joint_100": {
+          "win_brier": 0.18888598918914795,
+          "win_logloss": 0.546585410144825,
+          "total_crps": 9.2312992182374,
+          "margin_crps": 6.72327883452177,
+          "total_bias": 0.6750311279296874,
+          "margin_bias": 1.2510748291015625,
+          "total_line_brier": 0.2480340621012659,
+          "spread_line_brier": 0.2519375068822878,
+          "joint_brier": 0.7511632875662075
+        }
+      }
+    },
+    "pooled/p1_600": {
+      "games": 729,
+      "states": 729,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.17282671398586696,
+          "win_logloss": 0.5088700583965715,
+          "total_crps": 8.544958231053398,
+          "margin_crps": 6.3444846248757525,
+          "total_bias": 1.275395983367627,
+          "margin_bias": 0.5868685163751715,
+          "total_line_brier": 0.22438173024827976,
+          "spread_line_brier": 0.2324914908544584,
+          "joint_brier": 0.7066154010368116
+        },
+        "winner_75": {
+          "win_brier": 0.17118319954891753,
+          "win_logloss": 0.5033162060447487,
+          "total_crps": 8.535827009439142,
+          "margin_crps": 6.293279380301225,
+          "total_bias": 1.164341135116598,
+          "margin_bias": 0.887752914951989,
+          "total_line_brier": 0.22422661363281432,
+          "spread_line_brier": 0.229876732961698,
+          "joint_brier": 0.7036744059938373
+        },
+        "winner_100": {
+          "win_brier": 0.17094215869249466,
+          "win_logloss": 0.5038174355354194,
+          "total_crps": 8.540566474485463,
+          "margin_crps": 6.294936651065026,
+          "total_bias": 1.0735556520061729,
+          "margin_bias": 1.181174447016461,
+          "total_line_brier": 0.22398400625537798,
+          "spread_line_brier": 0.22922416810284962,
+          "joint_brier": 0.7030358697428848
+        },
+        "joint_50": {
+          "win_brier": 0.17213858433057577,
+          "win_logloss": 0.5074096458920406,
+          "total_crps": 8.276796646405966,
+          "margin_crps": 6.339574108071451,
+          "total_bias": 0.6912254050925926,
+          "margin_bias": 0.576595186042524,
+          "total_line_brier": 0.2142375673971417,
+          "spread_line_brier": 0.23219128122383897,
+          "joint_brier": 0.6950172142548995
+        },
+        "joint_75": {
+          "win_brier": 0.1704854540046514,
+          "win_logloss": 0.5015592980789766,
+          "total_crps": 8.189818689034963,
+          "margin_crps": 6.290606304451272,
+          "total_bias": 0.29781137474279834,
+          "margin_bias": 0.8718559777949245,
+          "total_line_brier": 0.21124514853263504,
+          "spread_line_brier": 0.22929751432754777,
+          "joint_brier": 0.6878529541420214
+        },
+        "joint_100": {
+          "win_brier": 0.1701599596622713,
+          "win_logloss": 0.5005754428833001,
+          "total_crps": 8.162465142288,
+          "margin_crps": 6.2967934637893865,
+          "total_bias": -0.10969181348593965,
+          "margin_bias": 1.168986170053155,
+          "total_line_brier": 0.20967027726534748,
+          "spread_line_brier": 0.2287121188234199,
+          "joint_brier": 0.6855335517363115
+        }
+      }
+    },
+    "pooled/halftime": {
+      "games": 799,
+      "states": 799,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.14543774906774337,
+          "win_logloss": 0.4324775205881019,
+          "total_crps": 7.044842912795696,
+          "margin_crps": 5.328931492171687,
+          "total_bias": 0.7361447903629537,
+          "margin_bias": 0.49093593554443055,
+          "total_line_brier": 0.17799589785986064,
+          "spread_line_brier": 0.18750758697460224,
+          "joint_brier": 0.6003566907511817
+        },
+        "winner_75": {
+          "win_brier": 0.14382806051060912,
+          "win_logloss": 0.42754697658208124,
+          "total_crps": 7.050062285794484,
+          "margin_crps": 5.285435441438486,
+          "total_bias": 0.6535684253754693,
+          "margin_bias": 0.6685590875312891,
+          "total_line_brier": 0.17739246593563335,
+          "spread_line_brier": 0.18556925414444564,
+          "joint_brier": 0.5973318841722276
+        },
+        "winner_100": {
+          "win_brier": 0.14367702666749346,
+          "win_logloss": 0.4263611205166517,
+          "total_crps": 7.043822982881186,
+          "margin_crps": 5.299144280270133,
+          "total_bias": 0.5590258086279725,
+          "margin_bias": 0.8584931603958073,
+          "total_line_brier": 0.1769405540326557,
+          "spread_line_brier": 0.1854400399443391,
+          "joint_brier": 0.5974316040674845
+        },
+        "joint_50": {
+          "win_brier": 0.14559462461364134,
+          "win_logloss": 0.43305165280327884,
+          "total_crps": 6.924769769174435,
+          "margin_crps": 5.322175107700505,
+          "total_bias": 0.34741547051001254,
+          "margin_bias": 0.4797574116082603,
+          "total_line_brier": 0.17318898075471253,
+          "spread_line_brier": 0.18722911809946036,
+          "joint_brier": 0.5944516049491034
+        },
+        "joint_75": {
+          "win_brier": 0.1436022745354453,
+          "win_logloss": 0.4269756769147519,
+          "total_crps": 6.889306068718806,
+          "margin_crps": 5.279051474247766,
+          "total_bias": 0.04371492197277847,
+          "margin_bias": 0.658472626916458,
+          "total_line_brier": 0.17218018775070376,
+          "spread_line_brier": 0.18488603907746154,
+          "joint_brier": 0.5900154299206204
+        },
+        "joint_100": {
+          "win_brier": 0.14369873141168205,
+          "win_logloss": 0.42574063901102716,
+          "total_crps": 6.878025524010497,
+          "margin_crps": 5.2839753320429,
+          "total_bias": -0.24366884386733417,
+          "margin_bias": 0.8514414991395495,
+          "total_line_brier": 0.17100791109465519,
+          "spread_line_brier": 0.18512030081315475,
+          "joint_brier": 0.5893649021784465
+        }
+      }
+    },
+    "pooled/p2_600": {
+      "games": 742,
+      "states": 742,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.10273693771053839,
+          "win_logloss": 0.3155291182168057,
+          "total_crps": 5.287158910797612,
+          "margin_crps": 3.768779355560673,
+          "total_bias": 0.16952572228773585,
+          "margin_bias": 0.31309225488544473,
+          "total_line_brier": 0.12934351556522902,
+          "spread_line_brier": 0.12229117646917596,
+          "joint_brier": 0.44506803887789365
+        },
+        "winner_75": {
+          "win_brier": 0.10273026745274381,
+          "win_logloss": 0.3151877124779285,
+          "total_crps": 5.275973102795788,
+          "margin_crps": 3.7588611497390625,
+          "total_bias": 0.10264830062331537,
+          "margin_bias": 0.3951248210074124,
+          "total_line_brier": 0.12924852690031363,
+          "spread_line_brier": 0.12204520852415712,
+          "joint_brier": 0.44563856920790923
+        },
+        "winner_100": {
+          "win_brier": 0.10226278517124145,
+          "win_logloss": 0.3132421595636951,
+          "total_crps": 5.274232127917102,
+          "margin_crps": 3.7521983876703886,
+          "total_bias": 0.04017462306266846,
+          "margin_bias": 0.4929324250336927,
+          "total_line_brier": 0.12906257600285287,
+          "spread_line_brier": 0.12157120204472041,
+          "joint_brier": 0.44441152436189607
+        },
+        "joint_50": {
+          "win_brier": 0.10248083470645297,
+          "win_logloss": 0.3150577633158836,
+          "total_crps": 5.246393375319612,
+          "margin_crps": 3.7636636003972384,
+          "total_bias": -0.02171996083221024,
+          "margin_bias": 0.3020012950640162,
+          "total_line_brier": 0.12787983722464982,
+          "spread_line_brier": 0.12164550394445033,
+          "joint_brier": 0.44209092135933936
+        },
+        "joint_75": {
+          "win_brier": 0.10237787001216508,
+          "win_logloss": 0.31402588834042683,
+          "total_crps": 5.2387794044139895,
+          "margin_crps": 3.7556175861075882,
+          "total_bias": -0.17828385592149595,
+          "margin_bias": 0.393535603731469,
+          "total_line_brier": 0.12748286128044128,
+          "spread_line_brier": 0.12151931615976187,
+          "joint_brier": 0.4415873116778901
+        },
+        "joint_100": {
+          "win_brier": 0.1023455883936098,
+          "win_logloss": 0.313605624799266,
+          "total_crps": 5.240186182636457,
+          "margin_crps": 3.752371801198975,
+          "total_bias": -0.33387579493766845,
+          "margin_bias": 0.49394518088780326,
+          "total_line_brier": 0.1275034709725269,
+          "spread_line_brier": 0.12117739590731534,
+          "joint_brier": 0.44176516056771425
+        }
+      }
+    },
+    "pooled/p2_300": {
+      "games": 719,
+      "states": 719,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.07868865335435297,
+          "win_logloss": 0.24890334423242802,
+          "total_crps": 4.3106940276765355,
+          "margin_crps": 2.676303852582674,
+          "total_bias": -0.7181095977486092,
+          "margin_bias": 0.2593221651164812,
+          "total_line_brier": 0.10445498881569829,
+          "spread_line_brier": 0.09130603676227053,
+          "joint_brier": 0.3471196502309367
+        },
+        "winner_75": {
+          "win_brier": 0.07873775100177452,
+          "win_logloss": 0.24794706135621516,
+          "total_crps": 4.309360271037371,
+          "margin_crps": 2.6751327809770182,
+          "total_bias": -0.75476125152121,
+          "margin_bias": 0.3031805513299722,
+          "total_line_brier": 0.10426412576652434,
+          "spread_line_brier": 0.09099180828940971,
+          "joint_brier": 0.3463245576996649
+        },
+        "winner_100": {
+          "win_brier": 0.07939564966193824,
+          "win_logloss": 0.24921542377508962,
+          "total_crps": 4.309361633902962,
+          "margin_crps": 2.6795243033115987,
+          "total_bias": -0.787634328277121,
+          "margin_bias": 0.3442735950538943,
+          "total_line_brier": 0.10398536453764122,
+          "spread_line_brier": 0.09073462678650958,
+          "joint_brier": 0.3450962317926674
+        },
+        "joint_50": {
+          "win_brier": 0.07842804493592412,
+          "win_logloss": 0.2473379244988193,
+          "total_crps": 4.305930702013167,
+          "margin_crps": 2.6754113205284997,
+          "total_bias": -0.8088151403859527,
+          "margin_bias": 0.2625336839360223,
+          "total_line_brier": 0.1038328875978309,
+          "spread_line_brier": 0.09116089034836299,
+          "joint_brier": 0.3455679633400657
+        },
+        "joint_75": {
+          "win_brier": 0.07887950129237062,
+          "win_logloss": 0.24767825295867607,
+          "total_crps": 4.310978044223387,
+          "margin_crps": 2.677204431512591,
+          "total_bias": -0.9020252466533379,
+          "margin_bias": 0.3017883725226008,
+          "total_line_brier": 0.10349867106920266,
+          "spread_line_brier": 0.09071588172692731,
+          "joint_brier": 0.34432672021569016
+        },
+        "joint_100": {
+          "win_brier": 0.07894231812181327,
+          "win_logloss": 0.24775632423919344,
+          "total_crps": 4.313420396189365,
+          "margin_crps": 2.679179662126162,
+          "total_bias": -0.9924027783814325,
+          "margin_bias": 0.3521580808849096,
+          "total_line_brier": 0.1033010683863996,
+          "spread_line_brier": 0.09070452249015785,
+          "joint_brier": 0.3443142724882105
+        }
+      }
+    },
+    "pooled/p2_240": {
+      "games": 726,
+      "states": 726,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.07273745372604076,
+          "win_logloss": 0.2259801309529059,
+          "total_crps": 4.040262591083516,
+          "margin_crps": 2.527307649289281,
+          "total_bias": -0.7127406432937328,
+          "margin_bias": 0.2322759286759642,
+          "total_line_brier": 0.09256748635914137,
+          "spread_line_brier": 0.08653791836329869,
+          "joint_brier": 0.31619785329159716
+        },
+        "winner_75": {
+          "win_brier": 0.07271138006005405,
+          "win_logloss": 0.225373247620177,
+          "total_crps": 4.040823842868332,
+          "margin_crps": 2.5281399928505426,
+          "total_bias": -0.7396014925533747,
+          "margin_bias": 0.2792988926911157,
+          "total_line_brier": 0.0927866688454842,
+          "spread_line_brier": 0.08634143318448748,
+          "joint_brier": 0.3166220728846627
+        },
+        "winner_100": {
+          "win_brier": 0.0728322480992509,
+          "win_logloss": 0.22518764218903659,
+          "total_crps": 4.039405938350793,
+          "margin_crps": 2.5322864482553866,
+          "total_bias": -0.7754242531852618,
+          "margin_bias": 0.3135801373106061,
+          "total_line_brier": 0.09269080225815568,
+          "spread_line_brier": 0.08667964560644967,
+          "joint_brier": 0.3174194157395733
+        },
+        "joint_50": {
+          "win_brier": 0.07226700526623686,
+          "win_logloss": 0.22384324755371796,
+          "total_crps": 4.0429011258212,
+          "margin_crps": 2.524203084388712,
+          "total_bias": -0.7912308453856749,
+          "margin_bias": 0.23008538868801653,
+          "total_line_brier": 0.09244975080107509,
+          "spread_line_brier": 0.08617251873016357,
+          "joint_brier": 0.3155943262341179
+        },
+        "joint_75": {
+          "win_brier": 0.07266563127848728,
+          "win_logloss": 0.22457007485422584,
+          "total_crps": 4.043695092529633,
+          "margin_crps": 2.525106516751376,
+          "total_bias": -0.8683631413567493,
+          "margin_bias": 0.2751794399965565,
+          "total_line_brier": 0.09254054576822765,
+          "spread_line_brier": 0.08598523616790771,
+          "joint_brier": 0.3152703157480086
+        },
+        "joint_100": {
+          "win_brier": 0.07268937855712639,
+          "win_logloss": 0.22495890072799338,
+          "total_crps": 4.052187440809139,
+          "margin_crps": 2.529593395464348,
+          "total_bias": -0.9524362947658402,
+          "margin_bias": 0.3081229554063361,
+          "total_line_brier": 0.09239719526905893,
+          "spread_line_brier": 0.08618371486663819,
+          "joint_brier": 0.31495015479658295
+        }
+      }
+    },
+    "pooled/p2_120": {
+      "games": 717,
+      "states": 717,
+      "metrics": {
+        "winner_50": {
+          "win_brier": 0.051441034678801,
+          "win_logloss": 0.16578168130409746,
+          "total_crps": 3.4343119059979,
+          "margin_crps": 1.807664127030632,
+          "total_bias": -0.7049160455892608,
+          "margin_bias": 0.12779757235006972,
+          "total_line_brier": 0.0719915995920511,
+          "spread_line_brier": 0.06040929268620919,
+          "joint_brier": 0.24588921029813096
+        },
+        "winner_75": {
+          "win_brier": 0.05170273880579482,
+          "win_logloss": 0.16627091492430102,
+          "total_crps": 3.43284391459062,
+          "margin_crps": 1.8062192406115671,
+          "total_bias": -0.7275336144525802,
+          "margin_bias": 0.1495420916143654,
+          "total_line_brier": 0.07215253105737213,
+          "spread_line_brier": 0.060371263718708254,
+          "joint_brier": 0.24602381974321358
+        },
+        "winner_100": {
+          "win_brier": 0.05174110590829677,
+          "win_logloss": 0.16587901535459695,
+          "total_crps": 3.4357892924937907,
+          "margin_crps": 1.8067164401130198,
+          "total_bias": -0.7485058729951185,
+          "margin_bias": 0.16533189504881451,
+          "total_line_brier": 0.0721920088717812,
+          "spread_line_brier": 0.060263043014174074,
+          "joint_brier": 0.2457916564472626
+        },
+        "joint_50": {
+          "win_brier": 0.051644720625511606,
+          "win_logloss": 0.1664408878383461,
+          "total_crps": 3.436888088574802,
+          "margin_crps": 1.806907128755684,
+          "total_bias": -0.7541180428434449,
+          "margin_bias": 0.13005510699965134,
+          "total_line_brier": 0.0717456821212195,
+          "spread_line_brier": 0.060323233900304134,
+          "joint_brier": 0.24480647864978983
+        },
+        "joint_75": {
+          "win_brier": 0.05156883535026008,
+          "win_logloss": 0.16536773294964846,
+          "total_crps": 3.4346504494069845,
+          "margin_crps": 1.8044558572303633,
+          "total_bias": -0.7992442196216876,
+          "margin_bias": 0.1462862022751046,
+          "total_line_brier": 0.07164225291488763,
+          "spread_line_brier": 0.05992648818276145,
+          "joint_brier": 0.24405358134326846
+        },
+        "joint_100": {
+          "win_brier": 0.05171922992296631,
+          "win_logloss": 0.16571462155236286,
+          "total_crps": 3.4356272616313257,
+          "margin_crps": 1.807274801129244,
+          "total_bias": -0.8395304872733612,
+          "margin_bias": 0.16703168584379358,
+          "total_line_brier": 0.07169788260208933,
+          "spread_line_brier": 0.059884997501345766,
+          "joint_brier": 0.24399730796638172
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "test_mar_apr_2026/primary": {
+      "winner": {
+        "games": 200,
+        "weeks": 6,
+        "change": 0.00026930967966715553,
+        "game_ci95": [
+          -0.0021905648589134207,
+          0.002968296514948207
+        ],
+        "week_ci95": [
+          -0.002889098769934603,
+          0.0010212347745315296
+        ]
+      },
+      "total": {
+        "games": 200,
+        "weeks": 6,
+        "change": -0.10024680262804024,
+        "game_ci95": [
+          -0.18002214171538744,
+          -0.014794486463566596
+        ],
+        "week_ci95": [
+          -0.18852121244856718,
+          -0.055293880112287426
+        ]
+      },
+      "margin": {
+        "games": 200,
+        "weeks": 6,
+        "change": 0.00470247932275134,
+        "game_ci95": [
+          -0.02339645577619475,
+          0.03594664894590772
+        ],
+        "week_ci95": [
+          -0.03362944823259506,
+          0.02077187743986614
+        ]
+      }
+    },
+    "test_mar_apr_2026/total_available": {
+      "winner": {
+        "games": 187,
+        "weeks": 6,
+        "change": 0.00023373176282314966,
+        "game_ci95": [
+          -0.0025386229476189225,
+          0.0030458836669165395
+        ],
+        "week_ci95": [
+          -0.0029603873969335157,
+          0.0009792388087571271
+        ]
+      },
+      "total": {
+        "games": 187,
+        "weeks": 6,
+        "change": -0.10796311146010258,
+        "game_ci95": [
+          -0.19128838047252403,
+          -0.01302929302056626
+        ],
+        "week_ci95": [
+          -0.19350061809807484,
+          -0.06156053284174711
+        ]
+      },
+      "margin": {
+        "games": 187,
+        "weeks": 6,
+        "change": 0.0005745817208247437,
+        "game_ci95": [
+          -0.028591391509017,
+          0.03310651539853125
+        ],
+        "week_ci95": [
+          -0.05216714220169271,
+          0.019329483931263266
+        ]
+      }
+    },
+    "test_mar_apr_2026/pregame": {
+      "winner": {
+        "games": 200,
+        "weeks": 6,
+        "change": 0.0017904162406921387,
+        "game_ci95": [
+          -0.00344142946600914,
+          0.007296414703130719
+        ],
+        "week_ci95": [
+          -0.004158610647374933,
+          0.003403285275334897
+        ]
+      },
+      "total": {
+        "games": 200,
+        "weeks": 6,
+        "change": -0.3407459628582001,
+        "game_ci95": [
+          -0.5304022055864334,
+          -0.14361952954530718
+        ],
+        "week_ci95": [
+          -0.6199523749817972,
+          -0.19188352641852005
+        ]
+      },
+      "margin": {
+        "games": 200,
+        "weeks": 6,
+        "change": 0.037213921546936035,
+        "game_ci95": [
+          -0.04507353925704956,
+          0.12950691825151445
+        ],
+        "week_ci95": [
+          -0.019797496795654297,
+          0.08506585241438032
+        ]
+      }
+    },
+    "test_mar_apr_2026/p1_600": {
+      "winner": {
+        "games": 180,
+        "weeks": 6,
+        "change": -0.0006793194346957737,
+        "game_ci95": [
+          -0.005547614461845821,
+          0.004637738333808051
+        ],
+        "week_ci95": [
+          -0.009300125969780816,
+          0.0009097984639566195
+        ]
+      },
+      "total": {
+        "games": 180,
+        "weeks": 6,
+        "change": -0.19271981053882176,
+        "game_ci95": [
+          -0.3650981424252192,
+          -0.02502480506896978
+        ],
+        "week_ci95": [
+          -0.31151062989037887,
+          -0.13030390475752168
+        ]
+      },
+      "margin": {
+        "games": 180,
+        "weeks": 6,
+        "change": 0.01339472532272339,
+        "game_ci95": [
+          -0.048418491019143,
+          0.07412284632523852
+        ],
+        "week_ci95": [
+          -0.047584085211252104,
+          0.05415038714248143
+        ]
+      }
+    },
+    "test_mar_apr_2026/halftime": {
+      "winner": {
+        "games": 199,
+        "weeks": 6,
+        "change": -0.0008723963445155465,
+        "game_ci95": [
+          -0.00478210482166041,
+          0.003244964141941546
+        ],
+        "week_ci95": [
+          -0.005561289579971977,
+          0.0008792151904897963
+        ]
+      },
+      "total": {
+        "games": 199,
+        "weeks": 6,
+        "change": -0.1048502083399787,
+        "game_ci95": [
+          -0.20610951978956635,
+          0.0015776487750621393
+        ],
+        "week_ci95": [
+          -0.21225404378139612,
+          -0.058568527271155
+        ]
+      },
+      "margin": {
+        "games": 199,
+        "weeks": 6,
+        "change": -0.0481452917932865,
+        "game_ci95": [
+          -0.08948324253810709,
+          -0.0037755587592196854
+        ],
+        "week_ci95": [
+          -0.14010008813557187,
+          -0.0067554183612397786
+        ]
+      }
+    },
+    "test_mar_apr_2026/p2_600": {
+      "winner": {
+        "games": 185,
+        "weeks": 6,
+        "change": 0.0006856351285367398,
+        "game_ci95": [
+          -0.0014460615209631017,
+          0.0029182354501775774
+        ],
+        "week_ci95": [
+          -0.0020139312744140627,
+          0.0021073999588428587
+        ]
+      },
+      "total": {
+        "games": 185,
+        "weeks": 6,
+        "change": -0.007452123229568069,
+        "game_ci95": [
+          -0.06336975980449368,
+          0.05337290245133466
+        ],
+        "week_ci95": [
+          -0.10964610463096983,
+          0.022763077606518054
+        ]
+      },
+      "margin": {
+        "games": 185,
+        "weeks": 6,
+        "change": -0.001353333447430585,
+        "game_ci95": [
+          -0.024455474840628134,
+          0.02064403285851348
+        ],
+        "week_ci95": [
+          -0.06663154893451267,
+          0.01578777967667093
+        ]
+      }
+    },
+    "test_mar_apr_2026/p2_300": {
+      "winner": {
+        "games": 172,
+        "weeks": 6,
+        "change": 0.000291504139123961,
+        "game_ci95": [
+          -0.0007927917463834896,
+          0.0013328510314919223
+        ],
+        "week_ci95": [
+          -0.0008671241422253561,
+          0.0010627118667753616
+        ]
+      },
+      "total": {
+        "games": 172,
+        "weeks": 6,
+        "change": 0.010918790517851364,
+        "game_ci95": [
+          -0.024945442863675053,
+          0.045794095098972316
+        ],
+        "week_ci95": [
+          -0.004711758207391809,
+          0.035283496268724936
+        ]
+      },
+      "margin": {
+        "games": 172,
+        "weeks": 6,
+        "change": 0.011466719383417173,
+        "game_ci95": [
+          -0.002001111694546633,
+          0.026282299604526774
+        ],
+        "week_ci95": [
+          -0.001677289421175733,
+          0.02008077592560739
+        ]
+      }
+    },
+    "test_mar_apr_2026/p2_240": {
+      "winner": {
+        "games": 186,
+        "weeks": 6,
+        "change": 0.0006958758959206201,
+        "game_ci95": [
+          -0.0004087523106605776,
+          0.0018283217504460323
+        ],
+        "week_ci95": [
+          -0.0003238104759378636,
+          0.001232519331722018
+        ]
+      },
+      "total": {
+        "games": 186,
+        "weeks": 6,
+        "change": 0.03536857456289312,
+        "game_ci95": [
+          0.005279170024779536,
+          0.06740965372131714
+        ],
+        "week_ci95": [
+          -0.00692804005681252,
+          0.05152189865540922
+        ]
+      },
+      "margin": {
+        "games": 186,
+        "weeks": 6,
+        "change": 0.008875763544472315,
+        "game_ci95": [
+          -0.005531263287349414,
+          0.024186308794124152
+        ],
+        "week_ci95": [
+          -0.013406656790470732,
+          0.017182753954733593
+        ]
+      }
+    },
+    "test_mar_apr_2026/p2_120": {
+      "winner": {
+        "games": 177,
+        "weeks": 6,
+        "change": 0.00021015722199348407,
+        "game_ci95": [
+          -0.0005285967878029171,
+          0.0009378477004961772
+        ],
+        "week_ci95": [
+          -0.0004925831504490064,
+          0.001643871083671664
+        ]
+      },
+      "total": {
+        "games": 177,
+        "weeks": 6,
+        "change": 0.005338734826125667,
+        "game_ci95": [
+          -0.012239601315751587,
+          0.02475983726102753
+        ],
+        "week_ci95": [
+          -0.024541558468841474,
+          0.022840570681022875
+        ]
+      },
+      "margin": {
+        "games": 177,
+        "weeks": 6,
+        "change": 0.0008706507709740246,
+        "game_ci95": [
+          -0.0067477168673175875,
+          0.008303663218762232
+        ],
+        "week_ci95": [
+          -0.003998161798500153,
+          0.005275393525759379
+        ]
+      }
+    },
+    "replication_2027/primary": {
+      "winner": {
+        "games": 600,
+        "weeks": 9,
+        "change": -0.0017472821738984856,
+        "game_ci95": [
+          -0.004030381141768563,
+          0.00044659213440285717
+        ],
+        "week_ci95": [
+          -0.0034123617363892075,
+          8.911142798628914e-05
+        ]
+      },
+      "total": {
+        "games": 600,
+        "weeks": 9,
+        "change": -0.04031517171197464,
+        "game_ci95": [
+          -0.0915272048691908,
+          0.015849136506021048
+        ],
+        "week_ci95": [
+          -0.07856222787091914,
+          0.0072444870437661886
+        ]
+      },
+      "margin": {
+        "games": 600,
+        "weeks": 9,
+        "change": -0.050721994373533474,
+        "game_ci95": [
+          -0.08138075789527764,
+          -0.021007553788688516
+        ],
+        "week_ci95": [
+          -0.08014384952338502,
+          -0.02686707444012718
+        ]
+      }
+    },
+    "replication_2027/total_available": {
+      "winner": {
+        "games": 551,
+        "weeks": 9,
+        "change": -0.0013055885912646547,
+        "game_ci95": [
+          -0.003685093650800564,
+          0.0012094707245258423
+        ],
+        "week_ci95": [
+          -0.0033741642347549328,
+          0.0009268580473586821
+        ]
+      },
+      "total": {
+        "games": 551,
+        "weeks": 9,
+        "change": -0.0452416831626361,
+        "game_ci95": [
+          -0.10353576823212628,
+          0.009633133028827156
+        ],
+        "week_ci95": [
+          -0.08700878904767764,
+          0.005736070978357931
+        ]
+      },
+      "margin": {
+        "games": 551,
+        "weeks": 9,
+        "change": -0.04762247529667359,
+        "game_ci95": [
+          -0.07748648165935325,
+          -0.017680717819903904
+        ],
+        "week_ci95": [
+          -0.07314615257686131,
+          -0.024301566141910574
+        ]
+      }
+    },
+    "replication_2027/pregame": {
+      "winner": {
+        "games": 600,
+        "weeks": 9,
+        "change": -0.004393169482549032,
+        "game_ci95": [
+          -0.009043178280194599,
+          0.00016931976874669274
+        ],
+        "week_ci95": [
+          -0.007536335628273989,
+          -0.001179904684696229
+        ]
+      },
+      "total": {
+        "games": 600,
+        "weeks": 9,
+        "change": -0.12116299033164978,
+        "game_ci95": [
+          -0.24275124156475067,
+          0.0021690563658872957
+        ],
+        "week_ci95": [
+          -0.2171951072355818,
+          -0.026541395219420425
+        ]
+      },
+      "margin": {
+        "games": 600,
+        "weeks": 9,
+        "change": -0.15226741989453635,
+        "game_ci95": [
+          -0.2311726310054461,
+          -0.07750546038150788
+        ],
+        "week_ci95": [
+          -0.24637816089934597,
+          -0.08588215453455889
+        ]
+      }
+    },
+    "replication_2027/p1_600": {
+      "winner": {
+        "games": 549,
+        "weeks": 9,
+        "change": -0.0022797145912990327,
+        "game_ci95": [
+          -0.006450916216021678,
+          0.0019965242492696613
+        ],
+        "week_ci95": [
+          -0.004486654049273144,
+          0.00024361983319417765
+        ]
+      },
+      "total": {
+        "games": 549,
+        "weeks": 9,
+        "change": -0.08863042004555735,
+        "game_ci95": [
+          -0.19095227516414037,
+          0.006864760927380852
+        ],
+        "week_ci95": [
+          -0.1815826646327226,
+          0.01875564686189871
+        ]
+      },
+      "margin": {
+        "games": 549,
+        "weeks": 9,
+        "change": -0.06941453442113213,
+        "game_ci95": [
+          -0.13076140853442345,
+          -0.004733479109835401
+        ],
+        "week_ci95": [
+          -0.12517817692017041,
+          -0.019815635042508425
+        ]
+      }
+    },
+    "replication_2027/halftime": {
+      "winner": {
+        "games": 600,
+        "weeks": 9,
+        "change": -0.0020553505420684813,
+        "game_ci95": [
+          -0.0047652773360411325,
+          0.0006370182335376704
+        ],
+        "week_ci95": [
+          -0.004257073131013934,
+          0.0004230492790922408
+        ]
+      },
+      "total": {
+        "games": 600,
+        "weeks": 9,
+        "change": -0.02747243404388428,
+        "game_ci95": [
+          -0.091689853678147,
+          0.03729715072115262
+        ],
+        "week_ci95": [
+          -0.09412887882473407,
+          0.0429520794973009
+        ]
+      },
+      "margin": {
+        "games": 600,
+        "weeks": 9,
+        "change": -0.04145811676979065,
+        "game_ci95": [
+          -0.07996114389101665,
+          -0.00361261438330016
+        ],
+        "week_ci95": [
+          -0.06982518862412163,
+          -0.019115762649902862
+        ]
+      }
+    },
+    "replication_2027/p2_600": {
+      "winner": {
+        "games": 557,
+        "weeks": 9,
+        "change": -0.0008593602925271492,
+        "game_ci95": [
+          -0.002767759486631602,
+          0.0009999224912756424
+        ],
+        "week_ci95": [
+          -0.0022383373825423485,
+          0.0005626223859147745
+        ]
+      },
+      "total": {
+        "games": 557,
+        "weeks": 9,
+        "change": -0.005793705876896583,
+        "game_ci95": [
+          -0.03898152779633952,
+          0.026077605706357004
+        ],
+        "week_ci95": [
+          -0.040347379614622154,
+          0.02532732935413018
+        ]
+      },
+      "margin": {
+        "games": 557,
+        "weeks": 9,
+        "change": -0.010268897513726883,
+        "game_ci95": [
+          -0.032712289910342154,
+          0.01215234268289494
+        ],
+        "week_ci95": [
+          -0.03142392787754187,
+          0.005642492530541348
+        ]
+      }
+    },
+    "replication_2027/p2_300": {
+      "winner": {
+        "games": 547,
+        "weeks": 9,
+        "change": 0.0008376446676864485,
+        "game_ci95": [
+          -0.0004177990081759214,
+          0.0020470374136127983
+        ],
+        "week_ci95": [
+          5.677742574300509e-05,
+          0.0016543654353705845
+        ]
+      },
+      "total": {
+        "games": 547,
+        "weeks": 9,
+        "change": 0.006411440847560736,
+        "game_ci95": [
+          -0.013367358749047929,
+          0.02694693986850855
+        ],
+        "week_ci95": [
+          -0.015659323220985524,
+          0.03011746524298659
+        ]
+      },
+      "margin": {
+        "games": 547,
+        "weeks": 9,
+        "change": -0.0012486817849837449,
+        "game_ci95": [
+          -0.012889104918108562,
+          0.011007739159481155
+        ],
+        "week_ci95": [
+          -0.011920138493217622,
+          0.011267171091816682
+        ]
+      }
+    },
+    "replication_2027/p2_240": {
+      "winner": {
+        "games": 540,
+        "weeks": 9,
+        "change": -0.00011224481794569227,
+        "game_ci95": [
+          -0.001245979357648779,
+          0.0009608027449360592
+        ],
+        "week_ci95": [
+          -0.0012266154444381555,
+          0.0012113213733909954
+        ]
+      },
+      "total": {
+        "games": 540,
+        "weeks": 9,
+        "change": 0.00030242557878847477,
+        "game_ci95": [
+          -0.017773950265513525,
+          0.01948131227934802
+        ],
+        "week_ci95": [
+          -0.016486206109919604,
+          0.01666324202106187
+        ]
+      },
+      "margin": {
+        "games": 540,
+        "weeks": 9,
+        "change": -0.0018425928221808539,
+        "game_ci95": [
+          -0.012614675208374306,
+          0.008626784638122276
+        ],
+        "week_ci95": [
+          -0.009868996163150661,
+          0.0072909267555629894
+        ]
+      }
+    },
+    "replication_2027/p2_120": {
+      "winner": {
+        "games": 540,
+        "weeks": 9,
+        "change": 0.00032954304306595414,
+        "game_ci95": [
+          -0.0003876479687514128,
+          0.001046980751885308
+        ],
+        "week_ci95": [
+          -0.00042737721965238005,
+          0.0011461477489757336
+        ]
+      },
+      "total": {
+        "games": 540,
+        "weeks": 9,
+        "change": -0.0034240166346232097,
+        "game_ci95": [
+          -0.015964677455248655,
+          0.008935219811068634
+        ],
+        "week_ci95": [
+          -0.01483063922090262,
+          0.009087597696893343
+        ]
+      },
+      "margin": {
+        "games": 540,
+        "weeks": 9,
+        "change": -0.0035401238335503473,
+        "game_ci95": [
+          -0.009003673449710564,
+          0.0023140234638143434
+        ],
+        "week_ci95": [
+          -0.008202395122109678,
+          0.0006088049375405155
+        ]
+      }
+    },
+    "pooled/primary": {
+      "winner": {
+        "games": 800,
+        "weeks": 15,
+        "change": -0.0012431342105070757,
+        "game_ci95": [
+          -0.0031884800461431345,
+          0.0006888947753856567
+        ],
+        "week_ci95": [
+          -0.002712242347035577,
+          0.00028176426802188067
+        ]
+      },
+      "total": {
+        "games": 800,
+        "weeks": 15,
+        "change": -0.05529807944099105,
+        "game_ci95": [
+          -0.10326200752717753,
+          -0.009201313635458539
+        ],
+        "week_ci95": [
+          -0.093315764751521,
+          -0.017432873156064066
+        ]
+      },
+      "margin": {
+        "games": 800,
+        "weeks": 15,
+        "change": -0.036865875949462265,
+        "game_ci95": [
+          -0.06117065830342475,
+          -0.012344741362954215
+        ],
+        "week_ci95": [
+          -0.0640991402322781,
+          -0.013055208035372155
+        ]
+      }
+    },
+    "pooled/total_available": {
+      "winner": {
+        "games": 738,
+        "weeks": 15,
+        "change": -0.0009155440028982329,
+        "game_ci95": [
+          -0.0027713569936821244,
+          0.0011224174332597164
+        ],
+        "week_ci95": [
+          -0.002731353057050493,
+          0.000771857104200822
+        ]
+      },
+      "total": {
+        "games": 738,
+        "weeks": 15,
+        "change": -0.06113451120007002,
+        "game_ci95": [
+          -0.10941915806823735,
+          -0.013644518045525104
+        ],
+        "week_ci95": [
+          -0.10103641755897408,
+          -0.020140218231581734
+        ]
+      },
+      "margin": {
+        "games": 738,
+        "weeks": 15,
+        "change": -0.035409941878960606,
+        "game_ci95": [
+          -0.05957066458819036,
+          -0.010398403793142644
+        ],
+        "week_ci95": [
+          -0.05971655711185881,
+          -0.013311543051782643
+        ]
+      }
+    },
+    "pooled/pregame": {
+      "winner": {
+        "games": 800,
+        "weeks": 15,
+        "change": -0.002847273051738739,
+        "game_ci95": [
+          -0.0068414537161588665,
+          0.0012150439471006328
+        ],
+        "week_ci95": [
+          -0.006003903054927254,
+          0.00010354932974654854
+        ]
+      },
+      "total": {
+        "games": 800,
+        "weeks": 15,
+        "change": -0.17605873346328735,
+        "game_ci95": [
+          -0.280455595985055,
+          -0.0691225382685662
+        ],
+        "week_ci95": [
+          -0.2848385051745907,
+          -0.08393967949525058
+        ]
+      },
+      "margin": {
+        "games": 800,
+        "weeks": 15,
+        "change": -0.10489708453416824,
+        "game_ci95": [
+          -0.1674688251391053,
+          -0.04241600716859104
+        ],
+        "week_ci95": [
+          -0.189625432343709,
+          -0.030884964852668978
+        ]
+      }
+    },
+    "pooled/p1_600": {
+      "winner": {
+        "games": 729,
+        "weeks": 15,
+        "change": -0.0018845552933723021,
+        "game_ci95": [
+          -0.005117611629972733,
+          0.0016568951564234118
+        ],
+        "week_ci95": [
+          -0.003941702703027031,
+          0.00022895355247503819
+        ]
+      },
+      "total": {
+        "games": 729,
+        "weeks": 15,
+        "change": -0.11433150411796832,
+        "game_ci95": [
+          -0.19793334101289714,
+          -0.025735798253280474
+        ],
+        "week_ci95": [
+          -0.19669051179962774,
+          -0.02325182842998132
+        ]
+      },
+      "margin": {
+        "games": 729,
+        "weeks": 15,
+        "change": -0.04896780362018015,
+        "game_ci95": [
+          -0.09541664156240036,
+          -0.0018063570000998366
+        ],
+        "week_ci95": [
+          -0.09989505047696556,
+          -0.006425802356061514
+        ]
+      }
+    },
+    "pooled/halftime": {
+      "winner": {
+        "games": 799,
+        "weeks": 15,
+        "change": -0.0017607224002499156,
+        "game_ci95": [
+          -0.004041221943009034,
+          0.0006511200503801648
+        ],
+        "week_ci95": [
+          -0.003582235496883193,
+          0.00031692701255630007
+        ]
+      },
+      "total": {
+        "games": 799,
+        "weeks": 15,
+        "change": -0.04674424516393783,
+        "game_ci95": [
+          -0.10315716142051658,
+          0.008879168258888988
+        ],
+        "week_ci95": [
+          -0.10615922685659472,
+          0.007806385537232114
+        ]
+      },
+      "margin": {
+        "games": 799,
+        "weeks": 15,
+        "change": -0.04312363345273893,
+        "game_ci95": [
+          -0.07515962535657632,
+          -0.011441897808834079
+        ],
+        "week_ci95": [
+          -0.0679928476065095,
+          -0.02132848598364177
+        ]
+      }
+    },
+    "pooled/p2_600": {
+      "winner": {
+        "games": 742,
+        "weeks": 15,
+        "change": -0.00047415253929693424,
+        "game_ci95": [
+          -0.001969116283555558,
+          0.0009988266422420809
+        ],
+        "week_ci95": [
+          -0.001662860344784606,
+          0.0007689894684913998
+        ]
+      },
+      "total": {
+        "games": 742,
+        "weeks": 15,
+        "change": -0.006207192683155646,
+        "game_ci95": [
+          -0.03471951669438509,
+          0.02290599480311504
+        ],
+        "week_ci95": [
+          -0.036875425990463014,
+          0.01913619253637708
+        ]
+      },
+      "margin": {
+        "games": 742,
+        "weeks": 15,
+        "change": -0.008046014289650313,
+        "game_ci95": [
+          -0.0251693501948025,
+          0.009116288674166901
+        ],
+        "week_ci95": [
+          -0.025768762393555085,
+          0.006030390493177684
+        ]
+      }
+    },
+    "pooled/p2_300": {
+      "winner": {
+        "games": 719,
+        "weeks": 15,
+        "change": 0.0007069963075852692,
+        "game_ci95": [
+          -0.00020729862930711685,
+          0.0015779635422087169
+        ],
+        "week_ci95": [
+          1.2887842953086687e-05,
+          0.0013684144538963182
+        ]
+      },
+      "total": {
+        "games": 719,
+        "weeks": 15,
+        "change": 0.007489694176197715,
+        "game_ci95": [
+          -0.00956668920079259,
+          0.024770360919795877
+        ],
+        "week_ci95": [
+          -0.009731032110522016,
+          0.024541466024415357
+        ]
+      },
+      "margin": {
+        "games": 719,
+        "weeks": 15,
+        "change": 0.0017931109840913012,
+        "game_ci95": [
+          -0.0077656967915148995,
+          0.011662293408941657
+        ],
+        "week_ci95": [
+          -0.007347159814413771,
+          0.012257051945752249
+        ]
+      }
+    },
+    "pooled/p2_240": {
+      "winner": {
+        "games": 726,
+        "weeks": 15,
+        "change": 9.479437321013984e-05,
+        "game_ci95": [
+          -0.0007904379985220832,
+          0.0009482745871399388
+        ],
+        "week_ci95": [
+          -0.0008205226186648944,
+          0.0010951475513781516
+        ]
+      },
+      "total": {
+        "games": 726,
+        "weeks": 15,
+        "change": 0.009286314987939252,
+        "game_ci95": [
+          -0.006561543092583165,
+          0.02504348600534694
+        ],
+        "week_ci95": [
+          -0.006962601691298245,
+          0.024856213965602177
+        ]
+      },
+      "margin": {
+        "games": 726,
+        "weeks": 15,
+        "change": 0.0009034323626641728,
+        "game_ci95": [
+          -0.007994258723968316,
+          0.009665504204668615
+        ],
+        "week_ci95": [
+          -0.006499138380572943,
+          0.00887997292206021
+        ]
+      }
+    },
+    "pooled/p2_120": {
+      "winner": {
+        "games": 717,
+        "weeks": 15,
+        "change": 0.0003000712294957628,
+        "game_ci95": [
+          -0.0002663995431556861,
+          0.0008798622685995058
+        ],
+        "week_ci95": [
+          -0.0003281805016489061,
+          0.001026483243028189
+        ]
+      },
+      "total": {
+        "games": 717,
+        "weeks": 15,
+        "change": -0.0012608269434759972,
+        "game_ci95": [
+          -0.0115591876011347,
+          0.009725361796436282
+        ],
+        "week_ci95": [
+          -0.012192747973620074,
+          0.009228419848489613
+        ]
+      },
+      "margin": {
+        "games": 717,
+        "weeks": 15,
+        "change": -0.0024512715253204812,
+        "game_ci95": [
+          -0.006672685432301073,
+          0.0023724245642684637
+        ],
+        "week_ci95": [
+          -0.006022161399383338,
+          0.0007760899346852682
+        ]
+      }
+    }
+  },
+  "decisions": {
+    "winner": {
+      "selected": "winner_100",
+      "passes": false,
+      "checks": {
+        "test_mar_apr_2026_improves": false,
+        "test_mar_apr_2026_pregame": true,
+        "test_mar_apr_2026_p1_600": true,
+        "test_mar_apr_2026_halftime": true,
+        "test_mar_apr_2026_p2_600": true,
+        "test_mar_apr_2026_p2_300": true,
+        "test_mar_apr_2026_p2_240": true,
+        "replication_2027_improves": true,
+        "replication_2027_pregame": true,
+        "replication_2027_p1_600": true,
+        "replication_2027_halftime": true,
+        "replication_2027_p2_600": true,
+        "replication_2027_p2_300": true,
+        "replication_2027_p2_240": true,
+        "pooled_game_interval": false,
+        "pooled_week_interval": false
+      }
+    },
+    "total": {
+      "selected": "joint_100",
+      "passes": true,
+      "checks": {
+        "test_mar_apr_2026_improves": true,
+        "test_mar_apr_2026_pregame": true,
+        "test_mar_apr_2026_p1_600": true,
+        "test_mar_apr_2026_halftime": true,
+        "test_mar_apr_2026_p2_600": true,
+        "test_mar_apr_2026_p2_300": true,
+        "test_mar_apr_2026_p2_240": true,
+        "replication_2027_improves": true,
+        "replication_2027_pregame": true,
+        "replication_2027_p1_600": true,
+        "replication_2027_halftime": true,
+        "replication_2027_p2_600": true,
+        "replication_2027_p2_300": true,
+        "replication_2027_p2_240": true,
+        "pooled_game_interval": true,
+        "pooled_week_interval": true
+      }
+    },
+    "margin": {
+      "selected": "joint_75",
+      "passes": false,
+      "checks": {
+        "test_mar_apr_2026_improves": false,
+        "test_mar_apr_2026_pregame": true,
+        "test_mar_apr_2026_p1_600": true,
+        "test_mar_apr_2026_halftime": true,
+        "test_mar_apr_2026_p2_600": true,
+        "test_mar_apr_2026_p2_300": true,
+        "test_mar_apr_2026_p2_240": true,
+        "replication_2027_improves": true,
+        "replication_2027_pregame": true,
+        "replication_2027_p1_600": true,
+        "replication_2027_halftime": true,
+        "replication_2027_p2_600": true,
+        "replication_2027_p2_300": true,
+        "replication_2027_p2_240": true,
+        "pooled_game_interval": true,
+        "pooled_week_interval": true
+      }
+    }
+  },
+  "defaults_changed": false
+}

@@ -15,7 +15,7 @@ class MarketDefaultTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.fixtures=json.loads((HERE/"market_test_fixtures.json").read_text())
-        cls.session=MarketLiveSession()
+        cls.session=MarketLiveSession(legacy_half=True)
 
     def test_fit_and_prediction_match_frozen_research_paths(self):
         with np.load(HERE/"market_test_paths.npz") as z:

@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-12-31T09:50:14.257699+00:00",
+  "games": 1800,
+  "states": 11792,
+  "forecast_paths": 144900096,
+  "states_by_checkpoint": {
+    "pregame": 1800,
+    "p1_600": 1654,
+    "halftime": 1792,
+    "p2_300": 1649,
+    "p2_240": 1635,
+    "p2_120": 1609,
+    "p2_600": 1653
+  },
+  "anchor_bracket_failures": 0,
+  "anchor_mc_reversal_games": 42,
+  "checks": {
+    "no_previous_market_sample_overlap": true,
+    "all_primary_states_before_provisional_cutoff": true,
+    "anchor_and_tail_choices_frozen_before_holdout_scoring": true,
+    "all_draw_hashes_match": true,
+    "previous_studies_immutable": true,
+    "native_live_engine_weights_unchanged": true
+  },
+  "limitations": [
+    "Previously inspected historical seasons, not a pristine prospective sample",
+    "Recorded timestamps do not prove actual receipt times",
+    "Native thresholds share Monte Carlo uncertainty; independent games/weeks are bootstrap units",
+    "CRPS for parametric calibrators uses 512 deterministic quantiles and is a guardrail/diagnostic, not the tail selection metric",
+    "Alternative distributions are marginal calibrators; no new joint dependence or physical trajectory generator is claimed",
+    "The four-minute betting cutoff is provisional and not enforced by runtime"
+  ]
+}

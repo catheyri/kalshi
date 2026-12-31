@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "release_id": "cbb-defaults-2026-12-31-market-priors",
+  "created_at_utc": "2026-12-31T08:41:14.401827+00:00",
+  "authority": "User requested merging meaningful work into main and making demonstrated meaningful improvements default.",
+  "promotion_basis": "Existing historical evidence; no new prospective confirmation claimed. Earlier prospective promotion requirements are superseded by the user's cancellation and explicit promotion request.",
+  "pregame": {
+    "model": "combined_v1",
+    "variant": "p1e1u1",
+    "pace": "full_context with stable season effects and slow drift",
+    "efficiency": "conference-only correction; v0 elsewhere",
+    "uncertainty": "ctx0_p0_e2",
+    "scope": "Archived historical pregame forecasts, continuous regulation scores; no current-game ingestion or final-market settlement.",
+    "evidence": "modeling/combined_v1/report.md",
+    "games": 11516
+  },
+  "live": {
+    "model": "live_fouls_v2",
+    "tag": "frozen",
+    "calibration": [
+      1.4191377992691458,
+      1.075127276944309,
+      0.8671015782374306,
+      -0.009271158815466429,
+      1.7223932518083185,
+      1.2122839303155641,
+      0.9139663839362828,
+      0.03288035685415876
+    ],
+    "raw_efficiency_update": false,
+    "scope": "Supplied as-of live states or observed prefixes; integer scores, legal bonus/free throws and repeated overtime.",
+    "evidence": "modeling/live_fouls_v2/report.md",
+    "evaluation_correction": "modeling/live_volume_ot_v3/report.md"
+  },
+  "experimental": [
+    {
+      "model": "live_volume_ot_v3",
+      "reason": "Much better shot-volume components, but late/OT MAE regresses, free throws remain low, and CRPS gains are uncertain."
+    },
+    {
+      "model": "observed_tempo_reference_only",
+      "reason": "Current-combined-prior follow-up improves fresh 2027 total CRPS 5.8055 to 5.7698 and passes late/OT safeguards. Repeated-cohort halftime bias still shifts +0.109 to -0.444, failing the locked 0.20 absolute-bias increase limit; older priors did not explain it. No retuning or promotion.",
+      "evidence": "modeling/tempo_combined_priors_v1/report.md"
+    },
+    {
+      "model": "ctx1_p0.5_e2",
+      "reason": "Fully connected pace uncertainty did not beat selected ctx0_p0_e2 in validation."
+    },
+    {
+      "model": "player_quality_foul_trouble_and_live_behavior_features",
+      "reason": "Coarse foul-trouble and behavior features show tiny or inconsistent PPP gains; player-quality-weighted effects have not been tested."
+    },
+    {
+      "model": "skew_normal_student_t_and_empirical_pregame_distributions",
+      "reason": "Joint comparison completed: paired empirical sampler modestly improves ordinary total/spread line scores but does not clearly beat hybrid skew-normal-total/Student-t-margin tails. Same-marginal Gaussian-copula control performs similarly, so empirical dependence adds no clear advantage. Marginal tail calibration signal is real, but joint extremes are sparse and seasons reused; no promotion.",
+      "evidence": "modeling/joint_sampler_v1/report.md"
+    },
+    {
+      "model": "live_ot_tactics_v1",
+      "reason": "Exact one-possession margins and final-possession clock bins improve overtime entry and close-late distribution scores versus tempo alone, but leave substantial OT underprediction. Fresh 800-game combined total CRPS 5.9163 to 5.9081 (95% delta interval crosses zero); earlier halftime bias +0.109 to -0.389. Secondary clock repair also fails overall-improvement and bias gates. No promotion.",
+      "evidence": "modeling/live_ot_tactics_v1/report.md"
+    },
+    {
+      "model": "full_market_anchor_and_market_plus_tempo_clock",
+      "reason": "Development selected half-weight anchors. Full winner anchoring was better on evaluation but is not substituted post hoc. Tempo/clock incremental winner/total improvement remains uncertain; March-April halftime absolute total bias worsens 0.465 to 0.860 under anchored priors. Margin-only repair is promising, but the locked engine promotion gate failed.",
+      "evidence": "modeling/market_priors_v1/report.md"
+    }
+  ],
+  "rejected": [
+    {
+      "model": "weak_or_phase_centered_live_efficiency_updates",
+      "reason": "Removed from active candidates at the user's request: weak, shared and phase-centered variants showed no consistent meaningful advantage over update-off. Retain frozen historical evidence only."
+    }
+  ],
+  "superseded": [
+    "flat pace v0 as the main pregame choice",
+    "unconditional efficiency v0 routing",
+    "live_v1 with raw scoring-based efficiency updating"
+  ],
+  "data_policy": "Retain usable games and stretches; strict/estimated possession games drive model evidence. Missing-count slice does not drive this promotion.",
+  "sources": {
+    "data/modeling/live_v1/frozen.json": "830c1bed7ef4f3906635d92c451dd169defc78d8a4e5a48eb352aee66fd6e5be",
+    "data/modeling/live_v1/frozen.npz": "3318044f1787d5b0675243b735dc3858c47a12763d52b0bc40fe1b561d1210d6",
+    "data/modeling/live_fouls_v2/frozen.npz": "800ebf3d5b1fd5770009292212c01e705060c44eb1bcf88eaf720880edabed77",
+    "modeling/live_fouls_v2/results/calibration.json": "261514c7d4b79a714b468d67db201afae9208e0952b37a0e035adfd9d183fb54",
+    "data/modeling/combined_v1/panel.json": "6c3725fdf68839ad35293c3d67127a91e1219ee4bb2326d97979ff05113e60c4",
+    "modeling/combined_v1/results/comparison.json": "e698344b618d1aef4e516f761c63bdd91136ee360d988d738688f014d7bccff1",
+    "data/modeling/combined_v1/predictions.npz": "5fed5777f14508eb25a437f8c49137137072440e43fbc9d7fe67c1fc67a0ed7a",
+    "data/modeling/combined_v1/inputs.npz": "2c607d52bc89ae3a584c2c2727a22ee0c6a85b1841004fd4d3ecbfebfa23c6ad",
+    "modeling/live_volume_ot_v3/results/evaluation.json": "2b2cd50bf8dada9703a621d3e32d8589208a59a8179bfdccfb61d6a9727ca810",
+    "modeling/live_volume_ot_v3/results/cause_audit.json": "6da265ce27ad21c3f8646b73f9ec847714541a4141915e4be7e17c7f93bbee41",
+    "modeling/live_fouls_v2/results/evaluation.json": "d0c05ffdf190b873769e66e298ad74c9a5e758b9743f9ce7b0b109b61a108733"
+  },
+  "assets": {
+    "weights/live.json": "e7eec8ba0c06d1bfc77af62dac3176bee45368986d462aa167877f79b97b3bab",
+    "weights/live.npz": "93fee5b203919dedbfee4be692033993f4ca690a6c48b94c3c524605f6ee26bb",
+    "weights/pregame.json": "d3e599a5f56f0f9f7c12af278bc5d37818e44e6de5be2e4c7484f90419e63f54",
+    "weights/pregame.npz": "1f99cdccc918fcf933ce7cede89b3821a229043ad37eb41daaa95dd0217cc780"
+  },
+  "prior_experiments_immutable": true,
+  "latest_research": {
+    "reviewed_at_utc": "2026-12-31T08:35:38.962590+00:00",
+    "tempo_reference_decision": "Current combined priors tested. Fresh average improvement confirmed; repeated-cohort bias guardrail still fails. Retain V2.",
+    "distribution_decision": "Empirical joint comparison completed. Hybrid parametric tails remain the leading tail-focused candidate; empirical dependence adds no clear advantage over Gaussian dependence with identical marginals. Retain normal default.",
+    "defaults_changed": true,
+    "overtime_repair_decision": "Exact one-possession margins and final-possession clock bins improve overtime entry and close-late distribution scores versus tempo alone, but leave substantial OT underprediction. Fresh 800-game combined total CRPS 5.9163 to 5.9081 (95% delta interval crosses zero); earlier halftime bias +0.109 to -0.389. Secondary clock repair also fails overall-improvement and bias gates. No promotion.",
+    "market_anchor_status": "Completed 200-development/700-evaluation historical factorial. Partial winner prior lowers pooled Brier 0.116629 to 0.111331; joint half anchor lowers total CRPS 6.080030 to 5.950370 and margin CRPS 4.268179 to 4.098811, with improvements in both periods. Promote conditional supplied-price target heads using V2; no superiority over contemporaneous market established.",
+    "distribution_promotion_policy": "Allow different families by target. Evaluate total, margin and final winner separately; reconcile probability heads when producing one coherent final-score distribution."
+  },
+  "market_conditioning": {
+    "status": "default_when_validated_pregame_market_is_supplied",
+    "engine": "live_fouls_v2",
+    "winner_weight": 0.5,
+    "total_margin_weight": 0.5,
+    "winner_prior": "winner_half",
+    "total_margin_prior": "joint_half",
+    "missing_total": "winner_half fallback; never infer a missing market price",
+    "input_contract": "Mapped game/team identities; priors available by recorded start minus 5 minutes; paired winner executions strictly before that cutoff and at most 5 minutes old; optional over-total execution on the same cutoff. Freeze once per game.",
+    "scope": "Supplied pregame prices and as-of priors; pregame or supplied-state live forecasting. No automatic market/live feed. Separate winner and total/margin heads are not reconciled into one score distribution.",
+    "evidence": "modeling/market_priors_v1/report.md",
+    "evaluation_games": 700,
+    "development_games": 200,
+    "selection_locked_before_evaluation": true
+  },
+  "previous_release_id": "cbb-defaults-2026-12-30"
+}

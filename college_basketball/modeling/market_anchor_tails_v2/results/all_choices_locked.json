@@ -1,0 +1,51 @@
+{
+  "locked_utc": "2026-12-31T09:36:00.728862+00:00",
+  "anchor_selection": {
+    "winner": "winner_100",
+    "total": "joint_100",
+    "margin": "joint_75"
+  },
+  "tail_selection": {
+    "total": "native",
+    "margin": "student_t"
+  },
+  "tail_validation_scores": {
+    "total": {
+      "native": 0.04636272944387841,
+      "normal": 0.04699096008622819,
+      "student_t": 0.04641357912378288,
+      "skew_normal": 0.04683660143279624
+    },
+    "margin": {
+      "native": 0.03478193028159915,
+      "normal": 0.034342123802652245,
+      "student_t": 0.03433426146943026,
+      "skew_normal": 0.03436672334865333
+    }
+  },
+  "fit_games": 695,
+  "validation_games": 305,
+  "source_hashes": {
+    "modeling/market_anchor_tails_v2/anchor_scores.py": "771bac9dd59774cfc374e9a7f157448a8182f06cc9ca3100227dee97a9cd2ccd",
+    "modeling/market_anchor_tails_v2/audit.py": "af301cfd14fc3329e8e838889e1bd8940a60aa14767aa6382eea4ddc2bacc121",
+    "modeling/market_anchor_tails_v2/evidence.py": "58ea96b4bb680ef80788ad66e1f4ef84c681997eed3cf0f6c8d8aeb83b48151c",
+    "modeling/market_anchor_tails_v2/experiment.py": "78d4175c5fc9948b6b15e546b3bee2a537ec88e68177c91e1f54a1cb94349e1d",
+    "modeling/market_anchor_tails_v2/figures.py": "405276a1ec89c9c970472f769093c5567a097d23e02ab25223f847099890b886",
+    "modeling/market_anchor_tails_v2/prepare_market.py": "477694cfb656213e47a1aa81a11a4a3a402179511bed0973ff0a1d5d89182af4",
+    "modeling/market_anchor_tails_v2/prepare_replay.py": "604bdff4e31890bd8be76f02b191a7df47c5781973e21e48dca216eae72d4dea",
+    "modeling/market_anchor_tails_v2/protocol.py": "f340e0be555f2534ba4ed82d4ba363fe4c1148ec4e97aa188d8df4a8e712518b",
+    "modeling/market_anchor_tails_v2/replay_builder.py": "5afcf6d28b127d10ac8137bb1026430c34279f39fdc7e1788636c8c47a7074af",
+    "modeling/market_anchor_tails_v2/run.py": "55689701cf5279a912ce4c4a36f5396e1e9ed52120990177113e708bd72d5f25",
+    "modeling/market_anchor_tails_v2/tail_models.py": "a1d887f65ba7e6f81263ca1d71bbcce2de77f0e6772d5e72fafdc09debc1c877",
+    "modeling/market_anchor_tails_v2/tail_study.py": "b04f1490660cb26fec761ccbfaee93e00742f4c3b30c517fdddce1524312acb7",
+    "modeling/market_anchor_tails_v2/test_experiment.py": "215fd17c546d32f64468f4367f81a9a11debd2db22814ea0fd6444de656682da"
+  },
+  "artifact_hashes": {
+    "modeling/market_anchor_tails_v2/results/protocol.json": "cd75361f4c75be1442bf5fda85dc1db280f9957880e574a439f132c89061f243",
+    "modeling/market_anchor_tails_v2/results/protocol_amendment.json": "803c5d42dfeef7ab45b5d628e7d403f585b7e99fd0dd41b843985c4dda83cf5a",
+    "modeling/market_anchor_tails_v2/results/anchor_selection_locked.json": "cbd0369772566b89a0810ae51ba213d209428e883d09502ce9c3bdce36e6a92f",
+    "modeling/market_anchor_tails_v2/results/tail_parameters.json": "93f35fe4596bfaa8bf7eadfa11cce567529d8e056db35da0b27ce520ef0438e9",
+    "data/modeling/market_anchor_tails_v2/development_anchor_scores.json": "84d0142f8a9cf4bff56206a81109781c91456f1fc22cdd31af85c64706c2fb36",
+    "data/modeling/market_anchor_tails_v2/development_tail_features.json": "539bf92acbc0862cf9244f7bb67b1821c9d971dba660a8ce55252da96697b5b0"
+  }
+}

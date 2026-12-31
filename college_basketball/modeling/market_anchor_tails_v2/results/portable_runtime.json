@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "data_directory_present": false,
+  "copied_modules": [
+    "defaults",
+    "live_v1",
+    "live_fouls_v2"
+  ],
+  "states": 4,
+  "draws_per_head": 128,
+  "total_means": [
+    136.375,
+    155.8828125,
+    156.796875,
+    152.3671875
+  ]
+}

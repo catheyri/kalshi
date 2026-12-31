@@ -1,0 +1,34 @@
+{
+  "packaged_utc": "2026-12-31T09:44:44.759267+00:00",
+  "release_id": "cbb-defaults-2026-12-31-strong-total-anchor",
+  "promoted": {
+    "total": "joint_100/native"
+  },
+  "retained": {
+    "winner": "winner_50",
+    "margin": "joint_50/native",
+    "joint_reference": "joint_50"
+  },
+  "output_contract": "Schema 2; total and margin probabilities are separate heads. joint_reference explicitly exposes the old coherent half-anchor paths, not a joint distribution spanning promoted heads.",
+  "betting_cutoff_installed": false,
+  "source_decisions": {
+    "anchors": "a5f5e3f49113c5e9199e169b6cc3ad48c3c110910aba4a7009ab5f166805a6ba",
+    "tails": "022259b539bb1fdd3d70f9451b55995c929bf49bcfd6ab66f94389958cdfb974"
+  },
+  "fixture_games": [
+    "401804958",
+    "401808279"
+  ],
+  "fixture_states": 8,
+  "verification_pending": false,
+  "verification": "modeling/defaults/strong_total_verification.json",
+  "verification_sha256": "77ed1f6df58d957d582e71f877c5971bb76d2c2942880d1c9932729920ed64f4",
+  "runtime_source_sha256": {
+    "modeling/defaults/market_backend.py": "31dd46f8591e1a7d64a5a239b1918401f3a45ce64b0fc823bbc8eee27cba1b18",
+    "modeling/defaults/registry.json": "b47852d91077fa0d2dd2db7fb239cd769b4c23d69252a343d658787ea1f461c1",
+    "modeling/defaults/test_market_defaults.py": "96630e2bc2a56faa5ea0e629c6cd8b8197ec4fecc59af39aa42207d4d3c230d4",
+    "modeling/defaults/test_strong_total_defaults.py": "680be97b385728ba56c2187030efcb84989328968b8bf8f2d5de26fbe57ca8f0",
+    "modeling/defaults/strong_total_test_fixtures.json": "7d9001a88205f2c38164be6caafeccc29f0d5cc80e67c2040b275b98b31cfa68",
+    "modeling/defaults/strong_total_test_paths.npz": "7a4127651c9ba0a3dffdad775df2dea062603866fe862007f9531170dcbc6df2"
+  }
+}

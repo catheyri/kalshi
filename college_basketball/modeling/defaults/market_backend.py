@@ -1,7 +1,7 @@
-"""Promoted partial market priors with portable V2 weights and supplied prices.
+"""Target-specific market priors with portable V2 weights and supplied prices.
 
-Winner and total/margin heads deliberately remain separate. No single reconciled
-joint distribution spanning both heads has been validated.
+Winner, total and margin heads deliberately remain separate. No single reconciled
+joint distribution spanning all three heads has been validated.
 """
 from datetime import datetime, timedelta
 import hashlib
@@ -148,11 +148,16 @@ def fit(model, state, targets):
 
 class MarketLiveSession:
     """Freeze one pregame price packet per game, then update supplied live states."""
-    def __init__(self):
+    def __init__(self, legacy_half=False):
         self.model=DefaultLiveSimulator()
         config=self.model.release["market_conditioning"]
-        if config["winner_weight"]!=.5 or config["total_margin_weight"]!=.5 or config["engine"]!="live_fouls_v2":
+        if type(legacy_half) is not bool:
+            raise ValueError("legacy_half must be boolean")
+        if config["winner_weight"]!=.5 or config["margin_weight"]!=.5 or config["total_weight"]!=1. or config["engine"]!="live_fouls_v2":
             raise ValueError("Untested market-conditioning configuration")
+        # Retain the previously validated release for portable golden-path tests.
+        self.legacy_half=legacy_half
+        self.total_weight=.5 if legacy_half else config["total_weight"]
         self.cache={}
 
     def forecast(self, message, draws=20000, seed=20261231):
@@ -190,28 +195,48 @@ class MarketLiveSession:
         winner=anchor["winner"];joint=anchor["joint"]
         ws=shifted(state,.5*winner["d"],.5*winner["c"])
         js=shifted(state,.5*joint["d"],.5*joint["c"])
+        ts=shifted(state,self.total_weight*joint["d"],self.total_weight*joint["c"])
         wf=pregame_scores(self.model,ws,draws,seed) if at_pregame else self.model.draws(ws,draws,seed)[1]
         if ws["ppp_prior"]==js["ppp_prior"]:
             jf=wf
         else:
             jf=pregame_scores(self.model,js,draws,seed) if at_pregame else self.model.draws(js,draws,seed)[1]
+        if ts["ppp_prior"]==js["ppp_prior"]:
+            tf=jf
+        else:
+            tf=pregame_scores(self.model,ts,draws,seed) if at_pregame else self.model.draws(ts,draws,seed)[1]
         d=distribution(jf)
         lines={k:float(message[k])for k in ["total_line","home_handicap"] if k in message}
         if any(not np.isfinite(float(v)) for v in lines.values()):raise ValueError("Lines must be finite")
-        result=dict(model="live_fouls_v2_with_market_priors",model_status="default_with_validated_pregame_market",
+        joint_prior="joint_half" if anchor["has_total"] else "winner_half_no_total_quote"
+        total_prior=joint_prior if self.legacy_half else "joint_full" if anchor["has_total"] else "winner_full_no_total_quote"
+        markets=market_probabilities(jf,**lines)
+        if "total_line" in lines:
+            markets["total"]=market_probabilities(tf,total_line=lines["total_line"])["total"]
+        reference=dict(prior=joint_prior,total=d["total"],home_margin=d["home_margin"],
+            home_win_probability=d["home_win_probability"],markets=market_probabilities(jf,**lines))
+        result=dict(model="live_fouls_v2_with_market_priors",
+            model_status="historical_half_anchor_comparison" if self.legacy_half else "default_with_validated_pregame_market",
+            output_schema_version=2,
             default_release=self.model.release["release_id"],game_id=gid,draws=draws,seed=seed,
             raw_efficiency_update=False,market_snapshot_sha256=digest,
             winner=dict(home_win_probability=float(np.mean(wf[:,0]>wf[:,1])),prior="winner_half"),
-            total=d["total"],home_margin=d["home_margin"],
-            total_margin_prior="joint_half" if anchor["has_total"] else "winner_half_no_total_quote",
-            markets=market_probabilities(jf,**lines),
-            joint_total_margin_home_win_probability=d["home_win_probability"],
+            total=distribution(tf)["total"],home_margin=d["home_margin"],
+            target_priors=dict(winner="winner_half",total=total_prior,margin=joint_prior),
+            total_margin_prior=joint_prior if self.legacy_half else "separate_total_and_margin_priors",
+            markets=markets,joint_reference=reference,
             heads_reconciled=False,
-            probability_semantics="Winner uses its separately validated head; total/spread share coherent paths. Do not treat these heads as one reconciled joint score distribution.",
-            adjusted_ppp=dict(winner=ws["ppp_prior"],total_margin=js["ppp_prior"]),
+            probability_semantics="Winner, total and margin are separately validated marginal forecasts. joint_reference retains coherent half-anchor paths; its total is not the promoted total forecast. No reconciled joint distribution spanning the promoted heads is claimed.",
+            within_primary_validation_window=state["period"]==1 or (state["period"]==2 and state["remaining"]>=240),
+            validation_scope="Primary stronger-anchor evidence covers pregame through 4:00 remaining in regulation. Later forecasts continue with the same fixed priors; no betting cutoff is enforced and no new overtime-state validation is claimed.",
+            adjusted_ppp=dict(winner=ws["ppp_prior"],total=ts["ppp_prior"],margin=js["ppp_prior"],joint_reference=js["ppp_prior"]),
             anchor_fit_outside_bracket=anchor["outside_bracket"])
         if "total_line" in lines and "home_handicap" in lines:
             cells=(jf.sum(axis=1)>lines["total_line"]).astype(int)*2+(jf[:,0]-jf[:,1]+lines["home_handicap"]>0).astype(int)
-            result["joint_strict_over_cover"]={k:float(p)for k,p in zip(
+            reference["joint_strict_over_cover"]={k:float(p)for k,p in zip(
                 ["not_over_not_cover","not_over_cover","over_not_cover","over_cover"],np.bincount(cells,minlength=4)/draws)}
+        if self.legacy_half:
+            result["joint_total_margin_home_win_probability"]=d["home_win_probability"]
+            if "joint_strict_over_cover" in reference:
+                result["joint_strict_over_cover"]=reference["joint_strict_over_cover"]
         return result

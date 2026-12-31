@@ -1,0 +1,6 @@
+{
+  "locked_utc": "2026-12-31T09:20:55.696657+00:00",
+  "reason": "Coverage-only pre-scoring amendment: exact 4:00 states were available for only 537 of 1800 games. No development or holdout accuracy has been scored.",
+  "change": "The p2_240 label now means first eligible causal prefix at 4:20, or within the next 20 seconds, always at or before reaching 4:00. Retain actual remaining time and report as the 4:00\u20134:20 pre-cutoff window. Other checkpoints, samples, weights and criteria are unchanged.",
+  "protocol_sha256": "cd75361f4c75be1442bf5fda85dc1db280f9957880e574a439f132c89061f243"
+}
