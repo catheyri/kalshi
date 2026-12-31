@@ -1,0 +1,23 @@
+{
+  "created_at_utc": "2026-12-31T06:53:50.547694+00:00",
+  "reason": "Before live state preparation or accuracy scoring: initial new-sample pool mistakenly excluded the full OT diagnostic cohort, which would exclude every known OT game. Re-selected uniformly excluding only the previous primary cohort; retained diagnostic-only OT overlaps. Initial protocol/selection preserved. No model, metric or promotion threshold changed.",
+  "prior_ot_diagnostic_overlap": [
+    "401909536",
+    "401911062",
+    "401911186",
+    "401911236",
+    "401911949",
+    "401911950",
+    "401917536",
+    "401917973",
+    "401917979",
+    "401919211",
+    "401920192",
+    "401921209",
+    "401922044",
+    "401925946",
+    "401926865",
+    "401928790",
+    "401929180"
+  ]
+}

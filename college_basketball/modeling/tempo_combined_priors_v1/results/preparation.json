@@ -1,0 +1,51 @@
+{
+  "created_at_utc": "2026-12-31T06:54:29.234980+00:00",
+  "states": 14462,
+  "identical_prior_cohort_checkpoints": 7554,
+  "states_sha256": "0a5081fe3850ec53af47f0a7cf9db41d6bc3fb67f6732ab4c1716ec26c2971fa",
+  "scopes": {
+    "fresh": {
+      "states": 5857,
+      "games": 499
+    },
+    "overtime": {
+      "states": 489,
+      "games": 111
+    },
+    "pending_fresh": {
+      "states": 1051,
+      "games": 445
+    },
+    "pending_overtime": {
+      "states": 164,
+      "games": 92
+    },
+    "pending_repeat": {
+      "states": 1032,
+      "games": 435
+    },
+    "repeat": {
+      "states": 5869,
+      "games": 499
+    }
+  },
+  "previous_ot_diagnostic_overlap": [
+    "401909536",
+    "401911062",
+    "401911186",
+    "401911236",
+    "401911949",
+    "401911950",
+    "401917536",
+    "401917973",
+    "401917979",
+    "401919211",
+    "401920192",
+    "401921209",
+    "401922044",
+    "401925946",
+    "401926865",
+    "401928790",
+    "401929180"
+  ]
+}

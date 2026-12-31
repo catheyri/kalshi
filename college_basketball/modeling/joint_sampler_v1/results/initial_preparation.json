@@ -1,0 +1,212 @@
+{
+  "created_at_utc": "2026-12-31T06:58:52.378712+00:00",
+  "games": 5713,
+  "donors": 5708,
+  "probability_sha256": "707bd42085df3ba827fa9bd076d5f94cf30e53ac675c1196e8b3379af1a677cf",
+  "scenarios": [
+    {
+      "name": "tail_0.1",
+      "kind": "tail",
+      "alpha": 0.1,
+      "tids": [
+        0,
+        6
+      ],
+      "mids": [
+        0,
+        6
+      ],
+      "cells": 9
+    },
+    {
+      "name": "tail_0.05",
+      "kind": "tail",
+      "alpha": 0.05,
+      "tids": [
+        1,
+        7
+      ],
+      "mids": [
+        1,
+        7
+      ],
+      "cells": 9
+    },
+    {
+      "name": "tail_0.025",
+      "kind": "tail",
+      "alpha": 0.025,
+      "tids": [
+        2,
+        8
+      ],
+      "mids": [
+        2,
+        8
+      ],
+      "cells": 9
+    },
+    {
+      "name": "tail_0.01",
+      "kind": "tail",
+      "alpha": 0.01,
+      "tids": [
+        3,
+        9
+      ],
+      "mids": [
+        3,
+        9
+      ],
+      "cells": 9
+    },
+    {
+      "name": "tail_0.005",
+      "kind": "tail",
+      "alpha": 0.005,
+      "tids": [
+        4,
+        10
+      ],
+      "mids": [
+        4,
+        10
+      ],
+      "cells": 9
+    },
+    {
+      "name": "tail_0.001",
+      "kind": "tail",
+      "alpha": 0.001,
+      "tids": [
+        5,
+        11
+      ],
+      "mids": [
+        5,
+        11
+      ],
+      "cells": 9
+    },
+    {
+      "name": "lines_-15_-10",
+      "kind": "lines",
+      "total_offset": -15,
+      "margin_offset": -10,
+      "tids": [
+        12
+      ],
+      "mids": [
+        12
+      ],
+      "cells": 4
+    },
+    {
+      "name": "lines_-15_0",
+      "kind": "lines",
+      "total_offset": -15,
+      "margin_offset": 0,
+      "tids": [
+        12
+      ],
+      "mids": [
+        13
+      ],
+      "cells": 4
+    },
+    {
+      "name": "lines_-15_10",
+      "kind": "lines",
+      "total_offset": -15,
+      "margin_offset": 10,
+      "tids": [
+        12
+      ],
+      "mids": [
+        14
+      ],
+      "cells": 4
+    },
+    {
+      "name": "lines_0_-10",
+      "kind": "lines",
+      "total_offset": 0,
+      "margin_offset": -10,
+      "tids": [
+        13
+      ],
+      "mids": [
+        12
+      ],
+      "cells": 4
+    },
+    {
+      "name": "lines_0_0",
+      "kind": "lines",
+      "total_offset": 0,
+      "margin_offset": 0,
+      "tids": [
+        13
+      ],
+      "mids": [
+        13
+      ],
+      "cells": 4
+    },
+    {
+      "name": "lines_0_10",
+      "kind": "lines",
+      "total_offset": 0,
+      "margin_offset": 10,
+      "tids": [
+        13
+      ],
+      "mids": [
+        14
+      ],
+      "cells": 4
+    },
+    {
+      "name": "lines_15_-10",
+      "kind": "lines",
+      "total_offset": 15,
+      "margin_offset": -10,
+      "tids": [
+        14
+      ],
+      "mids": [
+        12
+      ],
+      "cells": 4
+    },
+    {
+      "name": "lines_15_0",
+      "kind": "lines",
+      "total_offset": 15,
+      "margin_offset": 0,
+      "tids": [
+        14
+      ],
+      "mids": [
+        13
+      ],
+      "cells": 4
+    },
+    {
+      "name": "lines_15_10",
+      "kind": "lines",
+      "total_offset": 15,
+      "margin_offset": 10,
+      "tids": [
+        14
+      ],
+      "mids": [
+        14
+      ],
+      "cells": 4
+    }
+  ],
+  "code_sha256": "3f6ce27471ac1b6011d9a9265a56fccc33c284e697941b30b7469a561c833143",
+  "sampler_identity_max_error": 1.4210854715202004e-14,
+  "defaults_changed": false
+}

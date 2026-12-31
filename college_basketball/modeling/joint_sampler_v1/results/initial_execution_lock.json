@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-12-31T06:58:36.093334+00:00",
+  "files": {
+    "modeling/joint_sampler_v1/protocol.json": "a5a694515a86c9446b55f72c2fc103d9db6c5127bd6bda23e59df6b730c248db",
+    "data/modeling/joint_sampler_v1/donor_bank.npz": "93e395593d0f8b85d3f73ed2dfc20ddad2101d86cdd744f1f2244e820a318a00",
+    "modeling/joint_sampler_v1/models.py": "a50afe9a3a8b8bfc9e01ac21f6ac066b9cc0e8abeba35e1b14208afec1ade727",
+    "modeling/joint_sampler_v1/test_joint.py": "c6944a4bdb50a4b0bdbeb5025d4617ac8af18884678cafd287e35ca8ddb232f8",
+    "modeling/joint_sampler_v1/lock.py": "de3916ce1c290f0a4c7713784ae26e9083af35a947b95e5e127c1fbd89c8c0cf",
+    "modeling/joint_sampler_v1/evaluate.py": "3f6ce27471ac1b6011d9a9265a56fccc33c284e697941b30b7469a561c833143",
+    "modeling/joint_sampler_v1/joint_support.py": "4b9e2dbafbe20fe5ea9e7cc2c27ff23c7e6994f80d2ffacbf6e422695a7cdea8"
+  },
+  "sampler_identity_max_error": 1.4210854715202004e-14
+}

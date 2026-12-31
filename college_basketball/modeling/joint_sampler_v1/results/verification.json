@@ -1,0 +1,41 @@
+{
+  "created_at_utc": "2026-12-31T07:07:19.403456+00:00",
+  "passed": true,
+  "unit_tests": 8,
+  "sampler_identity_max_error": 1.4210854715202004e-14,
+  "numerical_correction_max_probability_change": 8.881784197001252e-16,
+  "observed_categorical_probabilities_above_floor": true,
+  "empirical_counts_are_integer": true,
+  "controls_have_identical_marginals": true,
+  "rate_uncertainty": {
+    "margin_both_0.1pct": {
+      "events": 25,
+      "rate": {
+        "mean": 0.00437598459653422,
+        "ci95": [
+          0.002814893674120963,
+          0.006290032098792405
+        ]
+      },
+      "count_equivalent_ci95": [
+        16.081487560253063,
+        35.93495338040101
+      ]
+    },
+    "total_upper_1pct": {
+      "events": 78,
+      "rate": {
+        "mean": 0.013653071941186767,
+        "ci95": [
+          0.01128699436567964,
+          0.01608454780001082
+        ]
+      },
+      "count_equivalent_ci95": [
+        64.48259881112777,
+        91.89102158146181
+      ]
+    }
+  },
+  "defaults_changed": false
+}

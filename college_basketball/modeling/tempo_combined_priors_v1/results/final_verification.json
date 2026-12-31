@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-12-31T07:10:16.735426+00:00",
+  "passed": true,
+  "unit_tests": 6,
+  "runtime_defaults_unchanged": true,
+  "all_execution_lock_inputs_unchanged": true,
+  "plot_review": "Rendered PNG inspected; labels, confidence bars and legends readable.",
+  "prior_audit": {
+    "created_at_utc": "2026-12-31T06:53:17.939213+00:00",
+    "passed": true,
+    "games": 2234,
+    "routed_games": 161,
+    "player_share_issues": {},
+    "valid_player_boxes": 5522,
+    "strength": {
+      "seasons": {
+        "2024": {
+          "games": 5726,
+          "last_assimilated_day": 19820
+        },
+        "2025": {
+          "games": 5764,
+          "last_assimilated_day": 20184
+        },
+        "2026": {
+          "games": 5752,
+          "last_assimilated_day": 20548
+        },
+        "2027": {
+          "games": 2234,
+          "last_assimilated_day": 20809
+        }
+      },
+      "historical_feature_max_error": 1.7763568394002505e-15,
+      "historical_pace_max_error": 3.410605131648481e-13
+    },
+    "pace_spec": {
+      "name": "full_context",
+      "features": [
+        "conference",
+        "season_progress",
+        "neutral",
+        "rotation_change",
+        "rotation_missing",
+        "adjusted_mismatch",
+        "jan_hinge",
+        "march_hinge",
+        "short_rest",
+        "rest_sum",
+        "repeat_opponent"
+      ]
+    },
+    "source_prediction_sha256": "d571dd2ffd7f980426eccdc24cb6222e1182a0a356f441be57f502e0f107568b",
+    "features_sha256": "d63138ff69e462aa6ac14d59c4fc7b52e096a47db5c05fcfc40bcb94fb69ac35",
+    "priors_sha256": "377c19fe1c4885e4d6781fac441c8750b7c377c160908af30130ceaa51a52102",
+    "uncertainty": "The live engine consumes pace/PPP priors only; no pregame covariance is consumed or changed.",
+    "prior_provider": "Current combined mean specification: full_context plus conference-only efficiency",
+    "code_sha256": "4b219fce6d77a12161925e6d57bf26e24c0978c6c4ccbf4163fedbabe8fd6b4a"
+  },
+  "decision_eligible_for_promotion": false
+}

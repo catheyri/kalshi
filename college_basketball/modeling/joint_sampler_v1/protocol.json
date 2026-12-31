@@ -1,0 +1,48 @@
+{
+  "created_at_utc": "2026-12-31T06:56:40.139158+00:00",
+  "seed": 20270109,
+  "training": "All 5708 eligible 2025 archived as-of standardized two-team residual rows. Cholesky-whiten with each game covariance, then subtract donor-bank coordinate means exactly as the existing empirical simulator.",
+  "evaluation": "All eligible 2026 archived combined p1e1u1 forecasts. Previously inspected season and hybrid marginal preference informed by prior 2026 results; no pristine holdout or promotion claim.",
+  "models": [
+    "normal",
+    "normal_fitted",
+    "student_t",
+    "skew_normal",
+    "hybrid",
+    "empirical_raw",
+    "empirical_95",
+    "empirical_gaussian",
+    "empirical_independent"
+  ],
+  "copula": "Existing parametric alternatives are marginals only. Couple them with the forecast-specific Gaussian total/margin copula, including a hybrid skew-normal total / Student-t margin. This is NOT a multivariate Student-t copula test.",
+  "empirical": "Enumerate every paired donor once (no Monte Carlo error), recolor by each forecast Cholesky, preserve paired home/away errors. Raw empirical candidate exactly matches the existing sampler distribution.",
+  "regularization": "Also test a fixed 95% empirical / 5% current-normal mixture to avoid zero-probability events outside a finite donor bank. Fixed now, never tuned on test scores.",
+  "controls": "Fitted normal separates location/scale from shape. empirical_gaussian and empirical_independent have exactly the same mixed empirical marginals, isolating dependence from marginal calibration.",
+  "tails": [
+    0.1,
+    0.05,
+    0.025,
+    0.01,
+    0.005,
+    0.001
+  ],
+  "primary": [
+    "Average four-cell joint log loss over the nine total/spread line pairs",
+    "Nine-cell joint log loss at the 5% marginal thresholds",
+    "Marginal tail log loss at 5% and 1%"
+  ],
+  "tail_partitions": "For each alpha, normal-model lower/upper marginal thresholds define low/central/high total x low/central/high margin (9 cells). Score all games; report four corner events, both extreme, and either extreme.",
+  "joint_lines": "Half-point lines at forecast total + {-15,0,15} points crossed with forecast home margin + {-10,0,10} points. Four outcomes per pair, all scored. Synthetic lines, not historical market odds.",
+  "scores": "Multicategory log loss and Brier, binary tail log loss and Brier, observed vs expected event counts; paired 2500 calendar-week bootstrap. Raw zero-probability observed outcomes have infinite exact log loss; separately report 1e-12-floored diagnostic scores and zero counts for numerical summaries.",
+  "slices": "Conference/nonconference, neutral, estimated, and absolute expected-margin bins <=5, 5-15, >15; diagnostics only.",
+  "default_policy": "Do not change defaults; evaluate coherent joint outcomes first. No tuning on 2026 outcomes or empirical mixture weight search.",
+  "scope": "Continuous pregame REGULATION scores, not live states, final-score OT settlement, or betting returns.",
+  "files": {
+    "modeling/game_state_v1/simulator.py": "6e8f4c9f5a8ff3eb76e34c3716bb8ccb1c25b18c5f408261c08661fbbfac6906",
+    "modeling/game_state_v1/results/distribution_shape.json": "1bbe50347451d8845458a4a899c47e59e7d9c277460d635e35f5fcc29d2f0b33",
+    "modeling/tail_distribution_v1/results/artifact_manifest.json": "927f48bb3dc87ef34b6de8297f133b9d9d3ec6e434d74b01a29c337b605c3f53",
+    "data/modeling/combined_v1/predictions.npz": "5fed5777f14508eb25a437f8c49137137072440e43fbc9d7fe67c1fc67a0ed7a",
+    "data/modeling/combined_v1/panel.json": "6c3725fdf68839ad35293c3d67127a91e1219ee4bb2326d97979ff05113e60c4",
+    "modeling/defaults/weights/pregame.npz": "1f99cdccc918fcf933ce7cede89b3821a229043ad37eb41daaa95dd0217cc780"
+  }
+}

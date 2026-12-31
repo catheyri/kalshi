@@ -1,0 +1,28 @@
+{
+  "created_at_utc": "2026-12-31T07:10:16.717615+00:00",
+  "files": {
+    "modeling/joint_sampler_v1/evaluate.py": "934a0bc6208f6d4a8e9abf913e2b82582c584b8aec7eeb1752d76d799a3fbe0c",
+    "modeling/joint_sampler_v1/evaluate.py.initial.txt": "3f6ce27471ac1b6011d9a9265a56fccc33c284e697941b30b7469a561c833143",
+    "modeling/joint_sampler_v1/implementation_amendment.json": "29c9adf18a6e0bb0180fe82512eb27e1a6d0c1542e761d159d6627e7c5fce49c",
+    "modeling/joint_sampler_v1/joint_support.py": "4b9e2dbafbe20fe5ea9e7cc2c27ff23c7e6994f80d2ffacbf6e422695a7cdea8",
+    "modeling/joint_sampler_v1/lock.py": "de3916ce1c290f0a4c7713784ae26e9083af35a947b95e5e127c1fbd89c8c0cf",
+    "modeling/joint_sampler_v1/models.py": "bcbb3c87b23e190827b06e1cde0945c0400ec63daef0f9e58c952ca695ae7758",
+    "modeling/joint_sampler_v1/models.py.initial.txt": "a50afe9a3a8b8bfc9e01ac21f6ac066b9cc0e8abeba35e1b14208afec1ade727",
+    "modeling/joint_sampler_v1/protocol.json": "a5a694515a86c9446b55f72c2fc103d9db6c5127bd6bda23e59df6b730c248db",
+    "modeling/joint_sampler_v1/report.md": "3d3ef27056ed666694542a47a6a90c4d665ea0db0c39594e470f79f52cc976a3",
+    "modeling/joint_sampler_v1/report.py": "0865602b325f47711ae3185539cae5bfd9ea573625dff039ca6d079172d65ca1",
+    "modeling/joint_sampler_v1/results/evaluation.json": "874b129f233bd182ddf9b6d174a3cc2ed3e3729152e1d55a59a880070be4b318",
+    "modeling/joint_sampler_v1/results/execution_lock.json": "34565823bf89ad0644db25b53cdd3c5d7a3211e5876c311cf59d65d65dc76896",
+    "modeling/joint_sampler_v1/results/final_verification.json": "236d072cb5b18202dd46143af2e1efe0fdd923959ca2df40ad4e493cd4e5a760",
+    "modeling/joint_sampler_v1/results/initial_evaluation.json": "dc59ed5af753859d6e486e5407f08930fb156ded782296bd8adda979fe5756bd",
+    "modeling/joint_sampler_v1/results/initial_execution_lock.json": "a61d9261ac8aabc0584e180b4035c68a208056ef6e430393566cc057cafd3943",
+    "modeling/joint_sampler_v1/results/initial_preparation.json": "e5871d43fa45d9bed5d574fd6e3357ceee2febe784f02d0fb693c8fbaf6c288a",
+    "modeling/joint_sampler_v1/results/joint_comparison.pdf": "9a08dccebb517a2437a2532dcef84f1a11aba1da6b67130e58b42ec0e79b7a25",
+    "modeling/joint_sampler_v1/results/joint_comparison.png": "98b18a4294ce20f73f30a7143af3a689b756202e2e77cafd7185e0400869dd02",
+    "modeling/joint_sampler_v1/results/preparation.json": "1e458688012e01fc8c20826e3f200babc57264bb9a9e669cd3e1a908d2cb2d8f",
+    "modeling/joint_sampler_v1/results/verification.json": "3d029f5650a2b39bb650568ccca8362056e14918732ce877e4801329c8b7a88b",
+    "modeling/joint_sampler_v1/test_joint.py": "6f1d1f894ce1f42e3112ba32149313284f64819fd8c33f36ee51c55affefc629",
+    "modeling/joint_sampler_v1/test_joint.py.initial.txt": "c6944a4bdb50a4b0bdbeb5025d4617ac8af18884678cafd287e35ca8ddb232f8",
+    "modeling/joint_sampler_v1/verify.py": "bfd2be6c7a2370141e7ea2afe2747481811bc507a408463344636247ce4f4b5f"
+  }
+}

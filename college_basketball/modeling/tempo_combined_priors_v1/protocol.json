@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-12-31T06:53:50.449599+00:00",
+  "seed": 20270109,
+  "priors": "Exact promoted full_context pace specification and conference-only efficiency routing; chronological two-day lag. Use archived 2027 old/new PPP fits; richer pace rebuilt with historical features and frozen coefficients/configuration. Live engine does not consume pregame covariance; its uncertainty stays unchanged.",
+  "validation": "500 newly selected 2027 regulation-replay games outside the previous primary cohort; retain and disclose prior OT-diagnostic overlaps to avoid excluding every overtime game. Also repeat the identical previous 500-game transfer cohort and 112 first-OT games. Previously inspected season, not a pristine holdout.",
+  "candidate": "Unchanged V2 versus tempo-reference-only, both using identical current-combined pace/PPP priors; no coefficients refitted to live outcomes.",
+  "checkpoints": {
+    "first_half": [
+      1200,
+      900,
+      600,
+      300,
+      60
+    ],
+    "halftime": true,
+    "second_half": [
+      900,
+      600,
+      300,
+      120,
+      60,
+      30,
+      15
+    ],
+    "first_overtime": [
+      240,
+      120,
+      60,
+      30,
+      15
+    ]
+  },
+  "draws": 2048,
+  "overtime_draws": 4096,
+  "bootstrap": 2500,
+  "promotion": {
+    "primary": "fresh total CRPS delta <= -0.005 and paired 95% upper < 0; margin upper <= .03; at least 450 games",
+    "late": "fresh late-close total upper <= .05; margin upper <= .03; at least 150 games",
+    "overtime": "same first-OT cohort: total and margin CRPS upper <= .05, total MAE upper <= .10, OT Brier mean delta <= .002; at least 80 games",
+    "repeat": "repeat overall total CRPS upper <= .05 and margin upper <= .03",
+    "bias": "absolute halftime bias increase <= .20 on both fresh and repeat combined-prior cohorts",
+    "mechanics": "historical richer pace reproduction; routing identity; source and temporal audits; identical checkpoint construction; no new tuning"
+  },
+  "defaults_changed": false,
+  "files": {
+    "modeling/tempo_reference_v1/results/artifact_manifest.json": "3d5d65019439ef176e4658c1236527bc6e6e5b85a364e6f07de30aa9a0df0de3",
+    "modeling/combined_v1/protocol.json": "1f3f975b005c032fe2a57f071d73d5801c2f14b7c3c5e9e060b882410ea89042",
+    "modeling/defaults/weights/live.json": "e7eec8ba0c06d1bfc77af62dac3176bee45368986d462aa167877f79b97b3bab",
+    "modeling/defaults/weights/live.npz": "93fee5b203919dedbfee4be692033993f4ca690a6c48b94c3c524605f6ee26bb",
+    "modeling/research_cycle_v1/common.py": "79778749d707a39cab0dcd49813e92b3e5f4ae3b3b704c242e5621b5d7aa8d66",
+    "modeling/research_cycle_v1/prepare.py": "5f719a2b430ba070db62c661c81616cf94f687c5ac4586f676f6199b9b2af007",
+    "modeling/features_asof.py": "04b0b8d35213ce4e8176bae6c22872c6c32ff469f4392e7398be62ac640be6a9",
+    "modeling/efficiency/conference_v2/routing.py": "040ab82b1a94ea1e138be261883874c3eeced1eb940eb8bae15a77c82b0bbe43",
+    "modeling/efficiency/bias_v1/results/protocol.json": "6142c90e4ebc9ff4e9b73541f40c3a62b7b7a41c595356220b03efd47b5aa4e7",
+    "modeling/efficiency/bias_v1/results/fresh_comparison.json": "d5e9c94a20c659d6e48135194cb6db6373e538fd38559827c40c25ed0ca31fa9"
+  }
+}

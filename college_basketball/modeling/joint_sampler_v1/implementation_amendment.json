@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-12-31T07:01:08.604562+00:00",
+  "reason": "Numerical verification found tiny positive roundoff in mathematically empty empirical cells. Accumulate histogram counts as integers; round raw rectangle masses back to exact donor counts; form the 95/5 mixture from those exact cells. This prevents floating point residue from disguising zero-probability events. No data, donor choice, model weight, threshold or score definition changed. Initial sources, probabilities and results preserved.",
+  "files": {
+    "models.py": {
+      "initial": "a50afe9a3a8b8bfc9e01ac21f6ac066b9cc0e8abeba35e1b14208afec1ade727",
+      "corrected": "bcbb3c87b23e190827b06e1cde0945c0400ec63daef0f9e58c952ca695ae7758"
+    },
+    "evaluate.py": {
+      "initial": "3f6ce27471ac1b6011d9a9265a56fccc33c284e697941b30b7469a561c833143",
+      "corrected": "934a0bc6208f6d4a8e9abf913e2b82582c584b8aec7eeb1752d76d799a3fbe0c"
+    },
+    "test_joint.py": {
+      "initial": "c6944a4bdb50a4b0bdbeb5025d4617ac8af18884678cafd287e35ca8ddb232f8",
+      "corrected": "6f1d1f894ce1f42e3112ba32149313284f64819fd8c33f36ee51c55affefc629"
+    }
+  }
+}
