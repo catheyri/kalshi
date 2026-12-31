@@ -1,6 +1,8 @@
 # College basketball
 
-Independent research area for a potential college basketball model. Initial scope assumes men's NCAA Division I; women's coverage is noted in the survey.
+Independent men's NCAA Division I data and modeling project. Start with [current status and decisions](CURRENT_STATUS.md), [promoted model defaults](modeling/defaults/README.md), and the [standard prediction entry point](modeling/defaults/predict.py). Women's coverage is noted in the original source survey.
+
+The default pregame model combines richer pace, conference-only efficiency correction and selected uncertainty. The default live simulator uses repaired foul/bonus generation with raw efficiency updating off. Versioned experiment directories preserve their historical behavior; use the standard entry point for current defaults.
 
 - [Efficiency model](modeling/efficiency/README.md) and [findings](modeling/efficiency/findings.md): chronological additive/log-link offense and defense models, estimated-count retention, and integration with the locked pace forecasts.
 - [Data-source survey](research/data_sources.md): API and scraping options, coverage, costs, limitations, and recommended first dataset.
@@ -23,4 +25,4 @@ The [full three-season dataset](dataset/README.md) materializes completed games 
 
 Keep basketball code, dependencies, configuration, credentials, raw data, derived datasets, and models inside this directory. Do not import golf modules or reuse golf data, environments, databases, or collectors. The Kalshi collector is independently implemented here.
 
-This directory contains research, historical collection and validation, and an initial historical pace model. Local datasets belong in `data/`, which is ignored by this directory's `.gitignore`. Collection dependencies are in `data_collection/requirements.txt`; research dependencies are in `research/requirements.txt`; model dependencies are in `modeling/requirements.txt`. All use this project's local `.venv/`. The pace artifact is a historical end-of-2026-season fit, not a current-season or live forecast. No paid subscription or scheduled collector has been created.
+Raw datasets and research caches belong in ignored `data/`. Compact fitted weights and selected forecasts for the defaults are versioned under `modeling/defaults/weights/`. Collection/research/pregame dependencies use this project's `.venv/`; the Numba live runtime has separate pinned requirements and a dedicated environment (see the defaults README). Archived pregame forecasts are historical; live inference requires a supplied as-of state or observed event prefix. Current-season pregame ingestion and automatic live-feed integration remain outstanding. No prospective model-evaluation schedule is active.

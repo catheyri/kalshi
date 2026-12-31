@@ -1,5 +1,7 @@
 # Opponent-adjusted pace model
 
+This page documents the original pace experiment. The [current model defaults](defaults/README.md) now use the richer combined pregame model and the repaired V2 live simulator. Use [the standard prediction entry point](defaults/predict.py) for those defaults; this experiment's code and results remain reproducible.
+
 The first model predicts **regulation possessions per team**. Read [the findings and next experiment](pace_v0_findings.md) for interpretation and [the results report](pace_v0_report.md) for chronological validation, flat-versus-decay comparisons, calendar/rotation diagnostics, and limitations. The longer [model plan](pace_model_plan.md) covers later conditional scoring and live models.
 
 The locked selection uses flat weights, shrinkage 5 and 50% prior-season carryover. It achieved 3.166 possessions MAE on 5,157 strict-label test games. A locked 30-day challenger achieved 3.127; its small test advantage is retained as evidence for the next experiment, without changing the original selection after testing.
@@ -43,7 +45,7 @@ Run from the repository root using the basketball environment. All raw inputs mu
 college_basketball/.venv/bin/python -m pip install -r college_basketball/modeling/requirements.txt
 college_basketball/.venv/bin/python college_basketball/modeling/build_game_dataset.py --workers 6
 college_basketball/.venv/bin/python college_basketball/modeling/audit_dataset.py
-college_basketball/.venv/bin/python -m unittest discover -s college_basketball/modeling -p 'test_*.py' -v
+college_basketball/.venv/bin/python -m unittest discover -s college_basketball/modeling -p 'test_pace.py' -v
 college_basketball/.venv/bin/python college_basketball/modeling/run_pace_experiment.py --stage tune
 college_basketball/.venv/bin/python college_basketball/modeling/run_pace_experiment.py --stage test
 college_basketball/.venv/bin/python college_basketball/modeling/write_report.py

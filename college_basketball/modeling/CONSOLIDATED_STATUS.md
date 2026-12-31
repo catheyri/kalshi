@@ -1,5 +1,7 @@
 # Consolidated college basketball modeling status
 
+**Historical handoff:** the later [current status](../CURRENT_STATUS.md) and [default release](defaults/README.md) supersede the promotion decisions and prospective-work requirements below. Preserve this text as the original research handoff, not the current task list.
+
 As of December 30, 2026. This is the handoff into **Create College Basketball Model** from **Research Basketball Betting Models** (thread `01a2c303-52c4-7961-b629-d000f37cf9bb`). All 17 turns' public messages were retrieved, and the saved implementation reports, study findings and confirmation protocols were reviewed. The source conversation was idle with its latest task complete. This review did not rerun experiments, change defaults, archive the source conversation or start a scheduled job.
 
 ## Agreed direction
