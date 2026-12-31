@@ -1,0 +1,66 @@
+{
+  "created_at_utc": "2026-12-31T07:30:26.014640+00:00",
+  "seed": 20270110,
+  "hypothesis": "Coarse +/-1..3 margin bins blend distinct late shot choices and foul strategies, distorting regulation ties and repeat overtime. Learn exact-margin late behavior; never force ties or add arbitrary OT probability.",
+  "fitting": "2024-2025 event training only. Split +/-1,2,3 margins for the last 120 seconds of H2/OT. Partial-pool hazards toward original parent with 120 exposure-seconds and shot probabilities with 200 attempts. Keep all other cells and calibrations unchanged. Compare hazard-only and hazard-plus-shot variants on already-inspected 2026 development replay; choose before fresh scoring. Final-clock refinement added before fresh evaluation; see protocol_amendment.json.",
+  "development": "Existing 2026 historical replay only; no 2027 outcome used to select parameters. Existing 2027 halftime and first-OT cohorts used only as external regression checks after candidate lock. Compare hazard, full-margin and full-margin-plus-clock candidates using the same development selection rule.",
+  "fresh": "800 uniformly selected 2027 games outside both previous primary cohorts, no outcome-dependent OT exclusion. Retain/disclose previously inspected OT diagnostic overlaps. New primary sample in a previously inspected season.",
+  "priors": "Promoted richer pace plus conference-only efficiency, chronological two-day lag; same priors and latent uncertainty in every arm.",
+  "arms": [
+    "default",
+    "tempo",
+    "tactics",
+    "combined"
+  ],
+  "checkpoints": {
+    "first_half": [
+      1200,
+      900,
+      600,
+      300,
+      60
+    ],
+    "halftime": true,
+    "second_half": [
+      900,
+      600,
+      300,
+      120,
+      60,
+      30,
+      15
+    ],
+    "first_overtime": [
+      240,
+      120,
+      60,
+      30,
+      15
+    ]
+  },
+  "draws": 2048,
+  "overtime_draws": 4096,
+  "bootstrap": 2500,
+  "promotion": {
+    "primary": "combined versus default: fresh total CRPS mean <= -.005 with paired 95% upper < 0; margin upper <= .03; at least 700 games",
+    "incremental": "combined versus tempo: total CRPS upper <= .03, margin upper <= .03, OT Brier mean delta <= .001; report whether OT calibration and contribution bias actually improve",
+    "late": "close last-two-minute total CRPS upper <= .05 and margin upper <= .03; at least 200 games",
+    "overtime": "fixed first-OT checkpoints: total/margin CRPS upper <= .05, total MAE upper <= .10, additional-OT Brier mean delta <= .002; at least 80 games, reused diagnostic cohort explicitly labeled",
+    "bias": "absolute halftime final-total bias increase <= .20 versus default on fresh and each prior 499-game cohort; report regulation/OT contributions separately",
+    "mechanics": "No outcome features; exact baseline identity with expanded parents; legal non-tied finals; no forced overtime; source identity/chronology; no fresh-result retuning"
+  },
+  "distribution_policy": "Different targets may use different fitted marginal families. Win probability must be calibrated and coherent with final-margin sign (including overtime); regulation margin tails alone do not validate moneyline. No distribution defaults changed in this study.",
+  "defaults_changed": false,
+  "files": {
+    "data/modeling/live_v1/training_rows.npz": "e87b85256689f785fd8c7f817eb062c70a62b5623b9f11afe2d6577f31f19c8a",
+    "data/modeling/live_fouls_v2/added_episodes.npz": "a0d43e72befe71646c5c94aedbdfa5a9ed50c13d75752509bf3371052c471e24",
+    "data/modeling/live_fouls_v2/frozen.npz": "800ebf3d5b1fd5770009292212c01e705060c44eb1bcf88eaf720880edabed77",
+    "data/modeling/live_v1/frozen.npz": "3318044f1787d5b0675243b735dc3858c47a12763d52b0bc40fe1b561d1210d6",
+    "data/modeling/tempo_combined_priors_v1/priors.json": "377c19fe1c4885e4d6781fac441c8750b7c377c160908af30130ceaa51a52102",
+    "modeling/defaults/weights/live.json": "e7eec8ba0c06d1bfc77af62dac3176bee45368986d462aa167877f79b97b3bab",
+    "modeling/defaults/weights/live.npz": "93fee5b203919dedbfee4be692033993f4ca690a6c48b94c3c524605f6ee26bb",
+    "modeling/tempo_combined_priors_v1/results/artifact_manifest.json": "37a0d7e7c8180e0299e1e033257e620e5258b8ae3067210f78736160b557899b"
+  },
+  "amendment_sha256": "f28c53b4967d0218388aba3419f79044fc59da8588751a6aa731d9f761bab811",
+  "secondary_arm": "clock_combined: final-clock extension scored as a predeclared diagnostic. Primary promotion candidate remains the development-selected exact-margin full variant. Do not switch candidates based on fresh results."
+}

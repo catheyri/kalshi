@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-12-31T07:33:07.346744+00:00",
+  "population": "All halftime, last-two-minute close and fixed first-OT states from previously inspected 2026 tempo_reference_v1 replay",
+  "choice": "Select smallest combined total+margin CRPS over game-averaged development checkpoints among variants with late margin CRPS delta <= .03, first-OT total/margin CRPS delta <= .05 and OT Brier delta <= .002. If none qualify, retain full as research-only and prohibit promotion.",
+  "fitting": "No refit; variants use identical 2024-2025 training tables.",
+  "files": {
+    "modeling/live_ot_tactics_v1/develop.py": "3d7663f9dd18d66e2d64637f4869abe25bed4963b43a81b357a5968863316ba9",
+    "modeling/live_ot_tactics_v1/tactics_model.py": "757e40e58f29591720ca1793ef3e58ab9f62727abae6e103d0b89634f4809bc5",
+    "modeling/live_ot_tactics_v1/tactics_kernel.py": "3486ff205e1060f8c84ca91a68b181632d5c090cc45ea983a132e648cb050915",
+    "data/modeling/live_ot_tactics_v1/fitted.npz": "9f507ebedecdc19c5bfc43a0c70191a0bfc52fd2f2715b36a096657a70bc2a9c",
+    "modeling/live_ot_tactics_v1/scoring_extra.py": "2df30a190f156d6a9998b1db0d16861ba42c7d87355a996f7a265f3f3dd7b1fc"
+  }
+}

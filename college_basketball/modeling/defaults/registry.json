@@ -54,6 +54,11 @@
       "model": "skew_normal_student_t_and_empirical_pregame_distributions",
       "reason": "Joint comparison completed: paired empirical sampler modestly improves ordinary total/spread line scores but does not clearly beat hybrid skew-normal-total/Student-t-margin tails. Same-marginal Gaussian-copula control performs similarly, so empirical dependence adds no clear advantage. Marginal tail calibration signal is real, but joint extremes are sparse and seasons reused; no promotion.",
       "evidence": "modeling/joint_sampler_v1/report.md"
+    },
+    {
+      "model": "live_ot_tactics_v1",
+      "reason": "Exact one-possession margins and final-possession clock bins improve overtime entry and close-late distribution scores versus tempo alone, but leave substantial OT underprediction. Fresh 800-game combined total CRPS 5.9163 to 5.9081 (95% delta interval crosses zero); earlier halftime bias +0.109 to -0.389. Secondary clock repair also fails overall-improvement and bias gates. No promotion.",
+      "evidence": "modeling/live_ot_tactics_v1/report.md"
     }
   ],
   "rejected": [
@@ -89,9 +94,12 @@
   },
   "prior_experiments_immutable": true,
   "latest_research": {
-    "reviewed_at_utc": "2026-12-31T07:08:51.875637+00:00",
+    "reviewed_at_utc": "2026-12-31T08:01:43.672523+00:00",
     "tempo_reference_decision": "Current combined priors tested. Fresh average improvement confirmed; repeated-cohort bias guardrail still fails. Retain V2.",
     "distribution_decision": "Empirical joint comparison completed. Hybrid parametric tails remain the leading tail-focused candidate; empirical dependence adds no clear advantage over Gaussian dependence with identical marginals. Retain normal default.",
-    "defaults_changed": false
+    "defaults_changed": false,
+    "overtime_repair_decision": "Exact one-possession margins and final-possession clock bins improve overtime entry and close-late distribution scores versus tempo alone, but leave substantial OT underprediction. Fresh 800-game combined total CRPS 5.9163 to 5.9081 (95% delta interval crosses zero); earlier halftime bias +0.109 to -0.389. Secondary clock repair also fails overall-improvement and bias gates. No promotion.",
+    "market_anchor_status": "No market regression in current defaults. Separate 561-game historical market-anchor experiment improves halftime winner Brier; it does not establish an OT repair or a tested interaction with tempo/tactical changes.",
+    "distribution_promotion_policy": "Allow different families by target. Evaluate total, margin and final winner separately; reconcile probability heads when producing one coherent final-score distribution."
   }
 }

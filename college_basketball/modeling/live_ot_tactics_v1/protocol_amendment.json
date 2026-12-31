@@ -1,0 +1,7 @@
+{
+  "created_at_utc": "2026-12-31T07:36:52.011174+00:00",
+  "reason": "Training shots show tied offenses concentrate attempts near the horn. A single last-15-second hazard bin misses last-possession timing. Exact-margin-only development improved ties only modestly; extend development before scoring the reserved fresh sample.",
+  "fresh_evaluation_started": false,
+  "initial_protocol_sha256": "4ba7a2752a0a06c720e986624736368276ad17dfb4ee1731ae6830127fdcd21b",
+  "change": "Add <=3, 3-7, 7-15 second clock bins for exact margins -3 through +3. Fit 2024-2025 events with unchanged 120 exposure-second and 200-shot parent shrinkage. Compare clock candidate on identical 2026 development states under the same selection rule. Promotion gates and fresh selection unchanged."
+}

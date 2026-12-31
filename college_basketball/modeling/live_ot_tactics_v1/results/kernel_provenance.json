@@ -1,0 +1,9 @@
+{
+  "created_at_utc": "2026-12-31T07:31:10.813083+00:00",
+  "original": "30c3ef7e52b7bc21cd9cf839bbdc5d2b4ceb828a93a95932cbe91ae1856f9914",
+  "generated": "3486ff205e1060f8c84ca91a68b181632d5c090cc45ea983a132e648cb050915",
+  "change": "Replace margin lookup with exact one-possession margin index; expanded parent arrays reproduce original probabilities.",
+  "generator": "cec862ec86cbc36f44a167b97e7795b33038d12c6267f6927713acf3f89539c3",
+  "initial_generator": "d75912fe4c8b63d1806611bb7ad70cb52ef778b6d5d87c450c4e5f7c16acd15a",
+  "note": "Generator output model renamed candidate.py to tactics_model.py before development to avoid an imported legacy-module name collision; generated kernel bytes unchanged."
+}

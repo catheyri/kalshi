@@ -1,0 +1,161 @@
+{
+  "eligible_for_promotion": false,
+  "checks": {
+    "fresh_total_improvement": {
+      "passed": false,
+      "observed": {
+        "mean": -0.00829134700316322,
+        "ci95": [
+          -0.02368623205572009,
+          0.007075791762794256
+        ],
+        "games": 800
+      }
+    },
+    "fresh_margin": {
+      "passed": true,
+      "observed": {
+        "mean": 0.0021024308681598857,
+        "ci95": [
+          -0.0013388402061295418,
+          0.0057093039882374005
+        ],
+        "games": 800
+      },
+      "upper_limit": 0.03
+    },
+    "incremental_total": {
+      "passed": true,
+      "observed": {
+        "mean": -0.0003871144451426739,
+        "ci95": [
+          -0.004640430311612617,
+          0.0037751862584442593
+        ],
+        "games": 800
+      },
+      "upper_limit": 0.03
+    },
+    "incremental_margin": {
+      "passed": true,
+      "observed": {
+        "mean": 0.0001350371119096823,
+        "ci95": [
+          -0.003076134303432524,
+          0.0033951321881812552
+        ],
+        "games": 800
+      },
+      "upper_limit": 0.03
+    },
+    "incremental_ot_brier": {
+      "passed": true,
+      "observed": -0.0001559508348565901,
+      "limit": 0.001
+    },
+    "late_total": {
+      "passed": true,
+      "observed": {
+        "mean": -0.008075174078186005,
+        "ci95": [
+          -0.02143864497122426,
+          0.004903096229967514
+        ],
+        "games": 343
+      },
+      "upper_limit": 0.05
+    },
+    "late_margin": {
+      "passed": true,
+      "observed": {
+        "mean": -0.0014996300980926604,
+        "ci95": [
+          -0.005608958758927875,
+          0.002402702088316631
+        ],
+        "games": 343
+      },
+      "upper_limit": 0.03
+    },
+    "overtime_total": {
+      "passed": true,
+      "observed": {
+        "mean": 0.0016745370340060905,
+        "ci95": [
+          -0.016265340606058325,
+          0.015729218477959394
+        ],
+        "games": 111
+      },
+      "upper_limit": 0.05
+    },
+    "overtime_margin": {
+      "passed": true,
+      "observed": {
+        "mean": -0.0013210727735324668,
+        "ci95": [
+          -0.006105927854507893,
+          0.003647553453126828
+        ],
+        "games": 111
+      },
+      "upper_limit": 0.05
+    },
+    "overtime_total_mae": {
+      "passed": true,
+      "observed": {
+        "mean": 0.020295160883539793,
+        "ci95": [
+          -0.0031492756794880804,
+          0.04333539991407423
+        ],
+        "games": 111
+      },
+      "upper_limit": 0.1
+    },
+    "overtime_brier": {
+      "passed": true,
+      "observed": 5.552360603400159e-08,
+      "limit": 0.002
+    },
+    "fresh_games": {
+      "passed": true,
+      "observed": 800,
+      "minimum": 700
+    },
+    "late_games": {
+      "passed": true,
+      "observed": 343,
+      "minimum": 200
+    },
+    "overtime_games": {
+      "passed": true,
+      "observed": 111,
+      "minimum": 80
+    },
+    "fresh_halftime_bias": {
+      "passed": true,
+      "observed": -0.3097826352991854,
+      "limit": 0.2
+    },
+    "regression_repeat_halftime_bias": {
+      "passed": false,
+      "observed": 0.28036346129759515,
+      "limit": 0.2
+    },
+    "regression_fresh_halftime_bias": {
+      "passed": true,
+      "observed": -0.49884436842434887,
+      "limit": 0.2
+    },
+    "mechanics": {
+      "passed": true
+    },
+    "development_eligible": {
+      "passed": true
+    }
+  },
+  "created_at_utc": "2026-12-31T07:59:31.467196+00:00",
+  "evaluation_sha256": "08ec38a25f7912506487beb8d70368f60d283895fcf9aa7170711d54f7d617fc",
+  "protocol_sha256": "1d45b0c9c96a5e048d13be9c131ba60274a09c485a8740ce34b9acc752eefda6"
+}

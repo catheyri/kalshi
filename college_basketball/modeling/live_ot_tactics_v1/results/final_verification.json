@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-12-31T08:03:02.021883+00:00",
+  "passed": true,
+  "tests": 16,
+  "runtime_defaults_unchanged": true,
+  "all_execution_inputs_unchanged": true,
+  "all_prior_experiments_unchanged": true,
+  "states": 12664,
+  "primary_games": 800,
+  "simulation_paths": 136366080,
+  "plot_review": "PNG inspected; labels, legends and confidence intervals readable.",
+  "decision": "No promotion; partial OT-entry improvement."
+}

@@ -1,0 +1,10 @@
+{
+  "created_at_utc": "2026-12-31T07:38:31.169544+00:00",
+  "passed": true,
+  "states": 12664,
+  "selected": "full",
+  "fresh_previous_primary_overlap": 0,
+  "prior_ot_diagnostic_overlap": 47,
+  "all_states_current_combined_priors": true,
+  "all_archived_inputs_unchanged": true
+}

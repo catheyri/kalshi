@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-12-31T07:36:53.965617+00:00",
+  "choice": "Same development population, eligibility and total+margin CRPS selection rule; add clock candidate. No fresh outcome scoring yet.",
+  "files": {
+    "modeling/live_ot_tactics_v1/clock_fit.py": "4bc8641f7e74f332f770cae5c76efd17eb2494362682bbc30a69dedfd20ff721",
+    "modeling/live_ot_tactics_v1/clock_model.py": "138b805c830b80211c6257cefd1c39e584dfbb9a7ed8c376be88429c9a9fef9a",
+    "modeling/live_ot_tactics_v1/clock_kernel.py": "872d196d0e275e2386500690af788a8d6005a650e52eeb7418c4c1b86a169717",
+    "modeling/live_ot_tactics_v1/develop_clock.py": "33248b2d448a1d67e9f6d0cf95c6ff83c35f0f7eeb90ffcb0e2dfec9fc8b234f",
+    "data/modeling/live_ot_tactics_v1/clock_fitted.npz": "71d07c1549c6e31f957e3bc4ebd396a1740784575afc73db866fd91bf6d5a24f"
+  }
+}

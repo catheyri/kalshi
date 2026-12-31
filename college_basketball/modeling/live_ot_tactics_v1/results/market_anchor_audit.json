@@ -1,0 +1,62 @@
+{
+  "created_at_utc": "2026-12-31T07:49:36.055206+00:00",
+  "scope": "Exploratory OT readout of another fixed historical experiment, not a fresh test or an interaction with the tactical/tempo candidates.",
+  "results": {
+    "all561": {
+      "games": 561,
+      "observed_ot_games": 31,
+      "observed_rate": 0.05525846702317291,
+      "original_probability": 0.04903549221535205,
+      "anchored_probability": 0.045583578779523175,
+      "original_brier": 0.0512188926153217,
+      "anchored_brier": 0.0511675899625887,
+      "brier_change": {
+        "mean": -5.130265273299872e-05,
+        "ci95": [
+          -0.0002765750648609882,
+          0.000196368550738974
+        ]
+      }
+    },
+    "original250": {
+      "games": 250,
+      "observed_ot_games": 14,
+      "observed_rate": 0.056,
+      "original_probability": 0.0478916015625,
+      "anchored_probability": 0.04413671875,
+      "original_brier": 0.0514752117395401,
+      "anchored_brier": 0.05132543289661407,
+      "brier_change": {
+        "mean": -0.00014977884292602538,
+        "ci95": [
+          -0.0004582295373082161,
+          0.0001812184438109399
+        ]
+      }
+    },
+    "remaining311": {
+      "games": 311,
+      "observed_ot_games": 17,
+      "observed_rate": 0.05466237942122187,
+      "original_probability": 0.0499550184636254,
+      "anchored_probability": 0.04674664954280547,
+      "original_brier": 0.05101284830324903,
+      "anchored_brier": 0.051040706575108494,
+      "brier_change": {
+        "mean": 2.7858271859466454e-05,
+        "ci95": [
+          -0.00028568544212453234,
+          0.00038599805648878855
+        ]
+      }
+    }
+  },
+  "source_files": {
+    "data/kalshi/analysis/edge_research_v1/live/promoted_replay_all/game_predictions.json": "009e49aeb07756ef37123958fe70cbc01ee6936e1ac01ec4e39f92e90052d446",
+    "data/kalshi/analysis/edge_research_v1/live/promoted_anchor_remaining311/all561_simulation_records.json": "59a64d73ce24c767f6939f57150501f21374763203320508c5d9f352008577c1",
+    "data/kalshi/analysis/edge_research_v1/live/promoted_anchor250/simulation_records.json": "789cc08665cf4aedfda151d02e1f5921435bf5fa3c57e1f1143034570f83c475",
+    "data/modeling/live_fouls_v2/states.json": "dab9795fe2d754181b98f37de521d1ea57e06f66951d8b92edfbe6d4b36954ae"
+  },
+  "current_default_uses_market": false,
+  "fresh_experiment_priors_changed": false
+}

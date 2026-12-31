@@ -1,0 +1,128 @@
+{
+  "created_at_utc": "2026-12-31T07:34:33.016890+00:00",
+  "states": 2944,
+  "games": 992,
+  "overall": {
+    "tempo": {
+      "total_crps": 5.394437406255868,
+      "margin_crps": 3.819689667860358,
+      "ot_brier": 0.031863771997968235,
+      "ot_predicted": 0.06210365744657658,
+      "ot_actual": 0.036136312724014345,
+      "ot_points_bias": 0.6221329801826068,
+      "total_bias": 1.2349387483845842
+    },
+    "hazards": {
+      "total_crps": 5.401841634159638,
+      "margin_crps": 3.820662799338714,
+      "ot_brier": 0.03218094039263936,
+      "ot_predicted": 0.06628908976737011,
+      "ot_actual": 0.036136312724014345,
+      "ot_points_bias": 0.7407730331069312,
+      "total_bias": 1.3493853868366323
+    },
+    "full": {
+      "total_crps": 5.398511232307235,
+      "margin_crps": 3.819087559549463,
+      "ot_brier": 0.03216641880514618,
+      "ot_predicted": 0.06567635758376035,
+      "ot_actual": 0.036136312724014345,
+      "ot_points_bias": 0.7205249872319954,
+      "total_bias": 1.3166730137525677
+    }
+  },
+  "late": {
+    "tempo": {
+      "total_crps": 3.684829125878138,
+      "margin_crps": 1.5560579790518834,
+      "ot_brier": 0.08801342245095817,
+      "ot_predicted": 0.10185492099859775,
+      "ot_actual": 0.12307692307692308,
+      "ot_points_bias": -0.4738918989132612,
+      "total_bias": -0.744996838691907
+    },
+    "hazards": {
+      "total_crps": 3.677752718138389,
+      "margin_crps": 1.5537402804463336,
+      "ot_brier": 0.08752034337092668,
+      "ot_predicted": 0.1078868376903045,
+      "ot_actual": 0.12307692307692308,
+      "ot_points_bias": -0.30313853728465534,
+      "total_bias": -0.5760741404997998
+    },
+    "full": {
+      "total_crps": 3.6792621989280745,
+      "margin_crps": 1.5522533014798774,
+      "ot_brier": 0.08760732653049322,
+      "ot_predicted": 0.10680502867087341,
+      "ot_actual": 0.12307692307692308,
+      "ot_points_bias": -0.3374171330378606,
+      "total_bias": -0.6223747057792468
+    }
+  },
+  "overtime": {
+    "tempo": {
+      "total_crps": 4.179336871268848,
+      "margin_crps": 1.847336218195657,
+      "ot_brier": 0.10417581150929132,
+      "ot_predicted": 0.13841629028320312,
+      "ot_actual": 0.125,
+      "ot_points_bias": 0.1571699778238932,
+      "total_bias": -0.38174603780110683
+    },
+    "hazards": {
+      "total_crps": 4.167447956341008,
+      "margin_crps": 1.8367006465171776,
+      "ot_brier": 0.1044592206676801,
+      "ot_predicted": 0.1465985616048177,
+      "ot_actual": 0.125,
+      "ot_points_bias": 0.38130734761555984,
+      "total_bias": -0.17068392435709634
+    },
+    "full": {
+      "total_crps": 4.183549436243872,
+      "margin_crps": 1.841817832800249,
+      "ot_brier": 0.10510654052098592,
+      "ot_predicted": 0.14476928710937498,
+      "ot_actual": 0.125,
+      "ot_points_bias": 0.32865715026855474,
+      "total_bias": -0.245152409871419
+    }
+  },
+  "halftime": {
+    "tempo": {
+      "total_crps": 7.284203974950698,
+      "margin_crps": 4.971862622807103,
+      "ot_brier": 0.059677560723597006,
+      "ot_predicted": 0.04601509340347782,
+      "ot_actual": 0.06451612903225806,
+      "ot_points_bias": -0.4240904777280746,
+      "total_bias": 0.8947517641129032
+    },
+    "hazards": {
+      "total_crps": 7.28721867549804,
+      "margin_crps": 4.97613644503778,
+      "ot_brier": 0.05944602479857783,
+      "ot_predicted": 0.04944241431451613,
+      "ot_actual": 0.06451612903225806,
+      "ot_points_bias": -0.3256579983618952,
+      "total_bias": 0.9928962953629032
+    },
+    "full": {
+      "total_crps": 7.282319398176286,
+      "margin_crps": 4.975407870065782,
+      "ot_brier": 0.059524444082090934,
+      "ot_predicted": 0.04912788637222782,
+      "ot_actual": 0.06451612903225806,
+      "ot_points_bias": -0.3423737556703629,
+      "total_bias": 0.9585059381300404
+    }
+  },
+  "eligible": [
+    "hazards",
+    "full"
+  ],
+  "selected": "full",
+  "promotion_allowed": true,
+  "rows_sha256": "a243e59ddf947f7f94b9f4d72f54c9cf8fffb590db8b07dee3a1487b769a9abf"
+}

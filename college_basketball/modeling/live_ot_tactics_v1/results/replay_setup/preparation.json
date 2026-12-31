@@ -1,0 +1,169 @@
+{
+  "created_at_utc": "2026-12-31T07:31:23.365201+00:00",
+  "audit": {
+    "2027_games": 865,
+    "2027_fga_verified": 865,
+    "2027_fta_verified": 865,
+    "primitive_final_scoring_mismatch_states": 19
+  },
+  "states_by_scope": {
+    "external": 9343,
+    "pending_external": 1670,
+    "overtime": 489,
+    "pending_overtime": 164
+  },
+  "games_by_scope": {
+    "external": 800,
+    "overtime": 111,
+    "pending_external": 708,
+    "pending_overtime": 92
+  },
+  "states_sha256": "267d6d9fc7c8cbb54bd5c8ac2965f6085ca86024201058b50d7490a04cf4a3a0",
+  "checkpoints": {
+    "halftime": {
+      "states": 798,
+      "games": 798
+    },
+    "ot1_120": {
+      "states": 104,
+      "games": 104
+    },
+    "ot1_15": {
+      "states": 77,
+      "games": 77
+    },
+    "ot1_240": {
+      "states": 104,
+      "games": 104
+    },
+    "ot1_30": {
+      "states": 99,
+      "games": 99
+    },
+    "ot1_60": {
+      "states": 105,
+      "games": 105
+    },
+    "p1_1200": {
+      "states": 800,
+      "games": 800
+    },
+    "p1_300": {
+      "states": 742,
+      "games": 742
+    },
+    "p1_60": {
+      "states": 724,
+      "games": 724
+    },
+    "p1_600": {
+      "states": 734,
+      "games": 734
+    },
+    "p1_900": {
+      "states": 742,
+      "games": 742
+    },
+    "p2_120": {
+      "states": 706,
+      "games": 706
+    },
+    "p2_15": {
+      "states": 467,
+      "games": 467
+    },
+    "p2_30": {
+      "states": 692,
+      "games": 692
+    },
+    "p2_300": {
+      "states": 734,
+      "games": 734
+    },
+    "p2_60": {
+      "states": 726,
+      "games": 726
+    },
+    "p2_600": {
+      "states": 739,
+      "games": 739
+    },
+    "p2_900": {
+      "states": 739,
+      "games": 739
+    },
+    "pending_ot1_120": {
+      "states": 32,
+      "games": 32
+    },
+    "pending_ot1_15": {
+      "states": 31,
+      "games": 31
+    },
+    "pending_ot1_240": {
+      "states": 26,
+      "games": 26
+    },
+    "pending_ot1_30": {
+      "states": 45,
+      "games": 45
+    },
+    "pending_ot1_60": {
+      "states": 30,
+      "games": 30
+    },
+    "pending_p1_1200": {
+      "states": 21,
+      "games": 21
+    },
+    "pending_p1_300": {
+      "states": 126,
+      "games": 126
+    },
+    "pending_p1_60": {
+      "states": 134,
+      "games": 134
+    },
+    "pending_p1_600": {
+      "states": 92,
+      "games": 92
+    },
+    "pending_p1_900": {
+      "states": 62,
+      "games": 62
+    },
+    "pending_p2_120": {
+      "states": 181,
+      "games": 181
+    },
+    "pending_p2_15": {
+      "states": 150,
+      "games": 150
+    },
+    "pending_p2_30": {
+      "states": 250,
+      "games": 250
+    },
+    "pending_p2_300": {
+      "states": 183,
+      "games": 183
+    },
+    "pending_p2_60": {
+      "states": 227,
+      "games": 227
+    },
+    "pending_p2_600": {
+      "states": 138,
+      "games": 138
+    },
+    "pending_p2_900": {
+      "states": 106,
+      "games": 106
+    }
+  },
+  "selected_without_states": [
+    "401926143"
+  ],
+  "selected_games": 865,
+  "defaults_changed": false
+}

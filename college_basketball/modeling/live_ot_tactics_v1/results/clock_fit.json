@@ -1,0 +1,141 @@
+{
+  "created_at_utc": "2026-12-31T07:36:53.639093+00:00",
+  "training_seasons": [
+    2024,
+    2025
+  ],
+  "shot_diagnostics": [
+    {
+      "clock_bin": 0,
+      "lead": -3,
+      "shots": 493,
+      "three_share": 0.9046653144016227
+    },
+    {
+      "clock_bin": 0,
+      "lead": -2,
+      "shots": 492,
+      "three_share": 0.532520325203252
+    },
+    {
+      "clock_bin": 0,
+      "lead": -1,
+      "shots": 431,
+      "three_share": 0.37122969837587005
+    },
+    {
+      "clock_bin": 0,
+      "lead": 0,
+      "shots": 800,
+      "three_share": 0.40625
+    },
+    {
+      "clock_bin": 0,
+      "lead": 1,
+      "shots": 22,
+      "three_share": 0.45454545454545453
+    },
+    {
+      "clock_bin": 0,
+      "lead": 2,
+      "shots": 11,
+      "three_share": 0.18181818181818182
+    },
+    {
+      "clock_bin": 0,
+      "lead": 3,
+      "shots": 13,
+      "three_share": 0.07692307692307693
+    },
+    {
+      "clock_bin": 1,
+      "lead": -3,
+      "shots": 320,
+      "three_share": 0.821875
+    },
+    {
+      "clock_bin": 1,
+      "lead": -2,
+      "shots": 227,
+      "three_share": 0.3524229074889868
+    },
+    {
+      "clock_bin": 1,
+      "lead": -1,
+      "shots": 177,
+      "three_share": 0.23728813559322035
+    },
+    {
+      "clock_bin": 1,
+      "lead": 0,
+      "shots": 157,
+      "three_share": 0.3057324840764331
+    },
+    {
+      "clock_bin": 1,
+      "lead": 1,
+      "shots": 16,
+      "three_share": 0.1875
+    },
+    {
+      "clock_bin": 1,
+      "lead": 2,
+      "shots": 14,
+      "three_share": 0.07142857142857142
+    },
+    {
+      "clock_bin": 1,
+      "lead": 3,
+      "shots": 12,
+      "three_share": 0.08333333333333333
+    },
+    {
+      "clock_bin": 2,
+      "lead": -3,
+      "shots": 370,
+      "three_share": 0.5378378378378378
+    },
+    {
+      "clock_bin": 2,
+      "lead": -2,
+      "shots": 273,
+      "three_share": 0.3076923076923077
+    },
+    {
+      "clock_bin": 2,
+      "lead": -1,
+      "shots": 211,
+      "three_share": 0.21800947867298578
+    },
+    {
+      "clock_bin": 2,
+      "lead": 0,
+      "shots": 151,
+      "three_share": 0.2582781456953642
+    },
+    {
+      "clock_bin": 2,
+      "lead": 1,
+      "shots": 84,
+      "three_share": 0.2619047619047619
+    },
+    {
+      "clock_bin": 2,
+      "lead": 2,
+      "shots": 85,
+      "three_share": 0.3058823529411765
+    },
+    {
+      "clock_bin": 2,
+      "lead": 3,
+      "shots": 80,
+      "three_share": 0.1875
+    }
+  ],
+  "heldout_2026_hazard_logloss": {
+    "margin_only": 0.6285694516743475,
+    "clock_and_margin": 0.5819064136299116
+  },
+  "heldout_exposure": 14013.0,
+  "fitted_sha256": "71d07c1549c6e31f957e3bc4ebd396a1740784575afc73db866fd91bf6d5a24f"
+}
