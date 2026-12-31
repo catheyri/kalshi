@@ -28,6 +28,12 @@ def main():
     )
     live.add_argument("--draws", type=int, default=20000)
     live.add_argument("--seed", type=int, default=20261231)
+    conditioned = commands.add_parser("market-live", help="Use promoted partial priors from checked pregame prices")
+    conditioned_source = conditioned.add_mutually_exclusive_group(required=True)
+    conditioned_source.add_argument("--state", type=Path)
+    conditioned_source.add_argument("--stdin", action="store_true")
+    conditioned.add_argument("--draws", type=int, default=20000)
+    conditioned.add_argument("--seed", type=int, default=20261231)
     a = p.parse_args()
     try:
         if a.command == "status":
@@ -44,9 +50,15 @@ def main():
             raise ValueError("Live draw count must be positive")
         from live_backend import DefaultLiveSimulator, LiveSession
 
-        session = LiveSession(DefaultLiveSimulator())
+        if a.command == "market-live":
+            from market_backend import MarketLiveSession
+            session = MarketLiveSession()
+        else:
+            session = LiveSession(DefaultLiveSimulator())
 
         def forecast(message):
+            if a.command == "market-live":
+                return session.forecast(message, a.draws, a.seed)
             if not any(k in message for k in ["state", "hypotheses", "ncaa_prefix"]):
                 message = {"state": message}
             result, *_ = session.forecast(message, a.draws, a.seed)

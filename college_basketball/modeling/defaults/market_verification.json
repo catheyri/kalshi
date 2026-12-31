@@ -1,0 +1,57 @@
+{
+  "verified_utc": "2026-12-31T08:41:14.401827+00:00",
+  "release_id": "cbb-defaults-2026-12-31-market-priors",
+  "default_runtime_tests": {
+    "passed": 15,
+    "command": "python -m unittest discover -s college_basketball/modeling/defaults -p 'test_*.py' -v"
+  },
+  "study_tests": {
+    "passed": 6,
+    "command": "python -m unittest discover -s college_basketball/modeling/market_priors_v1 -p 'test_market.py' -v"
+  },
+  "portable_without_ignored_data": {
+    "passed": true,
+    "copied_modules": [
+      "defaults",
+      "live_v1",
+      "live_fouls_v2"
+    ],
+    "data_directory_present": false,
+    "draws": 128,
+    "observed_home_win_probability": 0.9140625,
+    "observed_total_mean": 147.828125
+  },
+  "golden_fixtures": {
+    "games": [
+      "401805194",
+      "401804927"
+    ],
+    "draws_per_head": 2048,
+    "exact_fitted_shifts": true,
+    "exact_selected_forecast_distributions": true,
+    "missing_total_fallback": true
+  },
+  "checks": [
+    "stale/future/naive/nonstring timestamps rejected",
+    "mapped game/team identity enforced",
+    "pregame anchor frozen per session",
+    "double-applied priors rejected",
+    "separate heads explicitly unreconciled",
+    "pregame initial possession marginalized",
+    "future outcome fields ignored",
+    "stream recovers after invalid record"
+  ],
+  "runtime_source_sha256": {
+    "modeling/defaults/market_backend.py": "0ced42734e5fa9ce89b2f5cda26c2fb8806cacbb7c6493e1f8d091a5b0856402",
+    "modeling/defaults/predict.py": "175c80d185d7ba7c498114e782e8062f6466c5257d6a8ed80954244ac8f1da44",
+    "modeling/defaults/test_market_defaults.py": "21901f55b492a6beabea17a6eced3a7344e3913b4ea89a8a87719e6e5f825ae3",
+    "modeling/defaults/market_test_fixtures.json": "029ba2e41707307a28de7963a0d8fb1f1c3ad43064b15ecc59feccea3a59e761",
+    "modeling/defaults/market_test_paths.npz": "0ac58bbf8c385ca90716b2eaf91ec27fd114cedd9cbe0d98e87ec62a6814abda"
+  },
+  "fitted_assets_unchanged": {
+    "weights/live.json": "e7eec8ba0c06d1bfc77af62dac3176bee45368986d462aa167877f79b97b3bab",
+    "weights/live.npz": "93fee5b203919dedbfee4be692033993f4ca690a6c48b94c3c524605f6ee26bb",
+    "weights/pregame.json": "d3e599a5f56f0f9f7c12af278bc5d37818e44e6de5be2e4c7484f90419e63f54",
+    "weights/pregame.npz": "1f99cdccc918fcf933ce7cede89b3821a229043ad37eb41daaa95dd0217cc780"
+  }
+}

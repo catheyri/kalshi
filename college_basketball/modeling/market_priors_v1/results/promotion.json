@@ -1,0 +1,39 @@
+{
+  "promoted_utc": "2026-12-31T08:41:14.401827+00:00",
+  "authority": "User requested meaningful improvements become defaults; current experiment passed locked target-specific historical gates.",
+  "release_id": "cbb-defaults-2026-12-31-market-priors",
+  "conditional_default": {
+    "status": "default_when_validated_pregame_market_is_supplied",
+    "engine": "live_fouls_v2",
+    "winner_weight": 0.5,
+    "total_margin_weight": 0.5,
+    "winner_prior": "winner_half",
+    "total_margin_prior": "joint_half",
+    "missing_total": "winner_half fallback; never infer a missing market price",
+    "input_contract": "Mapped game/team identities; priors available by recorded start minus 5 minutes; paired winner executions strictly before that cutoff and at most 5 minutes old; optional over-total execution on the same cutoff. Freeze once per game.",
+    "scope": "Supplied pregame prices and as-of priors; pregame or supplied-state live forecasting. No automatic market/live feed. Separate winner and total/margin heads are not reconciled into one score distribution.",
+    "evidence": "modeling/market_priors_v1/report.md",
+    "evaluation_games": 700,
+    "development_games": 200,
+    "selection_locked_before_evaluation": true
+  },
+  "engine_changed": false,
+  "fitted_weights_changed": false,
+  "unconditioned_pregame_and_live_math_changed": false,
+  "market_or_live_feed_connected": false,
+  "separate_heads_reconciled": false,
+  "not_promoted": [
+    "full market anchor",
+    "tempo/exact-margin/final-clock engine"
+  ],
+  "evaluation_stage_defaults_changed": false,
+  "subsequent_conditional_runtime_default_added": true,
+  "legacy_audit_scope": "pregame/live/assets comparator sections unchanged; new market_conditioning section added after evaluation",
+  "evidence_hashes": {
+    "modeling/market_priors_v1/results/protocol.json": "e14218cd72b1ca9614aa3dd0945f8a07533ddf08847df920aedafc4058524ea3",
+    "modeling/market_priors_v1/results/selection_locked.json": "b8b906259b543d8f0fedd4e2813b92e5cf0d39c5566eea8b49f8125ffdccb009",
+    "modeling/market_priors_v1/results/summary.json": "f0ad94754bdbc337833c659d6877d70a111394dd113aa1c1100b25ff2a58c96b",
+    "modeling/defaults/market_verification.json": "452533fb429ecc70b8fd3fd82a455f1e61d27404f0dd5a142ae646262bfaaa4c",
+    "modeling/defaults/registry.json": "6fa2a30b5270dc03b064ab4ca2e4599d5eec208a04748727e418a389fac74f5c"
+  }
+}

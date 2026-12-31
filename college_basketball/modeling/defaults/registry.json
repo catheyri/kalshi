@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "release_id": "cbb-defaults-2026-12-30",
-  "created_at_utc": "2026-12-31T05:55:05.049542+00:00",
+  "release_id": "cbb-defaults-2026-12-31-market-priors",
+  "created_at_utc": "2026-12-31T08:41:14.401827+00:00",
   "authority": "User requested merging meaningful work into main and making demonstrated meaningful improvements default.",
   "promotion_basis": "Existing historical evidence; no new prospective confirmation claimed. Earlier prospective promotion requirements are superseded by the user's cancellation and explicit promotion request.",
   "pregame": {
@@ -59,6 +59,11 @@
       "model": "live_ot_tactics_v1",
       "reason": "Exact one-possession margins and final-possession clock bins improve overtime entry and close-late distribution scores versus tempo alone, but leave substantial OT underprediction. Fresh 800-game combined total CRPS 5.9163 to 5.9081 (95% delta interval crosses zero); earlier halftime bias +0.109 to -0.389. Secondary clock repair also fails overall-improvement and bias gates. No promotion.",
       "evidence": "modeling/live_ot_tactics_v1/report.md"
+    },
+    {
+      "model": "full_market_anchor_and_market_plus_tempo_clock",
+      "reason": "Development selected half-weight anchors. Full winner anchoring was better on evaluation but is not substituted post hoc. Tempo/clock incremental winner/total improvement remains uncertain; March-April halftime absolute total bias worsens 0.465 to 0.860 under anchored priors. Margin-only repair is promising, but the locked engine promotion gate failed.",
+      "evidence": "modeling/market_priors_v1/report.md"
     }
   ],
   "rejected": [
@@ -94,12 +99,28 @@
   },
   "prior_experiments_immutable": true,
   "latest_research": {
-    "reviewed_at_utc": "2026-12-31T08:01:43.672523+00:00",
+    "reviewed_at_utc": "2026-12-31T08:35:38.962590+00:00",
     "tempo_reference_decision": "Current combined priors tested. Fresh average improvement confirmed; repeated-cohort bias guardrail still fails. Retain V2.",
     "distribution_decision": "Empirical joint comparison completed. Hybrid parametric tails remain the leading tail-focused candidate; empirical dependence adds no clear advantage over Gaussian dependence with identical marginals. Retain normal default.",
-    "defaults_changed": false,
+    "defaults_changed": true,
     "overtime_repair_decision": "Exact one-possession margins and final-possession clock bins improve overtime entry and close-late distribution scores versus tempo alone, but leave substantial OT underprediction. Fresh 800-game combined total CRPS 5.9163 to 5.9081 (95% delta interval crosses zero); earlier halftime bias +0.109 to -0.389. Secondary clock repair also fails overall-improvement and bias gates. No promotion.",
-    "market_anchor_status": "No market regression in current defaults. Separate 561-game historical market-anchor experiment improves halftime winner Brier; it does not establish an OT repair or a tested interaction with tempo/tactical changes.",
+    "market_anchor_status": "Completed 200-development/700-evaluation historical factorial. Partial winner prior lowers pooled Brier 0.116629 to 0.111331; joint half anchor lowers total CRPS 6.080030 to 5.950370 and margin CRPS 4.268179 to 4.098811, with improvements in both periods. Promote conditional supplied-price target heads using V2; no superiority over contemporaneous market established.",
     "distribution_promotion_policy": "Allow different families by target. Evaluate total, margin and final winner separately; reconcile probability heads when producing one coherent final-score distribution."
-  }
+  },
+  "market_conditioning": {
+    "status": "default_when_validated_pregame_market_is_supplied",
+    "engine": "live_fouls_v2",
+    "winner_weight": 0.5,
+    "total_margin_weight": 0.5,
+    "winner_prior": "winner_half",
+    "total_margin_prior": "joint_half",
+    "missing_total": "winner_half fallback; never infer a missing market price",
+    "input_contract": "Mapped game/team identities; priors available by recorded start minus 5 minutes; paired winner executions strictly before that cutoff and at most 5 minutes old; optional over-total execution on the same cutoff. Freeze once per game.",
+    "scope": "Supplied pregame prices and as-of priors; pregame or supplied-state live forecasting. No automatic market/live feed. Separate winner and total/margin heads are not reconciled into one score distribution.",
+    "evidence": "modeling/market_priors_v1/report.md",
+    "evaluation_games": 700,
+    "development_games": 200,
+    "selection_locked_before_evaluation": true
+  },
+  "previous_release_id": "cbb-defaults-2026-12-30"
 }

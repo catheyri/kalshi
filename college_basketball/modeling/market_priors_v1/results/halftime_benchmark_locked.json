@@ -1,0 +1,13 @@
+{
+  "locked_utc": "2026-12-31T08:20:33.146702+00:00",
+  "status": "Secondary benchmark locked before development scoring; does not alter selection or promotion criteria.",
+  "rule": "Paired last-timestamp VWAP five minutes after explicit halftime marker, within break; executions after H1 end and <120s old; observed scores and team identity agree. No late-game market comparison.",
+  "caveat": "Recorded event time, not proven feed-receipt time. Quotes may incorporate information beyond our reconstructed state. Historical executions, not executable bid/ask quotes.",
+  "coverage": {
+    "development": 140,
+    "test_mar_apr_2026": 279,
+    "replication_2027": 264
+  },
+  "audit": {},
+  "sha256": "3904cbe558f88ef10a7498a61d545057006b9865bef03671a59ca96443658120"
+}

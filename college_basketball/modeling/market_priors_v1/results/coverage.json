@@ -1,0 +1,29 @@
+{
+  "audit": {
+    "no_eligible_current_prior": 113,
+    "development_candidate_games": 3004,
+    "test_mar_apr_2026_candidate_games": 546,
+    "replication_2027_candidate_games": 1341,
+    "development_missing_total": 49,
+    "test_mar_apr_2026_missing_total": 22,
+    "test_mar_apr_2026_missing_spread": 13,
+    "development_missing_spread": 40,
+    "replication_2027_missing_total": 27,
+    "replication_2027_missing_spread": 15
+  },
+  "selected": {
+    "development": 200,
+    "test_mar_apr_2026": 300,
+    "replication_2027": 400
+  },
+  "total_lines": {
+    "test_mar_apr_2026": 278,
+    "development": 151,
+    "replication_2027": 373
+  },
+  "spread_lines": {
+    "development": 160,
+    "test_mar_apr_2026": 287,
+    "replication_2027": 385
+  }
+}

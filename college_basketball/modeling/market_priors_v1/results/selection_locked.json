@@ -1,0 +1,52 @@
+{
+  "locked_utc": "2026-12-31T08:23:22.268843+00:00",
+  "development_games": 200,
+  "selection_metrics": {
+    "winner": {
+      "model": 0.11860873744885125,
+      "winner_half": 0.1166037550767263,
+      "winner_full": 0.11760573494434358,
+      "joint_half": 0.11679806451002754,
+      "joint_full": 0.11818936363855997
+    },
+    "total": {
+      "model": 6.490421237369378,
+      "winner_half": 6.49122102111578,
+      "winner_full": 6.497683395763238,
+      "joint_half": 6.418663785080115,
+      "joint_full": 6.4244155384500825
+    },
+    "margin": {
+      "model": 4.1721310432553285,
+      "winner_half": 4.079015830616156,
+      "winner_full": 4.111832305332025,
+      "joint_half": 4.076963474651177,
+      "joint_full": 4.120283677438894
+    }
+  },
+  "selected_priors": {
+    "winner": "winner_half",
+    "total": "joint_half",
+    "margin": "joint_half"
+  },
+  "evaluation_variants": [
+    "model",
+    "winner_half",
+    "winner_full",
+    "joint_half"
+  ],
+  "protocol_sha256": "e14218cd72b1ca9614aa3dd0945f8a07533ddf08847df920aedafc4058524ea3",
+  "development_scores_sha256": "8ac6248f90c0026195994611f2e9be4d301f4318fe906bc0404cfe7822356639",
+  "code_sha256": {
+    "modeling/market_priors_v1/market_context.py": "35312eb9c383cc6c2f68cd11c626b4e11da23dea6f223751328734cf23181d9c",
+    "modeling/market_priors_v1/run.py": "a5a64a52d8409467d5f45d7868b814cb01da90f83df233edbe1365429a1b8546",
+    "modeling/market_priors_v1/audit.py": "9d2b554eb6379f2013eda62480588290c90826c65695ecd3e61923193a5afa0f",
+    "modeling/market_priors_v1/prepare_replay.py": "8e72bdf3a3df4b039f81bf639590d069756806f1a39febbccddb02b05575a4c5",
+    "modeling/market_priors_v1/anchor_model.py": "c5704e66bad5b389f5b22f7521326ad099bfb2a7c026c8738ce76be3e5a33760",
+    "modeling/market_priors_v1/prepare_halftime.py": "49a79ac81b5480f5dd00a89243b89b461c0cecee8b02b6f2b5f4bbc3c67ecf93",
+    "modeling/market_priors_v1/figures.py": "432229c06f24856406738e92dbe16f8518f9a7385d4b9c552c6391c798c7532c",
+    "modeling/market_priors_v1/test_market.py": "a8a09dec96eb229c8926a205a3fa58d9ce286475529d7cab6115b74e96798b9d",
+    "modeling/market_priors_v1/score.py": "1f04034a393c83130f127cce9ff7d578b81e89ec9d79c969ac604f8b0c0f6b8a",
+    "modeling/market_priors_v1/prepare_market.py": "ed259faf6f85ac866faa4099f3bdd17823f6f2d7e61e2a45adea00dd549c7eef"
+  }
+}

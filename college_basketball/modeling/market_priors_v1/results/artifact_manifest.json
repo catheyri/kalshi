@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-12-31T08:42:30.986559+00:00",
+  "files": {
+    "modeling/market_priors_v1/README.md": "64c88dce738c7a029b5b9938760efa098ff90679537351f7a7a35c6b41076d0a",
+    "modeling/market_priors_v1/anchor_model.py": "c5704e66bad5b389f5b22f7521326ad099bfb2a7c026c8738ce76be3e5a33760",
+    "modeling/market_priors_v1/audit.py": "9d2b554eb6379f2013eda62480588290c90826c65695ecd3e61923193a5afa0f",
+    "modeling/market_priors_v1/checkpoint_comparison.png": "65c24546ee94d06c922018433c9a7265c8f632e420f4b3114ef6d6e094f6f125",
+    "modeling/market_priors_v1/checkpoint_comparison.svg": "e04b6f6fc3149f1237fc8f551ab7f55f406f5ec13b0088947e55692a7dfd6603",
+    "modeling/market_priors_v1/evidence_tables.md": "48470a9460b0fab2ba3f181ec9b1ed770719bf26cecae6f4440a4681bae89ded",
+    "modeling/market_priors_v1/figures.py": "432229c06f24856406738e92dbe16f8518f9a7385d4b9c552c6391c798c7532c",
+    "modeling/market_priors_v1/market_context.py": "35312eb9c383cc6c2f68cd11c626b4e11da23dea6f223751328734cf23181d9c",
+    "modeling/market_priors_v1/prepare_halftime.py": "49a79ac81b5480f5dd00a89243b89b461c0cecee8b02b6f2b5f4bbc3c67ecf93",
+    "modeling/market_priors_v1/prepare_market.py": "ed259faf6f85ac866faa4099f3bdd17823f6f2d7e61e2a45adea00dd549c7eef",
+    "modeling/market_priors_v1/prepare_replay.py": "8e72bdf3a3df4b039f81bf639590d069756806f1a39febbccddb02b05575a4c5",
+    "modeling/market_priors_v1/report.md": "b586fbcac06afb67649da9b39a18a2b09ab61223578a7d89da0f6b203793ce39",
+    "modeling/market_priors_v1/report_tables.py": "a992e9214bdd902d827fd208f9a3b1e5c87cce6b19962b4310dfa4d61ad95db9",
+    "modeling/market_priors_v1/results/anchors_runtime.json": "84bfc2cbe19af5669bdf8e9c5895640dc349f572886813e7c8de09226405e477",
+    "modeling/market_priors_v1/results/audit.json": "04e6ac57993f67dff5d621e9abdf79fdd8bdf774a17d6dcae39fbc6e3b6c2ae6",
+    "modeling/market_priors_v1/results/baseline_registry.json": "c7531bd7ff955c7ed981b604f9aa0fcdcc5fc5d2b0cd5b51ad36d0f2376a75f1",
+    "modeling/market_priors_v1/results/coverage.json": "40445034bcdb4000ac625063ab664604994c9d769b9eff3fe7099124590735ab",
+    "modeling/market_priors_v1/results/development_runtime.json": "6c397f9d4966714a3f10d561991561a45a58d9bd7e24140a2e0b4a3e508bb73f",
+    "modeling/market_priors_v1/results/evaluation_runtime.json": "22127d83775bf1d70ba82c3ad2e4bbb5640cae93e32fe238128b97d13fe68da8",
+    "modeling/market_priors_v1/results/halftime_benchmark_locked.json": "06874d57fadbd5dc85c60b82c7f6d6c44e7126ce88628c56e4f190722b26fbe6",
+    "modeling/market_priors_v1/results/preparation.json": "a6de119265f475a02d855f3df465b9864cd6dd32e0777a0f8b6291240b315861",
+    "modeling/market_priors_v1/results/promotion.json": "97ad0f7d0e00f491e6d49e19df0114b89be77e98a6bc52089295b6c7ba24ef94",
+    "modeling/market_priors_v1/results/protocol.json": "e14218cd72b1ca9614aa3dd0945f8a07533ddf08847df920aedafc4058524ea3",
+    "modeling/market_priors_v1/results/selection.json": "2b81c1efe692dedc3c8c6a245f07d4644fb0aa7db2ac4b91416735db5c6b36d8",
+    "modeling/market_priors_v1/results/selection_locked.json": "b8b906259b543d8f0fedd4e2813b92e5cf0d39c5566eea8b49f8125ffdccb009",
+    "modeling/market_priors_v1/results/state_coverage.json": "07dadec0139575aec383c4f6f001559b3d6415a13cb4dec6ca93d6ec9c5d9608",
+    "modeling/market_priors_v1/results/summary.json": "f0ad94754bdbc337833c659d6877d70a111394dd113aa1c1100b25ff2a58c96b",
+    "modeling/market_priors_v1/run.py": "a5a64a52d8409467d5f45d7868b814cb01da90f83df233edbe1365429a1b8546",
+    "modeling/market_priors_v1/score.py": "1f04034a393c83130f127cce9ff7d578b81e89ec9d79c969ac604f8b0c0f6b8a",
+    "modeling/market_priors_v1/test_market.py": "a8a09dec96eb229c8926a205a3fa58d9ce286475529d7cab6115b74e96798b9d"
+  },
+  "inputs": {
+    "data/modeling/market_priors_v1/markets.json": "cd53927d791619dd5fcc07c4994be6441d89d49a0f2f93b5c682c370592809b6",
+    "data/modeling/market_priors_v1/pregame_inputs.json": "26979a0aefca292fda6a1b04a6881bae0fe5632d973a012906a3ae5903c1017f",
+    "data/modeling/market_priors_v1/halftime_market.json": "3904cbe558f88ef10a7498a61d545057006b9865bef03671a59ca96443658120",
+    "data/modeling/market_priors_v1/selected_states.json": "d32b3680c0db384bb4a87d2b79cd36bb86501ccb4f4b49b9463d8e8f873dd26b",
+    "data/modeling/market_priors_v1/development_scores.json": "8ac6248f90c0026195994611f2e9be4d301f4318fe906bc0404cfe7822356639",
+    "data/modeling/market_priors_v1/evaluation_scores.json": "1b1f5cac3e124860e450da5901ca6275d37d8c39d3f4b780b9deaf1727e3adf3"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "pregame": {
+    "game_id": "401805194",
+    "day": 20497,
+    "season": 2026,
+    "team_ids": [
+      3101,
+      3084
+    ],
+    "pace_prior": 69.45710019321189,
+    "ppp_prior": [
+      1.0479294567501227,
+      1.1298211621630612
+    ],
+    "asof_time": "2026-02-12T00:00:00+00:00"
+  },
+  "market": {
+    "game_id": "401805194",
+    "start_time": "2026-02-13 02:02:13+00:00",
+    "home": {
+      "team_id": 3101,
+      "probability": 0.21,
+      "timestamp": "2026-02-13 01:55:35.296685+00:00"
+    },
+    "away": {
+      "team_id": 3084,
+      "probability": 0.8,
+      "timestamp": "2026-02-13 01:52:27.880109+00:00"
+    },
+    "total": {
+      "strike": 147.5,
+      "probability": 0.54,
+      "timestamp": "2026-02-13 01:56:22.328644+00:00",
+      "direction": "over"
+    }
+  },
+  "state": {
+    "period": 1,
+    "remaining": 0.0,
+    "score": [
+      42,
+      25
+    ],
+    "possession": 0,
+    "shot_clock": 30.0,
+    "team_fouls": [
+      0,
+      0
+    ],
+    "phase": "live",
+    "arrow": 0,
+    "timeouts": [
+      3,
+      3
+    ],
+    "clock_running": false,
+    "pending_ft": null,
+    "season": 2026,
+    "shot_clock_uncertain": false,
+    "arrow_uncertain": true,
+    "bonus_uncertain": false,
+    "observed_box": [
+      [
+        28,
+        5,
+        2,
+        5,
+        4,
+        42
+      ],
+      [
+        28,
+        5,
+        6,
+        11,
+        3,
+        25
+      ]
+    ],
+    "game_id": "401805194",
+    "day": 20497,
+    "pace_prior": 69.45710019321189,
+    "ppp_prior": [
+      1.0479294567501227,
+      1.1298211621630612
+    ],
+    "team_ids": [
+      3101,
+      3084
+    ]
+  },
+  "total_line": 145.5,
+  "home_handicap": -3.5
+}

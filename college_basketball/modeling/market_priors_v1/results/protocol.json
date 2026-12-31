@@ -1,0 +1,50 @@
+{
+  "locked_utc": "2026-12-31T08:14:18.941713+00:00",
+  "seed": 20270121,
+  "status": "Chronological holdout from this fit; seasons have been inspected in earlier research, not pristine unseen data.",
+  "split": "Development: 2026 before March; test: March/April 2026; replication: 2027. Existing market archive labels.",
+  "sample": {
+    "development": 200,
+    "test_mar_apr_2026": 300,
+    "replication_2027": 400
+  },
+  "checkpoints": [
+    "pregame",
+    "p1_600",
+    "halftime",
+    "p2_600",
+    "p2_120",
+    "p2_30"
+  ],
+  "diagnostics": [
+    "ot1_240",
+    "ot1_60",
+    "pending_p2_120",
+    "pending_p2_30"
+  ],
+  "priors": "Current combined p1e1u1 means, fixed as-of archived game date. Efficiency updating remains OFF.",
+  "anchors": "Default engine only; identical PPPs reused in both engines. Winner differential shift bounded +/-0.35, each PPP>=0.2. Joint adds common PPP shift +/-0.30 to match total exceedance price. No pace changes.",
+  "fitting": "Winner: two endpoints plus nine bisections, 1024 paths per trial. Joint: eight fixed empirical-quantile feedback iterations, 2048 paths per iteration; step size 0.65, differential/common changes capped .06/.08. Select tried pair minimizing sum squared probability errors. No outcome labels. Missing total falls back to winner anchor, reported separately.",
+  "variants": [
+    "model",
+    "winner_half",
+    "winner_full",
+    "joint_half",
+    "joint_full"
+  ],
+  "engines": [
+    "default",
+    "repaired"
+  ],
+  "simulation": "2048 paths per state and arm, common random seeds; pregame first owner marginalized 50/50. Audit seed independent of anchor fitting.",
+  "selection": "Default-engine prior selected separately for winner Brier, margin CRPS, total CRPS on development, averaging six primary checkpoints within game then games. Tie favors less market influence. Freeze before scoring holdouts. Evaluate baseline, full winner anchor, and union of selected priors in both engines.",
+  "inference": "Paired differences, game and calendar-week cluster bootstrap, 2000 replicates. Temporal cohorts separately; repeated states averaged per game. OT and pending-FT diagnostic states excluded from primary selection.",
+  "promotion": "Target-specific candidate: improves primary loss in BOTH temporal holdouts; pooled game AND week 95% CI below zero; no >0.005 Brier deterioration or >0.20 CRPS deterioration at halftime or last two minutes in either cohort. Engine promotion requires these gates for totals, margin and winner and no >0.20 worsening in absolute halftime total bias. Experimental otherwise. A market-dependent runtime path additionally requires explicit fresh input contract; no silent defaults change.",
+  "market_comparison": "Pregame executions only, no quote/fill claims. Frozen pregame prices are not a contemporaneous live benchmark. Spread independently evaluates winner/total anchoring; spread not used as extra strength target.",
+  "hashes": {
+    "markets": "cd53927d791619dd5fcc07c4994be6441d89d49a0f2f93b5c682c370592809b6",
+    "pregame_inputs": "26979a0aefca292fda6a1b04a6881bae0fe5632d973a012906a3ae5903c1017f",
+    "registry": "c7531bd7ff955c7ed981b604f9aa0fcdcc5fc5d2b0cd5b51ad36d0f2376a75f1",
+    "selection": "2b81c1efe692dedc3c8c6a245f07d4644fb0aa7db2ac4b91416735db5c6b36d8"
+  }
+}
