@@ -1,0 +1,21 @@
+{
+  "purpose": "Historical development and evaluation of explicit NCAA men's live state transitions; no default promotion",
+  "created_before_new_evaluation": "2026-12-31",
+  "training_season": 2024,
+  "development_season": 2025,
+  "final_training_seasons": [2024, 2025],
+  "evaluation_season": 2026,
+  "prior_2026_exposure": "Earlier models and aggregate game-state research have already inspected this season; this is not a pristine holdout.",
+  "seed": 20261231,
+  "evaluation_games": 1200,
+  "draws_per_state": 2048,
+  "selection": "Seeded random games, at most one causal observed anchor per game/time bucket, plus separate pending-FT and overtime strata; same states for all comparators.",
+  "time_buckets_seconds": [15, 30, 60, 120, 300, 1200],
+  "primary_population": "Strict or estimated usable counts, reconciled scoring; ambiguous stretches local, no-count games zero weight.",
+  "metrics": ["MAE", "bias", "CRPS", "90% coverage", "total/spread threshold Brier", "home-win Brier", "OT Brier"],
+  "uncertainty": "paired bootstrap by game, not by correlated snapshot",
+  "comparators": ["same rules engine with pooled behavior", "archived normal regulation forecast extrapolated to remaining exposure"],
+  "reported_strata": ["clock", "absolute margin", "pending FT", "bonus", "overtime", "shot-clock uncertainty"],
+  "defaults_changed": false,
+  "parameter_selection": "Use 2025 development only. Freeze parameter bundle and code hashes before 2026 replay. Do not tune to 2026 results."
+}

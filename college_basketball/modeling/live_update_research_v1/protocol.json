@@ -1,0 +1,20 @@
+{
+  "purpose": "Historical investigation of efficiency updating, phase calibration, behavior priors and causal personnel information; no default promotion.",
+  "training_season": 2025,
+  "evaluation_season": 2026,
+  "evaluation_status": "2026 was already examined by previous research. Chronological historical comparison, not a new untouched holdout.",
+  "seed": 20270101,
+  "simulation_games": {"2025": 300, "2026": 600},
+  "draws_per_state": 2048,
+  "simulator_tags": {"2025": "development", "2026": "frozen"},
+  "variants": ["current100", "none", "weak500", "phase100", "phase500", "phase_shared500"],
+  "phase_expectation": "Fit cumulative points-per-box-exposure residual versus archived pregame PPP at fixed elapsed times using 2025 only; interpolate by elapsed game clock. Development results for fitted phase offsets are training diagnostics, while 2026 predictions are temporally separated.",
+  "shared_update": "Subtract the phase expectation, pool the two teams' scoring surprises, and use a total prior strength of 1000 exposures. Apply the same additive PPP adjustment to both teams.",
+  "selection": "Uniform random eligible games before simulation. Add causal first-half 5/10-minute anchors and observed halftime states where available, plus existing causal second-half anchors, pending FT and mid-possession states. Preserve usable states locally. Separate all available tied-late states, at most one per game, from primary population metrics.",
+  "metrics": ["total and margin MAE, bias and CRPS", "90% coverage", "total and margin threshold Brier", "overtime probability calibration", "remaining free-throw attempts"],
+  "slices": ["first-half states", "halftime", "second-half time buckets", "hot/cold scoring surprises", "bonus", "late close games", "tied late"],
+  "uncertainty": "Paired bootstrap by game; do not treat correlated snapshots as independent games. Equal games within overall aggregate.",
+  "behavior_study": "Pregame component priors use verified historical boxes available at least two days before each game, with previous-season carryover and pooled shrinkage. Fit remaining-component and remaining-PPP regressions on 2025 and evaluate 2026.",
+  "personnel_study": "Never use retrospective lineup stints as features. Build prefix-only player foul and lineup evidence; retrospective stints and identity links may be used as validation labels only.",
+  "defaults_changed": false
+}

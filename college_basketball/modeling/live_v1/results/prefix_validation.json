@@ -1,0 +1,19 @@
+{
+  "created_at_utc": "2026-12-31T01:48:11.117636+00:00",
+  "games": 1200,
+  "counts": {
+    "next_actor_other_agrees": 167573,
+    "unusable_transition_duration": 41863,
+    "ft_without_causal_award": 11116,
+    "next_actor_other_disagrees": 933,
+    "compound_ft_sequence": 234,
+    "next_actor_late_agrees": 9950,
+    "unknown_ft_award": 68,
+    "next_actor_late_disagrees": 122,
+    "unknown_technical_resumption": 52
+  },
+  "used_to_filter_evaluation": false,
+  "interpretation": "Next unambiguous decision actor checks an earlier inferred owner. Disagreement can reflect unrecorded control changes or feed ordering; it is not a proof that every inferred shot clock is exact.",
+  "late_actor_agreement": 0.9878872120730738,
+  "other_actor_agreement": 0.9944631051713292
+}

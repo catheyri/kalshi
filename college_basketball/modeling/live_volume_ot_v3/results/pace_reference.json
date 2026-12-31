@@ -1,0 +1,17 @@
+{
+  "development": 68.3200682716493,
+  "frozen": 68.06794394181303,
+  "seasons": {
+    "2024": {
+      "games": 5566,
+      "mean": 68.3200682716493
+    },
+    "2025": {
+      "games": 5708,
+      "mean": 67.82209180098108
+    }
+  },
+  "source": "Observed regulation possessions per team from eligible training games only",
+  "old_development": 70.0,
+  "old_frozen": 68.9130095084412
+}

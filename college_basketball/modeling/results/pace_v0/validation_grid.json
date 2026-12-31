@@ -1,0 +1,5042 @@
+[
+  {
+    "key": "strict_team_hflat_l1_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3375020279368854,
+    "rmse": 4.152080596090284,
+    "bias": 0.9040667509161681
+  },
+  {
+    "key": "strict_team_hflat_l1_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3151452168974664,
+    "rmse": 4.119368087677941,
+    "bias": 0.9022594772580163
+  },
+  {
+    "key": "strict_team_hflat_l1_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.329830733888633,
+    "rmse": 4.13820913747825,
+    "bias": 0.9004522035998784
+  },
+  {
+    "key": "strict_team_hflat_l5_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.330036265753127,
+    "rmse": 4.14414803071542,
+    "bias": 0.8835750774566512
+  },
+  {
+    "key": "strict_team_hflat_l5_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.286035102284093,
+    "rmse": 4.07492089492191,
+    "bias": 0.8887279653204296
+  },
+  {
+    "key": "strict_team_hflat_l5_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3120258374939753,
+    "rmse": 4.100379362018869,
+    "bias": 0.8938808531841985
+  },
+  {
+    "key": "strict_team_hflat_l15_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4608143701537153,
+    "rmse": 4.308169881416069,
+    "bias": 0.8756615154527979
+  },
+  {
+    "key": "strict_team_hflat_l15_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.372632028316895,
+    "rmse": 4.190813515112342,
+    "bias": 0.8806220423939722
+  },
+  {
+    "key": "strict_team_hflat_l15_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.368654065818412,
+    "rmse": 4.178459069723656,
+    "bias": 0.8855825693351574
+  },
+  {
+    "key": "strict_team_hflat_l40_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.6498057933931176,
+    "rmse": 4.545693041468085,
+    "bias": 0.8698483339654466
+  },
+  {
+    "key": "strict_team_hflat_l40_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5465085473569307,
+    "rmse": 4.414907361369682,
+    "bias": 0.8732379890304455
+  },
+  {
+    "key": "strict_team_hflat_l40_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.491540243633923,
+    "rmse": 4.3468210944253345,
+    "bias": 0.8766276440954242
+  },
+  {
+    "key": "strict_team_h14_l1_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2380200320416326,
+    "rmse": 4.054054833988129,
+    "bias": 0.40849832029813055
+  },
+  {
+    "key": "strict_team_h14_l1_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2000171765700416,
+    "rmse": 3.9989639443264693,
+    "bias": 0.40258778107701776
+  },
+  {
+    "key": "strict_team_h14_l1_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.229759592656086,
+    "rmse": 4.037720381088329,
+    "bias": 0.39667724185590136
+  },
+  {
+    "key": "strict_team_h14_l5_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.407558917693978,
+    "rmse": 4.268610540076039,
+    "bias": 0.3745090575849561
+  },
+  {
+    "key": "strict_team_h14_l5_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.284419491382643,
+    "rmse": 4.111032926587788,
+    "bias": 0.3764629662750863
+  },
+  {
+    "key": "strict_team_h14_l5_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3286518357739308,
+    "rmse": 4.166741978862839,
+    "bias": 0.37841687496521903
+  },
+  {
+    "key": "strict_team_h14_l15_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.640123659521302,
+    "rmse": 4.560110092957197,
+    "bias": 0.35786474996788875
+  },
+  {
+    "key": "strict_team_h14_l15_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.470486945196409,
+    "rmse": 4.350655490243164,
+    "bias": 0.3610404755903145
+  },
+  {
+    "key": "strict_team_h14_l15_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.447382257184171,
+    "rmse": 4.327063499125731,
+    "bias": 0.36421620121273335
+  },
+  {
+    "key": "strict_team_h14_l40_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.7865937144313633,
+    "rmse": 4.742613960978549,
+    "bias": 0.34864057148538347
+  },
+  {
+    "key": "strict_team_h14_l40_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.638729252255847,
+    "rmse": 4.561678594097999,
+    "bias": 0.3512608751319853
+  },
+  {
+    "key": "strict_team_h14_l40_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.559230731307661,
+    "rmse": 4.467085946293341,
+    "bias": 0.3538811787786086
+  },
+  {
+    "key": "strict_team_h30_l1_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2450489475689372,
+    "rmse": 4.051178131158089,
+    "bias": 0.5923933867496817
+  },
+  {
+    "key": "strict_team_h30_l1_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2190271912164428,
+    "rmse": 4.012158933259054,
+    "bias": 0.5890007002405521
+  },
+  {
+    "key": "strict_team_h30_l1_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.239563279778944,
+    "rmse": 4.038511993372212,
+    "bias": 0.5856080137314222
+  },
+  {
+    "key": "strict_team_h30_l5_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3189756234329906,
+    "rmse": 4.149218491438898,
+    "bias": 0.5652590654103429
+  },
+  {
+    "key": "strict_team_h30_l5_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2409598976350154,
+    "rmse": 4.040360304695911,
+    "bias": 0.5686410815320447
+  },
+  {
+    "key": "strict_team_h30_l5_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2781450797758054,
+    "rmse": 4.080146521383087,
+    "bias": 0.5720230976537415
+  },
+  {
+    "key": "strict_team_h30_l15_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.543966785330532,
+    "rmse": 4.428373942018073,
+    "bias": 0.5511051015524229
+  },
+  {
+    "key": "strict_team_h30_l15_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4072810434808907,
+    "rmse": 4.2569210778097375,
+    "bias": 0.5548968450200127
+  },
+  {
+    "key": "strict_team_h30_l15_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.38958212684515,
+    "rmse": 4.237432822452879,
+    "bias": 0.5586885884876158
+  },
+  {
+    "key": "strict_team_h30_l40_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.7337447438376543,
+    "rmse": 4.667377448324314,
+    "bias": 0.5416209059095114
+  },
+  {
+    "key": "strict_team_h30_l40_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.6000314754352294,
+    "rmse": 4.502888122176002,
+    "bias": 0.5445307020341431
+  },
+  {
+    "key": "strict_team_h30_l40_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.528476580345317,
+    "rmse": 4.416716357065094,
+    "bias": 0.5474404981587688
+  },
+  {
+    "key": "strict_team_h60_l1_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2773544548200952,
+    "rmse": 4.0837786610033815,
+    "bias": 0.728609581344603
+  },
+  {
+    "key": "strict_team_h60_l1_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2539685693304836,
+    "rmse": 4.048647481097403,
+    "bias": 0.7260995210376412
+  },
+  {
+    "key": "strict_team_h60_l1_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.271841051549917,
+    "rmse": 4.070888867866228,
+    "bias": 0.7235894607306717
+  },
+  {
+    "key": "strict_team_h60_l5_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.304159283639864,
+    "rmse": 4.123629598563475,
+    "bias": 0.7049485387700297
+  },
+  {
+    "key": "strict_team_h60_l5_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2470743687380046,
+    "rmse": 4.036708733192236,
+    "bias": 0.7091542601107008
+  },
+  {
+    "key": "strict_team_h60_l5_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2789262879282695,
+    "rmse": 4.069228342072194,
+    "bias": 0.7133599814513809
+  },
+  {
+    "key": "strict_team_h60_l15_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.494536285180306,
+    "rmse": 4.358742275036105,
+    "bias": 0.6934920060530251
+  },
+  {
+    "key": "strict_team_h60_l15_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3799932115942637,
+    "rmse": 4.21271586065701,
+    "bias": 0.6977288791521578
+  },
+  {
+    "key": "strict_team_h60_l15_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.368678101934883,
+    "rmse": 4.196652709016438,
+    "bias": 0.7019657522513095
+  },
+  {
+    "key": "strict_team_h60_l40_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.6953482468905783,
+    "rmse": 4.61260628795708,
+    "bias": 0.6850733500431089
+  },
+  {
+    "key": "strict_team_h60_l40_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5740393860803765,
+    "rmse": 4.461800252050097,
+    "bias": 0.6881517962769675
+  },
+  {
+    "key": "strict_team_h60_l40_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.509388151386632,
+    "rmse": 4.38290663442711,
+    "bias": 0.6912302425108042
+  },
+  {
+    "key": "strict_team_h120_l1_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.303946500952105,
+    "rmse": 4.112938898490702,
+    "bias": 0.8118629825395195
+  },
+  {
+    "key": "strict_team_h120_l1_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2811939643332115,
+    "rmse": 4.079158827307772,
+    "bias": 0.8097286464102614
+  },
+  {
+    "key": "strict_team_h120_l1_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.297339450874234,
+    "rmse": 4.099615395789528,
+    "bias": 0.8075943102810315
+  },
+  {
+    "key": "strict_team_h120_l5_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.311068641567856,
+    "rmse": 4.1267957050591875,
+    "bias": 0.7898790574263319
+  },
+  {
+    "key": "strict_team_h120_l5_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.261474232447703,
+    "rmse": 4.049450729532814,
+    "bias": 0.7945468138299722
+  },
+  {
+    "key": "strict_team_h120_l5_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2910877207546396,
+    "rmse": 4.078387731078541,
+    "bias": 0.7992145702336105
+  },
+  {
+    "key": "strict_team_h120_l15_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4735264376783928,
+    "rmse": 4.328690436331207,
+    "bias": 0.7801446301423393
+  },
+  {
+    "key": "strict_team_h120_l15_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3720784520391223,
+    "rmse": 4.196946640853179,
+    "bias": 0.7847007107606994
+  },
+  {
+    "key": "strict_team_h120_l15_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3648638164600695,
+    "rmse": 4.1828080052963745,
+    "bias": 0.7892567913790658
+  },
+  {
+    "key": "strict_team_h120_l40_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.6728487056998813,
+    "rmse": 4.579807609970797,
+    "bias": 0.7728089528938407
+  },
+  {
+    "key": "strict_team_h120_l40_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5598218240445942,
+    "rmse": 4.43819292097715,
+    "bias": 0.7760164028363262
+  },
+  {
+    "key": "strict_team_h120_l40_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4996146348198476,
+    "rmse": 4.364253923556777,
+    "bias": 0.7792238527788048
+  },
+  {
+    "key": "strict_calendar_hflat_l1_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2310131133276547,
+    "rmse": 4.052810548008173,
+    "bias": -0.09574839261595307
+  },
+  {
+    "key": "strict_calendar_hflat_l1_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2076149789463244,
+    "rmse": 4.017252226027065,
+    "bias": -0.09415807815691964
+  },
+  {
+    "key": "strict_calendar_hflat_l1_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.221089602952763,
+    "rmse": 4.034343989399023,
+    "bias": -0.09256776369788718
+  },
+  {
+    "key": "strict_calendar_hflat_l5_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.211941358510174,
+    "rmse": 4.046616214385838,
+    "bias": -0.1038957479839816
+  },
+  {
+    "key": "strict_calendar_hflat_l5_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1667145085418817,
+    "rmse": 3.9753254966528164,
+    "bias": -0.10324569288318974
+  },
+  {
+    "key": "strict_calendar_hflat_l5_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.195841699777968,
+    "rmse": 4.00119183644051,
+    "bias": -0.10259563778240212
+  },
+  {
+    "key": "strict_calendar_hflat_l15_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.340181373324554,
+    "rmse": 4.216571059334066,
+    "bias": -0.11375877218063891
+  },
+  {
+    "key": "strict_calendar_hflat_l15_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.255070292403748,
+    "rmse": 4.096952758433161,
+    "bias": -0.1144482530717575
+  },
+  {
+    "key": "strict_calendar_hflat_l15_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.254238540145939,
+    "rmse": 4.08481280170621,
+    "bias": -0.11513773396287869
+  },
+  {
+    "key": "strict_calendar_hflat_l40_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5328470955491187,
+    "rmse": 4.459960609444441,
+    "bias": -0.12289284274483427
+  },
+  {
+    "key": "strict_calendar_hflat_l40_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.429288754634181,
+    "rmse": 4.327210680597572,
+    "bias": -0.12340093498162795
+  },
+  {
+    "key": "strict_calendar_hflat_l40_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.378647238688515,
+    "rmse": 4.2583907747011445,
+    "bias": -0.12390902721842195
+  },
+  {
+    "key": "strict_calendar_h14_l1_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.192260726609679,
+    "rmse": 4.0133242808810685,
+    "bias": 0.07212043294891146
+  },
+  {
+    "key": "strict_calendar_h14_l1_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1513746718387092,
+    "rmse": 3.955380602264973,
+    "bias": 0.07339332465630946
+  },
+  {
+    "key": "strict_calendar_h14_l1_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1808050694138017,
+    "rmse": 3.992096047390191,
+    "bias": 0.07466621636371668
+  },
+  {
+    "key": "strict_calendar_h14_l5_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.359821390313263,
+    "rmse": 4.23231762449217,
+    "bias": 0.05554634201065389
+  },
+  {
+    "key": "strict_calendar_h14_l5_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2349908077614606,
+    "rmse": 4.072864543592327,
+    "bias": 0.05766118120753848
+  },
+  {
+    "key": "strict_calendar_h14_l5_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2820113394972092,
+    "rmse": 4.128501029136028,
+    "bias": 0.05977602040440944
+  },
+  {
+    "key": "strict_calendar_h14_l15_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5954778606241136,
+    "rmse": 4.526847751277972,
+    "bias": 0.04438722612940958
+  },
+  {
+    "key": "strict_calendar_h14_l15_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4267716497038094,
+    "rmse": 4.316430193994259,
+    "bias": 0.047125237809471386
+  },
+  {
+    "key": "strict_calendar_h14_l15_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.409127303275814,
+    "rmse": 4.293075719969111,
+    "bias": 0.049863249489531525
+  },
+  {
+    "key": "strict_calendar_h14_l40_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.743563234730601,
+    "rmse": 4.710648660132302,
+    "bias": 0.03778828860624493
+  },
+  {
+    "key": "strict_calendar_h14_l40_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5932893721813883,
+    "rmse": 4.529336418591179,
+    "bias": 0.040166798697545636
+  },
+  {
+    "key": "strict_calendar_h14_l40_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5171087572787116,
+    "rmse": 4.43483144456761,
+    "bias": 0.042545308788856734
+  },
+  {
+    "key": "strict_calendar_h30_l1_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1754960784475372,
+    "rmse": 3.9894295099190766,
+    "bias": 0.04197097499167632
+  },
+  {
+    "key": "strict_calendar_h30_l1_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1472907114838886,
+    "rmse": 3.9476163220088503,
+    "bias": 0.043753481970782035
+  },
+  {
+    "key": "strict_calendar_h30_l1_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1672422404604488,
+    "rmse": 3.9720246164741515,
+    "bias": 0.04553598894986829
+  },
+  {
+    "key": "strict_calendar_h30_l5_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.245598411093565,
+    "rmse": 4.09167451253012,
+    "bias": 0.02921707458320829
+  },
+  {
+    "key": "strict_calendar_h30_l5_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.16671068505795,
+    "rmse": 3.980621339363747,
+    "bias": 0.03090963959769273
+  },
+  {
+    "key": "strict_calendar_h30_l5_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.205726209034689,
+    "rmse": 4.0204165923590605,
+    "bias": 0.032602204612193646
+  },
+  {
+    "key": "strict_calendar_h30_l15_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.472812638993705,
+    "rmse": 4.375872287519449,
+    "bias": 0.01921520019110133
+  },
+  {
+    "key": "strict_calendar_h30_l15_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.337060958085739,
+    "rmse": 4.202691804161155,
+    "bias": 0.020760768248510385
+  },
+  {
+    "key": "strict_calendar_h30_l15_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3259915449688155,
+    "rmse": 4.1832926935742885,
+    "bias": 0.02230633630589699
+  },
+  {
+    "key": "strict_calendar_h30_l40_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.6674484011659123,
+    "rmse": 4.617786686688438,
+    "bias": 0.012297004803830894
+  },
+  {
+    "key": "strict_calendar_h30_l40_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5318148409416046,
+    "rmse": 4.452239756275291,
+    "bias": 0.013728154808682795
+  },
+  {
+    "key": "strict_calendar_h30_l40_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4637177113977007,
+    "rmse": 4.365771424925197,
+    "bias": 0.015159304813543831
+  },
+  {
+    "key": "strict_calendar_h60_l1_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1897259169900103,
+    "rmse": 4.0056415701298205,
+    "bias": -0.004284814031136401
+  },
+  {
+    "key": "strict_calendar_h60_l1_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1653204180565715,
+    "rmse": 3.9677002149308143,
+    "bias": -0.0025077164131111435
+  },
+  {
+    "key": "strict_calendar_h60_l1_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.18187008741847,
+    "rmse": 3.988084839418835,
+    "bias": -0.0007306187951014437
+  },
+  {
+    "key": "strict_calendar_h60_l5_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2104913997047553,
+    "rmse": 4.048916550350871,
+    "bias": -0.015260041955894504
+  },
+  {
+    "key": "strict_calendar_h60_l5_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1523007088279766,
+    "rmse": 3.9597579982199034,
+    "bias": -0.013873291035125237
+  },
+  {
+    "key": "strict_calendar_h60_l5_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1867255887250896,
+    "rmse": 3.992407577243007,
+    "bias": -0.012486540114366017
+  },
+  {
+    "key": "strict_calendar_h60_l15_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4017981738194174,
+    "rmse": 4.290024377951772,
+    "bias": -0.025417783781468056
+  },
+  {
+    "key": "strict_calendar_h60_l15_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.289025113387691,
+    "rmse": 4.141853252395345,
+    "bias": -0.02463165941021101
+  },
+  {
+    "key": "strict_calendar_h60_l15_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.283047313796489,
+    "rmse": 4.1258278267618795,
+    "bias": -0.023845535038954854
+  },
+  {
+    "key": "strict_calendar_h60_l40_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.608091340651391,
+    "rmse": 4.5482167341895305,
+    "bias": -0.0331611191349803
+  },
+  {
+    "key": "strict_calendar_h60_l40_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4852381390909577,
+    "rmse": 4.395857826308379,
+    "bias": -0.0323548974389858
+  },
+  {
+    "key": "strict_calendar_h60_l40_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.424025500782338,
+    "rmse": 4.316393624559846,
+    "bias": -0.03154867574302477
+  },
+  {
+    "key": "strict_calendar_h120_l1_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2064660421761557,
+    "rmse": 4.024638389347537,
+    "bias": -0.043037679875927264
+  },
+  {
+    "key": "strict_calendar_h120_l1_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1829261329756657,
+    "rmse": 3.988033106441959,
+    "bias": -0.04134180969260621
+  },
+  {
+    "key": "strict_calendar_h120_l1_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.198113240964156,
+    "rmse": 4.006688296058171,
+    "bias": -0.039645939509243035
+  },
+  {
+    "key": "strict_calendar_h120_l5_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2055246665809154,
+    "rmse": 4.0411842334587,
+    "bias": -0.052746606047899214
+  },
+  {
+    "key": "strict_calendar_h120_l5_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.154646250590331,
+    "rmse": 3.961660911437848,
+    "bias": -0.051687168913509066
+  },
+  {
+    "key": "strict_calendar_h120_l5_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1864525185882226,
+    "rmse": 3.990850975118661,
+    "bias": -0.050627731779119334
+  },
+  {
+    "key": "strict_calendar_h120_l15_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3676516689581377,
+    "rmse": 4.249257350988118,
+    "bias": -0.06291707196098746
+  },
+  {
+    "key": "strict_calendar_h120_l15_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.268616823592651,
+    "rmse": 4.115247979014631,
+    "bias": -0.06277402452468285
+  },
+  {
+    "key": "strict_calendar_h120_l15_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.265506842682394,
+    "rmse": 4.101194149369313,
+    "bias": -0.0626309770883732
+  },
+  {
+    "key": "strict_calendar_h120_l40_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.571408430109127,
+    "rmse": 4.50553396931498,
+    "bias": -0.07133859488120745
+  },
+  {
+    "key": "strict_calendar_h120_l40_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4576014724788418,
+    "rmse": 4.3621254080452,
+    "bias": -0.07107906570363394
+  },
+  {
+    "key": "strict_calendar_h120_l40_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.401207650689788,
+    "rmse": 4.287501376131287,
+    "bias": -0.07081953652602908
+  },
+  {
+    "key": "strict_rotation_hflat_l1_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2207850937869855,
+    "rmse": 4.037377662918887,
+    "bias": -0.048694936552684115
+  },
+  {
+    "key": "strict_rotation_hflat_l1_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.198360014526718,
+    "rmse": 4.001583211663752,
+    "bias": -0.0483988154640615
+  },
+  {
+    "key": "strict_rotation_hflat_l1_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2117930684533182,
+    "rmse": 4.018704264986725,
+    "bias": -0.04810269437544121
+  },
+  {
+    "key": "strict_rotation_hflat_l5_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.200055088428247,
+    "rmse": 4.031063205390002,
+    "bias": -0.05330771189036066
+  },
+  {
+    "key": "strict_rotation_hflat_l5_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.158191353680527,
+    "rmse": 3.9591489700690436,
+    "bias": -0.05393013134114481
+  },
+  {
+    "key": "strict_rotation_hflat_l5_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.18734606772407,
+    "rmse": 3.9848448940388934,
+    "bias": -0.05455255079192083
+  },
+  {
+    "key": "strict_rotation_hflat_l15_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.331767639749582,
+    "rmse": 4.202197733521539,
+    "bias": -0.060538384720603515
+  },
+  {
+    "key": "strict_rotation_hflat_l15_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.246782410379608,
+    "rmse": 4.081609671634241,
+    "bias": -0.06182931346425977
+  },
+  {
+    "key": "strict_rotation_hflat_l15_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2452669600906683,
+    "rmse": 4.068922236834666,
+    "bias": -0.0631202422079147
+  },
+  {
+    "key": "strict_rotation_hflat_l40_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5238716145111892,
+    "rmse": 4.446939585002608,
+    "bias": -0.06900330966774268
+  },
+  {
+    "key": "strict_rotation_hflat_l40_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4204045861813723,
+    "rmse": 4.313261902351255,
+    "bias": -0.06949949864850481
+  },
+  {
+    "key": "strict_rotation_hflat_l40_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3688064448522184,
+    "rmse": 4.243701430830201,
+    "bias": -0.06999568762923938
+  },
+  {
+    "key": "strict_rotation_h14_l1_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.185511813665485,
+    "rmse": 4.007100930901333,
+    "bias": 0.033995470737506236
+  },
+  {
+    "key": "strict_rotation_h14_l1_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1457407204005987,
+    "rmse": 3.9490259330112787,
+    "bias": 0.032963420159791805
+  },
+  {
+    "key": "strict_rotation_h14_l1_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.176840828525313,
+    "rmse": 3.9858469670318146,
+    "bias": 0.031931369582087726
+  },
+  {
+    "key": "strict_rotation_h14_l5_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.355648144555946,
+    "rmse": 4.227479178168638,
+    "bias": 0.025676795456078424
+  },
+  {
+    "key": "strict_rotation_h14_l5_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.231029502859354,
+    "rmse": 4.067473613299947,
+    "bias": 0.025148402685359336
+  },
+  {
+    "key": "strict_rotation_h14_l5_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.27629322367201,
+    "rmse": 4.122881276166697,
+    "bias": 0.024620009914639068
+  },
+  {
+    "key": "strict_rotation_h14_l15_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.591036395103994,
+    "rmse": 4.523322091067166,
+    "bias": 0.0190067997095341
+  },
+  {
+    "key": "strict_rotation_h14_l15_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4227817106269134,
+    "rmse": 4.312249376910828,
+    "bias": 0.019448177397980743
+  },
+  {
+    "key": "strict_rotation_h14_l15_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.405008351010728,
+    "rmse": 4.288406277579068,
+    "bias": 0.019889555086421196
+  },
+  {
+    "key": "strict_rotation_h14_l40_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.7386398921073876,
+    "rmse": 4.7077728661087175,
+    "bias": 0.014456206196651085
+  },
+  {
+    "key": "strict_rotation_h14_l40_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.5889510509016898,
+    "rmse": 4.5259571834679955,
+    "bias": 0.015337889702719897
+  },
+  {
+    "key": "strict_rotation_h14_l40_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.513035793474588,
+    "rmse": 4.430995372589721,
+    "bias": 0.016219573208802334
+  },
+  {
+    "key": "strict_rotation_h30_l1_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.169047986717992,
+    "rmse": 3.981969363792468,
+    "bias": 0.010416909442957431
+  },
+  {
+    "key": "strict_rotation_h30_l1_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1426905219656813,
+    "rmse": 3.940039323717714,
+    "bias": 0.010276794475680084
+  },
+  {
+    "key": "strict_rotation_h30_l1_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1625760742989386,
+    "rmse": 3.9645303201742808,
+    "bias": 0.010136679508382911
+  },
+  {
+    "key": "strict_rotation_h30_l5_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.240681980228437,
+    "rmse": 4.084850148120944,
+    "bias": 0.004444998490722337
+  },
+  {
+    "key": "strict_rotation_h30_l5_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.161935314772028,
+    "rmse": 3.9732932650627704,
+    "bias": 0.0036285589356997417
+  },
+  {
+    "key": "strict_rotation_h30_l5_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.199544743474874,
+    "rmse": 4.0129198400290464,
+    "bias": 0.0028121193806974385
+  },
+  {
+    "key": "strict_rotation_h30_l15_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4682830121409207,
+    "rmse": 4.3704596110336285,
+    "bias": -0.0009762939965866523
+  },
+  {
+    "key": "strict_rotation_h30_l15_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.332677987895892,
+    "rmse": 4.196586786709934,
+    "bias": -0.0016580994060152762
+  },
+  {
+    "key": "strict_rotation_h30_l15_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3212244906893327,
+    "rmse": 4.1767230991033095,
+    "bias": -0.002339904815446945
+  },
+  {
+    "key": "strict_rotation_h30_l40_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.66197013699655,
+    "rmse": 4.61330865596635,
+    "bias": -0.0055473704926663195
+  },
+  {
+    "key": "strict_rotation_h30_l40_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.527012904501623,
+    "rmse": 4.447190417515689,
+    "bias": -0.0055385130344138295
+  },
+  {
+    "key": "strict_rotation_h30_l40_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.458674342212008,
+    "rmse": 4.36022519421963,
+    "bias": -0.005529655576120987
+  },
+  {
+    "key": "strict_rotation_h60_l1_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1826818038552984,
+    "rmse": 3.996290346452971,
+    "bias": -0.010499463324741953
+  },
+  {
+    "key": "strict_rotation_h60_l1_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.159488488286636,
+    "rmse": 3.9582046043419226,
+    "bias": -0.010324947011289451
+  },
+  {
+    "key": "strict_rotation_h60_l1_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1763543765961226,
+    "rmse": 3.9786506122858865,
+    "bias": -0.010150430697830436
+  },
+  {
+    "key": "strict_rotation_h60_l5_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2043133621967668,
+    "rmse": 4.039810126365941,
+    "bias": -0.01627103752192179
+  },
+  {
+    "key": "strict_rotation_h60_l5_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.147464576343284,
+    "rmse": 3.9501456674647333,
+    "bias": -0.016866825702602225
+  },
+  {
+    "key": "strict_rotation_h60_l5_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1805525597594086,
+    "rmse": 3.9826458335106216,
+    "bias": -0.017462613883266198
+  },
+  {
+    "key": "strict_rotation_h60_l15_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.3968101652701965,
+    "rmse": 4.2822411051391045,
+    "bias": -0.022564852861929306
+  },
+  {
+    "key": "strict_rotation_h60_l15_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.284279071061494,
+    "rmse": 4.133309653979899,
+    "bias": -0.02339951653412356
+  },
+  {
+    "key": "strict_rotation_h60_l15_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2777861294589368,
+    "rmse": 4.116810525953778,
+    "bias": -0.024234180206309137
+  },
+  {
+    "key": "strict_rotation_h60_l40_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.6022019574108453,
+    "rmse": 4.541531484261929,
+    "bias": -0.028381149263787993
+  },
+  {
+    "key": "strict_rotation_h60_l40_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.479724813320967,
+    "rmse": 4.388502145995547,
+    "bias": -0.02850529535589245
+  },
+  {
+    "key": "strict_rotation_h60_l40_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.4180137645529793,
+    "rmse": 4.308474288176401,
+    "bias": -0.028629441448028283
+  },
+  {
+    "key": "strict_rotation_h120_l1_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1981311705423554,
+    "rmse": 4.013071679968576,
+    "bias": -0.02651211186610401
+  },
+  {
+    "key": "strict_rotation_h120_l1_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.1759802395816266,
+    "rmse": 3.976286520786932,
+    "bias": -0.026253914539651067
+  },
+  {
+    "key": "strict_rotation_h120_l1_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.191086911627451,
+    "rmse": 3.9949876601511956,
+    "bias": -0.025995717213181484
+  },
+  {
+    "key": "strict_rotation_h120_l5_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.196996758694921,
+    "rmse": 4.029680019504591,
+    "bias": -0.03187810070713554
+  },
+  {
+    "key": "strict_rotation_h120_l5_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.148436670837645,
+    "rmse": 3.9496129118151333,
+    "bias": -0.03244423795778568
+  },
+  {
+    "key": "strict_rotation_h120_l5_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.179859902971001,
+    "rmse": 3.9786499252160366,
+    "bias": -0.03301037520843655
+  },
+  {
+    "key": "strict_rotation_h120_l15_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.361804695452466,
+    "rmse": 4.239010979701409,
+    "bias": -0.03876246646890552
+  },
+  {
+    "key": "strict_rotation_h120_l15_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2626235029057162,
+    "rmse": 4.104161909669732,
+    "bias": -0.039759097812395595
+  },
+  {
+    "key": "strict_rotation_h120_l15_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.2591084677625832,
+    "rmse": 4.0896091795505125,
+    "bias": -0.04075572915590613
+  },
+  {
+    "key": "strict_rotation_h120_l40_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.564979623673925,
+    "rmse": 4.496498882525446,
+    "bias": -0.04576799975972537
+  },
+  {
+    "key": "strict_rotation_h120_l40_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.450980781847314,
+    "rmse": 4.352319295920797,
+    "bias": -0.04601631458352692
+  },
+  {
+    "key": "strict_rotation_h120_l40_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "strict"
+    },
+    "games": 5115,
+    "mae": 3.393822766210584,
+    "rmse": 4.2770624070935845,
+    "bias": -0.0462646294073469
+  },
+  {
+    "key": "combined_team_hflat_l1_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3336723672097563,
+    "rmse": 4.147534417634683,
+    "bias": 0.9621249641478804
+  },
+  {
+    "key": "combined_team_hflat_l1_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3137899252743277,
+    "rmse": 4.117332900506798,
+    "bias": 0.958872751869778
+  },
+  {
+    "key": "combined_team_hflat_l1_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3280255403683205,
+    "rmse": 4.135610809607413,
+    "bias": 0.9556205395916277
+  },
+  {
+    "key": "combined_team_hflat_l5_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3306929342760583,
+    "rmse": 4.142707735613937,
+    "bias": 0.9345589436349776
+  },
+  {
+    "key": "combined_team_hflat_l5_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.28953282501095,
+    "rmse": 4.076138527759682,
+    "bias": 0.938605997501493
+  },
+  {
+    "key": "combined_team_hflat_l5_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3134170893430843,
+    "rmse": 4.101357660914774,
+    "bias": 0.9426530513680188
+  },
+  {
+    "key": "combined_team_hflat_l15_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4614460895616643,
+    "rmse": 4.305620229193514,
+    "bias": 0.9238238051825609
+  },
+  {
+    "key": "combined_team_hflat_l15_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3743011883481975,
+    "rmse": 4.190192644375422,
+    "bias": 0.9281362732476762
+  },
+  {
+    "key": "combined_team_hflat_l15_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3718750129111505,
+    "rmse": 4.179265364051867,
+    "bias": 0.9324487413128038
+  },
+  {
+    "key": "combined_team_hflat_l40_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.6504970823019263,
+    "rmse": 4.544428712966495,
+    "bias": 0.9169178757216103
+  },
+  {
+    "key": "combined_team_hflat_l40_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.547551008434742,
+    "rmse": 4.413446078099442,
+    "bias": 0.9199486482744484
+  },
+  {
+    "key": "combined_team_hflat_l40_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.493598284622174,
+    "rmse": 4.346332190803786,
+    "bias": 0.9229794208272925
+  },
+  {
+    "key": "combined_team_h14_l1_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2310761970223867,
+    "rmse": 4.04215162440036,
+    "bias": 0.45817996035552133
+  },
+  {
+    "key": "combined_team_h14_l1_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1961907500506084,
+    "rmse": 3.9902945087240256,
+    "bias": 0.4510678422265183
+  },
+  {
+    "key": "combined_team_h14_l1_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2242661963384043,
+    "rmse": 4.02659415946808,
+    "bias": 0.4439557240975138
+  },
+  {
+    "key": "combined_team_h14_l5_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.400156874186112,
+    "rmse": 4.256973876906376,
+    "bias": 0.41982859712964204
+  },
+  {
+    "key": "combined_team_h14_l5_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2806801128920395,
+    "rmse": 4.102403329444676,
+    "bias": 0.4206141408443885
+  },
+  {
+    "key": "combined_team_h14_l5_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3237951048694327,
+    "rmse": 4.156861986079914,
+    "bias": 0.42139968455915544
+  },
+  {
+    "key": "combined_team_h14_l15_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.63680013303757,
+    "rmse": 4.5539746807424155,
+    "bias": 0.40230833340322614
+  },
+  {
+    "key": "combined_team_h14_l15_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4679968224374096,
+    "rmse": 4.344662881304349,
+    "bias": 0.4045240267113653
+  },
+  {
+    "key": "combined_team_h14_l15_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.446773957029371,
+    "rmse": 4.3224778808525794,
+    "bias": 0.4067397200195022
+  },
+  {
+    "key": "combined_team_h14_l40_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.7872771899959483,
+    "rmse": 4.741610131265792,
+    "bias": 0.3929230554212866
+  },
+  {
+    "key": "combined_team_h14_l40_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.6380291429385294,
+    "rmse": 4.558645613648704,
+    "bias": 0.39489487027276454
+  },
+  {
+    "key": "combined_team_h14_l40_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.559716150662582,
+    "rmse": 4.464300935608437,
+    "bias": 0.3968666851242411
+  },
+  {
+    "key": "combined_team_h30_l1_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2414172481773766,
+    "rmse": 4.044102059986195,
+    "bias": 0.6445919305225896
+  },
+  {
+    "key": "combined_team_h30_l1_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2174261351939073,
+    "rmse": 4.007676603572291,
+    "bias": 0.6398586477258612
+  },
+  {
+    "key": "combined_team_h30_l1_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.23656548123018,
+    "rmse": 4.032709925616311,
+    "bias": 0.6351253649291361
+  },
+  {
+    "key": "combined_team_h30_l5_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.315396728556083,
+    "rmse": 4.141589409829473,
+    "bias": 0.6120715858474914
+  },
+  {
+    "key": "combined_team_h30_l5_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.241263267152796,
+    "rmse": 4.035942140964404,
+    "bias": 0.6143800821479414
+  },
+  {
+    "key": "combined_team_h30_l5_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2767624358663,
+    "rmse": 4.074951500117905,
+    "bias": 0.6166885784483891
+  },
+  {
+    "key": "combined_team_h30_l15_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5406283764992326,
+    "rmse": 4.421995119947509,
+    "bias": 0.5966902060960223
+  },
+  {
+    "key": "combined_team_h30_l15_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.405628446377276,
+    "rmse": 4.25178245564023,
+    "bias": 0.5997015940173773
+  },
+  {
+    "key": "combined_team_h30_l15_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3898089276862544,
+    "rmse": 4.233807752636122,
+    "bias": 0.6027129819387091
+  },
+  {
+    "key": "combined_team_h30_l40_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.733906304188319,
+    "rmse": 4.665687695290234,
+    "bias": 0.5870483572656989
+  },
+  {
+    "key": "combined_team_h30_l40_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.599313937487181,
+    "rmse": 4.499868529786633,
+    "bias": 0.5894505860810418
+  },
+  {
+    "key": "combined_team_h30_l40_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5289146671361227,
+    "rmse": 4.414229617238869,
+    "bias": 0.5918528148963763
+  },
+  {
+    "key": "combined_team_h60_l1_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2737341598432628,
+    "rmse": 4.078277485056547,
+    "bias": 0.7830781953713143
+  },
+  {
+    "key": "combined_team_h60_l1_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2523862493122473,
+    "rmse": 4.045661158399174,
+    "bias": 0.7791779723199931
+  },
+  {
+    "key": "combined_team_h60_l1_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2692435363301975,
+    "rmse": 4.066999799202528,
+    "bias": 0.7752777492686816
+  },
+  {
+    "key": "combined_team_h60_l5_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.303172330109335,
+    "rmse": 4.119096605960992,
+    "bias": 0.7532122369377723
+  },
+  {
+    "key": "combined_team_h60_l5_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2492049986671185,
+    "rmse": 4.035155585416972,
+    "bias": 0.7563608160568499
+  },
+  {
+    "key": "combined_team_h60_l5_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2796353676798677,
+    "rmse": 4.067161221022332,
+    "bias": 0.7595093951759255
+  },
+  {
+    "key": "combined_team_h60_l15_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4923979154318667,
+    "rmse": 4.353542521056159,
+    "bias": 0.7399240818510429
+  },
+  {
+    "key": "combined_team_h60_l15_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.379924780859446,
+    "rmse": 4.209220586037547,
+    "bias": 0.7434692281636069
+  },
+  {
+    "key": "combined_team_h60_l15_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3703940236565724,
+    "rmse": 4.1946751682674455,
+    "bias": 0.7470143744761585
+  },
+  {
+    "key": "combined_team_h60_l40_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.6957034347121502,
+    "rmse": 4.610776451705705,
+    "bias": 0.7311014396924362
+  },
+  {
+    "key": "combined_team_h60_l40_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.573776156716933,
+    "rmse": 4.4591528661268525,
+    "bias": 0.7337515976821206
+  },
+  {
+    "key": "combined_team_h60_l40_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.510271555101134,
+    "rmse": 4.381000251750503,
+    "bias": 0.7364017556718299
+  },
+  {
+    "key": "combined_team_h120_l1_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.300142811277777,
+    "rmse": 4.10799613081937,
+    "bias": 0.8679452621294255
+  },
+  {
+    "key": "combined_team_h120_l1_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.279513391055591,
+    "rmse": 4.076723561127449,
+    "bias": 0.864393978622
+  },
+  {
+    "key": "combined_team_h120_l1_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2950338176026697,
+    "rmse": 4.096457312252587,
+    "bias": 0.8608426951145928
+  },
+  {
+    "key": "combined_team_h120_l5_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3113285021102326,
+    "rmse": 4.123876502580206,
+    "bias": 0.8393075274001797
+  },
+  {
+    "key": "combined_team_h120_l5_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2644238889315713,
+    "rmse": 4.049351057910998,
+    "bias": 0.8429038423070324
+  },
+  {
+    "key": "combined_team_h120_l5_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.29192847680175,
+    "rmse": 4.077911785674522,
+    "bias": 0.846500157213892
+  },
+  {
+    "key": "combined_team_h120_l15_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.472459826542475,
+    "rmse": 4.324632879819246,
+    "bias": 0.8272818843125056
+  },
+  {
+    "key": "combined_team_h120_l15_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.372823275330075,
+    "rmse": 4.19474802497476,
+    "bias": 0.831177803186755
+  },
+  {
+    "key": "combined_team_h120_l15_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.367327718399977,
+    "rmse": 4.182096656281382,
+    "bias": 0.8350737220610198
+  },
+  {
+    "key": "combined_team_h120_l40_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.6732065665983766,
+    "rmse": 4.578116365175389,
+    "bias": 0.8192647105209975
+  },
+  {
+    "key": "combined_team_h120_l40_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.560196125131678,
+    "rmse": 4.435989768087602,
+    "bias": 0.8220818994080963
+  },
+  {
+    "key": "combined_team_h120_l40_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "team",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5008527705740176,
+    "rmse": 4.3629109457184425,
+    "bias": 0.8248990882951978
+  },
+  {
+    "key": "combined_calendar_hflat_l1_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.218695158381384,
+    "rmse": 4.038086886318036,
+    "bias": -0.04624193819545206
+  },
+  {
+    "key": "combined_calendar_hflat_l1_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1984760538943022,
+    "rmse": 4.005149302833852,
+    "bias": -0.04630516133183248
+  },
+  {
+    "key": "combined_calendar_hflat_l1_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2117091808017904,
+    "rmse": 4.0218593925491835,
+    "bias": -0.0463683844681966
+  },
+  {
+    "key": "combined_calendar_hflat_l5_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2048375172248873,
+    "rmse": 4.035142303791697,
+    "bias": -0.06071398840371668
+  },
+  {
+    "key": "combined_calendar_hflat_l5_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.161588990426783,
+    "rmse": 3.9664572554506363,
+    "bias": -0.06096064188668268
+  },
+  {
+    "key": "combined_calendar_hflat_l5_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.189581618806616,
+    "rmse": 3.9922374497071074,
+    "bias": -0.061207295369634034
+  },
+  {
+    "key": "combined_calendar_hflat_l15_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3313265311723663,
+    "rmse": 4.204137113085754,
+    "bias": -0.07170320105684168
+  },
+  {
+    "key": "combined_calendar_hflat_l15_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2487068000803276,
+    "rmse": 4.086289580082176,
+    "bias": -0.07295294699816393
+  },
+  {
+    "key": "combined_calendar_hflat_l15_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2485592596798694,
+    "rmse": 4.075708935702268,
+    "bias": -0.07420269293949383
+  },
+  {
+    "key": "combined_calendar_hflat_l40_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5249976265114484,
+    "rmse": 4.4491669032997105,
+    "bias": -0.08035433513397473
+  },
+  {
+    "key": "combined_calendar_hflat_l40_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.421950146396515,
+    "rmse": 4.316011449198015,
+    "bias": -0.0812663889581766
+  },
+  {
+    "key": "combined_calendar_hflat_l40_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3723944104187016,
+    "rmse": 4.24813705236849,
+    "bias": -0.08217844278234404
+  },
+  {
+    "key": "combined_calendar_h14_l1_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.180955995974391,
+    "rmse": 3.997415210699633,
+    "bias": 0.12396176163656554
+  },
+  {
+    "key": "combined_calendar_h14_l1_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1429148496603214,
+    "rmse": 3.942936940159946,
+    "bias": 0.12386937938454477
+  },
+  {
+    "key": "combined_calendar_h14_l1_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.171599262609114,
+    "rmse": 3.977511151125737,
+    "bias": 0.12377699713250215
+  },
+  {
+    "key": "combined_calendar_h14_l5_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3482056397931226,
+    "rmse": 4.216989901772606,
+    "bias": 0.10109073522441242
+  },
+  {
+    "key": "combined_calendar_h14_l5_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2274824071221473,
+    "rmse": 4.060605535269004,
+    "bias": 0.1022599156732996
+  },
+  {
+    "key": "combined_calendar_h14_l5_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.27491805784183,
+    "rmse": 4.115320562483349,
+    "bias": 0.10342909612217936
+  },
+  {
+    "key": "combined_calendar_h14_l15_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5889166034837805,
+    "rmse": 4.517490191774826,
+    "bias": 0.08840452489973259
+  },
+  {
+    "key": "combined_calendar_h14_l15_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.421223575974042,
+    "rmse": 4.3071430688569325,
+    "bias": 0.09039751682704862
+  },
+  {
+    "key": "combined_calendar_h14_l15_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.405416865080509,
+    "rmse": 4.285364441530851,
+    "bias": 0.09239050875438344
+  },
+  {
+    "key": "combined_calendar_h14_l40_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.7415676979160595,
+    "rmse": 4.706693521782942,
+    "bias": 0.08147733843701488
+  },
+  {
+    "key": "combined_calendar_h14_l40_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.589834099767991,
+    "rmse": 4.523255258189285,
+    "bias": 0.08340224372446353
+  },
+  {
+    "key": "combined_calendar_h14_l40_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5147561130016354,
+    "rmse": 4.4290062601423585,
+    "bias": 0.0853271490119052
+  },
+  {
+    "key": "combined_calendar_h30_l1_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.165857918738114,
+    "rmse": 3.9763425462055353,
+    "bias": 0.09342492341560515
+  },
+  {
+    "key": "combined_calendar_h30_l1_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1407761500858187,
+    "rmse": 3.937300885330328,
+    "bias": 0.09360006840970767
+  },
+  {
+    "key": "combined_calendar_h30_l1_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1605051665028725,
+    "rmse": 3.9606319379034116,
+    "bias": 0.09377521340378302
+  },
+  {
+    "key": "combined_calendar_h30_l5_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2370292477100677,
+    "rmse": 4.078168663329917,
+    "bias": 0.07471912285912877
+  },
+  {
+    "key": "combined_calendar_h30_l5_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1603999817404085,
+    "rmse": 3.97037617380877,
+    "bias": 0.07539533688600421
+  },
+  {
+    "key": "combined_calendar_h30_l5_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1991364159972475,
+    "rmse": 4.009683093543979,
+    "bias": 0.07607155091287073
+  },
+  {
+    "key": "combined_calendar_h30_l15_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.464442543814702,
+    "rmse": 4.364092578256914,
+    "bias": 0.06347289461272439
+  },
+  {
+    "key": "combined_calendar_h30_l15_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3305341311654697,
+    "rmse": 4.192053665982241,
+    "bias": 0.06424390737652509
+  },
+  {
+    "key": "combined_calendar_h30_l15_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3214530752797806,
+    "rmse": 4.174343420611596,
+    "bias": 0.06501492014034646
+  },
+  {
+    "key": "combined_calendar_h30_l40_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.6632653174957897,
+    "rmse": 4.611117832592231,
+    "bias": 0.056500334136062084
+  },
+  {
+    "key": "combined_calendar_h30_l40_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.526998064770758,
+    "rmse": 4.444094017851628,
+    "bias": 0.057425427623014426
+  },
+  {
+    "key": "combined_calendar_h30_l40_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4601219160968872,
+    "rmse": 4.358147770055851,
+    "bias": 0.0583505211099655
+  },
+  {
+    "key": "combined_calendar_h60_l1_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.179890990884864,
+    "rmse": 3.9924829026312225,
+    "bias": 0.0463035624659571
+  },
+  {
+    "key": "combined_calendar_h60_l1_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1584469888295095,
+    "rmse": 3.9572041090551497,
+    "bias": 0.04642917407957506
+  },
+  {
+    "key": "combined_calendar_h60_l1_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.175009081716743,
+    "rmse": 3.9768974144969427,
+    "bias": 0.04655478569317441
+  },
+  {
+    "key": "combined_calendar_h60_l5_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2031982613221612,
+    "rmse": 4.036785764531878,
+    "bias": 0.02936205639044712
+  },
+  {
+    "key": "combined_calendar_h60_l5_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1476596310275626,
+    "rmse": 3.950632422388799,
+    "bias": 0.029753187890442206
+  },
+  {
+    "key": "combined_calendar_h60_l5_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1806419781094704,
+    "rmse": 3.9830126163842303,
+    "bias": 0.03014431939043156
+  },
+  {
+    "key": "combined_calendar_h60_l15_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.392891720563364,
+    "rmse": 4.277558840167804,
+    "bias": 0.018143529036343066
+  },
+  {
+    "key": "combined_calendar_h60_l15_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.282293957135657,
+    "rmse": 4.130984686833625,
+    "bias": 0.01820635189455079
+  },
+  {
+    "key": "combined_calendar_h60_l15_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.277982296751338,
+    "rmse": 4.116657222363693,
+    "bias": 0.018269174752749757
+  },
+  {
+    "key": "combined_calendar_h60_l40_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.602108349402596,
+    "rmse": 4.5395733041459625,
+    "bias": 0.010632179121780223
+  },
+  {
+    "key": "combined_calendar_h60_l40_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.479168181862278,
+    "rmse": 4.386226965220201,
+    "bias": 0.01094039532608886
+  },
+  {
+    "key": "combined_calendar_h60_l40_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4192355356536943,
+    "rmse": 4.307492714683318,
+    "bias": 0.011248611530384561
+  },
+  {
+    "key": "combined_calendar_h120_l1_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1954542565660624,
+    "rmse": 4.010910245555422,
+    "bias": 0.007017407335258803
+  },
+  {
+    "key": "combined_calendar_h120_l1_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.175290810119133,
+    "rmse": 3.976941654940226,
+    "bias": 0.007057732052071546
+  },
+  {
+    "key": "combined_calendar_h120_l1_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1903185625438866,
+    "rmse": 3.9950695308601203,
+    "bias": 0.0070980567689178506
+  },
+  {
+    "key": "combined_calendar_h120_l5_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1984800743001447,
+    "rmse": 4.029555578059157,
+    "bias": -0.008792959928033143
+  },
+  {
+    "key": "combined_calendar_h120_l5_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1504339380742628,
+    "rmse": 3.952845310285122,
+    "bias": -0.00868672786471992
+  },
+  {
+    "key": "combined_calendar_h120_l5_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.18053325364359,
+    "rmse": 3.9818632334739417,
+    "bias": -0.008580495801406633
+  },
+  {
+    "key": "combined_calendar_h120_l15_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3585216101931517,
+    "rmse": 4.236720928356375,
+    "bias": -0.020007244656499706
+  },
+  {
+    "key": "combined_calendar_h120_l15_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.26204253029206,
+    "rmse": 4.104445905560078,
+    "bias": -0.020519604046450663
+  },
+  {
+    "key": "combined_calendar_h120_l15_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.260426957871705,
+    "rmse": 4.092045494330215,
+    "bias": -0.02103196343638295
+  },
+  {
+    "key": "combined_calendar_h120_l40_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.564611787126613,
+    "rmse": 4.495786561950913,
+    "bias": -0.028046759655679585
+  },
+  {
+    "key": "combined_calendar_h120_l40_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.450930846318231,
+    "rmse": 4.3516802524248686,
+    "bias": -0.028251138626985233
+  },
+  {
+    "key": "combined_calendar_h120_l40_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "calendar",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3956307109390567,
+    "rmse": 4.277901453561758,
+    "bias": -0.028455517598284952
+  },
+  {
+    "key": "combined_rotation_hflat_l1_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.208868517556146,
+    "rmse": 4.022680191758453,
+    "bias": -0.0019624105242339843
+  },
+  {
+    "key": "combined_rotation_hflat_l1_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1890582858000567,
+    "rmse": 3.9894854044929478,
+    "bias": -0.003178026380753122
+  },
+  {
+    "key": "combined_rotation_hflat_l1_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.202252115423148,
+    "rmse": 4.006173390695257,
+    "bias": -0.004393642237280573
+  },
+  {
+    "key": "combined_rotation_hflat_l5_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.193423142465189,
+    "rmse": 4.020049364382087,
+    "bias": -0.013132389548415417
+  },
+  {
+    "key": "combined_rotation_hflat_l5_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1532786932794465,
+    "rmse": 3.9507386958120843,
+    "bias": -0.014740316453115975
+  },
+  {
+    "key": "combined_rotation_hflat_l5_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1806660253198187,
+    "rmse": 3.9763095425641994,
+    "bias": -0.016348243357810766
+  },
+  {
+    "key": "combined_rotation_hflat_l15_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.322832623281803,
+    "rmse": 4.19044512843476,
+    "bias": -0.021706345246980153
+  },
+  {
+    "key": "combined_rotation_hflat_l15_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2406370296223352,
+    "rmse": 4.071641657193387,
+    "bias": -0.023805769903235
+  },
+  {
+    "key": "combined_rotation_hflat_l15_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2399260423916822,
+    "rmse": 4.0605035826363025,
+    "bias": -0.025905194559473602
+  },
+  {
+    "key": "combined_rotation_hflat_l40_r0",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5165356753456867,
+    "rmse": 4.436933486137244,
+    "bias": -0.029733924028125174
+  },
+  {
+    "key": "combined_rotation_hflat_l40_r0.5",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.413407337882637,
+    "rmse": 4.302861459718611,
+    "bias": -0.030873968451168986
+  },
+  {
+    "key": "combined_rotation_hflat_l40_r1",
+    "config": {
+      "half_life": null,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3629366976122874,
+    "rmse": 4.234250694619309,
+    "bias": -0.032014012874231994
+  },
+  {
+    "key": "combined_rotation_h14_l1_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.174150377641936,
+    "rmse": 3.9908810241314576,
+    "bias": 0.08178693995246114
+  },
+  {
+    "key": "combined_rotation_h14_l1_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1366881919892853,
+    "rmse": 3.9362269661842952,
+    "bias": 0.07966420768818935
+  },
+  {
+    "key": "combined_rotation_h14_l1_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.166330492010363,
+    "rmse": 3.9708315053999224,
+    "bias": 0.07754147542391823
+  },
+  {
+    "key": "combined_rotation_h14_l5_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.343884989798033,
+    "rmse": 4.212070108413271,
+    "bias": 0.06696774782496061
+  },
+  {
+    "key": "combined_rotation_h14_l5_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2234847053250455,
+    "rmse": 4.055117654900293,
+    "bias": 0.06559993876193916
+  },
+  {
+    "key": "combined_rotation_h14_l5_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.268646529781216,
+    "rmse": 4.109568732815404,
+    "bias": 0.06423212969890627
+  },
+  {
+    "key": "combined_rotation_h14_l15_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5841798719796834,
+    "rmse": 4.513961219213074,
+    "bias": 0.05869026436704383
+  },
+  {
+    "key": "combined_rotation_h14_l15_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4172133443294057,
+    "rmse": 4.302937411815238,
+    "bias": 0.05839332236846076
+  },
+  {
+    "key": "combined_rotation_h14_l15_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4012253802242114,
+    "rmse": 4.280648993895738,
+    "bias": 0.05809638036989758
+  },
+  {
+    "key": "combined_rotation_h14_l40_r0",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.7364589833321533,
+    "rmse": 4.70382986283255,
+    "bias": 0.053816575678812185
+  },
+  {
+    "key": "combined_rotation_h14_l40_r0.5",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5854738362696725,
+    "rmse": 4.519862665856829,
+    "bias": 0.054218726044572146
+  },
+  {
+    "key": "combined_rotation_h14_l40_r1",
+    "config": {
+      "half_life": 14,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.510374898608455,
+    "rmse": 4.425134663237034,
+    "bias": 0.05462087641032455
+  },
+  {
+    "key": "combined_rotation_h30_l1_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1600186068306075,
+    "rmse": 3.9685146870980414,
+    "bias": 0.05783692104003152
+  },
+  {
+    "key": "combined_rotation_h30_l1_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1359204905971123,
+    "rmse": 3.9293099849230138,
+    "bias": 0.05630546290074312
+  },
+  {
+    "key": "combined_rotation_h30_l1_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1552837650974603,
+    "rmse": 3.9526534818735883,
+    "bias": 0.05477400476142813
+  },
+  {
+    "key": "combined_rotation_h30_l5_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2317009624185746,
+    "rmse": 4.071289152009586,
+    "bias": 0.04549931992457853
+  },
+  {
+    "key": "combined_rotation_h30_l5_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1552999305197846,
+    "rmse": 3.9629695384426356,
+    "bias": 0.04372861938142057
+  },
+  {
+    "key": "combined_rotation_h30_l5_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.192764780628247,
+    "rmse": 4.00206164167664,
+    "bias": 0.04195791883827351
+  },
+  {
+    "key": "combined_rotation_h30_l15_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4597676686132632,
+    "rmse": 4.358751814725795,
+    "bias": 0.03860879175910189
+  },
+  {
+    "key": "combined_rotation_h30_l15_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3260699619802434,
+    "rmse": 4.186001131702605,
+    "bias": 0.03710741523484257
+  },
+  {
+    "key": "combined_rotation_h30_l15_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3164951921254273,
+    "rmse": 4.167801602395624,
+    "bias": 0.035606038710595436
+  },
+  {
+    "key": "combined_rotation_h30_l40_r0",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.657608408113973,
+    "rmse": 4.606754508522337,
+    "bias": 0.03392872925346868
+  },
+  {
+    "key": "combined_rotation_h30_l40_r0.5",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5220800607971054,
+    "rmse": 4.439138354515228,
+    "bias": 0.03336397295059539
+  },
+  {
+    "key": "combined_rotation_h30_l40_r1",
+    "config": {
+      "half_life": 30,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4550294534605297,
+    "rmse": 4.352675361826478,
+    "bias": 0.03279921664773369
+  },
+  {
+    "key": "combined_rotation_h60_l1_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1735910638864007,
+    "rmse": 3.98290972349803,
+    "bias": 0.03653496080810979
+  },
+  {
+    "key": "combined_rotation_h60_l1_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.152604667015242,
+    "rmse": 3.9474487100967837,
+    "bias": 0.03523486179541036
+  },
+  {
+    "key": "combined_rotation_h60_l1_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1692357908113826,
+    "rmse": 3.967140354385971,
+    "bias": 0.033934762782700814
+  },
+  {
+    "key": "combined_rotation_h60_l5_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.196164442807119,
+    "rmse": 4.027816909919671,
+    "bias": 0.024405640767114226
+  },
+  {
+    "key": "combined_rotation_h60_l5_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1420662542192774,
+    "rmse": 3.941138772913058,
+    "bias": 0.02280951332803939
+  },
+  {
+    "key": "combined_rotation_h60_l5_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1740745988425303,
+    "rmse": 3.9733216868236716,
+    "bias": 0.021213385888986604
+  },
+  {
+    "key": "combined_rotation_h60_l15_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.387876263091015,
+    "rmse": 4.270070280641451,
+    "bias": 0.016785174453694818
+  },
+  {
+    "key": "combined_rotation_h60_l15_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.277543211997604,
+    "rmse": 4.122726907851134,
+    "bias": 0.015101010281982345
+  },
+  {
+    "key": "combined_rotation_h60_l15_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2728381673646965,
+    "rmse": 4.107903001505944,
+    "bias": 0.01341684611027223
+  },
+  {
+    "key": "combined_rotation_h60_l40_r0",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.596246662521514,
+    "rmse": 4.533243655859046,
+    "bias": 0.01112341469454271
+  },
+  {
+    "key": "combined_rotation_h60_l40_r0.5",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.4738000336877053,
+    "rmse": 4.379216799204772,
+    "bias": 0.010369357482412337
+  },
+  {
+    "key": "combined_rotation_h60_l40_r1",
+    "config": {
+      "half_life": 60,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.413465176462285,
+    "rmse": 4.299906310903518,
+    "bias": 0.009615300270281053
+  },
+  {
+    "key": "combined_rotation_h120_l1_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.187980929500032,
+    "rmse": 3.9992374093258336,
+    "bias": 0.020347128659534273
+  },
+  {
+    "key": "combined_rotation_h120_l1_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1683681289220327,
+    "rmse": 3.965058313765304,
+    "bias": 0.019107421857504168
+  },
+  {
+    "key": "combined_rotation_h120_l1_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 1,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1832878388981483,
+    "rmse": 3.983174320958454,
+    "bias": 0.01786771505544101
+  },
+  {
+    "key": "combined_rotation_h120_l5_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1900812961944864,
+    "rmse": 4.01833924636725,
+    "bias": 0.008550001944811406
+  },
+  {
+    "key": "combined_rotation_h120_l5_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.1436153011228014,
+    "rmse": 3.9410728244994098,
+    "bias": 0.006983106900177781
+  },
+  {
+    "key": "combined_rotation_h120_l5_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 5,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.17340395587785,
+    "rmse": 3.969892497401431,
+    "bias": 0.00541621185556546
+  },
+  {
+    "key": "combined_rotation_h120_l15_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.3528077201645483,
+    "rmse": 4.226946436749808,
+    "bias": 0.00036549025712074245
+  },
+  {
+    "key": "combined_rotation_h120_l15_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.2561631435072003,
+    "rmse": 4.093832453274446,
+    "bias": -0.001471257364997561
+  },
+  {
+    "key": "combined_rotation_h120_l15_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 15,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.253709957002533,
+    "rmse": 4.080914853349629,
+    "bias": -0.003308004987112864
+  },
+  {
+    "key": "combined_rotation_h120_l40_r0",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.5584855471472734,
+    "rmse": 4.48730186452488,
+    "bias": -0.0063296267784565385
+  },
+  {
+    "key": "combined_rotation_h120_l40_r0.5",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 0.5,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.444473845166716,
+    "rmse": 4.342423627739415,
+    "bias": -0.007223453948854259
+  },
+  {
+    "key": "combined_rotation_h120_l40_r1",
+    "config": {
+      "half_life": 120,
+      "shrinkage": 40,
+      "carryover": 1,
+      "variant": "rotation",
+      "lane": "combined"
+    },
+    "games": 5115,
+    "mae": 3.388611836313791,
+    "rmse": 4.268006220619233,
+    "bias": -0.00811728111925727
+  }
+]

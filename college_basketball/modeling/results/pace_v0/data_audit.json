@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "scheduled_and_labeled_games": 18835,
+  "checks": {
+    "strict_reference_games": 1000,
+    "strict_reference_eligible": 885,
+    "approximate_reference_games": 1000
+  },
+  "invariants": [
+    "unique schedule identity and complete denominator",
+    "unavailable targets excluded",
+    "first-two-period proofs exactly match regulation targets",
+    "strict labels retained at unit weight",
+    "estimated labels strictly lower weighted",
+    "raw sources and frozen engine/cache hashes unchanged"
+  ],
+  "label_sha256": "84f4e704a97f1a315860aa602b0b429d0dde111e1fb6d4b404199ac2d3c0faa8",
+  "approximate_reference_sha256": "78723d625ea0b0f3ea92ef818aaf1f0537a1c5d24b9a0f35a9cc9f1d335f2d92",
+  "full_population": {
+    "strict": 16573,
+    "unavailable": 334,
+    "estimated": 1928
+  },
+  "unavailable_reasons": {
+    "hard_source_or_unmodeled_failure": 158,
+    "game_repair_budget": 48,
+    "uncertainty_too_wide_or_not_local": 88,
+    "local_repair_budget_or_no_path": 39,
+    "bucket_search_limit": 1
+  }
+}

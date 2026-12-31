@@ -1,0 +1,1314 @@
+{
+  "games": 100,
+  "difference_clock30_minus_clock20": {
+    "mean_total": -0.319677734375,
+    "mean_margin": -0.03373046875,
+    "mean_fta": -0.04888671875
+  },
+  "rows": [
+    {
+      "game_id": "401822963",
+      "clock30": {
+        "mean_total": 132.27294921875,
+        "mean_margin": 3.81103515625,
+        "mean_fta": 17.3017578125
+      },
+      "clock20": {
+        "mean_total": 132.83837890625,
+        "mean_margin": 4.01416015625,
+        "mean_fta": 17.45654296875
+      }
+    },
+    {
+      "game_id": "401812349",
+      "clock30": {
+        "mean_total": 132.5625,
+        "mean_margin": 0.6318359375,
+        "mean_fta": 18.751953125
+      },
+      "clock20": {
+        "mean_total": 132.32177734375,
+        "mean_margin": 0.50439453125,
+        "mean_fta": 18.35498046875
+      }
+    },
+    {
+      "game_id": "401827170",
+      "clock30": {
+        "mean_total": 163.00732421875,
+        "mean_margin": 39.11767578125,
+        "mean_fta": 18.7919921875
+      },
+      "clock20": {
+        "mean_total": 163.01904296875,
+        "mean_margin": 39.33056640625,
+        "mean_fta": 18.814453125
+      }
+    },
+    {
+      "game_id": "401812643",
+      "clock30": {
+        "mean_total": 136.3291015625,
+        "mean_margin": 14.8505859375,
+        "mean_fta": 19.18310546875
+      },
+      "clock20": {
+        "mean_total": 136.76318359375,
+        "mean_margin": 15.06494140625,
+        "mean_fta": 19.27783203125
+      }
+    },
+    {
+      "game_id": "401828151",
+      "clock30": {
+        "mean_total": 142.05810546875,
+        "mean_margin": -4.65771484375,
+        "mean_fta": 17.87353515625
+      },
+      "clock20": {
+        "mean_total": 142.18701171875,
+        "mean_margin": -5.36083984375,
+        "mean_fta": 17.6474609375
+      }
+    },
+    {
+      "game_id": "401831238",
+      "clock30": {
+        "mean_total": 134.5595703125,
+        "mean_margin": 21.53125,
+        "mean_fta": 17.28662109375
+      },
+      "clock20": {
+        "mean_total": 134.7001953125,
+        "mean_margin": 21.548828125,
+        "mean_fta": 17.42333984375
+      }
+    },
+    {
+      "game_id": "401827604",
+      "clock30": {
+        "mean_total": 167.0361328125,
+        "mean_margin": 21.150390625,
+        "mean_fta": 19.76171875
+      },
+      "clock20": {
+        "mean_total": 167.4658203125,
+        "mean_margin": 21.5009765625,
+        "mean_fta": 19.90380859375
+      }
+    },
+    {
+      "game_id": "401820192",
+      "clock30": {
+        "mean_total": 146.61669921875,
+        "mean_margin": 2.69580078125,
+        "mean_fta": 18.97509765625
+      },
+      "clock20": {
+        "mean_total": 146.57763671875,
+        "mean_margin": 2.96337890625,
+        "mean_fta": 18.98095703125
+      }
+    },
+    {
+      "game_id": "401829186",
+      "clock30": {
+        "mean_total": 152.421875,
+        "mean_margin": -1.8779296875,
+        "mean_fta": 18.3837890625
+      },
+      "clock20": {
+        "mean_total": 152.08642578125,
+        "mean_margin": -1.68505859375,
+        "mean_fta": 18.36474609375
+      }
+    },
+    {
+      "game_id": "401812588",
+      "clock30": {
+        "mean_total": 131.67138671875,
+        "mean_margin": 6.94091796875,
+        "mean_fta": 18.30908203125
+      },
+      "clock20": {
+        "mean_total": 131.97216796875,
+        "mean_margin": 6.54736328125,
+        "mean_fta": 18.396484375
+      }
+    },
+    {
+      "game_id": "401823342",
+      "clock30": {
+        "mean_total": 149.607421875,
+        "mean_margin": 1.404296875,
+        "mean_fta": 19.87939453125
+      },
+      "clock20": {
+        "mean_total": 149.80908203125,
+        "mean_margin": 1.27294921875,
+        "mean_fta": 19.935546875
+      }
+    },
+    {
+      "game_id": "401826762",
+      "clock30": {
+        "mean_total": 156.853515625,
+        "mean_margin": 1.3779296875,
+        "mean_fta": 20.28515625
+      },
+      "clock20": {
+        "mean_total": 157.36865234375,
+        "mean_margin": 1.66162109375,
+        "mean_fta": 20.318359375
+      }
+    },
+    {
+      "game_id": "401827729",
+      "clock30": {
+        "mean_total": 130.25,
+        "mean_margin": 3.9892578125,
+        "mean_fta": 18.46337890625
+      },
+      "clock20": {
+        "mean_total": 130.1650390625,
+        "mean_margin": 4.228515625,
+        "mean_fta": 18.17138671875
+      }
+    },
+    {
+      "game_id": "401851492",
+      "clock30": {
+        "mean_total": 134.212890625,
+        "mean_margin": 8.3623046875,
+        "mean_fta": 18.69287109375
+      },
+      "clock20": {
+        "mean_total": 134.35595703125,
+        "mean_margin": 8.06787109375,
+        "mean_fta": 18.6044921875
+      }
+    },
+    {
+      "game_id": "401809111",
+      "clock30": {
+        "mean_total": 157.77783203125,
+        "mean_margin": -0.93408203125,
+        "mean_fta": 19.337890625
+      },
+      "clock20": {
+        "mean_total": 158.03857421875,
+        "mean_margin": -1.49658203125,
+        "mean_fta": 19.46435546875
+      }
+    },
+    {
+      "game_id": "401808221",
+      "clock30": {
+        "mean_total": 158.76171875,
+        "mean_margin": -4.6337890625,
+        "mean_fta": 20.0625
+      },
+      "clock20": {
+        "mean_total": 159.1630859375,
+        "mean_margin": -4.15625,
+        "mean_fta": 20.06982421875
+      }
+    },
+    {
+      "game_id": "401829194",
+      "clock30": {
+        "mean_total": 132.2490234375,
+        "mean_margin": -7.0048828125,
+        "mean_fta": 19.3505859375
+      },
+      "clock20": {
+        "mean_total": 132.91552734375,
+        "mean_margin": -6.73779296875,
+        "mean_fta": 19.775390625
+      }
+    },
+    {
+      "game_id": "401826950",
+      "clock30": {
+        "mean_total": 129.46044921875,
+        "mean_margin": -2.96435546875,
+        "mean_fta": 19.96435546875
+      },
+      "clock20": {
+        "mean_total": 129.89208984375,
+        "mean_margin": -2.50146484375,
+        "mean_fta": 19.8955078125
+      }
+    },
+    {
+      "game_id": "401817537",
+      "clock30": {
+        "mean_total": 170.49072265625,
+        "mean_margin": -16.58349609375,
+        "mean_fta": 19.9140625
+      },
+      "clock20": {
+        "mean_total": 170.79931640625,
+        "mean_margin": -16.37646484375,
+        "mean_fta": 19.966796875
+      }
+    },
+    {
+      "game_id": "401822974",
+      "clock30": {
+        "mean_total": 155.224609375,
+        "mean_margin": 15.3408203125,
+        "mean_fta": 19.14990234375
+      },
+      "clock20": {
+        "mean_total": 155.3427734375,
+        "mean_margin": 15.4970703125,
+        "mean_fta": 19.00048828125
+      }
+    },
+    {
+      "game_id": "401823271",
+      "clock30": {
+        "mean_total": 149.39208984375,
+        "mean_margin": -3.78857421875,
+        "mean_fta": 20.982421875
+      },
+      "clock20": {
+        "mean_total": 149.818359375,
+        "mean_margin": -3.8388671875,
+        "mean_fta": 21.16845703125
+      }
+    },
+    {
+      "game_id": "401805155",
+      "clock30": {
+        "mean_total": 153.27099609375,
+        "mean_margin": 4.72802734375,
+        "mean_fta": 19.1181640625
+      },
+      "clock20": {
+        "mean_total": 153.66064453125,
+        "mean_margin": 4.29443359375,
+        "mean_fta": 19.0556640625
+      }
+    },
+    {
+      "game_id": "401820296",
+      "clock30": {
+        "mean_total": 110.06005859375,
+        "mean_margin": 7.31884765625,
+        "mean_fta": 19.38720703125
+      },
+      "clock20": {
+        "mean_total": 110.69384765625,
+        "mean_margin": 7.69970703125,
+        "mean_fta": 19.44580078125
+      }
+    },
+    {
+      "game_id": "401813320",
+      "clock30": {
+        "mean_total": 144.36865234375,
+        "mean_margin": -0.24267578125,
+        "mean_fta": 19.6806640625
+      },
+      "clock20": {
+        "mean_total": 144.8046875,
+        "mean_margin": 0.0302734375,
+        "mean_fta": 19.64794921875
+      }
+    },
+    {
+      "game_id": "401828404",
+      "clock30": {
+        "mean_total": 142.7646484375,
+        "mean_margin": 7.1630859375,
+        "mean_fta": 18.25390625
+      },
+      "clock20": {
+        "mean_total": 143.072265625,
+        "mean_margin": 7.556640625,
+        "mean_fta": 18.26123046875
+      }
+    },
+    {
+      "game_id": "401809144",
+      "clock30": {
+        "mean_total": 148.84765625,
+        "mean_margin": 9.4150390625,
+        "mean_fta": 20.45751953125
+      },
+      "clock20": {
+        "mean_total": 149.63232421875,
+        "mean_margin": 9.88720703125,
+        "mean_fta": 20.71875
+      }
+    },
+    {
+      "game_id": "401823594",
+      "clock30": {
+        "mean_total": 134.560546875,
+        "mean_margin": 7.33203125,
+        "mean_fta": 19.0693359375
+      },
+      "clock20": {
+        "mean_total": 134.73095703125,
+        "mean_margin": 7.41748046875,
+        "mean_fta": 19.00830078125
+      }
+    },
+    {
+      "game_id": "401827055",
+      "clock30": {
+        "mean_total": 137.630859375,
+        "mean_margin": 2.9677734375,
+        "mean_fta": 19.49462890625
+      },
+      "clock20": {
+        "mean_total": 137.634765625,
+        "mean_margin": 2.8857421875,
+        "mean_fta": 19.33056640625
+      }
+    },
+    {
+      "game_id": "401856531",
+      "clock30": {
+        "mean_total": 141.8232421875,
+        "mean_margin": 4.8974609375,
+        "mean_fta": 18.7998046875
+      },
+      "clock20": {
+        "mean_total": 142.05029296875,
+        "mean_margin": 4.61474609375,
+        "mean_fta": 18.80859375
+      }
+    },
+    {
+      "game_id": "401808516",
+      "clock30": {
+        "mean_total": 160.99267578125,
+        "mean_margin": 5.47705078125,
+        "mean_fta": 18.353515625
+      },
+      "clock20": {
+        "mean_total": 162.0068359375,
+        "mean_margin": 5.3759765625,
+        "mean_fta": 18.7021484375
+      }
+    },
+    {
+      "game_id": "401851173",
+      "clock30": {
+        "mean_total": 175.84375,
+        "mean_margin": 2.970703125,
+        "mean_fta": 18.07470703125
+      },
+      "clock20": {
+        "mean_total": 176.64013671875,
+        "mean_margin": 2.83349609375,
+        "mean_fta": 18.35791015625
+      }
+    },
+    {
+      "game_id": "401817683",
+      "clock30": {
+        "mean_total": 130.97216796875,
+        "mean_margin": 0.75244140625,
+        "mean_fta": 18.66943359375
+      },
+      "clock20": {
+        "mean_total": 131.0673828125,
+        "mean_margin": 0.9326171875,
+        "mean_fta": 18.74951171875
+      }
+    },
+    {
+      "game_id": "401830116",
+      "clock30": {
+        "mean_total": 147.3994140625,
+        "mean_margin": -19.6083984375,
+        "mean_fta": 19.17529296875
+      },
+      "clock20": {
+        "mean_total": 147.68701171875,
+        "mean_margin": -19.69775390625,
+        "mean_fta": 19.001953125
+      }
+    },
+    {
+      "game_id": "401828338",
+      "clock30": {
+        "mean_total": 157.521484375,
+        "mean_margin": 1.10546875,
+        "mean_fta": 19.9853515625
+      },
+      "clock20": {
+        "mean_total": 157.896484375,
+        "mean_margin": 0.8916015625,
+        "mean_fta": 19.9013671875
+      }
+    },
+    {
+      "game_id": "401828313",
+      "clock30": {
+        "mean_total": 137.74951171875,
+        "mean_margin": 6.35107421875,
+        "mean_fta": 19.0908203125
+      },
+      "clock20": {
+        "mean_total": 137.8662109375,
+        "mean_margin": 6.4013671875,
+        "mean_fta": 19.04638671875
+      }
+    },
+    {
+      "game_id": "401828930",
+      "clock30": {
+        "mean_total": 172.32275390625,
+        "mean_margin": -0.23583984375,
+        "mean_fta": 19.19775390625
+      },
+      "clock20": {
+        "mean_total": 173.0830078125,
+        "mean_margin": 0.017578125,
+        "mean_fta": 19.4287109375
+      }
+    },
+    {
+      "game_id": "401807681",
+      "clock30": {
+        "mean_total": 135.15869140625,
+        "mean_margin": 0.05322265625,
+        "mean_fta": 19.560546875
+      },
+      "clock20": {
+        "mean_total": 135.36376953125,
+        "mean_margin": 0.26123046875,
+        "mean_fta": 19.421875
+      }
+    },
+    {
+      "game_id": "401817220",
+      "clock30": {
+        "mean_total": 143.83349609375,
+        "mean_margin": 22.85009765625,
+        "mean_fta": 19.09619140625
+      },
+      "clock20": {
+        "mean_total": 144.197265625,
+        "mean_margin": 22.357421875,
+        "mean_fta": 19.498046875
+      }
+    },
+    {
+      "game_id": "401823936",
+      "clock30": {
+        "mean_total": 139.982421875,
+        "mean_margin": -0.90234375,
+        "mean_fta": 18.646484375
+      },
+      "clock20": {
+        "mean_total": 140.5205078125,
+        "mean_margin": -0.845703125,
+        "mean_fta": 18.74755859375
+      }
+    },
+    {
+      "game_id": "401807711",
+      "clock30": {
+        "mean_total": 146.4013671875,
+        "mean_margin": 7.0771484375,
+        "mean_fta": 19.28369140625
+      },
+      "clock20": {
+        "mean_total": 145.9638671875,
+        "mean_margin": 6.857421875,
+        "mean_fta": 19.0458984375
+      }
+    },
+    {
+      "game_id": "401820208",
+      "clock30": {
+        "mean_total": 135.48193359375,
+        "mean_margin": -11.37158203125,
+        "mean_fta": 18.78759765625
+      },
+      "clock20": {
+        "mean_total": 136.22802734375,
+        "mean_margin": -11.79931640625,
+        "mean_fta": 19.2919921875
+      }
+    },
+    {
+      "game_id": "401808491",
+      "clock30": {
+        "mean_total": 146.12744140625,
+        "mean_margin": 5.98681640625,
+        "mean_fta": 17.595703125
+      },
+      "clock20": {
+        "mean_total": 146.50537109375,
+        "mean_margin": 6.09814453125,
+        "mean_fta": 17.55712890625
+      }
+    },
+    {
+      "game_id": "401851493",
+      "clock30": {
+        "mean_total": 146.099609375,
+        "mean_margin": -14.0537109375,
+        "mean_fta": 17.24267578125
+      },
+      "clock20": {
+        "mean_total": 146.232421875,
+        "mean_margin": -13.6630859375,
+        "mean_fta": 17.4560546875
+      }
+    },
+    {
+      "game_id": "401817651",
+      "clock30": {
+        "mean_total": 143.349609375,
+        "mean_margin": -1.8525390625,
+        "mean_fta": 18.84765625
+      },
+      "clock20": {
+        "mean_total": 143.6298828125,
+        "mean_margin": -1.509765625,
+        "mean_fta": 18.98974609375
+      }
+    },
+    {
+      "game_id": "401828737",
+      "clock30": {
+        "mean_total": 135.30517578125,
+        "mean_margin": 17.77978515625,
+        "mean_fta": 17.98681640625
+      },
+      "clock20": {
+        "mean_total": 135.4814453125,
+        "mean_margin": 17.8125,
+        "mean_fta": 17.8642578125
+      }
+    },
+    {
+      "game_id": "401827259",
+      "clock30": {
+        "mean_total": 133.06005859375,
+        "mean_margin": 3.88525390625,
+        "mean_fta": 18.18017578125
+      },
+      "clock20": {
+        "mean_total": 133.3427734375,
+        "mean_margin": 4.138671875,
+        "mean_fta": 18.39697265625
+      }
+    },
+    {
+      "game_id": "401828451",
+      "clock30": {
+        "mean_total": 140.46826171875,
+        "mean_margin": 12.99462890625,
+        "mean_fta": 18.01904296875
+      },
+      "clock20": {
+        "mean_total": 140.80810546875,
+        "mean_margin": 13.15771484375,
+        "mean_fta": 18.11279296875
+      }
+    },
+    {
+      "game_id": "401827620",
+      "clock30": {
+        "mean_total": 141.5166015625,
+        "mean_margin": -2.064453125,
+        "mean_fta": 19.88720703125
+      },
+      "clock20": {
+        "mean_total": 142.38720703125,
+        "mean_margin": -2.06494140625,
+        "mean_fta": 20.17578125
+      }
+    },
+    {
+      "game_id": "401823929",
+      "clock30": {
+        "mean_total": 154.931640625,
+        "mean_margin": -9.7666015625,
+        "mean_fta": 20.91796875
+      },
+      "clock20": {
+        "mean_total": 155.4912109375,
+        "mean_margin": -9.9736328125,
+        "mean_fta": 21.1552734375
+      }
+    },
+    {
+      "game_id": "401826823",
+      "clock30": {
+        "mean_total": 136.97265625,
+        "mean_margin": 12.7001953125,
+        "mean_fta": 18.3525390625
+      },
+      "clock20": {
+        "mean_total": 137.068359375,
+        "mean_margin": 12.462890625,
+        "mean_fta": 18.328125
+      }
+    },
+    {
+      "game_id": "401808614",
+      "clock30": {
+        "mean_total": 144.33349609375,
+        "mean_margin": -3.84521484375,
+        "mean_fta": 19.40087890625
+      },
+      "clock20": {
+        "mean_total": 144.6943359375,
+        "mean_margin": -3.40625,
+        "mean_fta": 19.3681640625
+      }
+    },
+    {
+      "game_id": "401827650",
+      "clock30": {
+        "mean_total": 144.146484375,
+        "mean_margin": -15.5263671875,
+        "mean_fta": 17.51318359375
+      },
+      "clock20": {
+        "mean_total": 144.50927734375,
+        "mean_margin": -14.87939453125,
+        "mean_fta": 17.74560546875
+      }
+    },
+    {
+      "game_id": "401805199",
+      "clock30": {
+        "mean_total": 153.98876953125,
+        "mean_margin": 10.32177734375,
+        "mean_fta": 19.53857421875
+      },
+      "clock20": {
+        "mean_total": 154.57958984375,
+        "mean_margin": 10.35205078125,
+        "mean_fta": 19.7333984375
+      }
+    },
+    {
+      "game_id": "401827173",
+      "clock30": {
+        "mean_total": 147.59912109375,
+        "mean_margin": 42.10595703125,
+        "mean_fta": 17.34423828125
+      },
+      "clock20": {
+        "mean_total": 147.91455078125,
+        "mean_margin": 42.07763671875,
+        "mean_fta": 17.61279296875
+      }
+    },
+    {
+      "game_id": "401826898",
+      "clock30": {
+        "mean_total": 127.7744140625,
+        "mean_margin": 9.4658203125,
+        "mean_fta": 18.8896484375
+      },
+      "clock20": {
+        "mean_total": 128.1298828125,
+        "mean_margin": 9.2861328125,
+        "mean_fta": 19.15576171875
+      }
+    },
+    {
+      "game_id": "401830298",
+      "clock30": {
+        "mean_total": 152.3759765625,
+        "mean_margin": -1.6123046875,
+        "mean_fta": 19.369140625
+      },
+      "clock20": {
+        "mean_total": 152.74951171875,
+        "mean_margin": -1.66064453125,
+        "mean_fta": 19.23681640625
+      }
+    },
+    {
+      "game_id": "401804897",
+      "clock30": {
+        "mean_total": 142.9609375,
+        "mean_margin": 4.703125,
+        "mean_fta": 17.787109375
+      },
+      "clock20": {
+        "mean_total": 143.01513671875,
+        "mean_margin": 4.34423828125,
+        "mean_fta": 17.63818359375
+      }
+    },
+    {
+      "game_id": "401828400",
+      "clock30": {
+        "mean_total": 151.896484375,
+        "mean_margin": 21.2470703125,
+        "mean_fta": 19.08447265625
+      },
+      "clock20": {
+        "mean_total": 152.02978515625,
+        "mean_margin": 21.21240234375,
+        "mean_fta": 18.8310546875
+      }
+    },
+    {
+      "game_id": "401829239",
+      "clock30": {
+        "mean_total": 127.13720703125,
+        "mean_margin": -4.04150390625,
+        "mean_fta": 18.86328125
+      },
+      "clock20": {
+        "mean_total": 127.46484375,
+        "mean_margin": -3.751953125,
+        "mean_fta": 18.9990234375
+      }
+    },
+    {
+      "game_id": "401819887",
+      "clock30": {
+        "mean_total": 153.54248046875,
+        "mean_margin": 28.28662109375,
+        "mean_fta": 17.18212890625
+      },
+      "clock20": {
+        "mean_total": 153.78125,
+        "mean_margin": 28.068359375,
+        "mean_fta": 17.20654296875
+      }
+    },
+    {
+      "game_id": "401807720",
+      "clock30": {
+        "mean_total": 160.537109375,
+        "mean_margin": 0.6572265625,
+        "mean_fta": 19.2099609375
+      },
+      "clock20": {
+        "mean_total": 160.82080078125,
+        "mean_margin": 1.38720703125,
+        "mean_fta": 19.33642578125
+      }
+    },
+    {
+      "game_id": "401817149",
+      "clock30": {
+        "mean_total": 184.32275390625,
+        "mean_margin": 5.43310546875,
+        "mean_fta": 21.0361328125
+      },
+      "clock20": {
+        "mean_total": 184.6171875,
+        "mean_margin": 4.8681640625,
+        "mean_fta": 21.14404296875
+      }
+    },
+    {
+      "game_id": "401829286",
+      "clock30": {
+        "mean_total": 126.15234375,
+        "mean_margin": 7.5224609375,
+        "mean_fta": 18.58935546875
+      },
+      "clock20": {
+        "mean_total": 126.39453125,
+        "mean_margin": 7.43359375,
+        "mean_fta": 18.57080078125
+      }
+    },
+    {
+      "game_id": "401808920",
+      "clock30": {
+        "mean_total": 147.31494140625,
+        "mean_margin": -6.54443359375,
+        "mean_fta": 19.125
+      },
+      "clock20": {
+        "mean_total": 147.77197265625,
+        "mean_margin": -6.23486328125,
+        "mean_fta": 19.24755859375
+      }
+    },
+    {
+      "game_id": "401827724",
+      "clock30": {
+        "mean_total": 164.46240234375,
+        "mean_margin": -7.52294921875,
+        "mean_fta": 19.6201171875
+      },
+      "clock20": {
+        "mean_total": 164.6298828125,
+        "mean_margin": -7.3876953125,
+        "mean_fta": 19.669921875
+      }
+    },
+    {
+      "game_id": "401827645",
+      "clock30": {
+        "mean_total": 151.38134765625,
+        "mean_margin": -34.25048828125,
+        "mean_fta": 18.49853515625
+      },
+      "clock20": {
+        "mean_total": 151.765625,
+        "mean_margin": -34.369140625,
+        "mean_fta": 18.61572265625
+      }
+    },
+    {
+      "game_id": "401804915",
+      "clock30": {
+        "mean_total": 150.1796875,
+        "mean_margin": 1.0498046875,
+        "mean_fta": 19.10986328125
+      },
+      "clock20": {
+        "mean_total": 150.533203125,
+        "mean_margin": 1.0908203125,
+        "mean_fta": 19.31689453125
+      }
+    },
+    {
+      "game_id": "401817442",
+      "clock30": {
+        "mean_total": 134.173828125,
+        "mean_margin": 12.3359375,
+        "mean_fta": 18.845703125
+      },
+      "clock20": {
+        "mean_total": 134.50537109375,
+        "mean_margin": 12.15283203125,
+        "mean_fta": 18.80029296875
+      }
+    },
+    {
+      "game_id": "401851568",
+      "clock30": {
+        "mean_total": 158.0625,
+        "mean_margin": -0.107421875,
+        "mean_fta": 19.939453125
+      },
+      "clock20": {
+        "mean_total": 158.7470703125,
+        "mean_margin": -0.296875,
+        "mean_fta": 20.05810546875
+      }
+    },
+    {
+      "game_id": "401820766",
+      "clock30": {
+        "mean_total": 147.7060546875,
+        "mean_margin": -6.0703125,
+        "mean_fta": 19.78466796875
+      },
+      "clock20": {
+        "mean_total": 147.833984375,
+        "mean_margin": -6.29296875,
+        "mean_fta": 19.5283203125
+      }
+    },
+    {
+      "game_id": "401826806",
+      "clock30": {
+        "mean_total": 121.578125,
+        "mean_margin": 6.3994140625,
+        "mean_fta": 19.15283203125
+      },
+      "clock20": {
+        "mean_total": 121.89111328125,
+        "mean_margin": 6.16650390625,
+        "mean_fta": 19.14501953125
+      }
+    },
+    {
+      "game_id": "401856482",
+      "clock30": {
+        "mean_total": 142.75341796875,
+        "mean_margin": 11.89794921875,
+        "mean_fta": 20.2158203125
+      },
+      "clock20": {
+        "mean_total": 143.0126953125,
+        "mean_margin": 12.3623046875,
+        "mean_fta": 20.25146484375
+      }
+    },
+    {
+      "game_id": "401808669",
+      "clock30": {
+        "mean_total": 122.97412109375,
+        "mean_margin": 5.39404296875,
+        "mean_fta": 17.322265625
+      },
+      "clock20": {
+        "mean_total": 123.55859375,
+        "mean_margin": 5.6240234375,
+        "mean_fta": 17.40185546875
+      }
+    },
+    {
+      "game_id": "401812607",
+      "clock30": {
+        "mean_total": 121.46484375,
+        "mean_margin": 4.89453125,
+        "mean_fta": 18.33349609375
+      },
+      "clock20": {
+        "mean_total": 121.79345703125,
+        "mean_margin": 4.71142578125,
+        "mean_fta": 18.3896484375
+      }
+    },
+    {
+      "game_id": "401827716",
+      "clock30": {
+        "mean_total": 166.9755859375,
+        "mean_margin": -2.1845703125,
+        "mean_fta": 20.80322265625
+      },
+      "clock20": {
+        "mean_total": 167.31494140625,
+        "mean_margin": -2.11181640625,
+        "mean_fta": 20.8984375
+      }
+    },
+    {
+      "game_id": "401823918",
+      "clock30": {
+        "mean_total": 140.15966796875,
+        "mean_margin": 8.76220703125,
+        "mean_fta": 19.11962890625
+      },
+      "clock20": {
+        "mean_total": 140.47607421875,
+        "mean_margin": 8.67529296875,
+        "mean_fta": 19.326171875
+      }
+    },
+    {
+      "game_id": "401818374",
+      "clock30": {
+        "mean_total": 144.09033203125,
+        "mean_margin": 0.45947265625,
+        "mean_fta": 19.564453125
+      },
+      "clock20": {
+        "mean_total": 144.31640625,
+        "mean_margin": 0.484375,
+        "mean_fta": 19.62158203125
+      }
+    },
+    {
+      "game_id": "401812177",
+      "clock30": {
+        "mean_total": 132.87451171875,
+        "mean_margin": -8.92041015625,
+        "mean_fta": 18.97021484375
+      },
+      "clock20": {
+        "mean_total": 132.83544921875,
+        "mean_margin": -8.37255859375,
+        "mean_fta": 18.8759765625
+      }
+    },
+    {
+      "game_id": "401817622",
+      "clock30": {
+        "mean_total": 167.85986328125,
+        "mean_margin": 17.66650390625,
+        "mean_fta": 19.265625
+      },
+      "clock20": {
+        "mean_total": 168.43212890625,
+        "mean_margin": 17.39501953125,
+        "mean_fta": 19.3564453125
+      }
+    },
+    {
+      "game_id": "401804942",
+      "clock30": {
+        "mean_total": 159.45458984375,
+        "mean_margin": -8.25048828125,
+        "mean_fta": 19.07275390625
+      },
+      "clock20": {
+        "mean_total": 159.86572265625,
+        "mean_margin": -8.21630859375,
+        "mean_fta": 19.267578125
+      }
+    },
+    {
+      "game_id": "401828512",
+      "clock30": {
+        "mean_total": 139.703125,
+        "mean_margin": -11.55078125,
+        "mean_fta": 19.54052734375
+      },
+      "clock20": {
+        "mean_total": 140.16015625,
+        "mean_margin": -11.2392578125,
+        "mean_fta": 19.703125
+      }
+    },
+    {
+      "game_id": "401826883",
+      "clock30": {
+        "mean_total": 141.72509765625,
+        "mean_margin": 16.99853515625,
+        "mean_fta": 17.75
+      },
+      "clock20": {
+        "mean_total": 142.3447265625,
+        "mean_margin": 16.125,
+        "mean_fta": 18.12548828125
+      }
+    },
+    {
+      "game_id": "401814529",
+      "clock30": {
+        "mean_total": 125.84423828125,
+        "mean_margin": -12.81201171875,
+        "mean_fta": 18.068359375
+      },
+      "clock20": {
+        "mean_total": 125.59326171875,
+        "mean_margin": -12.89404296875,
+        "mean_fta": 17.96533203125
+      }
+    },
+    {
+      "game_id": "401813762",
+      "clock30": {
+        "mean_total": 149.31640625,
+        "mean_margin": -6.4541015625,
+        "mean_fta": 18.498046875
+      },
+      "clock20": {
+        "mean_total": 149.4599609375,
+        "mean_margin": -6.1796875,
+        "mean_fta": 18.45703125
+      }
+    },
+    {
+      "game_id": "401856569",
+      "clock30": {
+        "mean_total": 176.7236328125,
+        "mean_margin": 13.2255859375,
+        "mean_fta": 19.875
+      },
+      "clock20": {
+        "mean_total": 177.23828125,
+        "mean_margin": 13.2431640625,
+        "mean_fta": 20.08984375
+      }
+    },
+    {
+      "game_id": "401818537",
+      "clock30": {
+        "mean_total": 164.99951171875,
+        "mean_margin": -0.88330078125,
+        "mean_fta": 20.767578125
+      },
+      "clock20": {
+        "mean_total": 165.40283203125,
+        "mean_margin": -0.64794921875,
+        "mean_fta": 20.52490234375
+      }
+    },
+    {
+      "game_id": "401818535",
+      "clock30": {
+        "mean_total": 143.69677734375,
+        "mean_margin": 7.87646484375,
+        "mean_fta": 18.51318359375
+      },
+      "clock20": {
+        "mean_total": 144.09130859375,
+        "mean_margin": 7.92333984375,
+        "mean_fta": 18.28759765625
+      }
+    },
+    {
+      "game_id": "401808710",
+      "clock30": {
+        "mean_total": 138.263671875,
+        "mean_margin": -4.5947265625,
+        "mean_fta": 18.7041015625
+      },
+      "clock20": {
+        "mean_total": 138.173828125,
+        "mean_margin": -4.244140625,
+        "mean_fta": 18.361328125
+      }
+    },
+    {
+      "game_id": "401826894",
+      "clock30": {
+        "mean_total": 127.02490234375,
+        "mean_margin": 18.79443359375,
+        "mean_fta": 17.66064453125
+      },
+      "clock20": {
+        "mean_total": 127.0712890625,
+        "mean_margin": 19.583984375,
+        "mean_fta": 17.42822265625
+      }
+    },
+    {
+      "game_id": "401827189",
+      "clock30": {
+        "mean_total": 131.17041015625,
+        "mean_margin": 25.35205078125,
+        "mean_fta": 18.49072265625
+      },
+      "clock20": {
+        "mean_total": 131.42333984375,
+        "mean_margin": 24.86669921875,
+        "mean_fta": 18.63134765625
+      }
+    },
+    {
+      "game_id": "401806487",
+      "clock30": {
+        "mean_total": 129.8408203125,
+        "mean_margin": 3.810546875,
+        "mean_fta": 20.41357421875
+      },
+      "clock20": {
+        "mean_total": 130.2978515625,
+        "mean_margin": 3.84375,
+        "mean_fta": 20.322265625
+      }
+    },
+    {
+      "game_id": "401829350",
+      "clock30": {
+        "mean_total": 165.5400390625,
+        "mean_margin": 5.125,
+        "mean_fta": 18.7255859375
+      },
+      "clock20": {
+        "mean_total": 166.0439453125,
+        "mean_margin": 5.052734375,
+        "mean_fta": 18.8271484375
+      }
+    },
+    {
+      "game_id": "401807755",
+      "clock30": {
+        "mean_total": 150.08251953125,
+        "mean_margin": -9.13232421875,
+        "mean_fta": 19.775390625
+      },
+      "clock20": {
+        "mean_total": 150.53076171875,
+        "mean_margin": -9.24755859375,
+        "mean_fta": 19.85498046875
+      }
+    },
+    {
+      "game_id": "401812260",
+      "clock30": {
+        "mean_total": 159.41162109375,
+        "mean_margin": 22.44677734375,
+        "mean_fta": 19.66064453125
+      },
+      "clock20": {
+        "mean_total": 159.57080078125,
+        "mean_margin": 22.60009765625,
+        "mean_fta": 19.7255859375
+      }
+    },
+    {
+      "game_id": "401808903",
+      "clock30": {
+        "mean_total": 130.8037109375,
+        "mean_margin": 7.3486328125,
+        "mean_fta": 18.9619140625
+      },
+      "clock20": {
+        "mean_total": 131.1708984375,
+        "mean_margin": 7.1962890625,
+        "mean_fta": 19.00732421875
+      }
+    },
+    {
+      "game_id": "401829263",
+      "clock30": {
+        "mean_total": 137.43115234375,
+        "mean_margin": -14.23388671875,
+        "mean_fta": 18.88525390625
+      },
+      "clock20": {
+        "mean_total": 137.69921875,
+        "mean_margin": -13.7626953125,
+        "mean_fta": 19.08642578125
+      }
+    },
+    {
+      "game_id": "401820746",
+      "clock30": {
+        "mean_total": 144.5771484375,
+        "mean_margin": -7.0068359375,
+        "mean_fta": 19.1904296875
+      },
+      "clock20": {
+        "mean_total": 144.7216796875,
+        "mean_margin": -7.3037109375,
+        "mean_fta": 19.04345703125
+      }
+    },
+    {
+      "game_id": "401829049",
+      "clock30": {
+        "mean_total": 146.208984375,
+        "mean_margin": 25.6015625,
+        "mean_fta": 18.48828125
+      },
+      "clock20": {
+        "mean_total": 146.60205078125,
+        "mean_margin": 25.55322265625,
+        "mean_fta": 18.71484375
+      }
+    },
+    {
+      "game_id": "401820586",
+      "clock30": {
+        "mean_total": 135.7861328125,
+        "mean_margin": 3.451171875,
+        "mean_fta": 19.16064453125
+      },
+      "clock20": {
+        "mean_total": 136.505859375,
+        "mean_margin": 3.5234375,
+        "mean_fta": 19.4775390625
+      }
+    },
+    {
+      "game_id": "401814595",
+      "clock30": {
+        "mean_total": 154.82666015625,
+        "mean_margin": -27.41162109375,
+        "mean_fta": 18.55908203125
+      },
+      "clock20": {
+        "mean_total": 155.37744140625,
+        "mean_margin": -27.66650390625,
+        "mean_fta": 18.56201171875
+      }
+    }
+  ],
+  "interpretation": "Bounds on the existing reset assumption, not a learned court-location mixture. Primary repair comparison preserves the original legal engine. Court position remains unobserved.",
+  "rule_source": "https://ncaaorg.s3.amazonaws.com/championships/sports/basketball/rules/men/2023-24PRMBB_TableCrewReferenceSheet.pdf",
+  "kernel_sha256": "49f493622c463e9b0072fc62f71ecff702d3a60b293016743fd89da119208ee3",
+  "defaults_changed": false
+}

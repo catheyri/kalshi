@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-31T00:59:17.359915+00:00",
+  "unit_tests": 11,
+  "unit_output": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.001s\n\nOK",
+  "windows_checked": 632258,
+  "negative_or_nonconserving_second_half_score_windows": 0,
+  "duplicate_windows": 0,
+  "integer_nonnegative_empirical_outcomes": true,
+  "all_replay_training_precedes_evaluation": true,
+  "seed_reproducibility": true,
+  "overtime_only_on_ties": true,
+  "overtime_finishes_without_ties": true,
+  "old_model_contracts_unchanged": true,
+  "default_changed": false,
+  "no_scheduler_created": true
+}

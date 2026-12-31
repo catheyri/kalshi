@@ -1,0 +1,1511 @@
+{
+  "2025": [
+    {
+      "forecast_day": 20031,
+      "latest_training_day": null,
+      "training_team_observations": 0
+    },
+    {
+      "forecast_day": 20032,
+      "latest_training_day": null,
+      "training_team_observations": 0
+    },
+    {
+      "forecast_day": 20033,
+      "latest_training_day": 20031,
+      "training_team_observations": 24
+    },
+    {
+      "forecast_day": 20034,
+      "latest_training_day": 20032,
+      "training_team_observations": 226
+    },
+    {
+      "forecast_day": 20035,
+      "latest_training_day": 20033,
+      "training_team_observations": 246
+    },
+    {
+      "forecast_day": 20036,
+      "latest_training_day": 20034,
+      "training_team_observations": 288
+    },
+    {
+      "forecast_day": 20037,
+      "latest_training_day": 20035,
+      "training_team_observations": 350
+    },
+    {
+      "forecast_day": 20038,
+      "latest_training_day": 20036,
+      "training_team_observations": 516
+    },
+    {
+      "forecast_day": 20039,
+      "latest_training_day": 20037,
+      "training_team_observations": 594
+    },
+    {
+      "forecast_day": 20040,
+      "latest_training_day": 20038,
+      "training_team_observations": 602
+    },
+    {
+      "forecast_day": 20041,
+      "latest_training_day": 20039,
+      "training_team_observations": 664
+    },
+    {
+      "forecast_day": 20042,
+      "latest_training_day": 20040,
+      "training_team_observations": 772
+    },
+    {
+      "forecast_day": 20043,
+      "latest_training_day": 20041,
+      "training_team_observations": 852
+    },
+    {
+      "forecast_day": 20044,
+      "latest_training_day": 20042,
+      "training_team_observations": 904
+    },
+    {
+      "forecast_day": 20045,
+      "latest_training_day": 20043,
+      "training_team_observations": 1076
+    },
+    {
+      "forecast_day": 20046,
+      "latest_training_day": 20044,
+      "training_team_observations": 1176
+    },
+    {
+      "forecast_day": 20047,
+      "latest_training_day": 20045,
+      "training_team_observations": 1192
+    },
+    {
+      "forecast_day": 20048,
+      "latest_training_day": 20046,
+      "training_team_observations": 1240
+    },
+    {
+      "forecast_day": 20049,
+      "latest_training_day": 20047,
+      "training_team_observations": 1330
+    },
+    {
+      "forecast_day": 20050,
+      "latest_training_day": 20048,
+      "training_team_observations": 1422
+    },
+    {
+      "forecast_day": 20051,
+      "latest_training_day": 20049,
+      "training_team_observations": 1524
+    },
+    {
+      "forecast_day": 20052,
+      "latest_training_day": 20050,
+      "training_team_observations": 1698
+    },
+    {
+      "forecast_day": 20053,
+      "latest_training_day": 20051,
+      "training_team_observations": 1802
+    },
+    {
+      "forecast_day": 20054,
+      "latest_training_day": 20052,
+      "training_team_observations": 1862
+    },
+    {
+      "forecast_day": 20055,
+      "latest_training_day": 20053,
+      "training_team_observations": 1966
+    },
+    {
+      "forecast_day": 20056,
+      "latest_training_day": 20054,
+      "training_team_observations": 2096
+    },
+    {
+      "forecast_day": 20057,
+      "latest_training_day": 20055,
+      "training_team_observations": 2174
+    },
+    {
+      "forecast_day": 20058,
+      "latest_training_day": 20056,
+      "training_team_observations": 2258
+    },
+    {
+      "forecast_day": 20059,
+      "latest_training_day": 20057,
+      "training_team_observations": 2378
+    },
+    {
+      "forecast_day": 20060,
+      "latest_training_day": 20058,
+      "training_team_observations": 2476
+    },
+    {
+      "forecast_day": 20061,
+      "latest_training_day": 20059,
+      "training_team_observations": 2482
+    },
+    {
+      "forecast_day": 20062,
+      "latest_training_day": 20060,
+      "training_team_observations": 2510
+    },
+    {
+      "forecast_day": 20063,
+      "latest_training_day": 20061,
+      "training_team_observations": 2608
+    },
+    {
+      "forecast_day": 20064,
+      "latest_training_day": 20062,
+      "training_team_observations": 2714
+    },
+    {
+      "forecast_day": 20065,
+      "latest_training_day": 20063,
+      "training_team_observations": 2756
+    },
+    {
+      "forecast_day": 20066,
+      "latest_training_day": 20064,
+      "training_team_observations": 2924
+    },
+    {
+      "forecast_day": 20067,
+      "latest_training_day": 20065,
+      "training_team_observations": 3054
+    },
+    {
+      "forecast_day": 20068,
+      "latest_training_day": 20066,
+      "training_team_observations": 3056
+    },
+    {
+      "forecast_day": 20069,
+      "latest_training_day": 20067,
+      "training_team_observations": 3066
+    },
+    {
+      "forecast_day": 20070,
+      "latest_training_day": 20068,
+      "training_team_observations": 3114
+    },
+    {
+      "forecast_day": 20071,
+      "latest_training_day": 20069,
+      "training_team_observations": 3152
+    },
+    {
+      "forecast_day": 20072,
+      "latest_training_day": 20070,
+      "training_team_observations": 3166
+    },
+    {
+      "forecast_day": 20073,
+      "latest_training_day": 20071,
+      "training_team_observations": 3304
+    },
+    {
+      "forecast_day": 20074,
+      "latest_training_day": 20072,
+      "training_team_observations": 3402
+    },
+    {
+      "forecast_day": 20075,
+      "latest_training_day": 20073,
+      "training_team_observations": 3406
+    },
+    {
+      "forecast_day": 20076,
+      "latest_training_day": 20074,
+      "training_team_observations": 3432
+    },
+    {
+      "forecast_day": 20077,
+      "latest_training_day": 20075,
+      "training_team_observations": 3524
+    },
+    {
+      "forecast_day": 20078,
+      "latest_training_day": 20076,
+      "training_team_observations": 3622
+    },
+    {
+      "forecast_day": 20079,
+      "latest_training_day": 20077,
+      "training_team_observations": 3668
+    },
+    {
+      "forecast_day": 20080,
+      "latest_training_day": 20078,
+      "training_team_observations": 3870
+    },
+    {
+      "forecast_day": 20081,
+      "latest_training_day": 20079,
+      "training_team_observations": 3964
+    },
+    {
+      "forecast_day": 20082,
+      "latest_training_day": 20080,
+      "training_team_observations": 3976
+    },
+    {
+      "forecast_day": 20083,
+      "latest_training_day": 20081,
+      "training_team_observations": 3988
+    },
+    {
+      "forecast_day": 20085,
+      "latest_training_day": 20083,
+      "training_team_observations": 3996
+    },
+    {
+      "forecast_day": 20086,
+      "latest_training_day": 20083,
+      "training_team_observations": 3996
+    },
+    {
+      "forecast_day": 20087,
+      "latest_training_day": 20085,
+      "training_team_observations": 4046
+    },
+    {
+      "forecast_day": 20088,
+      "latest_training_day": 20086,
+      "training_team_observations": 4140
+    },
+    {
+      "forecast_day": 20089,
+      "latest_training_day": 20087,
+      "training_team_observations": 4158
+    },
+    {
+      "forecast_day": 20090,
+      "latest_training_day": 20088,
+      "training_team_observations": 4250
+    },
+    {
+      "forecast_day": 20091,
+      "latest_training_day": 20089,
+      "training_team_observations": 4290
+    },
+    {
+      "forecast_day": 20092,
+      "latest_training_day": 20090,
+      "training_team_observations": 4310
+    },
+    {
+      "forecast_day": 20093,
+      "latest_training_day": 20091,
+      "training_team_observations": 4430
+    },
+    {
+      "forecast_day": 20094,
+      "latest_training_day": 20092,
+      "training_team_observations": 4676
+    },
+    {
+      "forecast_day": 20095,
+      "latest_training_day": 20093,
+      "training_team_observations": 4778
+    },
+    {
+      "forecast_day": 20096,
+      "latest_training_day": 20094,
+      "training_team_observations": 4780
+    },
+    {
+      "forecast_day": 20097,
+      "latest_training_day": 20095,
+      "training_team_observations": 4812
+    },
+    {
+      "forecast_day": 20098,
+      "latest_training_day": 20096,
+      "training_team_observations": 4890
+    },
+    {
+      "forecast_day": 20099,
+      "latest_training_day": 20097,
+      "training_team_observations": 4992
+    },
+    {
+      "forecast_day": 20100,
+      "latest_training_day": 20098,
+      "training_team_observations": 5092
+    },
+    {
+      "forecast_day": 20101,
+      "latest_training_day": 20099,
+      "training_team_observations": 5332
+    },
+    {
+      "forecast_day": 20102,
+      "latest_training_day": 20100,
+      "training_team_observations": 5438
+    },
+    {
+      "forecast_day": 20103,
+      "latest_training_day": 20101,
+      "training_team_observations": 5444
+    },
+    {
+      "forecast_day": 20104,
+      "latest_training_day": 20102,
+      "training_team_observations": 5482
+    },
+    {
+      "forecast_day": 20105,
+      "latest_training_day": 20103,
+      "training_team_observations": 5566
+    },
+    {
+      "forecast_day": 20106,
+      "latest_training_day": 20104,
+      "training_team_observations": 5656
+    },
+    {
+      "forecast_day": 20107,
+      "latest_training_day": 20105,
+      "training_team_observations": 5770
+    },
+    {
+      "forecast_day": 20108,
+      "latest_training_day": 20106,
+      "training_team_observations": 6020
+    },
+    {
+      "forecast_day": 20109,
+      "latest_training_day": 20107,
+      "training_team_observations": 6100
+    },
+    {
+      "forecast_day": 20110,
+      "latest_training_day": 20108,
+      "training_team_observations": 6136
+    },
+    {
+      "forecast_day": 20111,
+      "latest_training_day": 20109,
+      "training_team_observations": 6156
+    },
+    {
+      "forecast_day": 20112,
+      "latest_training_day": 20110,
+      "training_team_observations": 6232
+    },
+    {
+      "forecast_day": 20113,
+      "latest_training_day": 20111,
+      "training_team_observations": 6322
+    },
+    {
+      "forecast_day": 20114,
+      "latest_training_day": 20112,
+      "training_team_observations": 6432
+    },
+    {
+      "forecast_day": 20115,
+      "latest_training_day": 20113,
+      "training_team_observations": 6682
+    },
+    {
+      "forecast_day": 20116,
+      "latest_training_day": 20114,
+      "training_team_observations": 6778
+    },
+    {
+      "forecast_day": 20117,
+      "latest_training_day": 20115,
+      "training_team_observations": 6786
+    },
+    {
+      "forecast_day": 20118,
+      "latest_training_day": 20116,
+      "training_team_observations": 6824
+    },
+    {
+      "forecast_day": 20119,
+      "latest_training_day": 20117,
+      "training_team_observations": 6892
+    },
+    {
+      "forecast_day": 20120,
+      "latest_training_day": 20118,
+      "training_team_observations": 6996
+    },
+    {
+      "forecast_day": 20121,
+      "latest_training_day": 20119,
+      "training_team_observations": 7102
+    },
+    {
+      "forecast_day": 20122,
+      "latest_training_day": 20120,
+      "training_team_observations": 7360
+    },
+    {
+      "forecast_day": 20123,
+      "latest_training_day": 20121,
+      "training_team_observations": 7450
+    },
+    {
+      "forecast_day": 20124,
+      "latest_training_day": 20122,
+      "training_team_observations": 7454
+    },
+    {
+      "forecast_day": 20125,
+      "latest_training_day": 20123,
+      "training_team_observations": 7498
+    },
+    {
+      "forecast_day": 20126,
+      "latest_training_day": 20124,
+      "training_team_observations": 7572
+    },
+    {
+      "forecast_day": 20127,
+      "latest_training_day": 20125,
+      "training_team_observations": 7682
+    },
+    {
+      "forecast_day": 20128,
+      "latest_training_day": 20126,
+      "training_team_observations": 7788
+    },
+    {
+      "forecast_day": 20129,
+      "latest_training_day": 20127,
+      "training_team_observations": 8042
+    },
+    {
+      "forecast_day": 20130,
+      "latest_training_day": 20128,
+      "training_team_observations": 8122
+    },
+    {
+      "forecast_day": 20131,
+      "latest_training_day": 20129,
+      "training_team_observations": 8124
+    },
+    {
+      "forecast_day": 20132,
+      "latest_training_day": 20130,
+      "training_team_observations": 8158
+    },
+    {
+      "forecast_day": 20133,
+      "latest_training_day": 20131,
+      "training_team_observations": 8248
+    },
+    {
+      "forecast_day": 20134,
+      "latest_training_day": 20132,
+      "training_team_observations": 8332
+    },
+    {
+      "forecast_day": 20135,
+      "latest_training_day": 20133,
+      "training_team_observations": 8442
+    },
+    {
+      "forecast_day": 20136,
+      "latest_training_day": 20134,
+      "training_team_observations": 8694
+    },
+    {
+      "forecast_day": 20137,
+      "latest_training_day": 20135,
+      "training_team_observations": 8802
+    },
+    {
+      "forecast_day": 20138,
+      "latest_training_day": 20136,
+      "training_team_observations": 8810
+    },
+    {
+      "forecast_day": 20139,
+      "latest_training_day": 20137,
+      "training_team_observations": 8856
+    },
+    {
+      "forecast_day": 20140,
+      "latest_training_day": 20138,
+      "training_team_observations": 8926
+    },
+    {
+      "forecast_day": 20141,
+      "latest_training_day": 20139,
+      "training_team_observations": 9030
+    },
+    {
+      "forecast_day": 20142,
+      "latest_training_day": 20140,
+      "training_team_observations": 9118
+    },
+    {
+      "forecast_day": 20143,
+      "latest_training_day": 20141,
+      "training_team_observations": 9354
+    },
+    {
+      "forecast_day": 20144,
+      "latest_training_day": 20142,
+      "training_team_observations": 9470
+    },
+    {
+      "forecast_day": 20145,
+      "latest_training_day": 20143,
+      "training_team_observations": 9474
+    },
+    {
+      "forecast_day": 20146,
+      "latest_training_day": 20144,
+      "training_team_observations": 9526
+    },
+    {
+      "forecast_day": 20147,
+      "latest_training_day": 20145,
+      "training_team_observations": 9606
+    },
+    {
+      "forecast_day": 20148,
+      "latest_training_day": 20146,
+      "training_team_observations": 9710
+    },
+    {
+      "forecast_day": 20149,
+      "latest_training_day": 20147,
+      "training_team_observations": 9818
+    },
+    {
+      "forecast_day": 20150,
+      "latest_training_day": 20148,
+      "training_team_observations": 10062
+    },
+    {
+      "forecast_day": 20151,
+      "latest_training_day": 20149,
+      "training_team_observations": 10160
+    },
+    {
+      "forecast_day": 20152,
+      "latest_training_day": 20150,
+      "training_team_observations": 10164
+    },
+    {
+      "forecast_day": 20153,
+      "latest_training_day": 20151,
+      "training_team_observations": 10226
+    },
+    {
+      "forecast_day": 20154,
+      "latest_training_day": 20152,
+      "training_team_observations": 10312
+    },
+    {
+      "forecast_day": 20155,
+      "latest_training_day": 20153,
+      "training_team_observations": 10376
+    },
+    {
+      "forecast_day": 20156,
+      "latest_training_day": 20154,
+      "training_team_observations": 10494
+    },
+    {
+      "forecast_day": 20157,
+      "latest_training_day": 20155,
+      "training_team_observations": 10680
+    },
+    {
+      "forecast_day": 20158,
+      "latest_training_day": 20156,
+      "training_team_observations": 10780
+    },
+    {
+      "forecast_day": 20159,
+      "latest_training_day": 20157,
+      "training_team_observations": 10806
+    },
+    {
+      "forecast_day": 20160,
+      "latest_training_day": 20158,
+      "training_team_observations": 10848
+    },
+    {
+      "forecast_day": 20161,
+      "latest_training_day": 20159,
+      "training_team_observations": 10918
+    },
+    {
+      "forecast_day": 20162,
+      "latest_training_day": 20160,
+      "training_team_observations": 11010
+    },
+    {
+      "forecast_day": 20163,
+      "latest_training_day": 20161,
+      "training_team_observations": 11088
+    },
+    {
+      "forecast_day": 20165,
+      "latest_training_day": 20163,
+      "training_team_observations": 11172
+    },
+    {
+      "forecast_day": 20166,
+      "latest_training_day": 20163,
+      "training_team_observations": 11172
+    },
+    {
+      "forecast_day": 20167,
+      "latest_training_day": 20165,
+      "training_team_observations": 11178
+    },
+    {
+      "forecast_day": 20168,
+      "latest_training_day": 20166,
+      "training_team_observations": 11198
+    },
+    {
+      "forecast_day": 20169,
+      "latest_training_day": 20167,
+      "training_team_observations": 11236
+    },
+    {
+      "forecast_day": 20170,
+      "latest_training_day": 20168,
+      "training_team_observations": 11268
+    },
+    {
+      "forecast_day": 20171,
+      "latest_training_day": 20169,
+      "training_team_observations": 11288
+    },
+    {
+      "forecast_day": 20172,
+      "latest_training_day": 20170,
+      "training_team_observations": 11318
+    },
+    {
+      "forecast_day": 20173,
+      "latest_training_day": 20171,
+      "training_team_observations": 11336
+    },
+    {
+      "forecast_day": 20174,
+      "latest_training_day": 20172,
+      "training_team_observations": 11340
+    },
+    {
+      "forecast_day": 20175,
+      "latest_training_day": 20173,
+      "training_team_observations": 11348
+    },
+    {
+      "forecast_day": 20176,
+      "latest_training_day": 20174,
+      "training_team_observations": 11354
+    },
+    {
+      "forecast_day": 20177,
+      "latest_training_day": 20175,
+      "training_team_observations": 11362
+    },
+    {
+      "forecast_day": 20178,
+      "latest_training_day": 20176,
+      "training_team_observations": 11368
+    },
+    {
+      "forecast_day": 20179,
+      "latest_training_day": 20177,
+      "training_team_observations": 11374
+    },
+    {
+      "forecast_day": 20180,
+      "latest_training_day": 20178,
+      "training_team_observations": 11378
+    },
+    {
+      "forecast_day": 20181,
+      "latest_training_day": 20179,
+      "training_team_observations": 11388
+    },
+    {
+      "forecast_day": 20182,
+      "latest_training_day": 20180,
+      "training_team_observations": 11396
+    },
+    {
+      "forecast_day": 20183,
+      "latest_training_day": 20181,
+      "training_team_observations": 11400
+    },
+    {
+      "forecast_day": 20184,
+      "latest_training_day": 20182,
+      "training_team_observations": 11404
+    },
+    {
+      "forecast_day": 20186,
+      "latest_training_day": 20184,
+      "training_team_observations": 11414
+    }
+  ],
+  "2026": [
+    {
+      "forecast_day": 20395,
+      "latest_training_day": null,
+      "training_team_observations": 0
+    },
+    {
+      "forecast_day": 20396,
+      "latest_training_day": null,
+      "training_team_observations": 0
+    },
+    {
+      "forecast_day": 20397,
+      "latest_training_day": 20395,
+      "training_team_observations": 22
+    },
+    {
+      "forecast_day": 20398,
+      "latest_training_day": 20396,
+      "training_team_observations": 216
+    },
+    {
+      "forecast_day": 20399,
+      "latest_training_day": 20397,
+      "training_team_observations": 258
+    },
+    {
+      "forecast_day": 20400,
+      "latest_training_day": 20398,
+      "training_team_observations": 284
+    },
+    {
+      "forecast_day": 20401,
+      "latest_training_day": 20399,
+      "training_team_observations": 350
+    },
+    {
+      "forecast_day": 20402,
+      "latest_training_day": 20400,
+      "training_team_observations": 530
+    },
+    {
+      "forecast_day": 20403,
+      "latest_training_day": 20401,
+      "training_team_observations": 618
+    },
+    {
+      "forecast_day": 20404,
+      "latest_training_day": 20402,
+      "training_team_observations": 630
+    },
+    {
+      "forecast_day": 20405,
+      "latest_training_day": 20403,
+      "training_team_observations": 686
+    },
+    {
+      "forecast_day": 20406,
+      "latest_training_day": 20404,
+      "training_team_observations": 806
+    },
+    {
+      "forecast_day": 20407,
+      "latest_training_day": 20405,
+      "training_team_observations": 898
+    },
+    {
+      "forecast_day": 20408,
+      "latest_training_day": 20406,
+      "training_team_observations": 926
+    },
+    {
+      "forecast_day": 20409,
+      "latest_training_day": 20407,
+      "training_team_observations": 1108
+    },
+    {
+      "forecast_day": 20410,
+      "latest_training_day": 20408,
+      "training_team_observations": 1208
+    },
+    {
+      "forecast_day": 20411,
+      "latest_training_day": 20409,
+      "training_team_observations": 1218
+    },
+    {
+      "forecast_day": 20412,
+      "latest_training_day": 20410,
+      "training_team_observations": 1272
+    },
+    {
+      "forecast_day": 20413,
+      "latest_training_day": 20411,
+      "training_team_observations": 1382
+    },
+    {
+      "forecast_day": 20414,
+      "latest_training_day": 20412,
+      "training_team_observations": 1466
+    },
+    {
+      "forecast_day": 20415,
+      "latest_training_day": 20413,
+      "training_team_observations": 1556
+    },
+    {
+      "forecast_day": 20416,
+      "latest_training_day": 20414,
+      "training_team_observations": 1700
+    },
+    {
+      "forecast_day": 20417,
+      "latest_training_day": 20415,
+      "training_team_observations": 1796
+    },
+    {
+      "forecast_day": 20418,
+      "latest_training_day": 20416,
+      "training_team_observations": 1866
+    },
+    {
+      "forecast_day": 20419,
+      "latest_training_day": 20417,
+      "training_team_observations": 1976
+    },
+    {
+      "forecast_day": 20420,
+      "latest_training_day": 20418,
+      "training_team_observations": 2122
+    },
+    {
+      "forecast_day": 20421,
+      "latest_training_day": 20419,
+      "training_team_observations": 2202
+    },
+    {
+      "forecast_day": 20422,
+      "latest_training_day": 20420,
+      "training_team_observations": 2288
+    },
+    {
+      "forecast_day": 20423,
+      "latest_training_day": 20421,
+      "training_team_observations": 2402
+    },
+    {
+      "forecast_day": 20424,
+      "latest_training_day": 20422,
+      "training_team_observations": 2468
+    },
+    {
+      "forecast_day": 20425,
+      "latest_training_day": 20423,
+      "training_team_observations": 2470
+    },
+    {
+      "forecast_day": 20426,
+      "latest_training_day": 20424,
+      "training_team_observations": 2496
+    },
+    {
+      "forecast_day": 20427,
+      "latest_training_day": 20425,
+      "training_team_observations": 2598
+    },
+    {
+      "forecast_day": 20428,
+      "latest_training_day": 20426,
+      "training_team_observations": 2728
+    },
+    {
+      "forecast_day": 20429,
+      "latest_training_day": 20427,
+      "training_team_observations": 2746
+    },
+    {
+      "forecast_day": 20430,
+      "latest_training_day": 20428,
+      "training_team_observations": 2938
+    },
+    {
+      "forecast_day": 20431,
+      "latest_training_day": 20429,
+      "training_team_observations": 3064
+    },
+    {
+      "forecast_day": 20432,
+      "latest_training_day": 20430,
+      "training_team_observations": 3072
+    },
+    {
+      "forecast_day": 20433,
+      "latest_training_day": 20431,
+      "training_team_observations": 3090
+    },
+    {
+      "forecast_day": 20434,
+      "latest_training_day": 20432,
+      "training_team_observations": 3136
+    },
+    {
+      "forecast_day": 20435,
+      "latest_training_day": 20433,
+      "training_team_observations": 3188
+    },
+    {
+      "forecast_day": 20436,
+      "latest_training_day": 20434,
+      "training_team_observations": 3204
+    },
+    {
+      "forecast_day": 20437,
+      "latest_training_day": 20435,
+      "training_team_observations": 3360
+    },
+    {
+      "forecast_day": 20438,
+      "latest_training_day": 20436,
+      "training_team_observations": 3444
+    },
+    {
+      "forecast_day": 20439,
+      "latest_training_day": 20437,
+      "training_team_observations": 3448
+    },
+    {
+      "forecast_day": 20440,
+      "latest_training_day": 20438,
+      "training_team_observations": 3474
+    },
+    {
+      "forecast_day": 20441,
+      "latest_training_day": 20439,
+      "training_team_observations": 3542
+    },
+    {
+      "forecast_day": 20442,
+      "latest_training_day": 20440,
+      "training_team_observations": 3636
+    },
+    {
+      "forecast_day": 20443,
+      "latest_training_day": 20441,
+      "training_team_observations": 3690
+    },
+    {
+      "forecast_day": 20444,
+      "latest_training_day": 20442,
+      "training_team_observations": 3822
+    },
+    {
+      "forecast_day": 20445,
+      "latest_training_day": 20443,
+      "training_team_observations": 3948
+    },
+    {
+      "forecast_day": 20446,
+      "latest_training_day": 20444,
+      "training_team_observations": 3984
+    },
+    {
+      "forecast_day": 20450,
+      "latest_training_day": 20446,
+      "training_team_observations": 4064
+    },
+    {
+      "forecast_day": 20451,
+      "latest_training_day": 20446,
+      "training_team_observations": 4064
+    },
+    {
+      "forecast_day": 20452,
+      "latest_training_day": 20450,
+      "training_team_observations": 4098
+    },
+    {
+      "forecast_day": 20453,
+      "latest_training_day": 20451,
+      "training_team_observations": 4126
+    },
+    {
+      "forecast_day": 20454,
+      "latest_training_day": 20452,
+      "training_team_observations": 4236
+    },
+    {
+      "forecast_day": 20455,
+      "latest_training_day": 20453,
+      "training_team_observations": 4372
+    },
+    {
+      "forecast_day": 20456,
+      "latest_training_day": 20454,
+      "training_team_observations": 4424
+    },
+    {
+      "forecast_day": 20457,
+      "latest_training_day": 20455,
+      "training_team_observations": 4462
+    },
+    {
+      "forecast_day": 20458,
+      "latest_training_day": 20456,
+      "training_team_observations": 4724
+    },
+    {
+      "forecast_day": 20459,
+      "latest_training_day": 20457,
+      "training_team_observations": 4820
+    },
+    {
+      "forecast_day": 20460,
+      "latest_training_day": 20458,
+      "training_team_observations": 4840
+    },
+    {
+      "forecast_day": 20461,
+      "latest_training_day": 20459,
+      "training_team_observations": 4874
+    },
+    {
+      "forecast_day": 20462,
+      "latest_training_day": 20460,
+      "training_team_observations": 4944
+    },
+    {
+      "forecast_day": 20463,
+      "latest_training_day": 20461,
+      "training_team_observations": 5048
+    },
+    {
+      "forecast_day": 20464,
+      "latest_training_day": 20462,
+      "training_team_observations": 5154
+    },
+    {
+      "forecast_day": 20465,
+      "latest_training_day": 20463,
+      "training_team_observations": 5422
+    },
+    {
+      "forecast_day": 20466,
+      "latest_training_day": 20464,
+      "training_team_observations": 5514
+    },
+    {
+      "forecast_day": 20467,
+      "latest_training_day": 20465,
+      "training_team_observations": 5516
+    },
+    {
+      "forecast_day": 20468,
+      "latest_training_day": 20466,
+      "training_team_observations": 5554
+    },
+    {
+      "forecast_day": 20469,
+      "latest_training_day": 20467,
+      "training_team_observations": 5632
+    },
+    {
+      "forecast_day": 20470,
+      "latest_training_day": 20468,
+      "training_team_observations": 5752
+    },
+    {
+      "forecast_day": 20471,
+      "latest_training_day": 20469,
+      "training_team_observations": 5840
+    },
+    {
+      "forecast_day": 20472,
+      "latest_training_day": 20470,
+      "training_team_observations": 6084
+    },
+    {
+      "forecast_day": 20473,
+      "latest_training_day": 20471,
+      "training_team_observations": 6160
+    },
+    {
+      "forecast_day": 20474,
+      "latest_training_day": 20472,
+      "training_team_observations": 6218
+    },
+    {
+      "forecast_day": 20475,
+      "latest_training_day": 20473,
+      "training_team_observations": 6246
+    },
+    {
+      "forecast_day": 20476,
+      "latest_training_day": 20474,
+      "training_team_observations": 6320
+    },
+    {
+      "forecast_day": 20477,
+      "latest_training_day": 20475,
+      "training_team_observations": 6436
+    },
+    {
+      "forecast_day": 20478,
+      "latest_training_day": 20476,
+      "training_team_observations": 6532
+    },
+    {
+      "forecast_day": 20479,
+      "latest_training_day": 20477,
+      "training_team_observations": 6780
+    },
+    {
+      "forecast_day": 20480,
+      "latest_training_day": 20478,
+      "training_team_observations": 6834
+    },
+    {
+      "forecast_day": 20481,
+      "latest_training_day": 20479,
+      "training_team_observations": 6838
+    },
+    {
+      "forecast_day": 20482,
+      "latest_training_day": 20480,
+      "training_team_observations": 6866
+    },
+    {
+      "forecast_day": 20483,
+      "latest_training_day": 20481,
+      "training_team_observations": 6930
+    },
+    {
+      "forecast_day": 20484,
+      "latest_training_day": 20482,
+      "training_team_observations": 7042
+    },
+    {
+      "forecast_day": 20485,
+      "latest_training_day": 20483,
+      "training_team_observations": 7148
+    },
+    {
+      "forecast_day": 20486,
+      "latest_training_day": 20484,
+      "training_team_observations": 7406
+    },
+    {
+      "forecast_day": 20487,
+      "latest_training_day": 20485,
+      "training_team_observations": 7506
+    },
+    {
+      "forecast_day": 20488,
+      "latest_training_day": 20486,
+      "training_team_observations": 7514
+    },
+    {
+      "forecast_day": 20489,
+      "latest_training_day": 20487,
+      "training_team_observations": 7550
+    },
+    {
+      "forecast_day": 20490,
+      "latest_training_day": 20488,
+      "training_team_observations": 7616
+    },
+    {
+      "forecast_day": 20491,
+      "latest_training_day": 20489,
+      "training_team_observations": 7738
+    },
+    {
+      "forecast_day": 20492,
+      "latest_training_day": 20490,
+      "training_team_observations": 7832
+    },
+    {
+      "forecast_day": 20493,
+      "latest_training_day": 20491,
+      "training_team_observations": 8086
+    },
+    {
+      "forecast_day": 20494,
+      "latest_training_day": 20492,
+      "training_team_observations": 8178
+    },
+    {
+      "forecast_day": 20495,
+      "latest_training_day": 20493,
+      "training_team_observations": 8186
+    },
+    {
+      "forecast_day": 20496,
+      "latest_training_day": 20494,
+      "training_team_observations": 8234
+    },
+    {
+      "forecast_day": 20497,
+      "latest_training_day": 20495,
+      "training_team_observations": 8286
+    },
+    {
+      "forecast_day": 20498,
+      "latest_training_day": 20496,
+      "training_team_observations": 8394
+    },
+    {
+      "forecast_day": 20499,
+      "latest_training_day": 20497,
+      "training_team_observations": 8498
+    },
+    {
+      "forecast_day": 20500,
+      "latest_training_day": 20498,
+      "training_team_observations": 8740
+    },
+    {
+      "forecast_day": 20501,
+      "latest_training_day": 20499,
+      "training_team_observations": 8844
+    },
+    {
+      "forecast_day": 20502,
+      "latest_training_day": 20500,
+      "training_team_observations": 8856
+    },
+    {
+      "forecast_day": 20503,
+      "latest_training_day": 20501,
+      "training_team_observations": 8908
+    },
+    {
+      "forecast_day": 20504,
+      "latest_training_day": 20502,
+      "training_team_observations": 8968
+    },
+    {
+      "forecast_day": 20505,
+      "latest_training_day": 20503,
+      "training_team_observations": 9086
+    },
+    {
+      "forecast_day": 20506,
+      "latest_training_day": 20504,
+      "training_team_observations": 9182
+    },
+    {
+      "forecast_day": 20508,
+      "latest_training_day": 20506,
+      "training_team_observations": 9542
+    },
+    {
+      "forecast_day": 20509,
+      "latest_training_day": 20506,
+      "training_team_observations": 9542
+    },
+    {
+      "forecast_day": 20510,
+      "latest_training_day": 20508,
+      "training_team_observations": 9568
+    },
+    {
+      "forecast_day": 20511,
+      "latest_training_day": 20509,
+      "training_team_observations": 9642
+    },
+    {
+      "forecast_day": 20512,
+      "latest_training_day": 20510,
+      "training_team_observations": 9752
+    },
+    {
+      "forecast_day": 20513,
+      "latest_training_day": 20511,
+      "training_team_observations": 9860
+    },
+    {
+      "forecast_day": 20514,
+      "latest_training_day": 20512,
+      "training_team_observations": 10134
+    },
+    {
+      "forecast_day": 20515,
+      "latest_training_day": 20513,
+      "training_team_observations": 10224
+    },
+    {
+      "forecast_day": 20516,
+      "latest_training_day": 20514,
+      "training_team_observations": 10230
+    },
+    {
+      "forecast_day": 20517,
+      "latest_training_day": 20515,
+      "training_team_observations": 10280
+    },
+    {
+      "forecast_day": 20518,
+      "latest_training_day": 20516,
+      "training_team_observations": 10384
+    },
+    {
+      "forecast_day": 20519,
+      "latest_training_day": 20517,
+      "training_team_observations": 10458
+    },
+    {
+      "forecast_day": 20520,
+      "latest_training_day": 20518,
+      "training_team_observations": 10568
+    },
+    {
+      "forecast_day": 20521,
+      "latest_training_day": 20519,
+      "training_team_observations": 10734
+    },
+    {
+      "forecast_day": 20522,
+      "latest_training_day": 20520,
+      "training_team_observations": 10842
+    },
+    {
+      "forecast_day": 20523,
+      "latest_training_day": 20521,
+      "training_team_observations": 10872
+    },
+    {
+      "forecast_day": 20524,
+      "latest_training_day": 20522,
+      "training_team_observations": 10918
+    },
+    {
+      "forecast_day": 20525,
+      "latest_training_day": 20523,
+      "training_team_observations": 10980
+    },
+    {
+      "forecast_day": 20526,
+      "latest_training_day": 20524,
+      "training_team_observations": 11066
+    },
+    {
+      "forecast_day": 20527,
+      "latest_training_day": 20525,
+      "training_team_observations": 11138
+    },
+    {
+      "forecast_day": 20529,
+      "latest_training_day": 20527,
+      "training_team_observations": 11216
+    },
+    {
+      "forecast_day": 20530,
+      "latest_training_day": 20527,
+      "training_team_observations": 11216
+    },
+    {
+      "forecast_day": 20531,
+      "latest_training_day": 20529,
+      "training_team_observations": 11224
+    },
+    {
+      "forecast_day": 20532,
+      "latest_training_day": 20530,
+      "training_team_observations": 11240
+    },
+    {
+      "forecast_day": 20533,
+      "latest_training_day": 20531,
+      "training_team_observations": 11280
+    },
+    {
+      "forecast_day": 20534,
+      "latest_training_day": 20532,
+      "training_team_observations": 11312
+    },
+    {
+      "forecast_day": 20535,
+      "latest_training_day": 20533,
+      "training_team_observations": 11332
+    },
+    {
+      "forecast_day": 20536,
+      "latest_training_day": 20534,
+      "training_team_observations": 11356
+    },
+    {
+      "forecast_day": 20537,
+      "latest_training_day": 20535,
+      "training_team_observations": 11368
+    },
+    {
+      "forecast_day": 20538,
+      "latest_training_day": 20536,
+      "training_team_observations": 11370
+    },
+    {
+      "forecast_day": 20539,
+      "latest_training_day": 20537,
+      "training_team_observations": 11374
+    },
+    {
+      "forecast_day": 20540,
+      "latest_training_day": 20538,
+      "training_team_observations": 11380
+    },
+    {
+      "forecast_day": 20541,
+      "latest_training_day": 20539,
+      "training_team_observations": 11388
+    },
+    {
+      "forecast_day": 20545,
+      "latest_training_day": 20541,
+      "training_team_observations": 11400
+    },
+    {
+      "forecast_day": 20546,
+      "latest_training_day": 20541,
+      "training_team_observations": 11400
+    },
+    {
+      "forecast_day": 20547,
+      "latest_training_day": 20545,
+      "training_team_observations": 11406
+    },
+    {
+      "forecast_day": 20548,
+      "latest_training_day": 20546,
+      "training_team_observations": 11412
+    },
+    {
+      "forecast_day": 20549,
+      "latest_training_day": 20547,
+      "training_team_observations": 11418
+    },
+    {
+      "forecast_day": 20550,
+      "latest_training_day": 20548,
+      "training_team_observations": 11422
+    }
+  ]
+}

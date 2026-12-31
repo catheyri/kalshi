@@ -1,0 +1,16 @@
+{
+  "created_at_utc": "2026-12-31T03:38:16.371873+00:00",
+  "files": {
+    "protocol.json": "24c270c7a2f751ab048abc4ef1143d8a4f00136cd56189e66c2d334010d05bc4",
+    "analyze.py": "ac62d7293d87d0f312c40d48c38eb96754b9fa99a4e800cdb54fc6776e5cc4ad",
+    "followup_diagnostics.py": "08a45bbd08079d70a66ed1f18f78f4141e1a66c9fee8d5ba11cf816012478f6c",
+    "write_report.py": "1e90de90963141db24bfb8b38899b3add284421ad0851e58bb30468d31dcf7f3",
+    "report.md": "364cb21f96ed384238e455e7d51a2a999d66bebc60a902f64dc37e6c1c9ac525",
+    "results/analysis.json": "6608f7d99b266310501ecef2a97aaa569fa6e7874726006d2dae6018d591758d",
+    "results/followup_diagnostics.json": "85b75adcd71f126b4c859a8c36648db375ad9c54c9cb9c9a078ec8f7ef0f16c0",
+    "results/phase_baseline.json": "310e99bb484681f3e9bb67fd7d0e8caeb5763b3e62a2d545e959777165adf1f6",
+    "results/efficiency_persistence.png": "8763075f606d89dedeaecc1a80fd8e40faa1bf3c97c8d40f0ec0056c55cad017",
+    "results/efficiency_persistence.pdf": "91f6943c31ea10382f5add0c721c60cd5da476e6db3b00df8de6241ddd39c730"
+  },
+  "defaults_changed": false
+}

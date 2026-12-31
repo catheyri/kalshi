@@ -1,0 +1,11 @@
+{
+  "selected_on_season": 2025,
+  "hazard_scale": 1.4,
+  "hazard_late_scale": 1.15,
+  "shot_logit_intercept": 0.0,
+  "latent_logit_sd": 0.0,
+  "in_game_efficiency_prior_possessions": 100,
+  "rationale": "Initial event hazards underpredicted ordinary possession completions. Synthetic neutral-half checks matched the supplied pace/PPP around 1.4; 2025 development showed smaller late-clock bias, so the final-two-minute factor is 1.15, interpolating to 1.4 at five minutes. No 2026 outcomes used to select these parameters.",
+  "development_reports": ["development_replay.json", "development_calibrated.json", "development_selected.json", "development_final.json", "development_with_shot_clock.json"],
+  "defaults_changed": false
+}

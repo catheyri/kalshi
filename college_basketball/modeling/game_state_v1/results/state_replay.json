@@ -1,0 +1,336 @@
+{
+  "created_at_utc": "2026-12-31T00:57:26.620393+00:00",
+  "training": 2025,
+  "evaluation": 2026,
+  "neighbors": 200,
+  "historical_development_only": true,
+  "evaluations": {
+    "1200": {
+      "pregame_context_only": {
+        "total": {
+          "games": 5655,
+          "mae": 9.14505860138669,
+          "bias": -0.8752418289907586,
+          "crps": 6.4805422462423925,
+          "coverage90": 0.8958443854995579,
+          "mean_interval_width90": 36.215738284703804
+        },
+        "margin": {
+          "games": 5655,
+          "mae": 7.2061599732597665,
+          "bias": 0.14897509642772533,
+          "crps": 5.0991922323012755,
+          "coverage90": 0.9085764809902741,
+          "mean_interval_width90": 29.506984969053935
+        },
+        "effective_neighbors_median": 199.9203579617477
+      },
+      "state_aware": {
+        "total": {
+          "games": 5655,
+          "mae": 9.234066654583634,
+          "bias": -1.5817055046103095,
+          "crps": 6.551237985295821,
+          "coverage90": 0.8931918656056587,
+          "mean_interval_width90": 36.310698496905395
+        },
+        "margin": {
+          "games": 5655,
+          "mae": 7.2533954066143025,
+          "bias": -0.08981669978496219,
+          "crps": 5.148364140955835,
+          "coverage90": 0.9045092838196287,
+          "mean_interval_width90": 29.433068081343944
+        },
+        "effective_neighbors_median": 196.71662000872016
+      },
+      "paired_crps_change": {
+        "total": {
+          "difference": 0.07069573905342923,
+          "low": 0.03951028876093699,
+          "high": 0.10310298915128,
+          "weeks": 23
+        },
+        "margin": {
+          "difference": 0.04917190865456061,
+          "low": 0.011272407878297796,
+          "high": 0.09265612449060737,
+          "weeks": 23
+        }
+      }
+    },
+    "300": {
+      "pregame_context_only": {
+        "total": {
+          "games": 5683,
+          "mae": 5.113718691850691,
+          "bias": -0.29199008270003135,
+          "crps": 3.6339274987177714,
+          "coverage90": 0.9053316910082703,
+          "mean_interval_width90": 20.486010909730776
+        },
+        "margin": {
+          "games": 5683,
+          "mae": 3.9234395367834813,
+          "bias": 0.11146835566860153,
+          "crps": 2.781056690008039,
+          "coverage90": 0.9208164701742038,
+          "mean_interval_width90": 16.27925391518564
+        },
+        "effective_neighbors_median": 199.92090101383747
+      },
+      "state_aware": {
+        "total": {
+          "games": 5683,
+          "mae": 5.034845599609144,
+          "bias": -0.44792079787149963,
+          "crps": 3.578012871156467,
+          "coverage90": 0.9030441668133028,
+          "mean_interval_width90": 20.112792539151858
+        },
+        "margin": {
+          "games": 5683,
+          "mae": 3.906702205429222,
+          "bias": 0.024928490131987623,
+          "crps": 2.7711205929139537,
+          "coverage90": 0.9099067393982052,
+          "mean_interval_width90": 15.878585254267113
+        },
+        "effective_neighbors_median": 181.75660036319834
+      },
+      "paired_crps_change": {
+        "total": {
+          "difference": -0.05591462756130485,
+          "low": -0.0740025703702731,
+          "high": -0.03912009251592158,
+          "weeks": 23
+        },
+        "margin": {
+          "difference": -0.009936097094085269,
+          "low": -0.03195505738336989,
+          "high": 0.014096081593976354,
+          "weeks": 23
+        }
+      }
+    },
+    "120": {
+      "pregame_context_only": {
+        "total": {
+          "games": 5682,
+          "mae": 3.891756563600247,
+          "bias": -0.20316692340084072,
+          "crps": 2.761484809026904,
+          "coverage90": 0.908834917282647,
+          "mean_interval_width90": 15.513023583245337
+        },
+        "margin": {
+          "games": 5682,
+          "mae": 2.688433376991569,
+          "bias": -0.0776216348222251,
+          "crps": 1.9083690597596192,
+          "coverage90": 0.9200985568461809,
+          "mean_interval_width90": 11.037134811686027
+        },
+        "effective_neighbors_median": 199.92087267496436
+      },
+      "state_aware": {
+        "total": {
+          "games": 5682,
+          "mae": 3.590374575048966,
+          "bias": -0.26108340688828907,
+          "crps": 2.5538309027959416,
+          "coverage90": 0.9142907426962337,
+          "mean_interval_width90": 14.469024991200282
+        },
+        "margin": {
+          "games": 5682,
+          "mae": 2.6861827875154174,
+          "bias": -0.1089992948184459,
+          "crps": 1.8985746263478056,
+          "coverage90": 0.9141147483280535,
+          "mean_interval_width90": 10.720168954593452
+        },
+        "effective_neighbors_median": 167.89463317271483
+      },
+      "paired_crps_change": {
+        "total": {
+          "difference": -0.2076539062309623,
+          "low": -0.2346279553911606,
+          "high": -0.17936086915934712,
+          "weeks": 23
+        },
+        "margin": {
+          "difference": -0.00979443341181384,
+          "low": -0.01573972993969156,
+          "high": -0.002872723015016867,
+          "weeks": 23
+        }
+      }
+    },
+    "60": {
+      "pregame_context_only": {
+        "total": {
+          "games": 5683,
+          "mae": 3.222063486332918,
+          "bias": -0.17364893621882663,
+          "crps": 2.2689761752593904,
+          "coverage90": 0.9246876649656871,
+          "mean_interval_width90": 13.010205877177548
+        },
+        "margin": {
+          "games": 5683,
+          "mae": 2.0538996091147426,
+          "bias": -0.062318381853724895,
+          "crps": 1.4568528172698127,
+          "coverage90": 0.9282069329579448,
+          "mean_interval_width90": 8.400316734119302
+        },
+        "effective_neighbors_median": 199.92081121698092
+      },
+      "state_aware": {
+        "total": {
+          "games": 5683,
+          "mae": 2.830863857903953,
+          "bias": -0.18555415636295272,
+          "crps": 1.9935988448550865,
+          "coverage90": 0.9290867499560092,
+          "mean_interval_width90": 11.206053140946683
+        },
+        "margin": {
+          "games": 5683,
+          "mae": 2.0476250918455183,
+          "bias": -0.08612976631485221,
+          "crps": 1.4386151236019997,
+          "coverage90": 0.9259194087629773,
+          "mean_interval_width90": 8.14657751187753
+        },
+        "effective_neighbors_median": 153.52682444018308
+      },
+      "paired_crps_change": {
+        "total": {
+          "difference": -0.2753773304043043,
+          "low": -0.3082440264649757,
+          "high": -0.2464540528106168,
+          "weeks": 23
+        },
+        "margin": {
+          "difference": -0.018237693667813207,
+          "low": -0.024903592909184737,
+          "high": -0.011246492997014274,
+          "weeks": 23
+        }
+      }
+    },
+    "30": {
+      "pregame_context_only": {
+        "total": {
+          "games": 5683,
+          "mae": 2.463296911814843,
+          "bias": -0.05177852043857008,
+          "crps": 1.683824086838739,
+          "coverage90": 0.9546014428998768,
+          "mean_interval_width90": 9.285588597571705
+        },
+        "margin": {
+          "games": 5683,
+          "mae": 1.4737120098038943,
+          "bias": -0.05605992428809255,
+          "crps": 1.0775254155631901,
+          "coverage90": 0.929438676755235,
+          "mean_interval_width90": 6.065282421256379
+        },
+        "effective_neighbors_median": 199.92081121698092
+      },
+      "state_aware": {
+        "total": {
+          "games": 5683,
+          "mae": 2.0538986145922973,
+          "bias": -0.0825812123621196,
+          "crps": 1.4064675654385124,
+          "coverage90": 0.9538975893014253,
+          "mean_interval_width90": 7.8989970086222066
+        },
+        "margin": {
+          "games": 5683,
+          "mae": 1.4898712215442094,
+          "bias": -0.05233311828137601,
+          "crps": 1.0413012904352703,
+          "coverage90": 0.939644553932782,
+          "mean_interval_width90": 6.070385359845152
+        },
+        "effective_neighbors_median": 150.95736571033652
+      },
+      "paired_crps_change": {
+        "total": {
+          "difference": -0.2773565214002267,
+          "low": -0.30501799460190443,
+          "high": -0.25413538596402785,
+          "weeks": 23
+        },
+        "margin": {
+          "difference": -0.036224125127919705,
+          "low": -0.04193716648877559,
+          "high": -0.031177440145402427,
+          "weeks": 23
+        }
+      }
+    },
+    "15": {
+      "pregame_context_only": {
+        "total": {
+          "games": 5684,
+          "mae": 1.7481808554411844,
+          "bias": 0.005284267216818021,
+          "crps": 1.1086651665562544,
+          "coverage90": 0.9630541871921182,
+          "mean_interval_width90": 6.178043631245601
+        },
+        "margin": {
+          "games": 5684,
+          "mae": 0.9420848637686692,
+          "bias": -0.04022698534023418,
+          "crps": 0.7303799883994222,
+          "coverage90": 0.9349049964813512,
+          "mean_interval_width90": 4.802603800140746
+        },
+        "effective_neighbors_median": 199.92087267496436
+      },
+      "state_aware": {
+        "total": {
+          "games": 5684,
+          "mae": 1.45254504461533,
+          "bias": 0.013749666255079554,
+          "crps": 0.9086878001009198,
+          "coverage90": 0.965341308937368,
+          "mean_interval_width90": 5.367698803659395
+        },
+        "margin": {
+          "games": 5684,
+          "mae": 1.0162636339029756,
+          "bias": -0.03738846865164455,
+          "crps": 0.6919941582771595,
+          "coverage90": 0.935432793807178,
+          "mean_interval_width90": 4.340253342716397
+        },
+        "effective_neighbors_median": 150.33247108348644
+      },
+      "paired_crps_change": {
+        "total": {
+          "difference": -0.19997736645533448,
+          "low": -0.2180165091384416,
+          "high": -0.18460475815195626,
+          "weeks": 23
+        },
+        "margin": {
+          "difference": -0.038385830122262765,
+          "low": -0.04302884453050683,
+          "high": -0.034019189876145196,
+          "weeks": 23
+        }
+      }
+    }
+  },
+  "default_changed": false,
+  "notes": "Both resample actual integer remaining outcomes at the same clock. The ablation removes score margin, first-half pace surprise, current scoring surprise and observed foul/FT counts. No current possession, shot clock, pending FT state or timeout state is certified. Therefore this is a benchmark, not a deployed live engine.",
+  "state_library_sha256": "132c5ccc3106ff2e02030f6df8be43ad6c88cb72ffe8f75df3544b7628f58561"
+}

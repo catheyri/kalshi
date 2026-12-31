@@ -1,0 +1,123 @@
+{
+  "created_at": "2026-12-30T21:33:56.451398+00:00",
+  "root": "college_basketball",
+  "scope": "New joint-uncertainty experiment only; original inputs and research cycle pinned through preparation contract. Excludes this index and bytecode.",
+  "files": {
+    "modeling/joint_uncertainty_v1/PLAN.md": {
+      "bytes": 5160,
+      "sha256": "1d4b1ddd5c4cb2d05171ecdff8d042fabb97cb0e547536054a5c4266ae34c3c8"
+    },
+    "modeling/joint_uncertainty_v1/README.md": {
+      "bytes": 6427,
+      "sha256": "18a869cb4d8a0fc0fbbc23048a2439f78370eb3d18d2a78423ee54696eb93127"
+    },
+    "modeling/joint_uncertainty_v1/STATUS.json": {
+      "bytes": 434,
+      "sha256": "3ed33b0ba9c3ef89ff34688b3fae884c56d8839057d6b21e403e349e805da951"
+    },
+    "modeling/joint_uncertainty_v1/calibration.py": {
+      "bytes": 4394,
+      "sha256": "1d27329902c933514472e93d4f58639730fd7e39cb35f5eaf4100aa939ce5a63"
+    },
+    "modeling/joint_uncertainty_v1/config.json": {
+      "bytes": 684,
+      "sha256": "d97c87f6ef2cc3016845fa456d1c40d1deef9c95099c72adb05fcd2877c2e8ec"
+    },
+    "modeling/joint_uncertainty_v1/efficiency_uncertainty.py": {
+      "bytes": 3506,
+      "sha256": "434e43f6a91abd774448f714e1d458615299a3d3dccb511474afcf2a372b15c1"
+    },
+    "modeling/joint_uncertainty_v1/evaluate.py": {
+      "bytes": 2856,
+      "sha256": "2287dff8ae198af4cd1ea967f602020e4cfb615da602adb23197522fd9582bba"
+    },
+    "modeling/joint_uncertainty_v1/inspect_prediction.py": {
+      "bytes": 2427,
+      "sha256": "7e47fb07299dfe4558c904b9b85d2f7381562bbc3e950d078a3e01e328f4294e"
+    },
+    "modeling/joint_uncertainty_v1/model.py": {
+      "bytes": 4857,
+      "sha256": "5ad173ba01b46f023e95674db692c21c99f98a5f39df5550538e9d6973082577"
+    },
+    "modeling/joint_uncertainty_v1/prepare.py": {
+      "bytes": 4393,
+      "sha256": "9a3e72f49c49a5fed4d4917dc56b35ae64d47786462e9bd290c655ad5c0990e2"
+    },
+    "modeling/joint_uncertainty_v1/report.md": {
+      "bytes": 10783,
+      "sha256": "1fa5376f26e104bf755d7f82e14828f7349a9b1a01ed572af807280dd5340b57"
+    },
+    "modeling/joint_uncertainty_v1/run.py": {
+      "bytes": 7520,
+      "sha256": "e573df15b2e6041c944f4689aa92ba261468696dfe6c998b41c3b9df00ab2a81"
+    },
+    "modeling/joint_uncertainty_v1/shared.py": {
+      "bytes": 2096,
+      "sha256": "fe2fefc2ce33e2be3f2b8e61d036c5cd168425cc8882671d602b8fc77a2b1465"
+    },
+    "modeling/joint_uncertainty_v1/test_uncertainty.py": {
+      "bytes": 8868,
+      "sha256": "0c7e386c0bddb158387f6b97df60df122924c06a42dec41d791d8e443dc4e7a6"
+    },
+    "modeling/joint_uncertainty_v1/verify.py": {
+      "bytes": 1463,
+      "sha256": "a37e34e6543c0e5d519a9b5cee8a2bc83fbc1407d2a80f45a3a458a1fbc86dc2"
+    },
+    "modeling/results/joint_uncertainty_v1/comparison.json": {
+      "bytes": 200057,
+      "sha256": "61ade83dff6a5abed1a5fd9adc068a1235706b1ddef6c57f5a7914ff8c261a49"
+    },
+    "modeling/results/joint_uncertainty_v1/efficiency_temporal_audit.json": {
+      "bytes": 35880,
+      "sha256": "42d55ffe04c9ab589b196305037f6a37c6d895d1c5cd457727e057b29c338d5a"
+    },
+    "modeling/results/joint_uncertainty_v1/preparation.json": {
+      "bytes": 4589,
+      "sha256": "5d0789b0fd4882394ad503c993b27205fa51ecc8518ab6fd588dd817042ee033"
+    },
+    "modeling/results/joint_uncertainty_v1/run_manifest.json": {
+      "bytes": 1925,
+      "sha256": "bf1dc3031c7051ddd8d2ba54ac8e111811e6f0743edba612bfd42d420b06b58e"
+    },
+    "modeling/results/joint_uncertainty_v1/selection.json": {
+      "bytes": 1548,
+      "sha256": "dd9b6fd4a12ee1af2c608492256cc18b9fae20d6db9e874119c1bad1b55f4089"
+    },
+    "modeling/results/joint_uncertainty_v1/selection_lock.json": {
+      "bytes": 83,
+      "sha256": "b3654928370948d51817a3ea5d52efe9d755cc458d02aaff954bc662d28e9bfe"
+    },
+    "modeling/results/joint_uncertainty_v1/validation_grid.json": {
+      "bytes": 990647,
+      "sha256": "d08ef22badb249911bc1c7e08360c376150ee907d8ba626991925d7e62db2566"
+    },
+    "modeling/results/joint_uncertainty_v1/verification.json": {
+      "bytes": 361,
+      "sha256": "26afd9f76e27634245029ac0008c6283b9d1c5628ef6fdec33dd170e918ee3b9"
+    },
+    "data/modeling/joint_uncertainty_v1/comparison.npz": {
+      "bytes": 919352,
+      "sha256": "83f5de77df0d83117862150d30364a058cf44915833228fcd480175afade1b1d"
+    },
+    "data/modeling/joint_uncertainty_v1/features.npz": {
+      "bytes": 1283252,
+      "sha256": "42a12c432e569a34028e5cc40f3865e301395af0da182450e7a40e997280d27c"
+    },
+    "data/modeling/joint_uncertainty_v1/fully_connected_decomposition.npz": {
+      "bytes": 1337198,
+      "sha256": "dfa99361769c047ec73e63b0b44a953056a2480c0ac6003893ffe0c5f10788db"
+    },
+    "data/modeling/joint_uncertainty_v1/panel.json": {
+      "bytes": 35072199,
+      "sha256": "9fa84242783f1af3839d77636f40b0426d9da4e7c11ba8c8da95c33d8a60a01c"
+    },
+    "data/modeling/joint_uncertainty_v1/selected_decomposition.npz": {
+      "bytes": 1007935,
+      "sha256": "932963d6f5d65b7153541911ff672e3ec18f6276d13e182649aec34dc5eebe34"
+    },
+    "data/modeling/joint_uncertainty_v1/validation.npz": {
+      "bytes": 4473064,
+      "sha256": "a148d4c418f7ff8c74e74c94863c43e05f252755eec7c06255cfaf5458f29924"
+    }
+  }
+}

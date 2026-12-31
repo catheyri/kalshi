@@ -1,0 +1,24 @@
+{
+  "created_at_utc": "2026-12-31T04:36:14.085359+00:00",
+  "audit": {
+    "rejected:Bonus count is unresolved; supply weighted legal state hypotheses": 74,
+    "2025_fta_source_match": 275,
+    "2025_fga_source_match": 275,
+    "2025_games": 275,
+    "2026_fta_source_match": 1474,
+    "2026_fga_source_match": 1474,
+    "2026_games": 1474
+  },
+  "states_by_scope": {
+    "random": 8067,
+    "tied_late": 423,
+    "fresh": 3713
+  },
+  "games_by_scope": {
+    "random": 872,
+    "fresh": 497,
+    "tied_late": 423
+  },
+  "states_sha256": "dab9795fe2d754181b98f37de521d1ea57e06f66951d8b92edfbe6d4b36954ae",
+  "defaults_changed": false
+}

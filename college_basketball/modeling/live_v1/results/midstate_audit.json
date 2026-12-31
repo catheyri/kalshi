@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-12-31T01:49:24.508553+00:00",
+  "counts": {
+    "2025_clock_opportunities": 2264,
+    "2025_states": 392,
+    "2025_shot_clock_le_10": 56,
+    "2026_clock_opportunities": 4562,
+    "2026_states": 733,
+    "2026_shot_clock_le_10": 119
+  },
+  "sha256": "4cd073b8b48fb3c481e8415ba2792f9f792128c62e1e6c32b96b19db3b3c7a13",
+  "method": "Advance only an already observed live-ball state. No future action or outcome sets possession or shot clock; next event only schedules the replay clock tick. Score cross-check at the target clock."
+}

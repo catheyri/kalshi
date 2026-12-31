@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-12-31T05:31:21.005855+00:00",
+  "checks": [
+    "exact v2 replay and score/statistic conservation 2025 halftime",
+    "exact v2 replay and score/statistic conservation 2025 h1_10min",
+    "exact v2 replay and score/statistic conservation 2026 halftime",
+    "exact OT replay and current-period conservation ot_train",
+    "exact OT replay and current-period conservation ot_diagnostic",
+    "observed reference conversion preserves development forecast units",
+    "efficiency updating remains disabled",
+    "OT checkpoints fixed to first overtime and causal forward clock rule",
+    "heldout games absent from fitting and prior primary samples"
+  ],
+  "defaults_changed": false
+}

@@ -1,0 +1,69 @@
+{
+  "created_at": "2026-12-30T21:27:55.908903+00:00",
+  "contract": {
+    "original_pace": {
+      "v0_sources": {
+        "audit_dataset.py": "8b5a16cb3d4b6c3e09c610c1cf4e47805c44120b3b1a2076cb29d1728e028e1a",
+        "build_game_dataset.py": "69975c7b1ef461e9a04410e700f7eea3157ad51c23b03c9fafe1517a22b65adb",
+        "features_asof.py": "04b0b8d35213ce4e8176bae6c22872c6c32ff469f4392e7398be62ac640be6a9",
+        "pace.py": "a35a2ff415694e988ba7e4f814e7d184eb1d6964fc1603530524d97762bed717",
+        "predict_pace.py": "63719277fb17f3b915b4abdef740fcd202a26aaded6997a147caaa827f47b1f1",
+        "run_pace_experiment.py": "f6901e432993a5d1bddbb6d9e768315cdcb3a00c0ca1a58b8e5687ac6fc64656",
+        "test_pace.py": "096905dfb8bb0f010aaa6110a68419a046cce6156cb266fcbf7e9cc42497f574",
+        "write_report.py": "a6e250ddb76e6f42cc56393ee671bea269f56436b9e8b0bd247f39dbd4117caa"
+      },
+      "v0_inputs": {
+        "features.json": "6c5901c860e8a7af6ebbccb78fb12f85ca32830be50f8e8504faca97ad32bbc2",
+        "game_labels.json": "84f4e704a97f1a315860aa602b0b429d0dde111e1fb6d4b404199ac2d3c0faa8",
+        "player_feature_audit.json": "3cebe8f1f1dee01c86c56f743e11062ce2e204d087a79a439a9eb94b9757f106"
+      },
+      "v0_run_manifest_sha256": "c1569916e4ec62ea3420beefe684c3dc7a156edc413debde2ba47d5dbfe88030",
+      "v0_selection_sha256": "7c55910d40513a077e22d43741f83f718cd4efca67fd4ded9901435907d99627",
+      "v0_test_results_sha256": "cffa2ac08339e20e70ad89ba55c801c83e7676de810619615545cebca5523376",
+      "new_sources": {
+        "__init__.py": "e0cce7cbf8d0676fecb9629d94d422d2bd72a12553faaf3b8ed491020ecc834b",
+        "drift.py": "45dcd29e5d6f0ae48d95dd7d085f7162ae01ddd43d99a9357fcb3dfc574f8991",
+        "run_experiment.py": "867ae72dd4bee07deb1d5d2843d85ca353f6b85a6b9955e9c0e1696e69abdac6",
+        "test_drift.py": "8fa410cb900d1af909ac9a81fdc62dd36597be8c652c48e9cc3cd719faa489c5",
+        "write_report.py": "13f12650ec3a05c6092b2b3201474617b276b1377a9a1e68e74678d48ebb543b"
+      }
+    },
+    "efficiency_sources": {
+      "data.py": "1c153be27dfc6ff79dd20a6a2d5a797c8b67af2c5fd63d39cbbd646aad1fee2e",
+      "model.py": "8b223827b5689c1f8461044ae5c913d65a127167a47b4f6a43ad82a39386b76e",
+      "evaluate.py": "e4410df23cc7aa7b4ea4855c67025ffc3ee4a474b5bc72ad977bec81ddcaee96",
+      "predict.py": "9b4f3445843f1d64b45a4876d4056b3656d91ea6b3f534e43b05339bb86fd58f",
+      "run.py": "0ce1bff3e00c1909759ef94df8566c181367bc497a5ff37cb8f7af0e61a9b99d"
+    },
+    "research_cycle_index_sha256": "d08429be81d1d44b361ce1d66ba1e765be82fefb39f6d93c89578081318249d7"
+  },
+  "inputs": {
+    "modeling/efficiency/results/v0/selection.json": "baddea472e764e1ba21443f8a2c2129c3ca3c712fa84d316b0b2c98dc0afa09b",
+    "data/modeling/efficiency_v0/games.json": "ed8424c94bebae882c847c6671eb3bae939a351ce03aec4d52028e59edeeeccc",
+    "data/modeling/research_cycle_v1/games.json": "c90d4c9d1cf388bf094ff333495d20b14144c58f419d94b39e50b11ded45807f",
+    "data/modeling/efficiency_v0/validation_predictions.npz": "e7739edc6135a66291d2cd1b449fdea9b6f3076ea7b53ee894d8eeb7802ea17d",
+    "data/modeling/efficiency_v0/test_predictions.npz": "0345d23300a380c6a8feca1dc93b97e698488e5cd6ebea36de9af06010d1361a"
+  },
+  "files": {
+    "data/modeling/joint_uncertainty_v1/features.npz": "42a12c432e569a34028e5cc40f3865e301395af0da182450e7a40e997280d27c",
+    "data/modeling/joint_uncertainty_v1/panel.json": "9fa84242783f1af3839d77636f40b0426d9da4e7c11ba8c8da95c33d8a60a01c"
+  },
+  "source_hashes": {
+    "shared.py": "fe2fefc2ce33e2be3f2b8e61d036c5cd168425cc8882671d602b8fc77a2b1465",
+    "prepare.py": "9a3e72f49c49a5fed4d4917dc56b35ae64d47786462e9bd290c655ad5c0990e2",
+    "efficiency_uncertainty.py": "434e43f6a91abd774448f714e1d458615299a3d3dccb511474afcf2a372b15c1",
+    "calibration.py": "1d27329902c933514472e93d4f58639730fd7e39cb35f5eaf4100aa939ce5a63",
+    "model.py": "5ad173ba01b46f023e95674db692c21c99f98a5f39df5550538e9d6973082577"
+  },
+  "config_sha256": "d97c87f6ef2cc3016845fa456d1c40d1deef9c95099c72adb05fcd2877c2e8ec",
+  "rows": 11516,
+  "efficiency_model": "log_combined_hflat_l8_r0.5",
+  "checks": {
+    "mean_forecasts_reproduced": true,
+    "original_joint_covariance_reproduced": true,
+    "context_pace_variance_reproduced": true,
+    "lag_checks_passed": true
+  },
+  "rating_convention": "Pace latent covariance + 0.02-scaled inverse-curvature PPP covariance; block-independent parameter errors. Scale calibrated in candidate grid.",
+  "prior_convention": "100 total-error pseudo-observations assigned the upcoming rating covariance, which cancels on subtraction/addition."
+}

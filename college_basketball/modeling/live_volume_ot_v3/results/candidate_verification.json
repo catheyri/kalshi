@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-12-31T05:28:13.073124+00:00",
+  "checks": [
+    "exact v2 reproduction with identity added controls halftime",
+    "exact v2 reproduction with identity added controls h1_10min",
+    "exact v2 reproduction with identity added controls ot1_240",
+    "ordinary-half recalibration cannot alter an already-OT forecast",
+    "observed pending shooter probability is preserved",
+    "official final score labels independent of missing primitive point values"
+  ],
+  "defaults_changed": false
+}

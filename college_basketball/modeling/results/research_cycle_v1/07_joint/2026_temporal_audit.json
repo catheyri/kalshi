@@ -1,0 +1,4454 @@
+{
+  "components_independent": [
+    {
+      "day": 20395,
+      "latest_allowed_source_day": 20393,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20396,
+      "latest_allowed_source_day": 20394,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20397,
+      "latest_allowed_source_day": 20395,
+      "strict_calibration_games": 5125
+    },
+    {
+      "day": 20398,
+      "latest_allowed_source_day": 20396,
+      "strict_calibration_games": 5211
+    },
+    {
+      "day": 20399,
+      "latest_allowed_source_day": 20397,
+      "strict_calibration_games": 5232
+    },
+    {
+      "day": 20400,
+      "latest_allowed_source_day": 20398,
+      "strict_calibration_games": 5243
+    },
+    {
+      "day": 20401,
+      "latest_allowed_source_day": 20399,
+      "strict_calibration_games": 5270
+    },
+    {
+      "day": 20402,
+      "latest_allowed_source_day": 20400,
+      "strict_calibration_games": 5349
+    },
+    {
+      "day": 20403,
+      "latest_allowed_source_day": 20401,
+      "strict_calibration_games": 5388
+    },
+    {
+      "day": 20404,
+      "latest_allowed_source_day": 20402,
+      "strict_calibration_games": 5392
+    },
+    {
+      "day": 20405,
+      "latest_allowed_source_day": 20403,
+      "strict_calibration_games": 5417
+    },
+    {
+      "day": 20406,
+      "latest_allowed_source_day": 20404,
+      "strict_calibration_games": 5470
+    },
+    {
+      "day": 20407,
+      "latest_allowed_source_day": 20405,
+      "strict_calibration_games": 5508
+    },
+    {
+      "day": 20408,
+      "latest_allowed_source_day": 20406,
+      "strict_calibration_games": 5522
+    },
+    {
+      "day": 20409,
+      "latest_allowed_source_day": 20407,
+      "strict_calibration_games": 5604
+    },
+    {
+      "day": 20410,
+      "latest_allowed_source_day": 20408,
+      "strict_calibration_games": 5649
+    },
+    {
+      "day": 20411,
+      "latest_allowed_source_day": 20409,
+      "strict_calibration_games": 5653
+    },
+    {
+      "day": 20412,
+      "latest_allowed_source_day": 20410,
+      "strict_calibration_games": 5679
+    },
+    {
+      "day": 20413,
+      "latest_allowed_source_day": 20411,
+      "strict_calibration_games": 5729
+    },
+    {
+      "day": 20414,
+      "latest_allowed_source_day": 20412,
+      "strict_calibration_games": 5767
+    },
+    {
+      "day": 20415,
+      "latest_allowed_source_day": 20413,
+      "strict_calibration_games": 5809
+    },
+    {
+      "day": 20416,
+      "latest_allowed_source_day": 20414,
+      "strict_calibration_games": 5876
+    },
+    {
+      "day": 20417,
+      "latest_allowed_source_day": 20415,
+      "strict_calibration_games": 5919
+    },
+    {
+      "day": 20418,
+      "latest_allowed_source_day": 20416,
+      "strict_calibration_games": 5949
+    },
+    {
+      "day": 20419,
+      "latest_allowed_source_day": 20417,
+      "strict_calibration_games": 6001
+    },
+    {
+      "day": 20420,
+      "latest_allowed_source_day": 20418,
+      "strict_calibration_games": 6068
+    },
+    {
+      "day": 20421,
+      "latest_allowed_source_day": 20419,
+      "strict_calibration_games": 6107
+    },
+    {
+      "day": 20422,
+      "latest_allowed_source_day": 20420,
+      "strict_calibration_games": 6148
+    },
+    {
+      "day": 20423,
+      "latest_allowed_source_day": 20421,
+      "strict_calibration_games": 6201
+    },
+    {
+      "day": 20424,
+      "latest_allowed_source_day": 20422,
+      "strict_calibration_games": 6228
+    },
+    {
+      "day": 20425,
+      "latest_allowed_source_day": 20423,
+      "strict_calibration_games": 6229
+    },
+    {
+      "day": 20426,
+      "latest_allowed_source_day": 20424,
+      "strict_calibration_games": 6241
+    },
+    {
+      "day": 20427,
+      "latest_allowed_source_day": 20425,
+      "strict_calibration_games": 6289
+    },
+    {
+      "day": 20428,
+      "latest_allowed_source_day": 20426,
+      "strict_calibration_games": 6347
+    },
+    {
+      "day": 20429,
+      "latest_allowed_source_day": 20427,
+      "strict_calibration_games": 6354
+    },
+    {
+      "day": 20430,
+      "latest_allowed_source_day": 20428,
+      "strict_calibration_games": 6442
+    },
+    {
+      "day": 20431,
+      "latest_allowed_source_day": 20429,
+      "strict_calibration_games": 6498
+    },
+    {
+      "day": 20432,
+      "latest_allowed_source_day": 20430,
+      "strict_calibration_games": 6502
+    },
+    {
+      "day": 20433,
+      "latest_allowed_source_day": 20431,
+      "strict_calibration_games": 6510
+    },
+    {
+      "day": 20434,
+      "latest_allowed_source_day": 20432,
+      "strict_calibration_games": 6531
+    },
+    {
+      "day": 20435,
+      "latest_allowed_source_day": 20433,
+      "strict_calibration_games": 6552
+    },
+    {
+      "day": 20436,
+      "latest_allowed_source_day": 20434,
+      "strict_calibration_games": 6560
+    },
+    {
+      "day": 20437,
+      "latest_allowed_source_day": 20435,
+      "strict_calibration_games": 6629
+    },
+    {
+      "day": 20438,
+      "latest_allowed_source_day": 20436,
+      "strict_calibration_games": 6666
+    },
+    {
+      "day": 20439,
+      "latest_allowed_source_day": 20437,
+      "strict_calibration_games": 6667
+    },
+    {
+      "day": 20440,
+      "latest_allowed_source_day": 20438,
+      "strict_calibration_games": 6678
+    },
+    {
+      "day": 20441,
+      "latest_allowed_source_day": 20439,
+      "strict_calibration_games": 6711
+    },
+    {
+      "day": 20442,
+      "latest_allowed_source_day": 20440,
+      "strict_calibration_games": 6756
+    },
+    {
+      "day": 20443,
+      "latest_allowed_source_day": 20441,
+      "strict_calibration_games": 6780
+    },
+    {
+      "day": 20444,
+      "latest_allowed_source_day": 20442,
+      "strict_calibration_games": 6837
+    },
+    {
+      "day": 20445,
+      "latest_allowed_source_day": 20443,
+      "strict_calibration_games": 6894
+    },
+    {
+      "day": 20446,
+      "latest_allowed_source_day": 20444,
+      "strict_calibration_games": 6909
+    },
+    {
+      "day": 20450,
+      "latest_allowed_source_day": 20448,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20451,
+      "latest_allowed_source_day": 20449,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20452,
+      "latest_allowed_source_day": 20450,
+      "strict_calibration_games": 6962
+    },
+    {
+      "day": 20453,
+      "latest_allowed_source_day": 20451,
+      "strict_calibration_games": 6975
+    },
+    {
+      "day": 20454,
+      "latest_allowed_source_day": 20452,
+      "strict_calibration_games": 7025
+    },
+    {
+      "day": 20455,
+      "latest_allowed_source_day": 20453,
+      "strict_calibration_games": 7086
+    },
+    {
+      "day": 20456,
+      "latest_allowed_source_day": 20454,
+      "strict_calibration_games": 7111
+    },
+    {
+      "day": 20457,
+      "latest_allowed_source_day": 20455,
+      "strict_calibration_games": 7127
+    },
+    {
+      "day": 20458,
+      "latest_allowed_source_day": 20456,
+      "strict_calibration_games": 7246
+    },
+    {
+      "day": 20459,
+      "latest_allowed_source_day": 20457,
+      "strict_calibration_games": 7290
+    },
+    {
+      "day": 20460,
+      "latest_allowed_source_day": 20458,
+      "strict_calibration_games": 7299
+    },
+    {
+      "day": 20461,
+      "latest_allowed_source_day": 20459,
+      "strict_calibration_games": 7312
+    },
+    {
+      "day": 20462,
+      "latest_allowed_source_day": 20460,
+      "strict_calibration_games": 7345
+    },
+    {
+      "day": 20463,
+      "latest_allowed_source_day": 20461,
+      "strict_calibration_games": 7393
+    },
+    {
+      "day": 20464,
+      "latest_allowed_source_day": 20462,
+      "strict_calibration_games": 7440
+    },
+    {
+      "day": 20465,
+      "latest_allowed_source_day": 20463,
+      "strict_calibration_games": 7565
+    },
+    {
+      "day": 20466,
+      "latest_allowed_source_day": 20464,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20467,
+      "latest_allowed_source_day": 20465,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20468,
+      "latest_allowed_source_day": 20466,
+      "strict_calibration_games": 7624
+    },
+    {
+      "day": 20469,
+      "latest_allowed_source_day": 20467,
+      "strict_calibration_games": 7658
+    },
+    {
+      "day": 20470,
+      "latest_allowed_source_day": 20468,
+      "strict_calibration_games": 7715
+    },
+    {
+      "day": 20471,
+      "latest_allowed_source_day": 20469,
+      "strict_calibration_games": 7755
+    },
+    {
+      "day": 20472,
+      "latest_allowed_source_day": 20470,
+      "strict_calibration_games": 7870
+    },
+    {
+      "day": 20473,
+      "latest_allowed_source_day": 20471,
+      "strict_calibration_games": 7908
+    },
+    {
+      "day": 20474,
+      "latest_allowed_source_day": 20472,
+      "strict_calibration_games": 7934
+    },
+    {
+      "day": 20475,
+      "latest_allowed_source_day": 20473,
+      "strict_calibration_games": 7945
+    },
+    {
+      "day": 20476,
+      "latest_allowed_source_day": 20474,
+      "strict_calibration_games": 7979
+    },
+    {
+      "day": 20477,
+      "latest_allowed_source_day": 20475,
+      "strict_calibration_games": 8033
+    },
+    {
+      "day": 20478,
+      "latest_allowed_source_day": 20476,
+      "strict_calibration_games": 8077
+    },
+    {
+      "day": 20479,
+      "latest_allowed_source_day": 20477,
+      "strict_calibration_games": 8184
+    },
+    {
+      "day": 20480,
+      "latest_allowed_source_day": 20478,
+      "strict_calibration_games": 8208
+    },
+    {
+      "day": 20481,
+      "latest_allowed_source_day": 20479,
+      "strict_calibration_games": 8209
+    },
+    {
+      "day": 20482,
+      "latest_allowed_source_day": 20480,
+      "strict_calibration_games": 8222
+    },
+    {
+      "day": 20483,
+      "latest_allowed_source_day": 20481,
+      "strict_calibration_games": 8251
+    },
+    {
+      "day": 20484,
+      "latest_allowed_source_day": 20482,
+      "strict_calibration_games": 8300
+    },
+    {
+      "day": 20485,
+      "latest_allowed_source_day": 20483,
+      "strict_calibration_games": 8346
+    },
+    {
+      "day": 20486,
+      "latest_allowed_source_day": 20484,
+      "strict_calibration_games": 8461
+    },
+    {
+      "day": 20487,
+      "latest_allowed_source_day": 20485,
+      "strict_calibration_games": 8506
+    },
+    {
+      "day": 20488,
+      "latest_allowed_source_day": 20486,
+      "strict_calibration_games": 8510
+    },
+    {
+      "day": 20489,
+      "latest_allowed_source_day": 20487,
+      "strict_calibration_games": 8527
+    },
+    {
+      "day": 20490,
+      "latest_allowed_source_day": 20488,
+      "strict_calibration_games": 8557
+    },
+    {
+      "day": 20491,
+      "latest_allowed_source_day": 20489,
+      "strict_calibration_games": 8612
+    },
+    {
+      "day": 20492,
+      "latest_allowed_source_day": 20490,
+      "strict_calibration_games": 8656
+    },
+    {
+      "day": 20493,
+      "latest_allowed_source_day": 20491,
+      "strict_calibration_games": 8768
+    },
+    {
+      "day": 20494,
+      "latest_allowed_source_day": 20492,
+      "strict_calibration_games": 8809
+    },
+    {
+      "day": 20495,
+      "latest_allowed_source_day": 20493,
+      "strict_calibration_games": 8813
+    },
+    {
+      "day": 20496,
+      "latest_allowed_source_day": 20494,
+      "strict_calibration_games": 8832
+    },
+    {
+      "day": 20497,
+      "latest_allowed_source_day": 20495,
+      "strict_calibration_games": 8854
+    },
+    {
+      "day": 20498,
+      "latest_allowed_source_day": 20496,
+      "strict_calibration_games": 8903
+    },
+    {
+      "day": 20499,
+      "latest_allowed_source_day": 20497,
+      "strict_calibration_games": 8950
+    },
+    {
+      "day": 20500,
+      "latest_allowed_source_day": 20498,
+      "strict_calibration_games": 9057
+    },
+    {
+      "day": 20501,
+      "latest_allowed_source_day": 20499,
+      "strict_calibration_games": 9105
+    },
+    {
+      "day": 20502,
+      "latest_allowed_source_day": 20500,
+      "strict_calibration_games": 9107
+    },
+    {
+      "day": 20503,
+      "latest_allowed_source_day": 20501,
+      "strict_calibration_games": 9129
+    },
+    {
+      "day": 20504,
+      "latest_allowed_source_day": 20502,
+      "strict_calibration_games": 9155
+    },
+    {
+      "day": 20505,
+      "latest_allowed_source_day": 20503,
+      "strict_calibration_games": 9209
+    },
+    {
+      "day": 20506,
+      "latest_allowed_source_day": 20504,
+      "strict_calibration_games": 9249
+    },
+    {
+      "day": 20508,
+      "latest_allowed_source_day": 20506,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20509,
+      "latest_allowed_source_day": 20507,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20510,
+      "latest_allowed_source_day": 20508,
+      "strict_calibration_games": 9419
+    },
+    {
+      "day": 20511,
+      "latest_allowed_source_day": 20509,
+      "strict_calibration_games": 9450
+    },
+    {
+      "day": 20512,
+      "latest_allowed_source_day": 20510,
+      "strict_calibration_games": 9504
+    },
+    {
+      "day": 20513,
+      "latest_allowed_source_day": 20511,
+      "strict_calibration_games": 9552
+    },
+    {
+      "day": 20514,
+      "latest_allowed_source_day": 20512,
+      "strict_calibration_games": 9672
+    },
+    {
+      "day": 20515,
+      "latest_allowed_source_day": 20513,
+      "strict_calibration_games": 9715
+    },
+    {
+      "day": 20516,
+      "latest_allowed_source_day": 20514,
+      "strict_calibration_games": 9718
+    },
+    {
+      "day": 20517,
+      "latest_allowed_source_day": 20515,
+      "strict_calibration_games": 9741
+    },
+    {
+      "day": 20518,
+      "latest_allowed_source_day": 20516,
+      "strict_calibration_games": 9788
+    },
+    {
+      "day": 20519,
+      "latest_allowed_source_day": 20517,
+      "strict_calibration_games": 9822
+    },
+    {
+      "day": 20520,
+      "latest_allowed_source_day": 20518,
+      "strict_calibration_games": 9873
+    },
+    {
+      "day": 20521,
+      "latest_allowed_source_day": 20519,
+      "strict_calibration_games": 9952
+    },
+    {
+      "day": 20522,
+      "latest_allowed_source_day": 20520,
+      "strict_calibration_games": 10001
+    },
+    {
+      "day": 20523,
+      "latest_allowed_source_day": 20521,
+      "strict_calibration_games": 10013
+    },
+    {
+      "day": 20524,
+      "latest_allowed_source_day": 20522,
+      "strict_calibration_games": 10036
+    },
+    {
+      "day": 20525,
+      "latest_allowed_source_day": 20523,
+      "strict_calibration_games": 10065
+    },
+    {
+      "day": 20526,
+      "latest_allowed_source_day": 20524,
+      "strict_calibration_games": 10107
+    },
+    {
+      "day": 20527,
+      "latest_allowed_source_day": 20525,
+      "strict_calibration_games": 10140
+    },
+    {
+      "day": 20529,
+      "latest_allowed_source_day": 20527,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20530,
+      "latest_allowed_source_day": 20528,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20531,
+      "latest_allowed_source_day": 20529,
+      "strict_calibration_games": 10181
+    },
+    {
+      "day": 20532,
+      "latest_allowed_source_day": 20530,
+      "strict_calibration_games": 10187
+    },
+    {
+      "day": 20533,
+      "latest_allowed_source_day": 20531,
+      "strict_calibration_games": 10205
+    },
+    {
+      "day": 20534,
+      "latest_allowed_source_day": 20532,
+      "strict_calibration_games": 10218
+    },
+    {
+      "day": 20535,
+      "latest_allowed_source_day": 20533,
+      "strict_calibration_games": 10227
+    },
+    {
+      "day": 20536,
+      "latest_allowed_source_day": 20534,
+      "strict_calibration_games": 10238
+    },
+    {
+      "day": 20537,
+      "latest_allowed_source_day": 20535,
+      "strict_calibration_games": 10243
+    },
+    {
+      "day": 20538,
+      "latest_allowed_source_day": 20536,
+      "strict_calibration_games": 10244
+    },
+    {
+      "day": 20539,
+      "latest_allowed_source_day": 20537,
+      "strict_calibration_games": 10246
+    },
+    {
+      "day": 20540,
+      "latest_allowed_source_day": 20538,
+      "strict_calibration_games": 10249
+    },
+    {
+      "day": 20541,
+      "latest_allowed_source_day": 20539,
+      "strict_calibration_games": 10253
+    },
+    {
+      "day": 20545,
+      "latest_allowed_source_day": 20543,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20546,
+      "latest_allowed_source_day": 20544,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20547,
+      "latest_allowed_source_day": 20545,
+      "strict_calibration_games": 10262
+    },
+    {
+      "day": 20548,
+      "latest_allowed_source_day": 20546,
+      "strict_calibration_games": 10265
+    },
+    {
+      "day": 20549,
+      "latest_allowed_source_day": 20547,
+      "strict_calibration_games": 10268
+    },
+    {
+      "day": 20550,
+      "latest_allowed_source_day": 20548,
+      "strict_calibration_games": 10270
+    }
+  ],
+  "components_half_joint": [
+    {
+      "day": 20395,
+      "latest_allowed_source_day": 20393,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20396,
+      "latest_allowed_source_day": 20394,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20397,
+      "latest_allowed_source_day": 20395,
+      "strict_calibration_games": 5125
+    },
+    {
+      "day": 20398,
+      "latest_allowed_source_day": 20396,
+      "strict_calibration_games": 5211
+    },
+    {
+      "day": 20399,
+      "latest_allowed_source_day": 20397,
+      "strict_calibration_games": 5232
+    },
+    {
+      "day": 20400,
+      "latest_allowed_source_day": 20398,
+      "strict_calibration_games": 5243
+    },
+    {
+      "day": 20401,
+      "latest_allowed_source_day": 20399,
+      "strict_calibration_games": 5270
+    },
+    {
+      "day": 20402,
+      "latest_allowed_source_day": 20400,
+      "strict_calibration_games": 5349
+    },
+    {
+      "day": 20403,
+      "latest_allowed_source_day": 20401,
+      "strict_calibration_games": 5388
+    },
+    {
+      "day": 20404,
+      "latest_allowed_source_day": 20402,
+      "strict_calibration_games": 5392
+    },
+    {
+      "day": 20405,
+      "latest_allowed_source_day": 20403,
+      "strict_calibration_games": 5417
+    },
+    {
+      "day": 20406,
+      "latest_allowed_source_day": 20404,
+      "strict_calibration_games": 5470
+    },
+    {
+      "day": 20407,
+      "latest_allowed_source_day": 20405,
+      "strict_calibration_games": 5508
+    },
+    {
+      "day": 20408,
+      "latest_allowed_source_day": 20406,
+      "strict_calibration_games": 5522
+    },
+    {
+      "day": 20409,
+      "latest_allowed_source_day": 20407,
+      "strict_calibration_games": 5604
+    },
+    {
+      "day": 20410,
+      "latest_allowed_source_day": 20408,
+      "strict_calibration_games": 5649
+    },
+    {
+      "day": 20411,
+      "latest_allowed_source_day": 20409,
+      "strict_calibration_games": 5653
+    },
+    {
+      "day": 20412,
+      "latest_allowed_source_day": 20410,
+      "strict_calibration_games": 5679
+    },
+    {
+      "day": 20413,
+      "latest_allowed_source_day": 20411,
+      "strict_calibration_games": 5729
+    },
+    {
+      "day": 20414,
+      "latest_allowed_source_day": 20412,
+      "strict_calibration_games": 5767
+    },
+    {
+      "day": 20415,
+      "latest_allowed_source_day": 20413,
+      "strict_calibration_games": 5809
+    },
+    {
+      "day": 20416,
+      "latest_allowed_source_day": 20414,
+      "strict_calibration_games": 5876
+    },
+    {
+      "day": 20417,
+      "latest_allowed_source_day": 20415,
+      "strict_calibration_games": 5919
+    },
+    {
+      "day": 20418,
+      "latest_allowed_source_day": 20416,
+      "strict_calibration_games": 5949
+    },
+    {
+      "day": 20419,
+      "latest_allowed_source_day": 20417,
+      "strict_calibration_games": 6001
+    },
+    {
+      "day": 20420,
+      "latest_allowed_source_day": 20418,
+      "strict_calibration_games": 6068
+    },
+    {
+      "day": 20421,
+      "latest_allowed_source_day": 20419,
+      "strict_calibration_games": 6107
+    },
+    {
+      "day": 20422,
+      "latest_allowed_source_day": 20420,
+      "strict_calibration_games": 6148
+    },
+    {
+      "day": 20423,
+      "latest_allowed_source_day": 20421,
+      "strict_calibration_games": 6201
+    },
+    {
+      "day": 20424,
+      "latest_allowed_source_day": 20422,
+      "strict_calibration_games": 6228
+    },
+    {
+      "day": 20425,
+      "latest_allowed_source_day": 20423,
+      "strict_calibration_games": 6229
+    },
+    {
+      "day": 20426,
+      "latest_allowed_source_day": 20424,
+      "strict_calibration_games": 6241
+    },
+    {
+      "day": 20427,
+      "latest_allowed_source_day": 20425,
+      "strict_calibration_games": 6289
+    },
+    {
+      "day": 20428,
+      "latest_allowed_source_day": 20426,
+      "strict_calibration_games": 6347
+    },
+    {
+      "day": 20429,
+      "latest_allowed_source_day": 20427,
+      "strict_calibration_games": 6354
+    },
+    {
+      "day": 20430,
+      "latest_allowed_source_day": 20428,
+      "strict_calibration_games": 6442
+    },
+    {
+      "day": 20431,
+      "latest_allowed_source_day": 20429,
+      "strict_calibration_games": 6498
+    },
+    {
+      "day": 20432,
+      "latest_allowed_source_day": 20430,
+      "strict_calibration_games": 6502
+    },
+    {
+      "day": 20433,
+      "latest_allowed_source_day": 20431,
+      "strict_calibration_games": 6510
+    },
+    {
+      "day": 20434,
+      "latest_allowed_source_day": 20432,
+      "strict_calibration_games": 6531
+    },
+    {
+      "day": 20435,
+      "latest_allowed_source_day": 20433,
+      "strict_calibration_games": 6552
+    },
+    {
+      "day": 20436,
+      "latest_allowed_source_day": 20434,
+      "strict_calibration_games": 6560
+    },
+    {
+      "day": 20437,
+      "latest_allowed_source_day": 20435,
+      "strict_calibration_games": 6629
+    },
+    {
+      "day": 20438,
+      "latest_allowed_source_day": 20436,
+      "strict_calibration_games": 6666
+    },
+    {
+      "day": 20439,
+      "latest_allowed_source_day": 20437,
+      "strict_calibration_games": 6667
+    },
+    {
+      "day": 20440,
+      "latest_allowed_source_day": 20438,
+      "strict_calibration_games": 6678
+    },
+    {
+      "day": 20441,
+      "latest_allowed_source_day": 20439,
+      "strict_calibration_games": 6711
+    },
+    {
+      "day": 20442,
+      "latest_allowed_source_day": 20440,
+      "strict_calibration_games": 6756
+    },
+    {
+      "day": 20443,
+      "latest_allowed_source_day": 20441,
+      "strict_calibration_games": 6780
+    },
+    {
+      "day": 20444,
+      "latest_allowed_source_day": 20442,
+      "strict_calibration_games": 6837
+    },
+    {
+      "day": 20445,
+      "latest_allowed_source_day": 20443,
+      "strict_calibration_games": 6894
+    },
+    {
+      "day": 20446,
+      "latest_allowed_source_day": 20444,
+      "strict_calibration_games": 6909
+    },
+    {
+      "day": 20450,
+      "latest_allowed_source_day": 20448,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20451,
+      "latest_allowed_source_day": 20449,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20452,
+      "latest_allowed_source_day": 20450,
+      "strict_calibration_games": 6962
+    },
+    {
+      "day": 20453,
+      "latest_allowed_source_day": 20451,
+      "strict_calibration_games": 6975
+    },
+    {
+      "day": 20454,
+      "latest_allowed_source_day": 20452,
+      "strict_calibration_games": 7025
+    },
+    {
+      "day": 20455,
+      "latest_allowed_source_day": 20453,
+      "strict_calibration_games": 7086
+    },
+    {
+      "day": 20456,
+      "latest_allowed_source_day": 20454,
+      "strict_calibration_games": 7111
+    },
+    {
+      "day": 20457,
+      "latest_allowed_source_day": 20455,
+      "strict_calibration_games": 7127
+    },
+    {
+      "day": 20458,
+      "latest_allowed_source_day": 20456,
+      "strict_calibration_games": 7246
+    },
+    {
+      "day": 20459,
+      "latest_allowed_source_day": 20457,
+      "strict_calibration_games": 7290
+    },
+    {
+      "day": 20460,
+      "latest_allowed_source_day": 20458,
+      "strict_calibration_games": 7299
+    },
+    {
+      "day": 20461,
+      "latest_allowed_source_day": 20459,
+      "strict_calibration_games": 7312
+    },
+    {
+      "day": 20462,
+      "latest_allowed_source_day": 20460,
+      "strict_calibration_games": 7345
+    },
+    {
+      "day": 20463,
+      "latest_allowed_source_day": 20461,
+      "strict_calibration_games": 7393
+    },
+    {
+      "day": 20464,
+      "latest_allowed_source_day": 20462,
+      "strict_calibration_games": 7440
+    },
+    {
+      "day": 20465,
+      "latest_allowed_source_day": 20463,
+      "strict_calibration_games": 7565
+    },
+    {
+      "day": 20466,
+      "latest_allowed_source_day": 20464,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20467,
+      "latest_allowed_source_day": 20465,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20468,
+      "latest_allowed_source_day": 20466,
+      "strict_calibration_games": 7624
+    },
+    {
+      "day": 20469,
+      "latest_allowed_source_day": 20467,
+      "strict_calibration_games": 7658
+    },
+    {
+      "day": 20470,
+      "latest_allowed_source_day": 20468,
+      "strict_calibration_games": 7715
+    },
+    {
+      "day": 20471,
+      "latest_allowed_source_day": 20469,
+      "strict_calibration_games": 7755
+    },
+    {
+      "day": 20472,
+      "latest_allowed_source_day": 20470,
+      "strict_calibration_games": 7870
+    },
+    {
+      "day": 20473,
+      "latest_allowed_source_day": 20471,
+      "strict_calibration_games": 7908
+    },
+    {
+      "day": 20474,
+      "latest_allowed_source_day": 20472,
+      "strict_calibration_games": 7934
+    },
+    {
+      "day": 20475,
+      "latest_allowed_source_day": 20473,
+      "strict_calibration_games": 7945
+    },
+    {
+      "day": 20476,
+      "latest_allowed_source_day": 20474,
+      "strict_calibration_games": 7979
+    },
+    {
+      "day": 20477,
+      "latest_allowed_source_day": 20475,
+      "strict_calibration_games": 8033
+    },
+    {
+      "day": 20478,
+      "latest_allowed_source_day": 20476,
+      "strict_calibration_games": 8077
+    },
+    {
+      "day": 20479,
+      "latest_allowed_source_day": 20477,
+      "strict_calibration_games": 8184
+    },
+    {
+      "day": 20480,
+      "latest_allowed_source_day": 20478,
+      "strict_calibration_games": 8208
+    },
+    {
+      "day": 20481,
+      "latest_allowed_source_day": 20479,
+      "strict_calibration_games": 8209
+    },
+    {
+      "day": 20482,
+      "latest_allowed_source_day": 20480,
+      "strict_calibration_games": 8222
+    },
+    {
+      "day": 20483,
+      "latest_allowed_source_day": 20481,
+      "strict_calibration_games": 8251
+    },
+    {
+      "day": 20484,
+      "latest_allowed_source_day": 20482,
+      "strict_calibration_games": 8300
+    },
+    {
+      "day": 20485,
+      "latest_allowed_source_day": 20483,
+      "strict_calibration_games": 8346
+    },
+    {
+      "day": 20486,
+      "latest_allowed_source_day": 20484,
+      "strict_calibration_games": 8461
+    },
+    {
+      "day": 20487,
+      "latest_allowed_source_day": 20485,
+      "strict_calibration_games": 8506
+    },
+    {
+      "day": 20488,
+      "latest_allowed_source_day": 20486,
+      "strict_calibration_games": 8510
+    },
+    {
+      "day": 20489,
+      "latest_allowed_source_day": 20487,
+      "strict_calibration_games": 8527
+    },
+    {
+      "day": 20490,
+      "latest_allowed_source_day": 20488,
+      "strict_calibration_games": 8557
+    },
+    {
+      "day": 20491,
+      "latest_allowed_source_day": 20489,
+      "strict_calibration_games": 8612
+    },
+    {
+      "day": 20492,
+      "latest_allowed_source_day": 20490,
+      "strict_calibration_games": 8656
+    },
+    {
+      "day": 20493,
+      "latest_allowed_source_day": 20491,
+      "strict_calibration_games": 8768
+    },
+    {
+      "day": 20494,
+      "latest_allowed_source_day": 20492,
+      "strict_calibration_games": 8809
+    },
+    {
+      "day": 20495,
+      "latest_allowed_source_day": 20493,
+      "strict_calibration_games": 8813
+    },
+    {
+      "day": 20496,
+      "latest_allowed_source_day": 20494,
+      "strict_calibration_games": 8832
+    },
+    {
+      "day": 20497,
+      "latest_allowed_source_day": 20495,
+      "strict_calibration_games": 8854
+    },
+    {
+      "day": 20498,
+      "latest_allowed_source_day": 20496,
+      "strict_calibration_games": 8903
+    },
+    {
+      "day": 20499,
+      "latest_allowed_source_day": 20497,
+      "strict_calibration_games": 8950
+    },
+    {
+      "day": 20500,
+      "latest_allowed_source_day": 20498,
+      "strict_calibration_games": 9057
+    },
+    {
+      "day": 20501,
+      "latest_allowed_source_day": 20499,
+      "strict_calibration_games": 9105
+    },
+    {
+      "day": 20502,
+      "latest_allowed_source_day": 20500,
+      "strict_calibration_games": 9107
+    },
+    {
+      "day": 20503,
+      "latest_allowed_source_day": 20501,
+      "strict_calibration_games": 9129
+    },
+    {
+      "day": 20504,
+      "latest_allowed_source_day": 20502,
+      "strict_calibration_games": 9155
+    },
+    {
+      "day": 20505,
+      "latest_allowed_source_day": 20503,
+      "strict_calibration_games": 9209
+    },
+    {
+      "day": 20506,
+      "latest_allowed_source_day": 20504,
+      "strict_calibration_games": 9249
+    },
+    {
+      "day": 20508,
+      "latest_allowed_source_day": 20506,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20509,
+      "latest_allowed_source_day": 20507,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20510,
+      "latest_allowed_source_day": 20508,
+      "strict_calibration_games": 9419
+    },
+    {
+      "day": 20511,
+      "latest_allowed_source_day": 20509,
+      "strict_calibration_games": 9450
+    },
+    {
+      "day": 20512,
+      "latest_allowed_source_day": 20510,
+      "strict_calibration_games": 9504
+    },
+    {
+      "day": 20513,
+      "latest_allowed_source_day": 20511,
+      "strict_calibration_games": 9552
+    },
+    {
+      "day": 20514,
+      "latest_allowed_source_day": 20512,
+      "strict_calibration_games": 9672
+    },
+    {
+      "day": 20515,
+      "latest_allowed_source_day": 20513,
+      "strict_calibration_games": 9715
+    },
+    {
+      "day": 20516,
+      "latest_allowed_source_day": 20514,
+      "strict_calibration_games": 9718
+    },
+    {
+      "day": 20517,
+      "latest_allowed_source_day": 20515,
+      "strict_calibration_games": 9741
+    },
+    {
+      "day": 20518,
+      "latest_allowed_source_day": 20516,
+      "strict_calibration_games": 9788
+    },
+    {
+      "day": 20519,
+      "latest_allowed_source_day": 20517,
+      "strict_calibration_games": 9822
+    },
+    {
+      "day": 20520,
+      "latest_allowed_source_day": 20518,
+      "strict_calibration_games": 9873
+    },
+    {
+      "day": 20521,
+      "latest_allowed_source_day": 20519,
+      "strict_calibration_games": 9952
+    },
+    {
+      "day": 20522,
+      "latest_allowed_source_day": 20520,
+      "strict_calibration_games": 10001
+    },
+    {
+      "day": 20523,
+      "latest_allowed_source_day": 20521,
+      "strict_calibration_games": 10013
+    },
+    {
+      "day": 20524,
+      "latest_allowed_source_day": 20522,
+      "strict_calibration_games": 10036
+    },
+    {
+      "day": 20525,
+      "latest_allowed_source_day": 20523,
+      "strict_calibration_games": 10065
+    },
+    {
+      "day": 20526,
+      "latest_allowed_source_day": 20524,
+      "strict_calibration_games": 10107
+    },
+    {
+      "day": 20527,
+      "latest_allowed_source_day": 20525,
+      "strict_calibration_games": 10140
+    },
+    {
+      "day": 20529,
+      "latest_allowed_source_day": 20527,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20530,
+      "latest_allowed_source_day": 20528,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20531,
+      "latest_allowed_source_day": 20529,
+      "strict_calibration_games": 10181
+    },
+    {
+      "day": 20532,
+      "latest_allowed_source_day": 20530,
+      "strict_calibration_games": 10187
+    },
+    {
+      "day": 20533,
+      "latest_allowed_source_day": 20531,
+      "strict_calibration_games": 10205
+    },
+    {
+      "day": 20534,
+      "latest_allowed_source_day": 20532,
+      "strict_calibration_games": 10218
+    },
+    {
+      "day": 20535,
+      "latest_allowed_source_day": 20533,
+      "strict_calibration_games": 10227
+    },
+    {
+      "day": 20536,
+      "latest_allowed_source_day": 20534,
+      "strict_calibration_games": 10238
+    },
+    {
+      "day": 20537,
+      "latest_allowed_source_day": 20535,
+      "strict_calibration_games": 10243
+    },
+    {
+      "day": 20538,
+      "latest_allowed_source_day": 20536,
+      "strict_calibration_games": 10244
+    },
+    {
+      "day": 20539,
+      "latest_allowed_source_day": 20537,
+      "strict_calibration_games": 10246
+    },
+    {
+      "day": 20540,
+      "latest_allowed_source_day": 20538,
+      "strict_calibration_games": 10249
+    },
+    {
+      "day": 20541,
+      "latest_allowed_source_day": 20539,
+      "strict_calibration_games": 10253
+    },
+    {
+      "day": 20545,
+      "latest_allowed_source_day": 20543,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20546,
+      "latest_allowed_source_day": 20544,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20547,
+      "latest_allowed_source_day": 20545,
+      "strict_calibration_games": 10262
+    },
+    {
+      "day": 20548,
+      "latest_allowed_source_day": 20546,
+      "strict_calibration_games": 10265
+    },
+    {
+      "day": 20549,
+      "latest_allowed_source_day": 20547,
+      "strict_calibration_games": 10268
+    },
+    {
+      "day": 20550,
+      "latest_allowed_source_day": 20548,
+      "strict_calibration_games": 10270
+    }
+  ],
+  "components_joint": [
+    {
+      "day": 20395,
+      "latest_allowed_source_day": 20393,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20396,
+      "latest_allowed_source_day": 20394,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20397,
+      "latest_allowed_source_day": 20395,
+      "strict_calibration_games": 5125
+    },
+    {
+      "day": 20398,
+      "latest_allowed_source_day": 20396,
+      "strict_calibration_games": 5211
+    },
+    {
+      "day": 20399,
+      "latest_allowed_source_day": 20397,
+      "strict_calibration_games": 5232
+    },
+    {
+      "day": 20400,
+      "latest_allowed_source_day": 20398,
+      "strict_calibration_games": 5243
+    },
+    {
+      "day": 20401,
+      "latest_allowed_source_day": 20399,
+      "strict_calibration_games": 5270
+    },
+    {
+      "day": 20402,
+      "latest_allowed_source_day": 20400,
+      "strict_calibration_games": 5349
+    },
+    {
+      "day": 20403,
+      "latest_allowed_source_day": 20401,
+      "strict_calibration_games": 5388
+    },
+    {
+      "day": 20404,
+      "latest_allowed_source_day": 20402,
+      "strict_calibration_games": 5392
+    },
+    {
+      "day": 20405,
+      "latest_allowed_source_day": 20403,
+      "strict_calibration_games": 5417
+    },
+    {
+      "day": 20406,
+      "latest_allowed_source_day": 20404,
+      "strict_calibration_games": 5470
+    },
+    {
+      "day": 20407,
+      "latest_allowed_source_day": 20405,
+      "strict_calibration_games": 5508
+    },
+    {
+      "day": 20408,
+      "latest_allowed_source_day": 20406,
+      "strict_calibration_games": 5522
+    },
+    {
+      "day": 20409,
+      "latest_allowed_source_day": 20407,
+      "strict_calibration_games": 5604
+    },
+    {
+      "day": 20410,
+      "latest_allowed_source_day": 20408,
+      "strict_calibration_games": 5649
+    },
+    {
+      "day": 20411,
+      "latest_allowed_source_day": 20409,
+      "strict_calibration_games": 5653
+    },
+    {
+      "day": 20412,
+      "latest_allowed_source_day": 20410,
+      "strict_calibration_games": 5679
+    },
+    {
+      "day": 20413,
+      "latest_allowed_source_day": 20411,
+      "strict_calibration_games": 5729
+    },
+    {
+      "day": 20414,
+      "latest_allowed_source_day": 20412,
+      "strict_calibration_games": 5767
+    },
+    {
+      "day": 20415,
+      "latest_allowed_source_day": 20413,
+      "strict_calibration_games": 5809
+    },
+    {
+      "day": 20416,
+      "latest_allowed_source_day": 20414,
+      "strict_calibration_games": 5876
+    },
+    {
+      "day": 20417,
+      "latest_allowed_source_day": 20415,
+      "strict_calibration_games": 5919
+    },
+    {
+      "day": 20418,
+      "latest_allowed_source_day": 20416,
+      "strict_calibration_games": 5949
+    },
+    {
+      "day": 20419,
+      "latest_allowed_source_day": 20417,
+      "strict_calibration_games": 6001
+    },
+    {
+      "day": 20420,
+      "latest_allowed_source_day": 20418,
+      "strict_calibration_games": 6068
+    },
+    {
+      "day": 20421,
+      "latest_allowed_source_day": 20419,
+      "strict_calibration_games": 6107
+    },
+    {
+      "day": 20422,
+      "latest_allowed_source_day": 20420,
+      "strict_calibration_games": 6148
+    },
+    {
+      "day": 20423,
+      "latest_allowed_source_day": 20421,
+      "strict_calibration_games": 6201
+    },
+    {
+      "day": 20424,
+      "latest_allowed_source_day": 20422,
+      "strict_calibration_games": 6228
+    },
+    {
+      "day": 20425,
+      "latest_allowed_source_day": 20423,
+      "strict_calibration_games": 6229
+    },
+    {
+      "day": 20426,
+      "latest_allowed_source_day": 20424,
+      "strict_calibration_games": 6241
+    },
+    {
+      "day": 20427,
+      "latest_allowed_source_day": 20425,
+      "strict_calibration_games": 6289
+    },
+    {
+      "day": 20428,
+      "latest_allowed_source_day": 20426,
+      "strict_calibration_games": 6347
+    },
+    {
+      "day": 20429,
+      "latest_allowed_source_day": 20427,
+      "strict_calibration_games": 6354
+    },
+    {
+      "day": 20430,
+      "latest_allowed_source_day": 20428,
+      "strict_calibration_games": 6442
+    },
+    {
+      "day": 20431,
+      "latest_allowed_source_day": 20429,
+      "strict_calibration_games": 6498
+    },
+    {
+      "day": 20432,
+      "latest_allowed_source_day": 20430,
+      "strict_calibration_games": 6502
+    },
+    {
+      "day": 20433,
+      "latest_allowed_source_day": 20431,
+      "strict_calibration_games": 6510
+    },
+    {
+      "day": 20434,
+      "latest_allowed_source_day": 20432,
+      "strict_calibration_games": 6531
+    },
+    {
+      "day": 20435,
+      "latest_allowed_source_day": 20433,
+      "strict_calibration_games": 6552
+    },
+    {
+      "day": 20436,
+      "latest_allowed_source_day": 20434,
+      "strict_calibration_games": 6560
+    },
+    {
+      "day": 20437,
+      "latest_allowed_source_day": 20435,
+      "strict_calibration_games": 6629
+    },
+    {
+      "day": 20438,
+      "latest_allowed_source_day": 20436,
+      "strict_calibration_games": 6666
+    },
+    {
+      "day": 20439,
+      "latest_allowed_source_day": 20437,
+      "strict_calibration_games": 6667
+    },
+    {
+      "day": 20440,
+      "latest_allowed_source_day": 20438,
+      "strict_calibration_games": 6678
+    },
+    {
+      "day": 20441,
+      "latest_allowed_source_day": 20439,
+      "strict_calibration_games": 6711
+    },
+    {
+      "day": 20442,
+      "latest_allowed_source_day": 20440,
+      "strict_calibration_games": 6756
+    },
+    {
+      "day": 20443,
+      "latest_allowed_source_day": 20441,
+      "strict_calibration_games": 6780
+    },
+    {
+      "day": 20444,
+      "latest_allowed_source_day": 20442,
+      "strict_calibration_games": 6837
+    },
+    {
+      "day": 20445,
+      "latest_allowed_source_day": 20443,
+      "strict_calibration_games": 6894
+    },
+    {
+      "day": 20446,
+      "latest_allowed_source_day": 20444,
+      "strict_calibration_games": 6909
+    },
+    {
+      "day": 20450,
+      "latest_allowed_source_day": 20448,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20451,
+      "latest_allowed_source_day": 20449,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20452,
+      "latest_allowed_source_day": 20450,
+      "strict_calibration_games": 6962
+    },
+    {
+      "day": 20453,
+      "latest_allowed_source_day": 20451,
+      "strict_calibration_games": 6975
+    },
+    {
+      "day": 20454,
+      "latest_allowed_source_day": 20452,
+      "strict_calibration_games": 7025
+    },
+    {
+      "day": 20455,
+      "latest_allowed_source_day": 20453,
+      "strict_calibration_games": 7086
+    },
+    {
+      "day": 20456,
+      "latest_allowed_source_day": 20454,
+      "strict_calibration_games": 7111
+    },
+    {
+      "day": 20457,
+      "latest_allowed_source_day": 20455,
+      "strict_calibration_games": 7127
+    },
+    {
+      "day": 20458,
+      "latest_allowed_source_day": 20456,
+      "strict_calibration_games": 7246
+    },
+    {
+      "day": 20459,
+      "latest_allowed_source_day": 20457,
+      "strict_calibration_games": 7290
+    },
+    {
+      "day": 20460,
+      "latest_allowed_source_day": 20458,
+      "strict_calibration_games": 7299
+    },
+    {
+      "day": 20461,
+      "latest_allowed_source_day": 20459,
+      "strict_calibration_games": 7312
+    },
+    {
+      "day": 20462,
+      "latest_allowed_source_day": 20460,
+      "strict_calibration_games": 7345
+    },
+    {
+      "day": 20463,
+      "latest_allowed_source_day": 20461,
+      "strict_calibration_games": 7393
+    },
+    {
+      "day": 20464,
+      "latest_allowed_source_day": 20462,
+      "strict_calibration_games": 7440
+    },
+    {
+      "day": 20465,
+      "latest_allowed_source_day": 20463,
+      "strict_calibration_games": 7565
+    },
+    {
+      "day": 20466,
+      "latest_allowed_source_day": 20464,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20467,
+      "latest_allowed_source_day": 20465,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20468,
+      "latest_allowed_source_day": 20466,
+      "strict_calibration_games": 7624
+    },
+    {
+      "day": 20469,
+      "latest_allowed_source_day": 20467,
+      "strict_calibration_games": 7658
+    },
+    {
+      "day": 20470,
+      "latest_allowed_source_day": 20468,
+      "strict_calibration_games": 7715
+    },
+    {
+      "day": 20471,
+      "latest_allowed_source_day": 20469,
+      "strict_calibration_games": 7755
+    },
+    {
+      "day": 20472,
+      "latest_allowed_source_day": 20470,
+      "strict_calibration_games": 7870
+    },
+    {
+      "day": 20473,
+      "latest_allowed_source_day": 20471,
+      "strict_calibration_games": 7908
+    },
+    {
+      "day": 20474,
+      "latest_allowed_source_day": 20472,
+      "strict_calibration_games": 7934
+    },
+    {
+      "day": 20475,
+      "latest_allowed_source_day": 20473,
+      "strict_calibration_games": 7945
+    },
+    {
+      "day": 20476,
+      "latest_allowed_source_day": 20474,
+      "strict_calibration_games": 7979
+    },
+    {
+      "day": 20477,
+      "latest_allowed_source_day": 20475,
+      "strict_calibration_games": 8033
+    },
+    {
+      "day": 20478,
+      "latest_allowed_source_day": 20476,
+      "strict_calibration_games": 8077
+    },
+    {
+      "day": 20479,
+      "latest_allowed_source_day": 20477,
+      "strict_calibration_games": 8184
+    },
+    {
+      "day": 20480,
+      "latest_allowed_source_day": 20478,
+      "strict_calibration_games": 8208
+    },
+    {
+      "day": 20481,
+      "latest_allowed_source_day": 20479,
+      "strict_calibration_games": 8209
+    },
+    {
+      "day": 20482,
+      "latest_allowed_source_day": 20480,
+      "strict_calibration_games": 8222
+    },
+    {
+      "day": 20483,
+      "latest_allowed_source_day": 20481,
+      "strict_calibration_games": 8251
+    },
+    {
+      "day": 20484,
+      "latest_allowed_source_day": 20482,
+      "strict_calibration_games": 8300
+    },
+    {
+      "day": 20485,
+      "latest_allowed_source_day": 20483,
+      "strict_calibration_games": 8346
+    },
+    {
+      "day": 20486,
+      "latest_allowed_source_day": 20484,
+      "strict_calibration_games": 8461
+    },
+    {
+      "day": 20487,
+      "latest_allowed_source_day": 20485,
+      "strict_calibration_games": 8506
+    },
+    {
+      "day": 20488,
+      "latest_allowed_source_day": 20486,
+      "strict_calibration_games": 8510
+    },
+    {
+      "day": 20489,
+      "latest_allowed_source_day": 20487,
+      "strict_calibration_games": 8527
+    },
+    {
+      "day": 20490,
+      "latest_allowed_source_day": 20488,
+      "strict_calibration_games": 8557
+    },
+    {
+      "day": 20491,
+      "latest_allowed_source_day": 20489,
+      "strict_calibration_games": 8612
+    },
+    {
+      "day": 20492,
+      "latest_allowed_source_day": 20490,
+      "strict_calibration_games": 8656
+    },
+    {
+      "day": 20493,
+      "latest_allowed_source_day": 20491,
+      "strict_calibration_games": 8768
+    },
+    {
+      "day": 20494,
+      "latest_allowed_source_day": 20492,
+      "strict_calibration_games": 8809
+    },
+    {
+      "day": 20495,
+      "latest_allowed_source_day": 20493,
+      "strict_calibration_games": 8813
+    },
+    {
+      "day": 20496,
+      "latest_allowed_source_day": 20494,
+      "strict_calibration_games": 8832
+    },
+    {
+      "day": 20497,
+      "latest_allowed_source_day": 20495,
+      "strict_calibration_games": 8854
+    },
+    {
+      "day": 20498,
+      "latest_allowed_source_day": 20496,
+      "strict_calibration_games": 8903
+    },
+    {
+      "day": 20499,
+      "latest_allowed_source_day": 20497,
+      "strict_calibration_games": 8950
+    },
+    {
+      "day": 20500,
+      "latest_allowed_source_day": 20498,
+      "strict_calibration_games": 9057
+    },
+    {
+      "day": 20501,
+      "latest_allowed_source_day": 20499,
+      "strict_calibration_games": 9105
+    },
+    {
+      "day": 20502,
+      "latest_allowed_source_day": 20500,
+      "strict_calibration_games": 9107
+    },
+    {
+      "day": 20503,
+      "latest_allowed_source_day": 20501,
+      "strict_calibration_games": 9129
+    },
+    {
+      "day": 20504,
+      "latest_allowed_source_day": 20502,
+      "strict_calibration_games": 9155
+    },
+    {
+      "day": 20505,
+      "latest_allowed_source_day": 20503,
+      "strict_calibration_games": 9209
+    },
+    {
+      "day": 20506,
+      "latest_allowed_source_day": 20504,
+      "strict_calibration_games": 9249
+    },
+    {
+      "day": 20508,
+      "latest_allowed_source_day": 20506,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20509,
+      "latest_allowed_source_day": 20507,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20510,
+      "latest_allowed_source_day": 20508,
+      "strict_calibration_games": 9419
+    },
+    {
+      "day": 20511,
+      "latest_allowed_source_day": 20509,
+      "strict_calibration_games": 9450
+    },
+    {
+      "day": 20512,
+      "latest_allowed_source_day": 20510,
+      "strict_calibration_games": 9504
+    },
+    {
+      "day": 20513,
+      "latest_allowed_source_day": 20511,
+      "strict_calibration_games": 9552
+    },
+    {
+      "day": 20514,
+      "latest_allowed_source_day": 20512,
+      "strict_calibration_games": 9672
+    },
+    {
+      "day": 20515,
+      "latest_allowed_source_day": 20513,
+      "strict_calibration_games": 9715
+    },
+    {
+      "day": 20516,
+      "latest_allowed_source_day": 20514,
+      "strict_calibration_games": 9718
+    },
+    {
+      "day": 20517,
+      "latest_allowed_source_day": 20515,
+      "strict_calibration_games": 9741
+    },
+    {
+      "day": 20518,
+      "latest_allowed_source_day": 20516,
+      "strict_calibration_games": 9788
+    },
+    {
+      "day": 20519,
+      "latest_allowed_source_day": 20517,
+      "strict_calibration_games": 9822
+    },
+    {
+      "day": 20520,
+      "latest_allowed_source_day": 20518,
+      "strict_calibration_games": 9873
+    },
+    {
+      "day": 20521,
+      "latest_allowed_source_day": 20519,
+      "strict_calibration_games": 9952
+    },
+    {
+      "day": 20522,
+      "latest_allowed_source_day": 20520,
+      "strict_calibration_games": 10001
+    },
+    {
+      "day": 20523,
+      "latest_allowed_source_day": 20521,
+      "strict_calibration_games": 10013
+    },
+    {
+      "day": 20524,
+      "latest_allowed_source_day": 20522,
+      "strict_calibration_games": 10036
+    },
+    {
+      "day": 20525,
+      "latest_allowed_source_day": 20523,
+      "strict_calibration_games": 10065
+    },
+    {
+      "day": 20526,
+      "latest_allowed_source_day": 20524,
+      "strict_calibration_games": 10107
+    },
+    {
+      "day": 20527,
+      "latest_allowed_source_day": 20525,
+      "strict_calibration_games": 10140
+    },
+    {
+      "day": 20529,
+      "latest_allowed_source_day": 20527,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20530,
+      "latest_allowed_source_day": 20528,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20531,
+      "latest_allowed_source_day": 20529,
+      "strict_calibration_games": 10181
+    },
+    {
+      "day": 20532,
+      "latest_allowed_source_day": 20530,
+      "strict_calibration_games": 10187
+    },
+    {
+      "day": 20533,
+      "latest_allowed_source_day": 20531,
+      "strict_calibration_games": 10205
+    },
+    {
+      "day": 20534,
+      "latest_allowed_source_day": 20532,
+      "strict_calibration_games": 10218
+    },
+    {
+      "day": 20535,
+      "latest_allowed_source_day": 20533,
+      "strict_calibration_games": 10227
+    },
+    {
+      "day": 20536,
+      "latest_allowed_source_day": 20534,
+      "strict_calibration_games": 10238
+    },
+    {
+      "day": 20537,
+      "latest_allowed_source_day": 20535,
+      "strict_calibration_games": 10243
+    },
+    {
+      "day": 20538,
+      "latest_allowed_source_day": 20536,
+      "strict_calibration_games": 10244
+    },
+    {
+      "day": 20539,
+      "latest_allowed_source_day": 20537,
+      "strict_calibration_games": 10246
+    },
+    {
+      "day": 20540,
+      "latest_allowed_source_day": 20538,
+      "strict_calibration_games": 10249
+    },
+    {
+      "day": 20541,
+      "latest_allowed_source_day": 20539,
+      "strict_calibration_games": 10253
+    },
+    {
+      "day": 20545,
+      "latest_allowed_source_day": 20543,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20546,
+      "latest_allowed_source_day": 20544,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20547,
+      "latest_allowed_source_day": 20545,
+      "strict_calibration_games": 10262
+    },
+    {
+      "day": 20548,
+      "latest_allowed_source_day": 20546,
+      "strict_calibration_games": 10265
+    },
+    {
+      "day": 20549,
+      "latest_allowed_source_day": 20547,
+      "strict_calibration_games": 10268
+    },
+    {
+      "day": 20550,
+      "latest_allowed_source_day": 20548,
+      "strict_calibration_games": 10270
+    }
+  ],
+  "score_diagonal": [
+    {
+      "day": 20395,
+      "latest_allowed_source_day": 20393,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20396,
+      "latest_allowed_source_day": 20394,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20397,
+      "latest_allowed_source_day": 20395,
+      "strict_calibration_games": 5125
+    },
+    {
+      "day": 20398,
+      "latest_allowed_source_day": 20396,
+      "strict_calibration_games": 5211
+    },
+    {
+      "day": 20399,
+      "latest_allowed_source_day": 20397,
+      "strict_calibration_games": 5232
+    },
+    {
+      "day": 20400,
+      "latest_allowed_source_day": 20398,
+      "strict_calibration_games": 5243
+    },
+    {
+      "day": 20401,
+      "latest_allowed_source_day": 20399,
+      "strict_calibration_games": 5270
+    },
+    {
+      "day": 20402,
+      "latest_allowed_source_day": 20400,
+      "strict_calibration_games": 5349
+    },
+    {
+      "day": 20403,
+      "latest_allowed_source_day": 20401,
+      "strict_calibration_games": 5388
+    },
+    {
+      "day": 20404,
+      "latest_allowed_source_day": 20402,
+      "strict_calibration_games": 5392
+    },
+    {
+      "day": 20405,
+      "latest_allowed_source_day": 20403,
+      "strict_calibration_games": 5417
+    },
+    {
+      "day": 20406,
+      "latest_allowed_source_day": 20404,
+      "strict_calibration_games": 5470
+    },
+    {
+      "day": 20407,
+      "latest_allowed_source_day": 20405,
+      "strict_calibration_games": 5508
+    },
+    {
+      "day": 20408,
+      "latest_allowed_source_day": 20406,
+      "strict_calibration_games": 5522
+    },
+    {
+      "day": 20409,
+      "latest_allowed_source_day": 20407,
+      "strict_calibration_games": 5604
+    },
+    {
+      "day": 20410,
+      "latest_allowed_source_day": 20408,
+      "strict_calibration_games": 5649
+    },
+    {
+      "day": 20411,
+      "latest_allowed_source_day": 20409,
+      "strict_calibration_games": 5653
+    },
+    {
+      "day": 20412,
+      "latest_allowed_source_day": 20410,
+      "strict_calibration_games": 5679
+    },
+    {
+      "day": 20413,
+      "latest_allowed_source_day": 20411,
+      "strict_calibration_games": 5729
+    },
+    {
+      "day": 20414,
+      "latest_allowed_source_day": 20412,
+      "strict_calibration_games": 5767
+    },
+    {
+      "day": 20415,
+      "latest_allowed_source_day": 20413,
+      "strict_calibration_games": 5809
+    },
+    {
+      "day": 20416,
+      "latest_allowed_source_day": 20414,
+      "strict_calibration_games": 5876
+    },
+    {
+      "day": 20417,
+      "latest_allowed_source_day": 20415,
+      "strict_calibration_games": 5919
+    },
+    {
+      "day": 20418,
+      "latest_allowed_source_day": 20416,
+      "strict_calibration_games": 5949
+    },
+    {
+      "day": 20419,
+      "latest_allowed_source_day": 20417,
+      "strict_calibration_games": 6001
+    },
+    {
+      "day": 20420,
+      "latest_allowed_source_day": 20418,
+      "strict_calibration_games": 6068
+    },
+    {
+      "day": 20421,
+      "latest_allowed_source_day": 20419,
+      "strict_calibration_games": 6107
+    },
+    {
+      "day": 20422,
+      "latest_allowed_source_day": 20420,
+      "strict_calibration_games": 6148
+    },
+    {
+      "day": 20423,
+      "latest_allowed_source_day": 20421,
+      "strict_calibration_games": 6201
+    },
+    {
+      "day": 20424,
+      "latest_allowed_source_day": 20422,
+      "strict_calibration_games": 6228
+    },
+    {
+      "day": 20425,
+      "latest_allowed_source_day": 20423,
+      "strict_calibration_games": 6229
+    },
+    {
+      "day": 20426,
+      "latest_allowed_source_day": 20424,
+      "strict_calibration_games": 6241
+    },
+    {
+      "day": 20427,
+      "latest_allowed_source_day": 20425,
+      "strict_calibration_games": 6289
+    },
+    {
+      "day": 20428,
+      "latest_allowed_source_day": 20426,
+      "strict_calibration_games": 6347
+    },
+    {
+      "day": 20429,
+      "latest_allowed_source_day": 20427,
+      "strict_calibration_games": 6354
+    },
+    {
+      "day": 20430,
+      "latest_allowed_source_day": 20428,
+      "strict_calibration_games": 6442
+    },
+    {
+      "day": 20431,
+      "latest_allowed_source_day": 20429,
+      "strict_calibration_games": 6498
+    },
+    {
+      "day": 20432,
+      "latest_allowed_source_day": 20430,
+      "strict_calibration_games": 6502
+    },
+    {
+      "day": 20433,
+      "latest_allowed_source_day": 20431,
+      "strict_calibration_games": 6510
+    },
+    {
+      "day": 20434,
+      "latest_allowed_source_day": 20432,
+      "strict_calibration_games": 6531
+    },
+    {
+      "day": 20435,
+      "latest_allowed_source_day": 20433,
+      "strict_calibration_games": 6552
+    },
+    {
+      "day": 20436,
+      "latest_allowed_source_day": 20434,
+      "strict_calibration_games": 6560
+    },
+    {
+      "day": 20437,
+      "latest_allowed_source_day": 20435,
+      "strict_calibration_games": 6629
+    },
+    {
+      "day": 20438,
+      "latest_allowed_source_day": 20436,
+      "strict_calibration_games": 6666
+    },
+    {
+      "day": 20439,
+      "latest_allowed_source_day": 20437,
+      "strict_calibration_games": 6667
+    },
+    {
+      "day": 20440,
+      "latest_allowed_source_day": 20438,
+      "strict_calibration_games": 6678
+    },
+    {
+      "day": 20441,
+      "latest_allowed_source_day": 20439,
+      "strict_calibration_games": 6711
+    },
+    {
+      "day": 20442,
+      "latest_allowed_source_day": 20440,
+      "strict_calibration_games": 6756
+    },
+    {
+      "day": 20443,
+      "latest_allowed_source_day": 20441,
+      "strict_calibration_games": 6780
+    },
+    {
+      "day": 20444,
+      "latest_allowed_source_day": 20442,
+      "strict_calibration_games": 6837
+    },
+    {
+      "day": 20445,
+      "latest_allowed_source_day": 20443,
+      "strict_calibration_games": 6894
+    },
+    {
+      "day": 20446,
+      "latest_allowed_source_day": 20444,
+      "strict_calibration_games": 6909
+    },
+    {
+      "day": 20450,
+      "latest_allowed_source_day": 20448,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20451,
+      "latest_allowed_source_day": 20449,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20452,
+      "latest_allowed_source_day": 20450,
+      "strict_calibration_games": 6962
+    },
+    {
+      "day": 20453,
+      "latest_allowed_source_day": 20451,
+      "strict_calibration_games": 6975
+    },
+    {
+      "day": 20454,
+      "latest_allowed_source_day": 20452,
+      "strict_calibration_games": 7025
+    },
+    {
+      "day": 20455,
+      "latest_allowed_source_day": 20453,
+      "strict_calibration_games": 7086
+    },
+    {
+      "day": 20456,
+      "latest_allowed_source_day": 20454,
+      "strict_calibration_games": 7111
+    },
+    {
+      "day": 20457,
+      "latest_allowed_source_day": 20455,
+      "strict_calibration_games": 7127
+    },
+    {
+      "day": 20458,
+      "latest_allowed_source_day": 20456,
+      "strict_calibration_games": 7246
+    },
+    {
+      "day": 20459,
+      "latest_allowed_source_day": 20457,
+      "strict_calibration_games": 7290
+    },
+    {
+      "day": 20460,
+      "latest_allowed_source_day": 20458,
+      "strict_calibration_games": 7299
+    },
+    {
+      "day": 20461,
+      "latest_allowed_source_day": 20459,
+      "strict_calibration_games": 7312
+    },
+    {
+      "day": 20462,
+      "latest_allowed_source_day": 20460,
+      "strict_calibration_games": 7345
+    },
+    {
+      "day": 20463,
+      "latest_allowed_source_day": 20461,
+      "strict_calibration_games": 7393
+    },
+    {
+      "day": 20464,
+      "latest_allowed_source_day": 20462,
+      "strict_calibration_games": 7440
+    },
+    {
+      "day": 20465,
+      "latest_allowed_source_day": 20463,
+      "strict_calibration_games": 7565
+    },
+    {
+      "day": 20466,
+      "latest_allowed_source_day": 20464,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20467,
+      "latest_allowed_source_day": 20465,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20468,
+      "latest_allowed_source_day": 20466,
+      "strict_calibration_games": 7624
+    },
+    {
+      "day": 20469,
+      "latest_allowed_source_day": 20467,
+      "strict_calibration_games": 7658
+    },
+    {
+      "day": 20470,
+      "latest_allowed_source_day": 20468,
+      "strict_calibration_games": 7715
+    },
+    {
+      "day": 20471,
+      "latest_allowed_source_day": 20469,
+      "strict_calibration_games": 7755
+    },
+    {
+      "day": 20472,
+      "latest_allowed_source_day": 20470,
+      "strict_calibration_games": 7870
+    },
+    {
+      "day": 20473,
+      "latest_allowed_source_day": 20471,
+      "strict_calibration_games": 7908
+    },
+    {
+      "day": 20474,
+      "latest_allowed_source_day": 20472,
+      "strict_calibration_games": 7934
+    },
+    {
+      "day": 20475,
+      "latest_allowed_source_day": 20473,
+      "strict_calibration_games": 7945
+    },
+    {
+      "day": 20476,
+      "latest_allowed_source_day": 20474,
+      "strict_calibration_games": 7979
+    },
+    {
+      "day": 20477,
+      "latest_allowed_source_day": 20475,
+      "strict_calibration_games": 8033
+    },
+    {
+      "day": 20478,
+      "latest_allowed_source_day": 20476,
+      "strict_calibration_games": 8077
+    },
+    {
+      "day": 20479,
+      "latest_allowed_source_day": 20477,
+      "strict_calibration_games": 8184
+    },
+    {
+      "day": 20480,
+      "latest_allowed_source_day": 20478,
+      "strict_calibration_games": 8208
+    },
+    {
+      "day": 20481,
+      "latest_allowed_source_day": 20479,
+      "strict_calibration_games": 8209
+    },
+    {
+      "day": 20482,
+      "latest_allowed_source_day": 20480,
+      "strict_calibration_games": 8222
+    },
+    {
+      "day": 20483,
+      "latest_allowed_source_day": 20481,
+      "strict_calibration_games": 8251
+    },
+    {
+      "day": 20484,
+      "latest_allowed_source_day": 20482,
+      "strict_calibration_games": 8300
+    },
+    {
+      "day": 20485,
+      "latest_allowed_source_day": 20483,
+      "strict_calibration_games": 8346
+    },
+    {
+      "day": 20486,
+      "latest_allowed_source_day": 20484,
+      "strict_calibration_games": 8461
+    },
+    {
+      "day": 20487,
+      "latest_allowed_source_day": 20485,
+      "strict_calibration_games": 8506
+    },
+    {
+      "day": 20488,
+      "latest_allowed_source_day": 20486,
+      "strict_calibration_games": 8510
+    },
+    {
+      "day": 20489,
+      "latest_allowed_source_day": 20487,
+      "strict_calibration_games": 8527
+    },
+    {
+      "day": 20490,
+      "latest_allowed_source_day": 20488,
+      "strict_calibration_games": 8557
+    },
+    {
+      "day": 20491,
+      "latest_allowed_source_day": 20489,
+      "strict_calibration_games": 8612
+    },
+    {
+      "day": 20492,
+      "latest_allowed_source_day": 20490,
+      "strict_calibration_games": 8656
+    },
+    {
+      "day": 20493,
+      "latest_allowed_source_day": 20491,
+      "strict_calibration_games": 8768
+    },
+    {
+      "day": 20494,
+      "latest_allowed_source_day": 20492,
+      "strict_calibration_games": 8809
+    },
+    {
+      "day": 20495,
+      "latest_allowed_source_day": 20493,
+      "strict_calibration_games": 8813
+    },
+    {
+      "day": 20496,
+      "latest_allowed_source_day": 20494,
+      "strict_calibration_games": 8832
+    },
+    {
+      "day": 20497,
+      "latest_allowed_source_day": 20495,
+      "strict_calibration_games": 8854
+    },
+    {
+      "day": 20498,
+      "latest_allowed_source_day": 20496,
+      "strict_calibration_games": 8903
+    },
+    {
+      "day": 20499,
+      "latest_allowed_source_day": 20497,
+      "strict_calibration_games": 8950
+    },
+    {
+      "day": 20500,
+      "latest_allowed_source_day": 20498,
+      "strict_calibration_games": 9057
+    },
+    {
+      "day": 20501,
+      "latest_allowed_source_day": 20499,
+      "strict_calibration_games": 9105
+    },
+    {
+      "day": 20502,
+      "latest_allowed_source_day": 20500,
+      "strict_calibration_games": 9107
+    },
+    {
+      "day": 20503,
+      "latest_allowed_source_day": 20501,
+      "strict_calibration_games": 9129
+    },
+    {
+      "day": 20504,
+      "latest_allowed_source_day": 20502,
+      "strict_calibration_games": 9155
+    },
+    {
+      "day": 20505,
+      "latest_allowed_source_day": 20503,
+      "strict_calibration_games": 9209
+    },
+    {
+      "day": 20506,
+      "latest_allowed_source_day": 20504,
+      "strict_calibration_games": 9249
+    },
+    {
+      "day": 20508,
+      "latest_allowed_source_day": 20506,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20509,
+      "latest_allowed_source_day": 20507,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20510,
+      "latest_allowed_source_day": 20508,
+      "strict_calibration_games": 9419
+    },
+    {
+      "day": 20511,
+      "latest_allowed_source_day": 20509,
+      "strict_calibration_games": 9450
+    },
+    {
+      "day": 20512,
+      "latest_allowed_source_day": 20510,
+      "strict_calibration_games": 9504
+    },
+    {
+      "day": 20513,
+      "latest_allowed_source_day": 20511,
+      "strict_calibration_games": 9552
+    },
+    {
+      "day": 20514,
+      "latest_allowed_source_day": 20512,
+      "strict_calibration_games": 9672
+    },
+    {
+      "day": 20515,
+      "latest_allowed_source_day": 20513,
+      "strict_calibration_games": 9715
+    },
+    {
+      "day": 20516,
+      "latest_allowed_source_day": 20514,
+      "strict_calibration_games": 9718
+    },
+    {
+      "day": 20517,
+      "latest_allowed_source_day": 20515,
+      "strict_calibration_games": 9741
+    },
+    {
+      "day": 20518,
+      "latest_allowed_source_day": 20516,
+      "strict_calibration_games": 9788
+    },
+    {
+      "day": 20519,
+      "latest_allowed_source_day": 20517,
+      "strict_calibration_games": 9822
+    },
+    {
+      "day": 20520,
+      "latest_allowed_source_day": 20518,
+      "strict_calibration_games": 9873
+    },
+    {
+      "day": 20521,
+      "latest_allowed_source_day": 20519,
+      "strict_calibration_games": 9952
+    },
+    {
+      "day": 20522,
+      "latest_allowed_source_day": 20520,
+      "strict_calibration_games": 10001
+    },
+    {
+      "day": 20523,
+      "latest_allowed_source_day": 20521,
+      "strict_calibration_games": 10013
+    },
+    {
+      "day": 20524,
+      "latest_allowed_source_day": 20522,
+      "strict_calibration_games": 10036
+    },
+    {
+      "day": 20525,
+      "latest_allowed_source_day": 20523,
+      "strict_calibration_games": 10065
+    },
+    {
+      "day": 20526,
+      "latest_allowed_source_day": 20524,
+      "strict_calibration_games": 10107
+    },
+    {
+      "day": 20527,
+      "latest_allowed_source_day": 20525,
+      "strict_calibration_games": 10140
+    },
+    {
+      "day": 20529,
+      "latest_allowed_source_day": 20527,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20530,
+      "latest_allowed_source_day": 20528,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20531,
+      "latest_allowed_source_day": 20529,
+      "strict_calibration_games": 10181
+    },
+    {
+      "day": 20532,
+      "latest_allowed_source_day": 20530,
+      "strict_calibration_games": 10187
+    },
+    {
+      "day": 20533,
+      "latest_allowed_source_day": 20531,
+      "strict_calibration_games": 10205
+    },
+    {
+      "day": 20534,
+      "latest_allowed_source_day": 20532,
+      "strict_calibration_games": 10218
+    },
+    {
+      "day": 20535,
+      "latest_allowed_source_day": 20533,
+      "strict_calibration_games": 10227
+    },
+    {
+      "day": 20536,
+      "latest_allowed_source_day": 20534,
+      "strict_calibration_games": 10238
+    },
+    {
+      "day": 20537,
+      "latest_allowed_source_day": 20535,
+      "strict_calibration_games": 10243
+    },
+    {
+      "day": 20538,
+      "latest_allowed_source_day": 20536,
+      "strict_calibration_games": 10244
+    },
+    {
+      "day": 20539,
+      "latest_allowed_source_day": 20537,
+      "strict_calibration_games": 10246
+    },
+    {
+      "day": 20540,
+      "latest_allowed_source_day": 20538,
+      "strict_calibration_games": 10249
+    },
+    {
+      "day": 20541,
+      "latest_allowed_source_day": 20539,
+      "strict_calibration_games": 10253
+    },
+    {
+      "day": 20545,
+      "latest_allowed_source_day": 20543,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20546,
+      "latest_allowed_source_day": 20544,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20547,
+      "latest_allowed_source_day": 20545,
+      "strict_calibration_games": 10262
+    },
+    {
+      "day": 20548,
+      "latest_allowed_source_day": 20546,
+      "strict_calibration_games": 10265
+    },
+    {
+      "day": 20549,
+      "latest_allowed_source_day": 20547,
+      "strict_calibration_games": 10268
+    },
+    {
+      "day": 20550,
+      "latest_allowed_source_day": 20548,
+      "strict_calibration_games": 10270
+    }
+  ],
+  "score_joint_strict": [
+    {
+      "day": 20395,
+      "latest_allowed_source_day": 20393,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20396,
+      "latest_allowed_source_day": 20394,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20397,
+      "latest_allowed_source_day": 20395,
+      "strict_calibration_games": 5125
+    },
+    {
+      "day": 20398,
+      "latest_allowed_source_day": 20396,
+      "strict_calibration_games": 5211
+    },
+    {
+      "day": 20399,
+      "latest_allowed_source_day": 20397,
+      "strict_calibration_games": 5232
+    },
+    {
+      "day": 20400,
+      "latest_allowed_source_day": 20398,
+      "strict_calibration_games": 5243
+    },
+    {
+      "day": 20401,
+      "latest_allowed_source_day": 20399,
+      "strict_calibration_games": 5270
+    },
+    {
+      "day": 20402,
+      "latest_allowed_source_day": 20400,
+      "strict_calibration_games": 5349
+    },
+    {
+      "day": 20403,
+      "latest_allowed_source_day": 20401,
+      "strict_calibration_games": 5388
+    },
+    {
+      "day": 20404,
+      "latest_allowed_source_day": 20402,
+      "strict_calibration_games": 5392
+    },
+    {
+      "day": 20405,
+      "latest_allowed_source_day": 20403,
+      "strict_calibration_games": 5417
+    },
+    {
+      "day": 20406,
+      "latest_allowed_source_day": 20404,
+      "strict_calibration_games": 5470
+    },
+    {
+      "day": 20407,
+      "latest_allowed_source_day": 20405,
+      "strict_calibration_games": 5508
+    },
+    {
+      "day": 20408,
+      "latest_allowed_source_day": 20406,
+      "strict_calibration_games": 5522
+    },
+    {
+      "day": 20409,
+      "latest_allowed_source_day": 20407,
+      "strict_calibration_games": 5604
+    },
+    {
+      "day": 20410,
+      "latest_allowed_source_day": 20408,
+      "strict_calibration_games": 5649
+    },
+    {
+      "day": 20411,
+      "latest_allowed_source_day": 20409,
+      "strict_calibration_games": 5653
+    },
+    {
+      "day": 20412,
+      "latest_allowed_source_day": 20410,
+      "strict_calibration_games": 5679
+    },
+    {
+      "day": 20413,
+      "latest_allowed_source_day": 20411,
+      "strict_calibration_games": 5729
+    },
+    {
+      "day": 20414,
+      "latest_allowed_source_day": 20412,
+      "strict_calibration_games": 5767
+    },
+    {
+      "day": 20415,
+      "latest_allowed_source_day": 20413,
+      "strict_calibration_games": 5809
+    },
+    {
+      "day": 20416,
+      "latest_allowed_source_day": 20414,
+      "strict_calibration_games": 5876
+    },
+    {
+      "day": 20417,
+      "latest_allowed_source_day": 20415,
+      "strict_calibration_games": 5919
+    },
+    {
+      "day": 20418,
+      "latest_allowed_source_day": 20416,
+      "strict_calibration_games": 5949
+    },
+    {
+      "day": 20419,
+      "latest_allowed_source_day": 20417,
+      "strict_calibration_games": 6001
+    },
+    {
+      "day": 20420,
+      "latest_allowed_source_day": 20418,
+      "strict_calibration_games": 6068
+    },
+    {
+      "day": 20421,
+      "latest_allowed_source_day": 20419,
+      "strict_calibration_games": 6107
+    },
+    {
+      "day": 20422,
+      "latest_allowed_source_day": 20420,
+      "strict_calibration_games": 6148
+    },
+    {
+      "day": 20423,
+      "latest_allowed_source_day": 20421,
+      "strict_calibration_games": 6201
+    },
+    {
+      "day": 20424,
+      "latest_allowed_source_day": 20422,
+      "strict_calibration_games": 6228
+    },
+    {
+      "day": 20425,
+      "latest_allowed_source_day": 20423,
+      "strict_calibration_games": 6229
+    },
+    {
+      "day": 20426,
+      "latest_allowed_source_day": 20424,
+      "strict_calibration_games": 6241
+    },
+    {
+      "day": 20427,
+      "latest_allowed_source_day": 20425,
+      "strict_calibration_games": 6289
+    },
+    {
+      "day": 20428,
+      "latest_allowed_source_day": 20426,
+      "strict_calibration_games": 6347
+    },
+    {
+      "day": 20429,
+      "latest_allowed_source_day": 20427,
+      "strict_calibration_games": 6354
+    },
+    {
+      "day": 20430,
+      "latest_allowed_source_day": 20428,
+      "strict_calibration_games": 6442
+    },
+    {
+      "day": 20431,
+      "latest_allowed_source_day": 20429,
+      "strict_calibration_games": 6498
+    },
+    {
+      "day": 20432,
+      "latest_allowed_source_day": 20430,
+      "strict_calibration_games": 6502
+    },
+    {
+      "day": 20433,
+      "latest_allowed_source_day": 20431,
+      "strict_calibration_games": 6510
+    },
+    {
+      "day": 20434,
+      "latest_allowed_source_day": 20432,
+      "strict_calibration_games": 6531
+    },
+    {
+      "day": 20435,
+      "latest_allowed_source_day": 20433,
+      "strict_calibration_games": 6552
+    },
+    {
+      "day": 20436,
+      "latest_allowed_source_day": 20434,
+      "strict_calibration_games": 6560
+    },
+    {
+      "day": 20437,
+      "latest_allowed_source_day": 20435,
+      "strict_calibration_games": 6629
+    },
+    {
+      "day": 20438,
+      "latest_allowed_source_day": 20436,
+      "strict_calibration_games": 6666
+    },
+    {
+      "day": 20439,
+      "latest_allowed_source_day": 20437,
+      "strict_calibration_games": 6667
+    },
+    {
+      "day": 20440,
+      "latest_allowed_source_day": 20438,
+      "strict_calibration_games": 6678
+    },
+    {
+      "day": 20441,
+      "latest_allowed_source_day": 20439,
+      "strict_calibration_games": 6711
+    },
+    {
+      "day": 20442,
+      "latest_allowed_source_day": 20440,
+      "strict_calibration_games": 6756
+    },
+    {
+      "day": 20443,
+      "latest_allowed_source_day": 20441,
+      "strict_calibration_games": 6780
+    },
+    {
+      "day": 20444,
+      "latest_allowed_source_day": 20442,
+      "strict_calibration_games": 6837
+    },
+    {
+      "day": 20445,
+      "latest_allowed_source_day": 20443,
+      "strict_calibration_games": 6894
+    },
+    {
+      "day": 20446,
+      "latest_allowed_source_day": 20444,
+      "strict_calibration_games": 6909
+    },
+    {
+      "day": 20450,
+      "latest_allowed_source_day": 20448,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20451,
+      "latest_allowed_source_day": 20449,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20452,
+      "latest_allowed_source_day": 20450,
+      "strict_calibration_games": 6962
+    },
+    {
+      "day": 20453,
+      "latest_allowed_source_day": 20451,
+      "strict_calibration_games": 6975
+    },
+    {
+      "day": 20454,
+      "latest_allowed_source_day": 20452,
+      "strict_calibration_games": 7025
+    },
+    {
+      "day": 20455,
+      "latest_allowed_source_day": 20453,
+      "strict_calibration_games": 7086
+    },
+    {
+      "day": 20456,
+      "latest_allowed_source_day": 20454,
+      "strict_calibration_games": 7111
+    },
+    {
+      "day": 20457,
+      "latest_allowed_source_day": 20455,
+      "strict_calibration_games": 7127
+    },
+    {
+      "day": 20458,
+      "latest_allowed_source_day": 20456,
+      "strict_calibration_games": 7246
+    },
+    {
+      "day": 20459,
+      "latest_allowed_source_day": 20457,
+      "strict_calibration_games": 7290
+    },
+    {
+      "day": 20460,
+      "latest_allowed_source_day": 20458,
+      "strict_calibration_games": 7299
+    },
+    {
+      "day": 20461,
+      "latest_allowed_source_day": 20459,
+      "strict_calibration_games": 7312
+    },
+    {
+      "day": 20462,
+      "latest_allowed_source_day": 20460,
+      "strict_calibration_games": 7345
+    },
+    {
+      "day": 20463,
+      "latest_allowed_source_day": 20461,
+      "strict_calibration_games": 7393
+    },
+    {
+      "day": 20464,
+      "latest_allowed_source_day": 20462,
+      "strict_calibration_games": 7440
+    },
+    {
+      "day": 20465,
+      "latest_allowed_source_day": 20463,
+      "strict_calibration_games": 7565
+    },
+    {
+      "day": 20466,
+      "latest_allowed_source_day": 20464,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20467,
+      "latest_allowed_source_day": 20465,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20468,
+      "latest_allowed_source_day": 20466,
+      "strict_calibration_games": 7624
+    },
+    {
+      "day": 20469,
+      "latest_allowed_source_day": 20467,
+      "strict_calibration_games": 7658
+    },
+    {
+      "day": 20470,
+      "latest_allowed_source_day": 20468,
+      "strict_calibration_games": 7715
+    },
+    {
+      "day": 20471,
+      "latest_allowed_source_day": 20469,
+      "strict_calibration_games": 7755
+    },
+    {
+      "day": 20472,
+      "latest_allowed_source_day": 20470,
+      "strict_calibration_games": 7870
+    },
+    {
+      "day": 20473,
+      "latest_allowed_source_day": 20471,
+      "strict_calibration_games": 7908
+    },
+    {
+      "day": 20474,
+      "latest_allowed_source_day": 20472,
+      "strict_calibration_games": 7934
+    },
+    {
+      "day": 20475,
+      "latest_allowed_source_day": 20473,
+      "strict_calibration_games": 7945
+    },
+    {
+      "day": 20476,
+      "latest_allowed_source_day": 20474,
+      "strict_calibration_games": 7979
+    },
+    {
+      "day": 20477,
+      "latest_allowed_source_day": 20475,
+      "strict_calibration_games": 8033
+    },
+    {
+      "day": 20478,
+      "latest_allowed_source_day": 20476,
+      "strict_calibration_games": 8077
+    },
+    {
+      "day": 20479,
+      "latest_allowed_source_day": 20477,
+      "strict_calibration_games": 8184
+    },
+    {
+      "day": 20480,
+      "latest_allowed_source_day": 20478,
+      "strict_calibration_games": 8208
+    },
+    {
+      "day": 20481,
+      "latest_allowed_source_day": 20479,
+      "strict_calibration_games": 8209
+    },
+    {
+      "day": 20482,
+      "latest_allowed_source_day": 20480,
+      "strict_calibration_games": 8222
+    },
+    {
+      "day": 20483,
+      "latest_allowed_source_day": 20481,
+      "strict_calibration_games": 8251
+    },
+    {
+      "day": 20484,
+      "latest_allowed_source_day": 20482,
+      "strict_calibration_games": 8300
+    },
+    {
+      "day": 20485,
+      "latest_allowed_source_day": 20483,
+      "strict_calibration_games": 8346
+    },
+    {
+      "day": 20486,
+      "latest_allowed_source_day": 20484,
+      "strict_calibration_games": 8461
+    },
+    {
+      "day": 20487,
+      "latest_allowed_source_day": 20485,
+      "strict_calibration_games": 8506
+    },
+    {
+      "day": 20488,
+      "latest_allowed_source_day": 20486,
+      "strict_calibration_games": 8510
+    },
+    {
+      "day": 20489,
+      "latest_allowed_source_day": 20487,
+      "strict_calibration_games": 8527
+    },
+    {
+      "day": 20490,
+      "latest_allowed_source_day": 20488,
+      "strict_calibration_games": 8557
+    },
+    {
+      "day": 20491,
+      "latest_allowed_source_day": 20489,
+      "strict_calibration_games": 8612
+    },
+    {
+      "day": 20492,
+      "latest_allowed_source_day": 20490,
+      "strict_calibration_games": 8656
+    },
+    {
+      "day": 20493,
+      "latest_allowed_source_day": 20491,
+      "strict_calibration_games": 8768
+    },
+    {
+      "day": 20494,
+      "latest_allowed_source_day": 20492,
+      "strict_calibration_games": 8809
+    },
+    {
+      "day": 20495,
+      "latest_allowed_source_day": 20493,
+      "strict_calibration_games": 8813
+    },
+    {
+      "day": 20496,
+      "latest_allowed_source_day": 20494,
+      "strict_calibration_games": 8832
+    },
+    {
+      "day": 20497,
+      "latest_allowed_source_day": 20495,
+      "strict_calibration_games": 8854
+    },
+    {
+      "day": 20498,
+      "latest_allowed_source_day": 20496,
+      "strict_calibration_games": 8903
+    },
+    {
+      "day": 20499,
+      "latest_allowed_source_day": 20497,
+      "strict_calibration_games": 8950
+    },
+    {
+      "day": 20500,
+      "latest_allowed_source_day": 20498,
+      "strict_calibration_games": 9057
+    },
+    {
+      "day": 20501,
+      "latest_allowed_source_day": 20499,
+      "strict_calibration_games": 9105
+    },
+    {
+      "day": 20502,
+      "latest_allowed_source_day": 20500,
+      "strict_calibration_games": 9107
+    },
+    {
+      "day": 20503,
+      "latest_allowed_source_day": 20501,
+      "strict_calibration_games": 9129
+    },
+    {
+      "day": 20504,
+      "latest_allowed_source_day": 20502,
+      "strict_calibration_games": 9155
+    },
+    {
+      "day": 20505,
+      "latest_allowed_source_day": 20503,
+      "strict_calibration_games": 9209
+    },
+    {
+      "day": 20506,
+      "latest_allowed_source_day": 20504,
+      "strict_calibration_games": 9249
+    },
+    {
+      "day": 20508,
+      "latest_allowed_source_day": 20506,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20509,
+      "latest_allowed_source_day": 20507,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20510,
+      "latest_allowed_source_day": 20508,
+      "strict_calibration_games": 9419
+    },
+    {
+      "day": 20511,
+      "latest_allowed_source_day": 20509,
+      "strict_calibration_games": 9450
+    },
+    {
+      "day": 20512,
+      "latest_allowed_source_day": 20510,
+      "strict_calibration_games": 9504
+    },
+    {
+      "day": 20513,
+      "latest_allowed_source_day": 20511,
+      "strict_calibration_games": 9552
+    },
+    {
+      "day": 20514,
+      "latest_allowed_source_day": 20512,
+      "strict_calibration_games": 9672
+    },
+    {
+      "day": 20515,
+      "latest_allowed_source_day": 20513,
+      "strict_calibration_games": 9715
+    },
+    {
+      "day": 20516,
+      "latest_allowed_source_day": 20514,
+      "strict_calibration_games": 9718
+    },
+    {
+      "day": 20517,
+      "latest_allowed_source_day": 20515,
+      "strict_calibration_games": 9741
+    },
+    {
+      "day": 20518,
+      "latest_allowed_source_day": 20516,
+      "strict_calibration_games": 9788
+    },
+    {
+      "day": 20519,
+      "latest_allowed_source_day": 20517,
+      "strict_calibration_games": 9822
+    },
+    {
+      "day": 20520,
+      "latest_allowed_source_day": 20518,
+      "strict_calibration_games": 9873
+    },
+    {
+      "day": 20521,
+      "latest_allowed_source_day": 20519,
+      "strict_calibration_games": 9952
+    },
+    {
+      "day": 20522,
+      "latest_allowed_source_day": 20520,
+      "strict_calibration_games": 10001
+    },
+    {
+      "day": 20523,
+      "latest_allowed_source_day": 20521,
+      "strict_calibration_games": 10013
+    },
+    {
+      "day": 20524,
+      "latest_allowed_source_day": 20522,
+      "strict_calibration_games": 10036
+    },
+    {
+      "day": 20525,
+      "latest_allowed_source_day": 20523,
+      "strict_calibration_games": 10065
+    },
+    {
+      "day": 20526,
+      "latest_allowed_source_day": 20524,
+      "strict_calibration_games": 10107
+    },
+    {
+      "day": 20527,
+      "latest_allowed_source_day": 20525,
+      "strict_calibration_games": 10140
+    },
+    {
+      "day": 20529,
+      "latest_allowed_source_day": 20527,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20530,
+      "latest_allowed_source_day": 20528,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20531,
+      "latest_allowed_source_day": 20529,
+      "strict_calibration_games": 10181
+    },
+    {
+      "day": 20532,
+      "latest_allowed_source_day": 20530,
+      "strict_calibration_games": 10187
+    },
+    {
+      "day": 20533,
+      "latest_allowed_source_day": 20531,
+      "strict_calibration_games": 10205
+    },
+    {
+      "day": 20534,
+      "latest_allowed_source_day": 20532,
+      "strict_calibration_games": 10218
+    },
+    {
+      "day": 20535,
+      "latest_allowed_source_day": 20533,
+      "strict_calibration_games": 10227
+    },
+    {
+      "day": 20536,
+      "latest_allowed_source_day": 20534,
+      "strict_calibration_games": 10238
+    },
+    {
+      "day": 20537,
+      "latest_allowed_source_day": 20535,
+      "strict_calibration_games": 10243
+    },
+    {
+      "day": 20538,
+      "latest_allowed_source_day": 20536,
+      "strict_calibration_games": 10244
+    },
+    {
+      "day": 20539,
+      "latest_allowed_source_day": 20537,
+      "strict_calibration_games": 10246
+    },
+    {
+      "day": 20540,
+      "latest_allowed_source_day": 20538,
+      "strict_calibration_games": 10249
+    },
+    {
+      "day": 20541,
+      "latest_allowed_source_day": 20539,
+      "strict_calibration_games": 10253
+    },
+    {
+      "day": 20545,
+      "latest_allowed_source_day": 20543,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20546,
+      "latest_allowed_source_day": 20544,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20547,
+      "latest_allowed_source_day": 20545,
+      "strict_calibration_games": 10262
+    },
+    {
+      "day": 20548,
+      "latest_allowed_source_day": 20546,
+      "strict_calibration_games": 10265
+    },
+    {
+      "day": 20549,
+      "latest_allowed_source_day": 20547,
+      "strict_calibration_games": 10268
+    },
+    {
+      "day": 20550,
+      "latest_allowed_source_day": 20548,
+      "strict_calibration_games": 10270
+    }
+  ],
+  "score_joint_all": [
+    {
+      "day": 20395,
+      "latest_allowed_source_day": 20393,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20396,
+      "latest_allowed_source_day": 20394,
+      "strict_calibration_games": 5115
+    },
+    {
+      "day": 20397,
+      "latest_allowed_source_day": 20395,
+      "strict_calibration_games": 5125
+    },
+    {
+      "day": 20398,
+      "latest_allowed_source_day": 20396,
+      "strict_calibration_games": 5211
+    },
+    {
+      "day": 20399,
+      "latest_allowed_source_day": 20397,
+      "strict_calibration_games": 5232
+    },
+    {
+      "day": 20400,
+      "latest_allowed_source_day": 20398,
+      "strict_calibration_games": 5243
+    },
+    {
+      "day": 20401,
+      "latest_allowed_source_day": 20399,
+      "strict_calibration_games": 5270
+    },
+    {
+      "day": 20402,
+      "latest_allowed_source_day": 20400,
+      "strict_calibration_games": 5349
+    },
+    {
+      "day": 20403,
+      "latest_allowed_source_day": 20401,
+      "strict_calibration_games": 5388
+    },
+    {
+      "day": 20404,
+      "latest_allowed_source_day": 20402,
+      "strict_calibration_games": 5392
+    },
+    {
+      "day": 20405,
+      "latest_allowed_source_day": 20403,
+      "strict_calibration_games": 5417
+    },
+    {
+      "day": 20406,
+      "latest_allowed_source_day": 20404,
+      "strict_calibration_games": 5470
+    },
+    {
+      "day": 20407,
+      "latest_allowed_source_day": 20405,
+      "strict_calibration_games": 5508
+    },
+    {
+      "day": 20408,
+      "latest_allowed_source_day": 20406,
+      "strict_calibration_games": 5522
+    },
+    {
+      "day": 20409,
+      "latest_allowed_source_day": 20407,
+      "strict_calibration_games": 5604
+    },
+    {
+      "day": 20410,
+      "latest_allowed_source_day": 20408,
+      "strict_calibration_games": 5649
+    },
+    {
+      "day": 20411,
+      "latest_allowed_source_day": 20409,
+      "strict_calibration_games": 5653
+    },
+    {
+      "day": 20412,
+      "latest_allowed_source_day": 20410,
+      "strict_calibration_games": 5679
+    },
+    {
+      "day": 20413,
+      "latest_allowed_source_day": 20411,
+      "strict_calibration_games": 5729
+    },
+    {
+      "day": 20414,
+      "latest_allowed_source_day": 20412,
+      "strict_calibration_games": 5767
+    },
+    {
+      "day": 20415,
+      "latest_allowed_source_day": 20413,
+      "strict_calibration_games": 5809
+    },
+    {
+      "day": 20416,
+      "latest_allowed_source_day": 20414,
+      "strict_calibration_games": 5876
+    },
+    {
+      "day": 20417,
+      "latest_allowed_source_day": 20415,
+      "strict_calibration_games": 5919
+    },
+    {
+      "day": 20418,
+      "latest_allowed_source_day": 20416,
+      "strict_calibration_games": 5949
+    },
+    {
+      "day": 20419,
+      "latest_allowed_source_day": 20417,
+      "strict_calibration_games": 6001
+    },
+    {
+      "day": 20420,
+      "latest_allowed_source_day": 20418,
+      "strict_calibration_games": 6068
+    },
+    {
+      "day": 20421,
+      "latest_allowed_source_day": 20419,
+      "strict_calibration_games": 6107
+    },
+    {
+      "day": 20422,
+      "latest_allowed_source_day": 20420,
+      "strict_calibration_games": 6148
+    },
+    {
+      "day": 20423,
+      "latest_allowed_source_day": 20421,
+      "strict_calibration_games": 6201
+    },
+    {
+      "day": 20424,
+      "latest_allowed_source_day": 20422,
+      "strict_calibration_games": 6228
+    },
+    {
+      "day": 20425,
+      "latest_allowed_source_day": 20423,
+      "strict_calibration_games": 6229
+    },
+    {
+      "day": 20426,
+      "latest_allowed_source_day": 20424,
+      "strict_calibration_games": 6241
+    },
+    {
+      "day": 20427,
+      "latest_allowed_source_day": 20425,
+      "strict_calibration_games": 6289
+    },
+    {
+      "day": 20428,
+      "latest_allowed_source_day": 20426,
+      "strict_calibration_games": 6347
+    },
+    {
+      "day": 20429,
+      "latest_allowed_source_day": 20427,
+      "strict_calibration_games": 6354
+    },
+    {
+      "day": 20430,
+      "latest_allowed_source_day": 20428,
+      "strict_calibration_games": 6442
+    },
+    {
+      "day": 20431,
+      "latest_allowed_source_day": 20429,
+      "strict_calibration_games": 6498
+    },
+    {
+      "day": 20432,
+      "latest_allowed_source_day": 20430,
+      "strict_calibration_games": 6502
+    },
+    {
+      "day": 20433,
+      "latest_allowed_source_day": 20431,
+      "strict_calibration_games": 6510
+    },
+    {
+      "day": 20434,
+      "latest_allowed_source_day": 20432,
+      "strict_calibration_games": 6531
+    },
+    {
+      "day": 20435,
+      "latest_allowed_source_day": 20433,
+      "strict_calibration_games": 6552
+    },
+    {
+      "day": 20436,
+      "latest_allowed_source_day": 20434,
+      "strict_calibration_games": 6560
+    },
+    {
+      "day": 20437,
+      "latest_allowed_source_day": 20435,
+      "strict_calibration_games": 6629
+    },
+    {
+      "day": 20438,
+      "latest_allowed_source_day": 20436,
+      "strict_calibration_games": 6666
+    },
+    {
+      "day": 20439,
+      "latest_allowed_source_day": 20437,
+      "strict_calibration_games": 6667
+    },
+    {
+      "day": 20440,
+      "latest_allowed_source_day": 20438,
+      "strict_calibration_games": 6678
+    },
+    {
+      "day": 20441,
+      "latest_allowed_source_day": 20439,
+      "strict_calibration_games": 6711
+    },
+    {
+      "day": 20442,
+      "latest_allowed_source_day": 20440,
+      "strict_calibration_games": 6756
+    },
+    {
+      "day": 20443,
+      "latest_allowed_source_day": 20441,
+      "strict_calibration_games": 6780
+    },
+    {
+      "day": 20444,
+      "latest_allowed_source_day": 20442,
+      "strict_calibration_games": 6837
+    },
+    {
+      "day": 20445,
+      "latest_allowed_source_day": 20443,
+      "strict_calibration_games": 6894
+    },
+    {
+      "day": 20446,
+      "latest_allowed_source_day": 20444,
+      "strict_calibration_games": 6909
+    },
+    {
+      "day": 20450,
+      "latest_allowed_source_day": 20448,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20451,
+      "latest_allowed_source_day": 20449,
+      "strict_calibration_games": 6946
+    },
+    {
+      "day": 20452,
+      "latest_allowed_source_day": 20450,
+      "strict_calibration_games": 6962
+    },
+    {
+      "day": 20453,
+      "latest_allowed_source_day": 20451,
+      "strict_calibration_games": 6975
+    },
+    {
+      "day": 20454,
+      "latest_allowed_source_day": 20452,
+      "strict_calibration_games": 7025
+    },
+    {
+      "day": 20455,
+      "latest_allowed_source_day": 20453,
+      "strict_calibration_games": 7086
+    },
+    {
+      "day": 20456,
+      "latest_allowed_source_day": 20454,
+      "strict_calibration_games": 7111
+    },
+    {
+      "day": 20457,
+      "latest_allowed_source_day": 20455,
+      "strict_calibration_games": 7127
+    },
+    {
+      "day": 20458,
+      "latest_allowed_source_day": 20456,
+      "strict_calibration_games": 7246
+    },
+    {
+      "day": 20459,
+      "latest_allowed_source_day": 20457,
+      "strict_calibration_games": 7290
+    },
+    {
+      "day": 20460,
+      "latest_allowed_source_day": 20458,
+      "strict_calibration_games": 7299
+    },
+    {
+      "day": 20461,
+      "latest_allowed_source_day": 20459,
+      "strict_calibration_games": 7312
+    },
+    {
+      "day": 20462,
+      "latest_allowed_source_day": 20460,
+      "strict_calibration_games": 7345
+    },
+    {
+      "day": 20463,
+      "latest_allowed_source_day": 20461,
+      "strict_calibration_games": 7393
+    },
+    {
+      "day": 20464,
+      "latest_allowed_source_day": 20462,
+      "strict_calibration_games": 7440
+    },
+    {
+      "day": 20465,
+      "latest_allowed_source_day": 20463,
+      "strict_calibration_games": 7565
+    },
+    {
+      "day": 20466,
+      "latest_allowed_source_day": 20464,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20467,
+      "latest_allowed_source_day": 20465,
+      "strict_calibration_games": 7607
+    },
+    {
+      "day": 20468,
+      "latest_allowed_source_day": 20466,
+      "strict_calibration_games": 7624
+    },
+    {
+      "day": 20469,
+      "latest_allowed_source_day": 20467,
+      "strict_calibration_games": 7658
+    },
+    {
+      "day": 20470,
+      "latest_allowed_source_day": 20468,
+      "strict_calibration_games": 7715
+    },
+    {
+      "day": 20471,
+      "latest_allowed_source_day": 20469,
+      "strict_calibration_games": 7755
+    },
+    {
+      "day": 20472,
+      "latest_allowed_source_day": 20470,
+      "strict_calibration_games": 7870
+    },
+    {
+      "day": 20473,
+      "latest_allowed_source_day": 20471,
+      "strict_calibration_games": 7908
+    },
+    {
+      "day": 20474,
+      "latest_allowed_source_day": 20472,
+      "strict_calibration_games": 7934
+    },
+    {
+      "day": 20475,
+      "latest_allowed_source_day": 20473,
+      "strict_calibration_games": 7945
+    },
+    {
+      "day": 20476,
+      "latest_allowed_source_day": 20474,
+      "strict_calibration_games": 7979
+    },
+    {
+      "day": 20477,
+      "latest_allowed_source_day": 20475,
+      "strict_calibration_games": 8033
+    },
+    {
+      "day": 20478,
+      "latest_allowed_source_day": 20476,
+      "strict_calibration_games": 8077
+    },
+    {
+      "day": 20479,
+      "latest_allowed_source_day": 20477,
+      "strict_calibration_games": 8184
+    },
+    {
+      "day": 20480,
+      "latest_allowed_source_day": 20478,
+      "strict_calibration_games": 8208
+    },
+    {
+      "day": 20481,
+      "latest_allowed_source_day": 20479,
+      "strict_calibration_games": 8209
+    },
+    {
+      "day": 20482,
+      "latest_allowed_source_day": 20480,
+      "strict_calibration_games": 8222
+    },
+    {
+      "day": 20483,
+      "latest_allowed_source_day": 20481,
+      "strict_calibration_games": 8251
+    },
+    {
+      "day": 20484,
+      "latest_allowed_source_day": 20482,
+      "strict_calibration_games": 8300
+    },
+    {
+      "day": 20485,
+      "latest_allowed_source_day": 20483,
+      "strict_calibration_games": 8346
+    },
+    {
+      "day": 20486,
+      "latest_allowed_source_day": 20484,
+      "strict_calibration_games": 8461
+    },
+    {
+      "day": 20487,
+      "latest_allowed_source_day": 20485,
+      "strict_calibration_games": 8506
+    },
+    {
+      "day": 20488,
+      "latest_allowed_source_day": 20486,
+      "strict_calibration_games": 8510
+    },
+    {
+      "day": 20489,
+      "latest_allowed_source_day": 20487,
+      "strict_calibration_games": 8527
+    },
+    {
+      "day": 20490,
+      "latest_allowed_source_day": 20488,
+      "strict_calibration_games": 8557
+    },
+    {
+      "day": 20491,
+      "latest_allowed_source_day": 20489,
+      "strict_calibration_games": 8612
+    },
+    {
+      "day": 20492,
+      "latest_allowed_source_day": 20490,
+      "strict_calibration_games": 8656
+    },
+    {
+      "day": 20493,
+      "latest_allowed_source_day": 20491,
+      "strict_calibration_games": 8768
+    },
+    {
+      "day": 20494,
+      "latest_allowed_source_day": 20492,
+      "strict_calibration_games": 8809
+    },
+    {
+      "day": 20495,
+      "latest_allowed_source_day": 20493,
+      "strict_calibration_games": 8813
+    },
+    {
+      "day": 20496,
+      "latest_allowed_source_day": 20494,
+      "strict_calibration_games": 8832
+    },
+    {
+      "day": 20497,
+      "latest_allowed_source_day": 20495,
+      "strict_calibration_games": 8854
+    },
+    {
+      "day": 20498,
+      "latest_allowed_source_day": 20496,
+      "strict_calibration_games": 8903
+    },
+    {
+      "day": 20499,
+      "latest_allowed_source_day": 20497,
+      "strict_calibration_games": 8950
+    },
+    {
+      "day": 20500,
+      "latest_allowed_source_day": 20498,
+      "strict_calibration_games": 9057
+    },
+    {
+      "day": 20501,
+      "latest_allowed_source_day": 20499,
+      "strict_calibration_games": 9105
+    },
+    {
+      "day": 20502,
+      "latest_allowed_source_day": 20500,
+      "strict_calibration_games": 9107
+    },
+    {
+      "day": 20503,
+      "latest_allowed_source_day": 20501,
+      "strict_calibration_games": 9129
+    },
+    {
+      "day": 20504,
+      "latest_allowed_source_day": 20502,
+      "strict_calibration_games": 9155
+    },
+    {
+      "day": 20505,
+      "latest_allowed_source_day": 20503,
+      "strict_calibration_games": 9209
+    },
+    {
+      "day": 20506,
+      "latest_allowed_source_day": 20504,
+      "strict_calibration_games": 9249
+    },
+    {
+      "day": 20508,
+      "latest_allowed_source_day": 20506,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20509,
+      "latest_allowed_source_day": 20507,
+      "strict_calibration_games": 9407
+    },
+    {
+      "day": 20510,
+      "latest_allowed_source_day": 20508,
+      "strict_calibration_games": 9419
+    },
+    {
+      "day": 20511,
+      "latest_allowed_source_day": 20509,
+      "strict_calibration_games": 9450
+    },
+    {
+      "day": 20512,
+      "latest_allowed_source_day": 20510,
+      "strict_calibration_games": 9504
+    },
+    {
+      "day": 20513,
+      "latest_allowed_source_day": 20511,
+      "strict_calibration_games": 9552
+    },
+    {
+      "day": 20514,
+      "latest_allowed_source_day": 20512,
+      "strict_calibration_games": 9672
+    },
+    {
+      "day": 20515,
+      "latest_allowed_source_day": 20513,
+      "strict_calibration_games": 9715
+    },
+    {
+      "day": 20516,
+      "latest_allowed_source_day": 20514,
+      "strict_calibration_games": 9718
+    },
+    {
+      "day": 20517,
+      "latest_allowed_source_day": 20515,
+      "strict_calibration_games": 9741
+    },
+    {
+      "day": 20518,
+      "latest_allowed_source_day": 20516,
+      "strict_calibration_games": 9788
+    },
+    {
+      "day": 20519,
+      "latest_allowed_source_day": 20517,
+      "strict_calibration_games": 9822
+    },
+    {
+      "day": 20520,
+      "latest_allowed_source_day": 20518,
+      "strict_calibration_games": 9873
+    },
+    {
+      "day": 20521,
+      "latest_allowed_source_day": 20519,
+      "strict_calibration_games": 9952
+    },
+    {
+      "day": 20522,
+      "latest_allowed_source_day": 20520,
+      "strict_calibration_games": 10001
+    },
+    {
+      "day": 20523,
+      "latest_allowed_source_day": 20521,
+      "strict_calibration_games": 10013
+    },
+    {
+      "day": 20524,
+      "latest_allowed_source_day": 20522,
+      "strict_calibration_games": 10036
+    },
+    {
+      "day": 20525,
+      "latest_allowed_source_day": 20523,
+      "strict_calibration_games": 10065
+    },
+    {
+      "day": 20526,
+      "latest_allowed_source_day": 20524,
+      "strict_calibration_games": 10107
+    },
+    {
+      "day": 20527,
+      "latest_allowed_source_day": 20525,
+      "strict_calibration_games": 10140
+    },
+    {
+      "day": 20529,
+      "latest_allowed_source_day": 20527,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20530,
+      "latest_allowed_source_day": 20528,
+      "strict_calibration_games": 10178
+    },
+    {
+      "day": 20531,
+      "latest_allowed_source_day": 20529,
+      "strict_calibration_games": 10181
+    },
+    {
+      "day": 20532,
+      "latest_allowed_source_day": 20530,
+      "strict_calibration_games": 10187
+    },
+    {
+      "day": 20533,
+      "latest_allowed_source_day": 20531,
+      "strict_calibration_games": 10205
+    },
+    {
+      "day": 20534,
+      "latest_allowed_source_day": 20532,
+      "strict_calibration_games": 10218
+    },
+    {
+      "day": 20535,
+      "latest_allowed_source_day": 20533,
+      "strict_calibration_games": 10227
+    },
+    {
+      "day": 20536,
+      "latest_allowed_source_day": 20534,
+      "strict_calibration_games": 10238
+    },
+    {
+      "day": 20537,
+      "latest_allowed_source_day": 20535,
+      "strict_calibration_games": 10243
+    },
+    {
+      "day": 20538,
+      "latest_allowed_source_day": 20536,
+      "strict_calibration_games": 10244
+    },
+    {
+      "day": 20539,
+      "latest_allowed_source_day": 20537,
+      "strict_calibration_games": 10246
+    },
+    {
+      "day": 20540,
+      "latest_allowed_source_day": 20538,
+      "strict_calibration_games": 10249
+    },
+    {
+      "day": 20541,
+      "latest_allowed_source_day": 20539,
+      "strict_calibration_games": 10253
+    },
+    {
+      "day": 20545,
+      "latest_allowed_source_day": 20543,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20546,
+      "latest_allowed_source_day": 20544,
+      "strict_calibration_games": 10259
+    },
+    {
+      "day": 20547,
+      "latest_allowed_source_day": 20545,
+      "strict_calibration_games": 10262
+    },
+    {
+      "day": 20548,
+      "latest_allowed_source_day": 20546,
+      "strict_calibration_games": 10265
+    },
+    {
+      "day": 20549,
+      "latest_allowed_source_day": 20547,
+      "strict_calibration_games": 10268
+    },
+    {
+      "day": 20550,
+      "latest_allowed_source_day": 20548,
+      "strict_calibration_games": 10270
+    }
+  ]
+}

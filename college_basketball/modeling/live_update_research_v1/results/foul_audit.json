@@ -1,0 +1,40 @@
+{
+  "created_at_utc": "2026-12-31T04:05:00.665658+00:00",
+  "counts": {
+    "2024_raw_foul_common": 91190,
+    "2024_raw_foul_shooting": 83204,
+    "2024_added_offensive_episodes": 8627,
+    "2024_raw_foul_offensive": 12014,
+    "2024_raw_foul_technical": 2264,
+    "2024_raw_foul_retained": 907,
+    "2024_explicit_nonbonus_common_award": 64,
+    "2025_raw_foul_common": 94883,
+    "2025_raw_foul_shooting": 84989,
+    "2025_raw_foul_offensive": 10922,
+    "2025_raw_foul_retained": 1027,
+    "2025_added_offensive_episodes": 7950,
+    "2025_raw_foul_technical": 1974,
+    "2025_explicit_nonbonus_common_award": 51,
+    "original_training_offensive_actions": 0
+  },
+  "added_episode_shape": [
+    16577,
+    12
+  ],
+  "protocol": {
+    "status": "Exploratory extension after the primary historical comparison exposed missing ordinary-game free throws.",
+    "source_finding": "The frozen transition training archive contains zero offensive-foul terminal actions. The extractor drops the common same-clock offensive foul plus turnover pair because it sees two live events.",
+    "repair": "Recognize exactly one ordinary offensive foul and one turnover, same team and player, as one offensive-foul terminal action. Preserve the original known-possession and shot-clock/duration eligibility rules. Add only these omitted training episodes and recompute the existing hierarchical hazard estimates with unchanged smoothing.",
+    "training": "Add 2024 episodes to the development model; add 2024 and 2025 episodes to the frozen evaluation model. No 2026 training events or outcomes.",
+    "comparators": [
+      "current100",
+      "none",
+      "offensive_repair_current100",
+      "offensive_repair_none"
+    ],
+    "evaluation": "Same saved random historical states and separate tied-late supplement. 2026 results have already been inspected; this is not an untouched holdout.",
+    "defaults_changed": false
+  },
+  "source_sha256": "f06c7a8c758a6bf39aa59badfd911d64e90edca243aee8c0ee498be81ee5fa07",
+  "defaults_changed": false
+}

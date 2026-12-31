@@ -1,0 +1,11 @@
+{
+  "paired_event_recognition_cases": 7,
+  "training_seasons": [
+    2024,
+    2025
+  ],
+  "added_episodes": 16577,
+  "original_simulation_rows_preserved": 8490,
+  "frozen_files_unchanged": true,
+  "defaults_changed": false
+}

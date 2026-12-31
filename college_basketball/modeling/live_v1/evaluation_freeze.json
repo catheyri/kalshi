@@ -1,0 +1,27 @@
+{
+  "frozen_at_utc": "2026-12-31T01:51:00.492633+00:00",
+  "training_seasons": [
+    2024,
+    2025
+  ],
+  "evaluation_season": 2026,
+  "files": {
+    "modeling/live_v1/rules.py": "4f8f1368341f1347dbd479956ba3d7bb89b1ade34c2e657d9d3125465d48e91d",
+    "modeling/live_v1/behavior.py": "54f8e12fc9cd48ac1899b94cc2c076a9e3a2bad332ffa01f36aa3fccf1112499",
+    "modeling/live_v1/simulator.py": "5f3424e05e13382f796e3826ba7cf65121092829225160349bfdaba958012bb1",
+    "modeling/live_v1/replay.py": "45d1197007e6657ad5dabc7fe1e0ffbf35ac1b23d2958f4eb9cacc9dd5a3cf07",
+    "modeling/live_v1/evaluate.py": "c56bd262545767f981d2d1d5a4e67dbf68d1eec319ec124cb6bae415d4ae6638",
+    "modeling/live_v1/common.py": "e631965cec363386267c70ba01cb9d8401463b3a55a4dcc6d00ce0acf154fb6d",
+    "modeling/live_v1/live.py": "9d01b6f6905e35ee70e60d1e13af8f1a97c18d68cac39d2382e5fe2a00953b14",
+    "modeling/live_v1/build_midstates.py": "34b58059a2183d3d668840d61f3a15a3a42bb550d36fff5f29644e52c59c43c1",
+    "modeling/live_v1/protocol.json": "144ae89fc795b795c91fd0a353cd995a9b654342446f7b3e8c9e60f60994bd87",
+    "modeling/live_v1/calibration.json": "e4afce671cf1607801d04097ab723d37faa8bb07b0ce01d3117c8bc9186bccb8",
+    "data/modeling/live_v1/frozen.json": "830c1bed7ef4f3906635d92c451dd169defc78d8a4e5a48eb352aee66fd6e5be",
+    "data/modeling/live_v1/frozen.npz": "3318044f1787d5b0675243b735dc3858c47a12763d52b0bc40fe1b561d1210d6",
+    "data/modeling/live_v1/snapshots.json": "1c44bffb64ec566dc6c3ecaf33250f14dffb5ff522ed9f621b3f0f6904de7582",
+    "data/modeling/live_v1/mid_snapshots.json": "4cd073b8b48fb3c481e8415ba2792f9f792128c62e1e6c32b96b19db3b3c7a13",
+    "data/modeling/live_v1/training_rows.npz": "e87b85256689f785fd8c7f817eb062c70a62b5623b9f11afe2d6577f31f19c8a",
+    "data/modeling/live_v1/free_throws.json": "b5511fdf30d25a13059d36fd2644d9fe14791946378d996c1011b449bbe54b15"
+  },
+  "defaults_changed": false
+}

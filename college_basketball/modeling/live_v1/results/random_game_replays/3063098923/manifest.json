@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-12-31T03:08:49.240038+00:00",
+  "selection_seed": 3063098923,
+  "model_unchanged": true,
+  "files": {
+    "three_random_games_final_total.pdf": "81243cb42baccf86efac15ebc87b682b91d100e317d4111edf8469f68b4c4144",
+    "three_random_games_final_total.png": "1caeaa5697e54961206212a2d3e48e7c87223f5295f4d154de527fc6ce9e4428",
+    "replays.json": "40f53151b71adf1d283def41b9ffe8b0d37aef28b3cf65d1125e1a922a627bb6",
+    "401812065.png": "1160376cb9d6dfe12df523bbd4e05da9875da6d867a7b5e2cfbe1402319002c1",
+    "401812065_final_total.png": "8fd456c123686758a10d1e17a7e837377b4fe8a8308216de8d2271aaac9540c3",
+    "401822960_final_total.png": "e56f315fb496752ac7972ca00f1bc304d332d9430b30ef67d71a3a304ad574b8",
+    "401822960.png": "bd677a8a670a088426f2c787e3c82a962ffbeb47e520e2bf35ec368def3723a6",
+    "401856571.png": "3cb9afc00e77e9e508408464fc838499c98c82c67a7b6c0aa7c1886fc232c7e7",
+    "selection.json": "2fc58ab46e8fea19c3ce0d8f4f31d138cda7c221f2c36a1a3ee8691cead9a1f7",
+    "401856571_final_total.png": "98cd028881a96685eb74efc9e7862f40489192341d1b39bbc9c581c45f8239ec",
+    "three_random_games.pdf": "8a51a9ba4e297f8bb073f3c06f24b01ec72e6c51e34105c1d1ff7b6e35f3ed2c",
+    "three_random_games.png": "16b7371701c87f7ffde8f42b9802cb9a43e0e8a2440dadf76ec89e63167e4a95"
+  },
+  "script_sha256": "33cbd91deef04b191fcd5cd189e3173f3dda9b04981813395cc5aa41971baced",
+  "pregame_input_sha256": {
+    "panel.json": "6c3725fdf68839ad35293c3d67127a91e1219ee4bb2326d97979ff05113e60c4",
+    "inputs.npz": "2c607d52bc89ae3a584c2c2727a22ee0c6a85b1841004fd4d3ecbfebfa23c6ad",
+    "predictions.npz": "5fed5777f14508eb25a437f8c49137137072440e43fbc9d7fe67c1fc67a0ed7a"
+  },
+  "defaults_changed": false
+}

@@ -1,0 +1,166 @@
+{
+  "created_at_utc": "2026-12-31T04:37:31.935417+00:00",
+  "selected_on_season": 2025,
+  "event_training_seasons": [
+    2024
+  ],
+  "parameter_names": [
+    "common_h1",
+    "shooting_h1",
+    "speed_h1",
+    "shot_logit_h1",
+    "common_h2",
+    "shooting_h2",
+    "speed_h2",
+    "shot_logit_h2"
+  ],
+  "parameters": [
+    1.4191377992691458,
+    1.075127276944309,
+    0.8671015782374306,
+    -0.009271158815466429,
+    1.7223932518083185,
+    1.2122839303155641,
+    0.9139663839362828,
+    0.03288035685415876
+  ],
+  "warm_start": {
+    "path": "modeling/live_fouls_v2/results/calibration_before_boundary_label_fix.json",
+    "sha256": "6493875919a6c73c8c9439d076bbd2c12462d84a691f99a081ab47bb30808ef3",
+    "reason": "Correct halftime boundary labels before any 2026 evaluation; recheck convergence on corrected 2025 targets."
+  },
+  "history": [
+    {
+      "phase": 2,
+      "iteration": 0,
+      "parameters": [
+        1.4191377992691458,
+        1.075127276944309,
+        0.8671015782374306,
+        -0.009271158815466429,
+        1.7223932518083185,
+        1.2122839303155641,
+        0.9139663839362828,
+        0.03288035685415876
+      ],
+      "predicted": [
+        78.42036642957089,
+        24.409194263059703,
+        58.289390450093286,
+        20.26164587220149
+      ],
+      "actual": [
+        78.40671641791045,
+        24.388059701492537,
+        58.27985074626866,
+        20.23134328358209
+      ],
+      "residual": [
+        0.01365001166044776,
+        0.02113456156716418,
+        0.009539703824626865,
+        0.030302588619402986
+      ],
+      "games": 268,
+      "states": 268
+    },
+    {
+      "phase": 1,
+      "iteration": 0,
+      "parameters": [
+        1.4191377992691458,
+        1.075127276944309,
+        0.8671015782374306,
+        -0.009271158815466429,
+        1.7223932518083185,
+        1.2122839303155641,
+        0.9139663839362828,
+        0.03288035685415876
+      ],
+      "predicted": [
+        43.89805211326628,
+        10.33959680316092,
+        35.82186901340996,
+        9.377675257423371
+      ],
+      "actual": [
+        43.87356321839081,
+        10.32183908045977,
+        35.81417624521073,
+        9.367816091954023
+      ],
+      "residual": [
+        0.024488894875478926,
+        0.017757722701149427,
+        0.007692768199233716,
+        0.009859165469348658
+      ],
+      "games": 261,
+      "states": 520
+    }
+  ],
+  "final_development_moments": {
+    "1": {
+      "predicted": [
+        43.88579176394875,
+        10.332836633441092,
+        35.820676372425766,
+        9.374778309087644
+      ],
+      "actual": [
+        43.87356321839081,
+        10.32183908045977,
+        35.81417624521073,
+        9.367816091954023
+      ],
+      "residual": [
+        0.012228545557950192,
+        0.010997552981321839,
+        0.006500127215038314,
+        0.00696221713362069
+      ],
+      "games": 261,
+      "states": 520
+    },
+    "2": {
+      "predicted": [
+        78.43479076784048,
+        24.434894618703357,
+        58.266989636777055,
+        20.27142425081623
+      ],
+      "actual": [
+        78.40671641791045,
+        24.388059701492537,
+        58.27985074626866,
+        20.23134328358209
+      ],
+      "residual": [
+        0.028074349930037313,
+        0.04683491721082089,
+        -0.012861109491604478,
+        0.04008096723414179
+      ],
+      "games": 268,
+      "states": 268
+    }
+  },
+  "moment_order": [
+    "remaining_points",
+    "remaining_fta",
+    "remaining_fga",
+    "remaining_counted_fouls"
+  ],
+  "efficiency_update": false,
+  "defaults_changed": false,
+  "files": {
+    "modeling/live_fouls_v2/protocol.json": "040ba345d463ab65fab6a7ba86d508fe5941afb35b66d7934fa0e9f2116d9a89",
+    "modeling/live_fouls_v2/candidate.py": "98305a2b1595df75e1d3f9f92fe682c11c1d99bc4471332d3945e3e031d84cdc",
+    "modeling/live_fouls_v2/kernel.py": "8bf2e9ae787f9e2739f75f8059e1ef6789fcca9c8cd98986e8ce4524c70feff1",
+    "modeling/live_fouls_v2/calibrate.py": "d1ab105865ed6e81d59e08b71f8c0987a8a38fa8c73261df0ab296ccbe07ce2d",
+    "data/modeling/live_fouls_v2/development.npz": "ccfb09d0598b992116c3eea4d47602e6699139fb5811a4a05f6653096126f67b",
+    "data/modeling/live_fouls_v2/frozen.npz": "800ebf3d5b1fd5770009292212c01e705060c44eb1bcf88eaf720880edabed77",
+    "data/modeling/live_fouls_v2/states.json": "dab9795fe2d754181b98f37de521d1ea57e06f66951d8b92edfbe6d4b36954ae",
+    "modeling/live_fouls_v2/results/fresh_selection.json": "017118eff67ae7795de918df79b489594ab271b2ba1a0b5307fcf9159f8aa68a"
+  }
+}

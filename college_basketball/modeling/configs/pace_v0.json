@@ -1,0 +1,30 @@
+{
+  "version": "pace_v0",
+  "seasons": [2024, 2025, 2026],
+  "warmup_season": 2024,
+  "validation_season": 2025,
+  "test_season": 2026,
+  "half_lives_days": [null, 14, 30, 60, 120],
+  "shrinkages": [1, 5, 15, 40],
+  "carryovers": [0, 0.5, 1],
+  "variants": ["team", "calendar", "rotation"],
+  "training_lanes": ["strict", "combined"],
+  "target": "mean per-team regulation possession count",
+  "scope": "completed schedule games with both season-specific ESPN conference IDs present",
+  "validation_metric": "unweighted MAE on common strict labels",
+  "baseline_prior": 70.0,
+  "baseline_penalty": 20.0,
+  "context_penalty": 20.0,
+  "previous_season_fit": "flat weights; same shrinkage; carryover applied once to previous-season team effects",
+  "cutoff": "00:00 UTC of game date; use start dates at least two UTC calendar dates earlier, leaving a full-day gap for overnight completion",
+  "quality_weights": "1 for strict; existing heuristic reliability_weight for estimates; zero for unavailable",
+  "uncertainty": "paired calendar-week block bootstrap; 2000 replicates; seed 20261230",
+  "selection": "minimum validation MAE within each lane/variant/flat-or-decay family; prefer flat if its paired validation MAE difference from best decay has a 95% interval containing zero",
+  "test_policy": "lock all finalists before evaluating 2026; online rating updates allowed; no hyperparameter retuning",
+  "notes": [
+    "First retrospective predictive experiment; reconstruction researchers inspected samples across all seasons.",
+    "Calendar variant adds conference matchup, season progress, neutral venue and prior-score mismatch proxy.",
+    "Rotation variant adds only lagged player-minute distribution changes and their missingness.",
+    "No current-game minutes, final margin, future results or market lines are pregame features."
+  ]
+}

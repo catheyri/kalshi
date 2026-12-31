@@ -1,0 +1,44 @@
+{
+  "created_at": "2026-12-30T19:05:35.947664+00:00",
+  "candidates": [
+    [
+      "fixed_normal",
+      "fixed",
+      null
+    ],
+    [
+      "empirical_normal",
+      "global",
+      null
+    ],
+    [
+      "latent_normal",
+      "latent",
+      null
+    ],
+    [
+      "context_normal",
+      "context",
+      null
+    ],
+    [
+      "student5",
+      "global",
+      5
+    ],
+    [
+      "student8",
+      "global",
+      8
+    ]
+  ],
+  "selection": "Lowest 2025 strict continuous log-density loss",
+  "games_sha256": "c90d4c9d1cf388bf094ff333495d20b14144c58f419d94b39e50b11ded45807f",
+  "code_hashes": {
+    "study05_noise.py": "1af51861c70ef9f8d9368b04ea06d44911f4f9b0de0583b19bfd12b4a6d216e9",
+    "common.py": "79778749d707a39cab0dcd49813e92b3e5f4ae3b3b704c242e5621b5d7aa8d66",
+    "distributions.py": "1f83896b7f8149ccc3f09ca9dc81d09c7dd3083af49c47acdaeb2ec617d8dc23"
+  },
+  "calibration": "Previous-only strict forecast errors, two-date lag; variance prior equivalent to 100 games at variance 16; context-cell precision 100 toward past global variance.",
+  "distribution_scope": "Continuous approximation to half-integer reconstructed pace. Density scores compare models on the same measurement scale; not exact count probabilities."
+}

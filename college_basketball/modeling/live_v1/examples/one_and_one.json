@@ -1,0 +1,41 @@
+{
+  "state": {
+    "period": 2,
+    "remaining": 60.0,
+    "score": [
+      72,
+      72
+    ],
+    "possession": 0,
+    "shot_clock": 25.0,
+    "team_fouls": [
+      8,
+      7
+    ],
+    "phase": "free_throw",
+    "arrow": 1,
+    "timeouts": [
+      1,
+      1
+    ],
+    "clock_running": false,
+    "asof_day": 20818,
+    "pace_prior": 70.0,
+    "ppp_prior": [
+      1.1,
+      1.05
+    ],
+    "team_ft_probability": [
+      0.78,
+      0.72
+    ],
+    "pending_ft": {
+      "team": 0,
+      "remaining": 2,
+      "one_and_one": true,
+      "probability": 0.78
+    }
+  },
+  "total_line": 155.5,
+  "home_handicap": -5
+}

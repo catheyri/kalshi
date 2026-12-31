@@ -1,0 +1,5 @@
+numpy==2.4.6
+numba==0.65.1
+scipy==1.18.1
+duckdb==2.0.1
+matplotlib==3.11.2

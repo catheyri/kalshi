@@ -1,0 +1,13 @@
+{
+  "purpose": "Identify real shot-volume and overtime-generation errors separately from outcome-dependent evaluation sampling. Build and evaluate an isolated successor with raw efficiency updating off; defaults unchanged.",
+  "seed": 20270105,
+  "development": "Select 1200 2025 calibration games before candidate simulations. Event engine trained on 2024. Hold out 100 additional 2025 overtime games that were absent from the prior development sample; never fit on them.",
+  "primary_evaluation": "Select 800 2026 games outside BOTH previous random sample selections. Do not exclude tied-late or overtime diagnostic games: doing so conditions the sample on outcomes. Mark diagnostic-only overlap explicitly. Account for the previous second sample's unequal exclusion probability using known sampling weights. Season 2026 has been researched previously; this is a new random game sample, not a pristine season.",
+  "overtime_evaluation": "Use fixed first-overtime checkpoints, never randomly choose a state across future overtime periods. Also evaluate a fresh 100-game 2025 OT holdout with the 2024-trained event engine; this supplementary split is by game within 2025, not a fully chronological calibration holdout.",
+  "states": "Halftime plus first usable causal completed event group within 20 seconds after fixed clock targets. Preserve usable states locally. Forecast only from prefix state and lagged pregame priors. Labels and sampling weights never enter model inputs.",
+  "diagnostics": ["regulation versus overtime FGA and score contributions", "pace reference consistency across event-training bundles", "OREB/turnover/possession-volume decomposition", "fixed-checkpoint additional-OT probabilities", "ordinary versus overtime foul controls"],
+  "calibration": "Any changes or parameter choices use 2025 development only and are frozen before fresh evaluation. Retain no raw scoring-efficiency update. Do not change OT generation solely to fit an outcome-dependent sample.",
+  "evaluation_draws": 2048,
+  "uncertainty": "Paired game bootstrap, preserving each game's repeated checkpoints; weight games equally within slices apart from documented sampling corrections.",
+  "defaults_changed": false
+}

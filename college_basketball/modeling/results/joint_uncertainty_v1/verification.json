@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-30T21:30:06.375904+00:00",
+  "upstream_unchanged": true,
+  "frozen_mean_and_context_parity": true,
+  "finalists_reproduced": 6,
+  "lag_passed": true,
+  "tests": {
+    "passed": 16,
+    "skipped": 0
+  },
+  "simulation_cli_draws_checked": 20000,
+  "runtime": {
+    "python": "3.13.1",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1"
+  }
+}

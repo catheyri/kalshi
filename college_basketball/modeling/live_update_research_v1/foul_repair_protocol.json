@@ -1,0 +1,9 @@
+{
+  "status": "Exploratory extension after the primary historical comparison exposed missing ordinary-game free throws.",
+  "source_finding": "The frozen transition training archive contains zero offensive-foul terminal actions. The extractor drops the common same-clock offensive foul plus turnover pair because it sees two live events.",
+  "repair": "Recognize exactly one ordinary offensive foul and one turnover, same team and player, as one offensive-foul terminal action. Preserve the original known-possession and shot-clock/duration eligibility rules. Add only these omitted training episodes and recompute the existing hierarchical hazard estimates with unchanged smoothing.",
+  "training": "Add 2024 episodes to the development model; add 2024 and 2025 episodes to the frozen evaluation model. No 2026 training events or outcomes.",
+  "comparators": ["current100", "none", "offensive_repair_current100", "offensive_repair_none"],
+  "evaluation": "Same saved random historical states and separate tied-late supplement. 2026 results have already been inspected; this is not an untouched holdout.",
+  "defaults_changed": false
+}

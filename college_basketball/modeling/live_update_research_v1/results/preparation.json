@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-12-31T03:53:26.424531+00:00",
+  "audit": {
+    "halftime_missing_crosschecked_box": 36,
+    "2025_early_states": 532,
+    "early_missing_crosscheck": 25,
+    "2026_early_states": 1188,
+    "state_rejected:Bonus count is unresolved; supply weighted legal state hypotheses": 44,
+    "state_rejected:Pending FT requires free_throw phase": 1
+  },
+  "states_by_season_scope": {
+    "(2025, 'random')": 2439,
+    "(2026, 'random')": 5628,
+    "(2026, 'tied_late')": 423
+  },
+  "games_by_season_scope": {
+    "(2026, 'tied_late')": 423,
+    "(2025, 'random')": 275,
+    "(2026, 'random')": 597
+  },
+  "phase_fit_sha256": "f349c4b28574733ce97a81dc6d6d2e0b6c6a2cb71a3a3879407e691024d16eb8",
+  "states_sha256": "40fa9263d12e3101aa491c4cced2ece87b54694c096afd16639301f9a197f6c9",
+  "selection_sha256": "109210533a87b0c420e39f99f9f1aba41d80d553d4c3246d88e173fb0ae5d653",
+  "protocol_sha256": "ad74405166f3c42c623107ee1040bb78b12e39e72c85842afa1f9196152077fb",
+  "defaults_changed": false
+}

@@ -8,13 +8,19 @@ Independent research area for a potential college basketball model. Initial scop
 - [Play-by-play deep dive](research/play_by_play_sources.md): verified bulk events, school JSON/HTML/PDF sources, and possession/pace reconstruction requirements.
 - [Reproducible PBP audit](research/audit_play_by_play.py) and [results](research/play_by_play_audit.json): a full sampled season plus school/ESPN source checks.
 - [Data collection](data_collection/README.md): resumable, versioned historical downloads and a local query catalog.
+- [Kalshi market history](kalshi/README.md): independent men's college basketball market/event database, source provenance, coverage checks, and starter EDA queries.
+- [Kalshi market EDA](kalshi/analysis/findings.md): market coverage, exact trading volume, game-phase activity, and pregame/in-game price movement, with an illustrated report and reproducible notebook.
 - [Ten-game validation](research/sample_validation.md): random sample from 2023–24 through 2025–26; scoring reconciliation, possession-boundary issues, and field/lineup completeness.
-- [Possession reconstruction](possession/README.md) and [larger validation](possession/validation_report.md): independent event-based reconstruction, traceable repairs, fresh 1,000-game testing, an exclusion audit, and a conservative pace gate (606/1,000 accepted).
+- [Basketball modeling reading list](research/basketball_modeling_reading_list.md): public articles and bettor interviews on pace, efficiency, conditional simulation, and evaluation, with podcast timestamps.
+- [Pace-based model plan](modeling/pace_model_plan.md): concrete dataset contracts, opponent-adjusted benchmarks, joint score distributions, and staged game-state/player-dependent modeling using the current archive.
+- [First pace model](modeling/README.md) and [chronological results](modeling/pace_v0_report.md): opponent-adjusted regression, tuned shrinkage/carryover, explicit flat-versus-decay comparisons, and lagged calendar/rotation diagnostics.
+- [Stable pace with gradual drift](modeling/drift_v1/README.md): a separate season-level team effect and time-varying deviation, with calendar effects estimated without exponential forgetting; [follow-up comparison](modeling/drift_v1/report.md).
+- [Possession reconstruction](possession/README.md) and [larger validation](possession/validation_report.md): independent event-based reconstruction, traceable repairs, fresh 1,000-game testing, and an exclusion audit. The frozen v3.2 gate accepts 885/1,000 benchmark games for pace counts.
 
 ## Project boundary
 
 The [full three-season dataset](dataset/README.md) materializes completed games from 2023–24 through 2025–26, with separate pace and lineup eligibility, identity checks, and [coverage reporting](dataset/coverage_report.md).
 
-Keep basketball code, dependencies, configuration, credentials, raw data, derived datasets, and models inside this directory. Do not import golf modules or reuse golf data, environments, databases, or collectors. Any future Kalshi collector should be independently implemented here.
+Keep basketball code, dependencies, configuration, credentials, raw data, derived datasets, and models inside this directory. Do not import golf modules or reuse golf data, environments, databases, or collectors. The Kalshi collector is independently implemented here.
 
-This branch contains research, a source audit, and a historical data collector. Local datasets belong in `data/`, which is ignored by this directory's `.gitignore`. Collection dependencies are in `data_collection/requirements.txt`; research dependencies are in `research/requirements.txt`. Both use this project's local `.venv/`. No trained model, paid subscription, or scheduled collector has been created.
+This directory contains research, historical collection and validation, and an initial historical pace model. Local datasets belong in `data/`, which is ignored by this directory's `.gitignore`. Collection dependencies are in `data_collection/requirements.txt`; research dependencies are in `research/requirements.txt`; model dependencies are in `modeling/requirements.txt`. All use this project's local `.venv/`. The pace artifact is a historical end-of-2026-season fit, not a current-season or live forecast. No paid subscription or scheduled collector has been created.

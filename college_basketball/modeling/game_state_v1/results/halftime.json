@@ -1,0 +1,170 @@
+{
+  "created_at_utc": "2026-12-31T00:46:25.793621+00:00",
+  "training_season": 2025,
+  "evaluation_season": 2026,
+  "historical_development_only": true,
+  "primary_games": 5713,
+  "calibration_games": 5120,
+  "models": {
+    "pregame": {
+      "pace": {
+        "mae": 2.1662585767473326,
+        "bias": -0.4071728927734919,
+        "rmse": 2.76771900762536
+      },
+      "home_ppp": {
+        "mae": 0.15860570052533396,
+        "bias": -0.036185970865036124,
+        "rmse": 0.1979849659420791
+      },
+      "away_ppp": {
+        "mae": 0.16289111285795815,
+        "bias": -0.051675701986377644,
+        "rmse": 0.20290283367723305
+      },
+      "second_half_total": {
+        "mae": 9.520359596373174,
+        "bias": -3.8893502443908305,
+        "rmse": 12.015603986975838
+      },
+      "second_half_margin": {
+        "mae": 7.1725646740268125,
+        "bias": 0.42843275795507163,
+        "rmse": 8.988826244610717
+      }
+    },
+    "halftime_observations": {
+      "pace": {
+        "mae": 2.0984316580166475,
+        "bias": -0.05032021514397575,
+        "rmse": 2.6558388381207725
+      },
+      "home_ppp": {
+        "mae": 0.15419264482095835,
+        "bias": 0.004800092095738718,
+        "rmse": 0.1927310654810442
+      },
+      "away_ppp": {
+        "mae": 0.15606303321406292,
+        "bias": -0.0042757986636702315,
+        "rmse": 0.19507172845196313
+      },
+      "second_half_total": {
+        "mae": 8.952927649678392,
+        "bias": -0.06022914484418747,
+        "rmse": 11.206081284178367
+      },
+      "second_half_margin": {
+        "mae": 7.051448946265303,
+        "bias": 0.22975530537725258,
+        "rmse": 8.879369753932782
+      }
+    },
+    "halftime_state": {
+      "pace": {
+        "mae": 2.097541110361044,
+        "bias": -0.04813062704053797,
+        "rmse": 2.654515394123092
+      },
+      "home_ppp": {
+        "mae": 0.15423915957024859,
+        "bias": 0.00478782499437521,
+        "rmse": 0.19274224731501766
+      },
+      "away_ppp": {
+        "mae": 0.15577711448447024,
+        "bias": -0.004474027958398314,
+        "rmse": 0.19496274449387838
+      },
+      "second_half_total": {
+        "mae": 8.9529396861354,
+        "bias": -0.06460609330471444,
+        "rmse": 11.206540311446604
+      },
+      "second_half_margin": {
+        "mae": 7.036515830344213,
+        "bias": 0.23968148676341608,
+        "rmse": 8.871844326103258
+      }
+    }
+  },
+  "slices": {
+    "0-5": {
+      "games": 2279,
+      "half1_possessions": 33.500767880649406,
+      "half2_possessions": 34.21467749012725,
+      "half2_minus_half1": 0.7139096094778412,
+      "half2_minus_pregame_half": 0.267213905756493,
+      "leading_team_second_half_ppp": 1.1413559450200916,
+      "trailing_team_second_half_ppp": 1.1271817325656222,
+      "pace_mae": {
+        "pregame": 2.1275190706599156,
+        "halftime_observations": 2.0835001974632585,
+        "halftime_state": 2.076077451640474
+      }
+    },
+    "6-10": {
+      "games": 1567,
+      "half1_possessions": 33.46107211231653,
+      "half2_possessions": 34.28430121250798,
+      "half2_minus_half1": 0.8232291001914487,
+      "half2_minus_pregame_half": 0.3051226923908482,
+      "leading_team_second_half_ppp": 1.1239628392741774,
+      "trailing_team_second_half_ppp": 1.1358737513983197,
+      "pace_mae": {
+        "pregame": 2.09691517965902,
+        "halftime_observations": 2.038061532624614,
+        "halftime_state": 2.038756613397891
+      }
+    },
+    "11-19": {
+      "games": 1419,
+      "half1_possessions": 33.8231148696265,
+      "half2_possessions": 34.653276955602536,
+      "half2_minus_half1": 0.8301620859760395,
+      "half2_minus_pregame_half": 0.5436533349004888,
+      "leading_team_second_half_ppp": 1.1483514983438476,
+      "trailing_team_second_half_ppp": 1.1205292139919671,
+      "pace_mae": {
+        "pregame": 2.2556342652918775,
+        "halftime_observations": 2.1807948156527375,
+        "halftime_state": 2.1917761734532077
+      }
+    },
+    "20-29": {
+      "games": 381,
+      "half1_possessions": 34.735564304461946,
+      "half2_possessions": 35.522965879265094,
+      "half2_minus_half1": 0.7874015748031497,
+      "half2_minus_pregame_half": 1.0055399062935193,
+      "leading_team_second_half_ppp": 1.1893939546611554,
+      "trailing_team_second_half_ppp": 1.077927060139509,
+      "pace_mae": {
+        "pregame": 2.329116162340162,
+        "halftime_observations": 2.1270701199992583,
+        "halftime_state": 2.128690205815941
+      }
+    },
+    "30+": {
+      "games": 67,
+      "half1_possessions": 36.35820895522388,
+      "half2_possessions": 36.30597014925373,
+      "half2_minus_half1": -0.05223880597014925,
+      "half2_minus_pregame_half": 1.2614358163854904,
+      "leading_team_second_half_ppp": 1.2083809664976546,
+      "trailing_team_second_half_ppp": 0.9982870615665124,
+      "pace_mae": {
+        "pregame": 2.2867898521955876,
+        "halftime_observations": 2.1110318130838484,
+        "halftime_state": 2.0295355143810654
+      }
+    }
+  },
+  "default_changed": false,
+  "pace_state_coefficients": {
+    "absolute_halftime_margin_per10": 0.3359373013690245,
+    "margin_over10_per10": -0.07452513696596426,
+    "margin_over20_per10": 0.14284960017944967,
+    "signed_halftime_margin_per10": 0.021091850019185555
+  }
+}

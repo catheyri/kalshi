@@ -1,0 +1,25 @@
+{
+  "games": 11421,
+  "historical_team_boxes": 37648,
+  "invalid_boxes": 0,
+  "league_warmup_season": 2024,
+  "league_rates": {
+    "efg": 0.5046524714849621,
+    "three_attempt_share": 0.3740875937273048,
+    "fta_per_exposure": 0.2754435654605307,
+    "ft_accuracy": 0.7167059995693786,
+    "oreb_per_fga": 0.17411102981151666,
+    "turnovers_per_exposure": 0.17396062373483437
+  },
+  "minimum_observation_lag_days": 2,
+  "previous_season_carryover": 0.5,
+  "shrinkage_exposures": [
+    200,
+    200,
+    150,
+    100,
+    200,
+    150
+  ],
+  "future_outcomes_used": false
+}

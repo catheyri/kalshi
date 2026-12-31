@@ -1,0 +1,63 @@
+{
+  "verified_at": "2026-12-30T19:16:17.846029+00:00",
+  "original_source_contract_unchanged": true,
+  "dataset_hash_unchanged": true,
+  "study_source_hash_checks": 73,
+  "coach_pages": 12,
+  "forecast_reproduction": {
+    "2025": {
+      "baseline": {
+        "games": 5115,
+        "mae": 3.1283115515787374,
+        "rmse": 3.926087780908676,
+        "bias": -0.008718701554998346
+      },
+      "decay30": {
+        "games": 5115,
+        "mae": 3.1359204905971123,
+        "rmse": 3.9293099849230138,
+        "bias": 0.05630546290074312
+      },
+      "context": {
+        "games": 5115,
+        "mae": 3.1178342463771807,
+        "rmse": 3.9119131170846493,
+        "bias": -0.006587895556910258
+      }
+    },
+    "2026": {
+      "baseline": {
+        "games": 5157,
+        "mae": 3.1314237818899566,
+        "rmse": 3.9914531255795653,
+        "bias": 0.03296877510887648
+      },
+      "decay30": {
+        "games": 5157,
+        "mae": 3.1266994883469885,
+        "rmse": 3.9852756321330913,
+        "bias": 0.11615869901222892
+      },
+      "context": {
+        "games": 5157,
+        "mae": 3.115087000354852,
+        "rmse": 3.968942842792736,
+        "bias": 0.041795718144644216
+      }
+    }
+  },
+  "half_run_amendment_numerically_identical": true,
+  "tests": {
+    "pace": 15,
+    "drift": 9,
+    "research": 13,
+    "total": 37,
+    "status": "passed"
+  },
+  "runtime": {
+    "python": "3.13.1",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "duckdb": "2.0.1"
+  }
+}
