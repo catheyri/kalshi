@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-12-31T05:58:00.978908+00:00",
+  "created_at_utc": "2026-12-31T06:00:02.645926+00:00",
   "release_id": "cbb-defaults-2026-12-30",
   "checks": [
     "All packaged assets and source digests unchanged",
@@ -109,5 +109,45 @@
   "live_exact_replay_paths": 5120,
   "passed": true,
   "discovery_notes": "Kalshi tests require package imports; pace discovery is limited to test_pace.py to avoid cross-experiment short-import collisions. Correct invocations passed without source changes.",
-  "clean_checkout": "Recorded separately after merge in the consolidation log; portable tests use only versioned inputs."
+  "clean_checkout": {
+    "source_commit": "87dbb7f4a06b8fb98e068d852c9b3976a410b7c6",
+    "ignored_research_data_present": false,
+    "checks": [
+      {
+        "command": [
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "college_basketball/modeling/defaults",
+          "-p",
+          "test_*.py"
+        ],
+        "passed": true
+      },
+      {
+        "command": [
+          "college_basketball/modeling/defaults/predict.py",
+          "pregame",
+          "--game-id",
+          "401813272",
+          "--draws",
+          "128"
+        ],
+        "passed": true
+      },
+      {
+        "command": [
+          "college_basketball/modeling/defaults/predict.py",
+          "live",
+          "--state",
+          "college_basketball/modeling/live_v1/examples/halftime_blowout.json",
+          "--draws",
+          "128"
+        ],
+        "passed": true
+      }
+    ],
+    "passed": true
+  }
 }

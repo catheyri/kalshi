@@ -20,6 +20,11 @@ def sha(path):
 
 
 def main():
+    prior_verification = (
+        json.loads((HERE / "verification.json").read_text())
+        if (HERE / "verification.json").exists()
+        else {}
+    )
     release = load_registry()
     for path, expected in release["sources"].items():
         assert sha(ROOT / path) == expected, path
@@ -122,7 +127,10 @@ def main():
         live_exact_replay_paths=5120,
         passed=True,
         discovery_notes="Kalshi tests require package imports; pace discovery is limited to test_pace.py to avoid cross-experiment short-import collisions. Correct invocations passed without source changes.",
-        clean_checkout="Recorded separately after merge in the consolidation log; portable tests use only versioned inputs.",
+        clean_checkout=prior_verification.get(
+            "clean_checkout",
+            "Not yet recorded; portable tests require only versioned inputs.",
+        ),
     )
     (HERE / "verification.json").write_text(json.dumps(result, indent=2) + "\n")
     print(
