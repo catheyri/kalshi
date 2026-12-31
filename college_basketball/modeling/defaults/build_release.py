@@ -127,16 +127,18 @@ def main():
                 reason="Fully connected pace uncertainty did not beat selected ctx0_p0_e2 in validation.",
             ),
             dict(
-                model="weak_or_phase_centered_live_efficiency_updates",
-                reason="No consistent material gain over update-off.",
-            ),
-            dict(
                 model="player_quality_foul_trouble_and_live_behavior_features",
-                reason="Useful reconstruction groundwork, but incremental PPP gains are tiny or inconsistent.",
+                reason="Coarse foul-trouble and behavior features show tiny or inconsistent PPP gains; player-quality-weighted effects have not been tested.",
             ),
             dict(
                 model="skew_normal_student_t_and_empirical_pregame_distributions",
-                reason="Small descriptive fit gains do not establish a robust distribution upgrade.",
+                reason="Parametric marginal fit gains are small; the empirical joint alternative has no comparable promotion evaluation.",
+            ),
+        ],
+        rejected=[
+            dict(
+                model="weak_or_phase_centered_live_efficiency_updates",
+                reason="Removed from active candidates at the user's request: weak, shared and phase-centered variants showed no consistent meaningful advantage over update-off. Retain frozen historical evidence only.",
             ),
         ],
         superseded=[

@@ -18,7 +18,9 @@ Two sampling errors exaggerated the previous OT warning: the earlier “fresh”
 
 V3 corrects a tempo-reference mismatch and jointly calibrates turnover/rebound/shot/FT components. At halftime, remaining regulation FGA bias improves +1.04 → +0.06, turnovers +1.02 → +0.26, and OREB −1.62 → −0.04. But FT attempts worsen −0.29 → −0.90, OT holdout total MAE worsens 6.29 → 6.45, and late-close total MAE worsens 5.08 → 5.11. Its full-distribution gains are uncertain. **The full V3 and the halftime-only reference ablation remain experimental.** Do not splice its individually appealing coefficients into V2 without a tested combination.
 
-Also experimental: fully connected pace uncertainty (`ctx1_p0.5_e2`), weak/shared/phase-centered live efficiency updates, player-quality/foul-trouble effects, richer live behavior updates, and skew-normal/Student-t/empirical pregame alternatives. Failed global venue corrections and aggressive personnel/fast-slow specifications are archived comparisons, not promotion targets. The [default decision table](modeling/defaults/README.md) explains these choices.
+Also experimental: fully connected pace uncertainty (`ctx1_p0.5_e2`), player-quality/foul-trouble effects, richer live behavior updates, and skew-normal/Student-t/empirical pregame alternatives. Tested player features were coarse; player-quality-weighted injury/foul-out effects remain untested. Parametric distribution comparisons exist, but the empirical joint bootstrap has no comparable promotion evaluation. Failed global venue corrections and aggressive personnel/fast-slow specifications are archived comparisons, not promotion targets. The [default decision table](modeling/defaults/README.md) explains these choices.
+
+The user subsequently **rejected weak/shared/phase-centered live efficiency updates** because they showed essentially no advantage. They are removed from the active candidate list. Preserve their frozen results for audit, but do not spend more effort on them without a new request; raw efficiency updating remains off.
 
 ## What is implemented
 

@@ -38,9 +38,10 @@ The new entry point is the default interface. Existing experiment CLIs deliberat
 - **Full V3 shot-volume/OT calibration:** FGA/turnover/OREB matching improves, but late and OT total MAE worsen and FT underprediction remains. Do not promote isolated coefficients as an untested combination.
 - **Observed-tempo-reference-only repair:** promising halftime ablation; not yet a validated whole-game replacement.
 - **Fully connected pace uncertainty (`ctx1_p0.5_e2`):** the simpler selected uncertainty variant won validation.
-- **Weak/shared/phase-centered live efficiency updates:** no consistent meaningful gain over turning the update off.
-- **Player/foul-trouble and richer live behavior features:** useful forward-only lineup reconstruction exists, but incremental scoring gains are small or inconsistent.
-- **Skew-normal, Student-t and empirical pregame alternatives:** retained distribution research; central gains are too small to replace the selected distribution.
+- **Player/foul-trouble and richer live behavior features:** tested coarse features have small or inconsistent scoring gains. Player-quality-weighted injury/foul-out effects have not been tested.
+- **Skew-normal, Student-t and empirical pregame alternatives:** parametric marginal fit gains are small; the empirical joint bootstrap has no comparable promotion evaluation.
+
+**Rejected at the user's request:** weak, shared and phase-centered live efficiency updates. They showed no consistent meaningful advantage over update-off and are no longer active candidates. The original frozen code and results remain historical evidence only; do not restart this line of work without a new request. Raw efficiency updating stays off by default.
 
 Failed fast/slow interactions, aggressive personnel-driven drift, global efficiency correction and obsolete positive raw-efficiency updates remain archived comparisons, not active default candidates. Their presence on `main` is not an endorsement.
 
